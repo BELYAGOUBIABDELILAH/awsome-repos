@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PowerShell |
 | **License** | CC0-1.0 |
-| **Stars** | ⭐ 2,813 |
+| **Stars** | ⭐ 2,815 |
 | **Forks** | 🍴 412 |
-| **Trending Days** | 33 |
+| **Trending Days** | 34 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 11, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 33
-- **Longest Streak**: 11 days
+- **Trending Days**: 34
+- **Longest Streak**: 12 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:08.147Z*  
-*Data from 33 trending reports*
+*Last updated: 2026-11-28T21:01:07.654Z*  
+*Data from 34 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Kotlin |
 | **License** | Not specified |
-| **Stars** | ⭐ 58,290 |
+| **Stars** | ⭐ 58,312 |
 | **Forks** | 🍴 8,864 |
-| **Trending Days** | 29 |
+| **Trending Days** | 30 |
 | **Peak Rank** | #11 |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -50,8 +50,8 @@
 ### Highlights
 
 - **Peak Rank**: #11
-- **Trending Days**: 29
-- **Longest Streak**: 11 days
+- **Trending Days**: 30
+- **Longest Streak**: 12 days
 
 ---
 
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:07.561Z*  
-*Data from 29 trending reports*
+*Last updated: 2026-11-28T21:01:07.156Z*  
+*Data from 30 trending reports*

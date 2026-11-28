@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 211,597 |
-| **Forks** | 🍴 11,130 |
-| **Trending Days** | 17 |
+| **Stars** | ⭐ 212,211 |
+| **Forks** | 🍴 11,209 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #6 |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -43,7 +43,6 @@
 
 ## Trending Timeline
 
-**Aug 10, 2026** — Rank #10 (+815 ⭐)  
 **Nov 19, 2026** — Rank #6 (+795 ⭐)  
 **Nov 20, 2026** — Rank #6 (+1226 ⭐)  
 **Nov 21, 2026** — Rank #6 (+999 ⭐)  
@@ -53,12 +52,13 @@
 **Nov 25, 2026** — Rank #6 (+1131 ⭐)  
 **Nov 26, 2026** — Rank #6 (+1042 ⭐)  
 **Nov 27, 2026** — Rank #6 (+833 ⭐)  
+**Nov 28, 2026** — Rank #6 (+717 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #6
-- **Trending Days**: 17
-- **Longest Streak**: 9 days
+- **Trending Days**: 18
+- **Longest Streak**: 10 days
 
 ---
 
@@ -80,7 +80,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 211,597+ stars, strong contributor base |
+| **Community** | Very Active | 212,211+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:07.639Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-11-28T21:01:07.222Z*  
+*Data from 18 trending reports*

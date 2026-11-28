@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 2
 - **First Seen**: 2026-08-09
-- **Last Updated**: 2026-11-27
+- **Last Updated**: 2026-11-28
 
 ---
 
@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | ⭐ 1,888 | 2026-11-14 | 12 |
+| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | ⭐ 1,888 | 2026-11-14 | 13 |
 
 
 ---
@@ -34,7 +34,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | ⭐ 1,888 | 2026-11-14 | 12 |
+| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | ⭐ 1,888 | 2026-11-14 | 13 |
 | [ldc-developers/ldc](../repos/ldc-developers/ldc.md) | ⭐ 1,384 | 2026-08-09 | 9 |
 
 ---
@@ -43,7 +43,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | 12 | ⭐ 1,888 | 2026-11-14 | 2026-11-27 |
+| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | 13 | ⭐ 1,888 | 2026-11-14 | 2026-11-28 |
 | [ldc-developers/ldc](../repos/ldc-developers/ldc.md) | 9 | ⭐ 1,384 | 2026-08-09 | 2026-11-06 |
 
 ---
@@ -55,4 +55,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.747Z*
+*Last updated: 2026-11-28T21:01:04.031Z*

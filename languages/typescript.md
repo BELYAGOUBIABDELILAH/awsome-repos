@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 334
+- **Total Repositories**: 335
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,49 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 19,986 | 2026-08-01 | 35 |
+| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 20,161 | 2026-08-01 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,694 | 2026-08-01 | 14 |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,605 | 2026-08-01 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | ⭐ 78,905 | 2026-08-01 | 36 |
+| [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | ⭐ 79,051 | 2026-08-01 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 211,597 | 2026-08-07 | 17 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 212,211 | 2026-08-07 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 124,297 | 2026-08-07 | 21 |
+| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 124,504 | 2026-08-07 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [twentyhq/twenty](../repos/twentyhq/twenty.md) | ⭐ 61,569 | 2026-08-12 | 17 |
+| [twentyhq/twenty](../repos/twentyhq/twenty.md) | ⭐ 61,605 | 2026-08-12 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | ⭐ 13,552 | 2026-08-22 | 21 |
+| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | ⭐ 13,860 | 2026-08-22 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mastra-ai/mastra](../repos/mastra-ai/mastra.md) | ⭐ 29,862 | 2026-08-25 | 11 |
+| [mastra-ai/mastra](../repos/mastra-ai/mastra.md) | ⭐ 29,876 | 2026-08-25 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tianma-if/edgeever](../repos/tianma-if/edgeever.md) | ⭐ 3,662 | 2026-08-27 | 11 |
+| [tianma-if/edgeever](../repos/tianma-if/edgeever.md) | ⭐ 3,730 | 2026-08-27 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [solidjs/solid](../repos/solidjs/solid.md) | ⭐ 36,989 | 2026-09-09 | 12 |
+| [solidjs/solid](../repos/solidjs/solid.md) | ⭐ 37,005 | 2026-09-09 | 13 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [agentscope-ai/QwenPaw](../repos/agentscope-ai/QwenPaw.md) | ⭐ 36,879 | 2026-10-29 | Your Personal AI Assistant; easy to install, deploy on your own machine or on the cloud; supports... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [openobserve/openobserve](../repos/openobserve/openobserve.md) | ⭐ 22,797 | 2026-10-29 | Open source observability platform for logs, metrics, traces, RUM (web, android, ios), Session re... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [prisma/orm](../repos/prisma/orm.md) | ⭐ 47,666 | 2026-10-29 | The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [CNCKitchen/ScanRuler](../repos/CNCKitchen/ScanRuler.md) | ⭐ 770 | 2026-11-02 |  |
@@ -80,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [mihomo-party-org/clash-party](../repos/mihomo-party-org/clash-party.md) | ⭐ 27,143 | 2026-11-05 | :electron: Another Mihomo GUI.  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [tldraw/tldraw](../repos/tldraw/tldraw.md) | ⭐ 51,342 | 2026-11-06 | Build infinite canvas apps in React with the tldraw SDK. World&#39;s best, top-most agent recommended... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [elder-plinius/T3MP3ST](../repos/elder-plinius/T3MP3ST.md) | ⭐ 6,972 | 2026-11-06 | autonomous red teaming platform; multi-agent offensive-security meta-harness |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [meta/astryx](../repos/meta/astryx.md) | ⭐ 26,380 | 2026-11-06 | An open source design system that&#39;s fully customizable and agent ready |
 
 
 ---
@@ -90,7 +90,7 @@
 |------------|-------|------------|---------------|
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 440,692 | 2026-10-06 | 11 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 211,597 | 2026-08-07 | 17 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 212,211 | 2026-08-07 | 18 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 158,228 | 2026-09-01 | 4 |
@@ -98,7 +98,7 @@
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 140,636 | 2026-08-02 | 19 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 127,723 | 2026-08-11 | 26 |
-| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 124,297 | 2026-08-07 | 21 |
+| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 124,504 | 2026-08-07 | 22 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 118,331 | 2026-08-17 | 5 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 110,330 | 2026-08-02 | 11 |
@@ -115,14 +115,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 36 | ⭐ 78,905 | 2026-08-01 | 2026-11-27 |
-| [cursor/plugins](../repos/cursor/plugins.md) | 35 | ⭐ 19,986 | 2026-08-01 | 2026-11-27 |
+| [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 37 | ⭐ 79,051 | 2026-08-01 | 2026-11-28 |
+| [cursor/plugins](../repos/cursor/plugins.md) | 36 | ⭐ 20,161 | 2026-08-01 | 2026-11-28 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 26 | ⭐ 127,723 | 2026-08-11 | 2026-11-17 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 22 | ⭐ 54,008 | 2026-08-07 | 2026-11-17 |
+| [earendil-works/pi](../repos/earendil-works/pi.md) | 22 | ⭐ 124,504 | 2026-08-07 | 2026-11-28 |
+| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 22 | ⭐ 13,860 | 2026-08-22 | 2026-11-28 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 21 | ⭐ 154,905 | 2026-08-07 | 2026-11-07 |
-| [earendil-works/pi](../repos/earendil-works/pi.md) | 21 | ⭐ 124,297 | 2026-08-07 | 2026-11-27 |
-| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 21 | ⭐ 13,552 | 2026-08-22 | 2026-11-27 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 20 | ⭐ 58,009 | 2026-08-01 | 2026-11-17 |
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 20 | ⭐ 65,124 | 2026-08-01 | 2026-11-18 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.841Z*
+*Last updated: 2026-11-28T21:01:04.149Z*

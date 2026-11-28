@@ -16,16 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | ⭐ 56 | 2026-11-09 | 13 |
+| [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | ⭐ 56 | 2026-11-09 | 14 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [FluxML/Flux.jl](../repos/FluxML/Flux.jl.md) | ⭐ 4,755 | 2026-10-29 | Relax! Flux is the ML library that doesn&#39;t make you tensor |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | ⭐ 56 | 2026-11-09 | A fast and flexible Structural Equation Modelling Framework |
@@ -74,7 +71,7 @@
 | [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 39 | ⭐ 1,448 | 2026-08-02 | 2026-11-06 |
 | [CliMA/ClimaCoupler.jl](../repos/CliMA/ClimaCoupler.jl.md) | 15 | ⭐ 46 | 2026-08-02 | 2026-08-25 |
 | [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | 14 | ⭐ 126 | 2026-08-01 | 2026-09-12 |
-| [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 13 | ⭐ 56 | 2026-11-09 | 2026-11-27 |
+| [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 14 | ⭐ 56 | 2026-11-09 | 2026-11-28 |
 | [CliMA/ClimaCore.jl](../repos/CliMA/ClimaCore.jl.md) | 12 | ⭐ 117 | 2026-08-01 | 2026-09-12 |
 | [CliMA/ClimaLand.jl](../repos/CliMA/ClimaLand.jl.md) | 8 | ⭐ 73 | 2026-08-01 | 2026-08-12 |
 | [SciFracX/FractionalCalculus.jl](../repos/SciFracX/FractionalCalculus.jl.md) | 6 | ⭐ 44 | 2026-11-12 | 2026-11-17 |
@@ -114,4 +111,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.780Z*
+*Last updated: 2026-11-28T21:01:04.078Z*

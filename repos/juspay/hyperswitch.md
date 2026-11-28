@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 45,934 |
-| **Forks** | 🍴 6,705 |
-| **Trending Days** | 20 |
+| **Stars** | ⭐ 45,939 |
+| **Forks** | 🍴 6,708 |
+| **Trending Days** | 21 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 20
-- **Longest Streak**: 9 days
+- **Trending Days**: 21
+- **Longest Streak**: 10 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:07.342Z*  
-*Data from 20 trending reports*
+*Last updated: 2026-11-28T21:01:06.977Z*  
+*Data from 21 trending reports*

@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 206
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-11-27
+- **Last Updated**: 2026-11-28
 
 ---
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,632 | 2026-08-01 | 34 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,641 | 2026-08-01 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,746 | 2026-08-01 | 23 |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,752 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | ⭐ 15,145 | 2026-08-01 | 33 |
+| [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | ⭐ 15,152 | 2026-08-01 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 121,591 | 2026-08-02 | 45 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 121,661 | 2026-08-02 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 7,767 | 2026-08-02 | 26 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 7,779 | 2026-08-02 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NickvisionApps/Parabolic](../repos/NickvisionApps/Parabolic.md) | ⭐ 7,829 | 2026-08-14 | 17 |
+| [NickvisionApps/Parabolic](../repos/NickvisionApps/Parabolic.md) | ⭐ 7,839 | 2026-08-14 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Cysharp/UniTask](../repos/Cysharp/UniTask.md) | ⭐ 11,322 | 2026-08-19 | 16 |
+| [Cysharp/UniTask](../repos/Cysharp/UniTask.md) | ⭐ 11,324 | 2026-08-19 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [STranslate/STranslate](../repos/STranslate/STranslate.md) | ⭐ 8,752 | 2026-09-08 | 15 |
+| [STranslate/STranslate](../repos/STranslate/STranslate.md) | ⭐ 8,761 | 2026-09-08 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [greenshot/greenshot](../repos/greenshot/greenshot.md) | ⭐ 5,294 | 2026-09-25 | 11 |
+| [greenshot/greenshot](../repos/greenshot/greenshot.md) | ⭐ 5,294 | 2026-09-25 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [studyzy/imewlconverter](../repos/studyzy/imewlconverter.md) | ⭐ 10,593 | 2026-10-09 | 11 |
+| [studyzy/imewlconverter](../repos/studyzy/imewlconverter.md) | ⭐ 10,598 | 2026-10-09 | 12 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [npgsql/efcore.pg](../repos/npgsql/efcore.pg.md) | ⭐ 1,842 | 2026-10-29 | Entity Framework Core provider for PostgreSQL |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [OrchardCMS/OrchardCore](../repos/OrchardCMS/OrchardCore.md) | ⭐ 8,219 | 2026-10-29 | Orchard Core is an open-source modular and multi-tenant application framework built with ASP.NET ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 7,201 | 2026-11-04 |  |
@@ -79,7 +73,13 @@
 | [SakiRinn/LiveCaptions-Translator](../repos/SakiRinn/LiveCaptions-Translator.md) | ⭐ 4,091 | 2026-11-12 | Lightweight and powerful real-time audio&#x2F;speech translation tool based on Windows LiveCaptions. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [lay295/TwitchDownloader](../repos/lay295/TwitchDownloader.md) | ⭐ 4,155 | 2026-11-16 | Twitch VOD&#x2F;Clip Downloader - Chat Download&#x2F;Render&#x2F;Replay |
+| [lay295/TwitchDownloader](../repos/lay295/TwitchDownloader.md) | ⭐ 4,159 | 2026-11-16 | Twitch VOD&#x2F;Clip Downloader - Chat Download&#x2F;Render&#x2F;Replay |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [WalletWasabi/WalletWasabi](../repos/WalletWasabi/WalletWasabi.md) | ⭐ 2,636 | 2026-11-17 | Open-source, non-custodial, privacy preserving Bitcoin wallet for Windows, Linux, and Mac. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Unity-Technologies/unity-agent-plugin](../repos/Unity-Technologies/unity-agent-plugin.md) | ⭐ 657 | 2026-11-18 | Unity plugin for third-party agent platforms |
 
 
 ---
@@ -88,15 +88,15 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 121,591 | 2026-08-02 | 45 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 121,661 | 2026-08-02 | 46 |
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 59,438 | 2026-08-02 | 26 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,176 | 2026-08-06 | 25 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 46,663 | 2026-08-01 | 18 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 40,927 | 2026-08-14 | 10 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,237 | 2026-08-03 | 18 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,524 | 2026-08-01 | 26 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,641 | 2026-08-01 | 35 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,632 | 2026-08-01 | 34 |
 | [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,177 | 2026-08-22 | 6 |
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
 | [dnSpy/dnSpy](../repos/dnSpy/dnSpy.md) | ⭐ 29,693 | 2026-08-08 | 2 |
@@ -107,7 +107,7 @@
 | [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 25,767 | 2026-08-27 | 11 |
 | [dotnet/maui](../repos/dotnet/maui.md) | ⭐ 23,316 | 2026-08-04 | 5 |
 | [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,787 | 2026-08-01 | 13 |
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,746 | 2026-08-01 | 23 |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,752 | 2026-08-01 | 24 |
 
 ---
 
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 45 | ⭐ 121,591 | 2026-08-02 | 2026-11-27 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 46 | ⭐ 121,661 | 2026-08-02 | 2026-11-28 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
 | [dotnet/skills](../repos/dotnet/skills.md) | 44 | ⭐ 6,179 | 2026-08-03 | 2026-11-14 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 34 | ⭐ 33,632 | 2026-08-01 | 2026-11-27 |
-| [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 33 | ⭐ 15,145 | 2026-08-01 | 2026-11-27 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 35 | ⭐ 33,641 | 2026-08-01 | 2026-11-28 |
+| [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 34 | ⭐ 15,152 | 2026-08-01 | 2026-11-28 |
 | [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 28 | ⭐ 13,220 | 2026-08-04 | 2026-11-26 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 27 | ⭐ 7,779 | 2026-08-02 | 2026-11-28 |
 | [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 27 | ⭐ 17,894 | 2026-08-02 | 2026-11-10 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 26 | ⭐ 38,524 | 2026-08-01 | 2026-11-14 |
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 26 | ⭐ 7,767 | 2026-08-02 | 2026-11-27 |
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 26 | ⭐ 59,438 | 2026-08-02 | 2026-11-16 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.728Z*
+*Last updated: 2026-11-28T21:01:04.003Z*

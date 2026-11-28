@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,672 | 2026-08-01 | 75 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,673 | 2026-08-01 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,085 | 2026-08-01 | 82 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,085 | 2026-08-01 | 83 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/gluten](../repos/apache/gluten.md) | ⭐ 1,632 | 2026-08-01 | 77 |
+| [apache/gluten](../repos/apache/gluten.md) | ⭐ 1,630 | 2026-08-01 | 78 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,438 | 2026-08-01 | 78 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,439 | 2026-08-01 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,340 | 2026-08-01 | 52 |
+| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,340 | 2026-08-01 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,650 | 2026-08-01 | 99 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,668 | 2026-08-01 | 100 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [scala/scala](../repos/scala/scala.md) | ⭐ 14,543 | 2026-08-01 | 56 |
+| [scala/scala](../repos/scala/scala.md) | ⭐ 14,541 | 2026-08-01 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,035 | 2026-08-02 | 83 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,039 | 2026-08-02 | 84 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | ⭐ 1,330 | 2026-08-02 | 71 |
+| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | ⭐ 1,330 | 2026-08-02 | 72 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ucb-bar/chipyard](../repos/ucb-bar/chipyard.md) | ⭐ 2,473 | 2026-08-03 | 39 |
+| [ucb-bar/chipyard](../repos/ucb-bar/chipyard.md) | ⭐ 2,474 | 2026-08-03 | 40 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [apache/pekko](../repos/apache/pekko.md) | ⭐ 1,664 | 2026-10-29 | Build highly concurrent, distributed, and resilient message-driven applications using Java&#x2F;Scala |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [scala-native/scala-native](../repos/scala-native/scala-native.md) | ⭐ 4,706 | 2026-11-02 | Your favorite language gets closer to bare metal. |
@@ -76,7 +73,7 @@
 | [zio/izumi-reflect](../repos/zio/izumi-reflect.md) | ⭐ 156 | 2026-11-11 | TypeTag without scala-reflect. Supports Scala 2 and Scala 3. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [NotProtonNot/NotProton](../repos/NotProtonNot/NotProton.md) | ⭐ 2,787 | 2026-11-23 | Steam Play for macOS |
+| [NotProtonNot/NotProton](../repos/NotProtonNot/NotProton.md) | ⭐ 2,798 | 2026-11-23 | Steam Play for macOS |
 
 
 ---
@@ -86,20 +83,20 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,096 | 2026-08-01 | 67 |
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,650 | 2026-08-01 | 99 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,035 | 2026-08-02 | 83 |
-| [scala/scala](../repos/scala/scala.md) | ⭐ 14,543 | 2026-08-01 | 56 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,668 | 2026-08-01 | 100 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,039 | 2026-08-02 | 84 |
+| [scala/scala](../repos/scala/scala.md) | ⭐ 14,541 | 2026-08-01 | 57 |
 | [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,284 | 2026-08-01 | 34 |
 | [apache/predictionio](../repos/apache/predictionio.md) | ⭐ 12,518 | 2026-09-02 | 13 |
 | [yahoo/CMAK](../repos/yahoo/CMAK.md) | ⭐ 11,918 | 2026-09-07 | 2 |
 | [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,422 | 2026-08-01 | 39 |
-| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,085 | 2026-08-01 | 82 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,085 | 2026-08-01 | 83 |
 | [twitter/finagle](../repos/twitter/finagle.md) | ⭐ 8,869 | 2026-08-20 | 9 |
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,438 | 2026-08-01 | 78 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,439 | 2026-08-01 | 79 |
 | [snowplow/snowplow](../repos/snowplow/snowplow.md) | ⭐ 7,047 | 2026-08-11 | 11 |
 | [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,964 | 2026-08-01 | 46 |
 | [apache/openwhisk](../repos/apache/openwhisk.md) | ⭐ 6,805 | 2026-08-05 | 9 |
-| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,340 | 2026-08-01 | 52 |
+| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,340 | 2026-08-01 | 53 |
 | [guardian/frontend](../repos/guardian/frontend.md) | ⭐ 5,899 | 2026-08-03 | 31 |
 | [fpinscala/fpinscala](../repos/fpinscala/fpinscala.md) | ⭐ 5,860 | 2026-09-03 | 3 |
 | [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,256 | 2026-08-01 | 13 |
@@ -112,15 +109,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [apache/spark](../repos/apache/spark.md) | 99 | ⭐ 44,650 | 2026-08-01 | 2026-11-27 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | 83 | ⭐ 19,035 | 2026-08-02 | 2026-11-27 |
-| [delta-io/delta](../repos/delta-io/delta.md) | 82 | ⭐ 9,085 | 2026-08-01 | 2026-11-27 |
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | 78 | ⭐ 7,438 | 2026-08-01 | 2026-11-27 |
-| [apache/gluten](../repos/apache/gluten.md) | 77 | ⭐ 1,632 | 2026-08-01 | 2026-11-27 |
-| [joernio/joern](../repos/joernio/joern.md) | 75 | ⭐ 3,672 | 2026-08-01 | 2026-11-27 |
-| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | 71 | ⭐ 1,330 | 2026-08-02 | 2026-11-27 |
+| [apache/spark](../repos/apache/spark.md) | 100 | ⭐ 44,668 | 2026-08-01 | 2026-11-28 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | 84 | ⭐ 19,039 | 2026-08-02 | 2026-11-28 |
+| [delta-io/delta](../repos/delta-io/delta.md) | 83 | ⭐ 9,085 | 2026-08-01 | 2026-11-28 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | 79 | ⭐ 7,439 | 2026-08-01 | 2026-11-28 |
+| [apache/gluten](../repos/apache/gluten.md) | 78 | ⭐ 1,630 | 2026-08-01 | 2026-11-28 |
+| [joernio/joern](../repos/joernio/joern.md) | 76 | ⭐ 3,673 | 2026-08-01 | 2026-11-28 |
+| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | 72 | ⭐ 1,330 | 2026-08-02 | 2026-11-28 |
 | [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | 67 | ⭐ 74,096 | 2026-08-01 | 2026-11-18 |
-| [scala/scala](../repos/scala/scala.md) | 56 | ⭐ 14,543 | 2026-08-01 | 2026-11-27 |
+| [scala/scala](../repos/scala/scala.md) | 57 | ⭐ 14,541 | 2026-08-01 | 2026-11-28 |
 | [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | 53 | ⭐ 1,020 | 2026-08-01 | 2026-11-18 |
 
 ---
@@ -209,4 +206,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.828Z*
+*Last updated: 2026-11-28T21:01:04.135Z*

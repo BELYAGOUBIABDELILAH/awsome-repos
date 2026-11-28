@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | Zlib |
-| **Stars** | ⭐ 17,085 |
-| **Forks** | 🍴 3,191 |
-| **Trending Days** | 21 |
+| **Stars** | ⭐ 17,088 |
+| **Forks** | 🍴 3,193 |
+| **Trending Days** | 22 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 21
-- **Longest Streak**: 9 days
+- **Trending Days**: 22
+- **Longest Streak**: 10 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:06.192Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-11-28T21:01:06.034Z*  
+*Data from 22 trending reports*

@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 76,304 | 2026-08-01 | 22 |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 76,786 | 2026-08-01 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [expo/skills](../repos/expo/skills.md) | ⭐ 4,248 | 2026-08-07 | 50 |
+| [expo/skills](../repos/expo/skills.md) | ⭐ 4,251 | 2026-08-07 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 152,228 | 2026-08-14 | 22 |
+| [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 152,667 | 2026-08-14 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | ⭐ 66,915 | 2026-08-15 | 23 |
+| [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | ⭐ 67,459 | 2026-08-15 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tracer-Cloud/opensre](../repos/Tracer-Cloud/opensre.md) | ⭐ 16,090 | 2026-08-24 | 13 |
+| [Tracer-Cloud/opensre](../repos/Tracer-Cloud/opensre.md) | ⭐ 16,381 | 2026-08-24 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [p-e-w/heretic](../repos/p-e-w/heretic.md) | ⭐ 43,451 | 2026-08-29 | 19 |
+| [p-e-w/heretic](../repos/p-e-w/heretic.md) | ⭐ 43,696 | 2026-08-29 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | ⭐ 58,846 | 2026-09-01 | 16 |
+| [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | ⭐ 58,939 | 2026-09-01 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jingyaogong/minimind](../repos/jingyaogong/minimind.md) | ⭐ 72,175 | 2026-09-01 | 15 |
+| [jingyaogong/minimind](../repos/jingyaogong/minimind.md) | ⭐ 72,534 | 2026-09-01 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 198,743 | 2026-09-07 | 12 |
+| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 198,847 | 2026-09-07 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zhouxiaoka/autoclip](../repos/zhouxiaoka/autoclip.md) | ⭐ 17,540 | 2026-09-20 | 12 |
+| [zhouxiaoka/autoclip](../repos/zhouxiaoka/autoclip.md) | ⭐ 18,073 | 2026-09-20 | 13 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ansible/ansible](../repos/ansible/ansible.md) | ⭐ 71,494 | 2026-10-29 | Ansible is a radically simple IT automation platform that makes your applications and systems eas... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [FlashML-org/FreeToken](../repos/FlashML-org/FreeToken.md) | ⭐ 16,598 | 2026-11-02 | FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Anil-matcha/open-duet](../repos/Anil-matcha/open-duet.md) | ⭐ 6,766 | 2026-11-04 | Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [labmlai/annotated_deep_learning_paper_implementations](../repos/labmlai/annotated_deep_learning_paper_implementations.md) | ⭐ 67,680 | 2026-11-04 | 🧑‍🏫 60+ Implementations&#x2F;tutorials of deep learning papers with side-by-side notes 📝; including... |
 
 
 ---
@@ -95,11 +95,11 @@
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 243,012 | 2026-08-01 | 17 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | 1 |
 | [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 198,857 | 2026-08-02 | 8 |
-| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 198,743 | 2026-09-07 | 12 |
+| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 198,847 | 2026-09-07 | 13 |
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 193,049 | 2026-08-11 | 13 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
-| [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 152,228 | 2026-08-14 | 22 |
+| [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 152,667 | 2026-08-14 | 23 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 149,584 | 2026-08-03 | 12 |
 | [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 143,038 | 2026-08-04 | 8 |
 | [Comfy-Org/ComfyUI](../repos/Comfy-Org/ComfyUI.md) | ⭐ 141,991 | 2026-08-05 | 13 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [expo/skills](../repos/expo/skills.md) | 50 | ⭐ 4,248 | 2026-08-07 | 2026-11-27 |
+| [expo/skills](../repos/expo/skills.md) | 51 | ⭐ 4,251 | 2026-08-07 | 2026-11-28 |
 | [github/copilot-cli](../repos/github/copilot-cli.md) | 25 | ⭐ 11,351 | 2026-08-04 | 2026-11-04 |
-| [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | 23 | ⭐ 66,915 | 2026-08-15 | 2026-11-27 |
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | 22 | ⭐ 76,304 | 2026-08-01 | 2026-11-27 |
-| [github/spec-kit](../repos/github/spec-kit.md) | 22 | ⭐ 152,228 | 2026-08-14 | 2026-11-27 |
+| [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | 24 | ⭐ 67,459 | 2026-08-15 | 2026-11-28 |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | 23 | ⭐ 76,786 | 2026-08-01 | 2026-11-28 |
+| [github/spec-kit](../repos/github/spec-kit.md) | 23 | ⭐ 152,667 | 2026-08-14 | 2026-11-28 |
+| [p-e-w/heretic](../repos/p-e-w/heretic.md) | 20 | ⭐ 43,696 | 2026-08-29 | 2026-11-28 |
 | [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | 19 | ⭐ 139,731 | 2026-08-01 | 2026-11-05 |
 | [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 19 | ⭐ 70,192 | 2026-08-03 | 2026-11-14 |
-| [p-e-w/heretic](../repos/p-e-w/heretic.md) | 19 | ⭐ 43,451 | 2026-08-29 | 2026-11-27 |
+| [superdesigndev/treg](../repos/superdesigndev/treg.md) | 18 | ⭐ 9,861 | 2026-09-22 | 2026-11-28 |
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 17 | ⭐ 243,012 | 2026-08-01 | 2026-09-07 |
-| [krahets/hello-algo](../repos/krahets/hello-algo.md) | 17 | ⭐ 132,217 | 2026-08-04 | 2026-11-11 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.815Z*
+*Last updated: 2026-11-28T21:01:04.120Z*

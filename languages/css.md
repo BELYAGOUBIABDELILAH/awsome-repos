@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 81
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-11-27
+- **Last Updated**: 2026-11-28
 
 ---
 
@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 62,035 | 2026-08-02 | 56 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 62,454 | 2026-08-02 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,683 | 2026-08-05 | 41 |
+| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,684 | 2026-08-05 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,074 | 2026-08-06 | 43 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,078 | 2026-08-06 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,809 | 2026-08-06 | 25 |
+| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,812 | 2026-08-06 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,251 | 2026-08-10 | 40 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,296 | 2026-08-10 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,566 | 2026-09-02 | 15 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,567 | 2026-09-02 | 16 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [lestercorderomurillo/macos-tahoe-liquid-kde](../repos/lestercorderomurillo/macos-tahoe-liquid-kde.md) | ⭐ 306 | 2026-10-29 | MacOS Tahoe Liquid Glass Theme for KDE Plasma 6.7&#x2F;6.8+ |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [OpsiMate/documentation](../repos/OpsiMate/documentation.md) | ⭐ 20 | 2026-10-29 | OpsiMate |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [NsCDE/NsCDE](../repos/NsCDE/NsCDE.md) | ⭐ 2,380 | 2026-11-03 | Modern and functional CDE desktop based on FVWM |
@@ -58,8 +52,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,074 | 2026-08-06 | 43 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 62,035 | 2026-08-02 | 56 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,078 | 2026-08-06 | 44 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 62,454 | 2026-08-02 | 57 |
 | [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,480 | 2026-08-01 | 15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,470 | 2026-08-04 | 35 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
@@ -68,12 +62,12 @@
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
 | [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,877 | 2026-08-04 | 9 |
-| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,809 | 2026-08-06 | 25 |
+| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,812 | 2026-08-06 | 26 |
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
 | [jdan/98.css](../repos/jdan/98.css.md) | ⭐ 11,557 | 2026-08-09 | 3 |
 | [StylishThemes/GitHub-Dark](../repos/StylishThemes/GitHub-Dark.md) | ⭐ 9,966 | 2026-08-19 | 3 |
-| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,683 | 2026-08-05 | 41 |
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,566 | 2026-09-02 | 15 |
+| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,684 | 2026-08-05 | 42 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,567 | 2026-09-02 | 16 |
 | [troxler/awesome-css-frameworks](../repos/troxler/awesome-css-frameworks.md) | ⭐ 9,495 | 2026-08-23 | 2 |
 | [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,427 | 2026-08-01 | 19 |
 | [barryclark/jekyll-now](../repos/barryclark/jekyll-now.md) | ⭐ 8,407 | 2026-08-03 | 8 |
@@ -86,14 +80,14 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 65 | ⭐ 1,494 | 2026-08-01 | 2026-11-18 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 56 | ⭐ 62,035 | 2026-08-02 | 2026-11-27 |
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | 43 | ⭐ 83,074 | 2026-08-06 | 2026-11-27 |
-| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 41 | ⭐ 9,683 | 2026-08-05 | 2026-11-27 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 57 | ⭐ 62,454 | 2026-08-02 | 2026-11-28 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | 44 | ⭐ 83,078 | 2026-08-06 | 2026-11-28 |
+| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 42 | ⭐ 9,684 | 2026-08-05 | 2026-11-28 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 41 | ⭐ 8,296 | 2026-08-10 | 2026-11-28 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 40 | ⭐ 923 | 2026-08-01 | 2026-11-15 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 40 | ⭐ 8,251 | 2026-08-10 | 2026-11-27 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 35 | ⭐ 45,470 | 2026-08-04 | 2026-11-14 |
 | [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 29 | ⭐ 1,431 | 2026-08-01 | 2026-10-22 |
-| [IBM/plex](../repos/IBM/plex.md) | 25 | ⭐ 11,809 | 2026-08-06 | 2026-11-27 |
+| [IBM/plex](../repos/IBM/plex.md) | 26 | ⭐ 11,812 | 2026-08-06 | 2026-11-28 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | 23 | ⭐ 12,511 | 2026-08-01 | 2026-10-09 |
 
 ---
@@ -184,4 +178,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.735Z*
+*Last updated: 2026-11-28T21:01:04.009Z*

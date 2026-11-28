@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Kotlin |
+| **Language** | Java |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 1,790 |
-| **Forks** | 🍴 92 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 1,838 |
+| **Forks** | 🍴 95 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 19, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Kotlin or ai-writing-tools*
+*Similar: Check repositories in Java or ai-writing-tools*
 
 ---
 
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 9
-- **Longest Streak**: 9 days
+- **Trending Days**: 10
+- **Longest Streak**: 10 days
 
 ---
 
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Kotlin
+- Check similar projects in Java
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:11.047Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-11-28T21:01:10.246Z*  
+*Data from 10 trending reports*

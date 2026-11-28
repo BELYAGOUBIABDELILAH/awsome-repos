@@ -16,25 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | ⭐ 35,494 | 2026-08-02 | 20 |
+| [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | ⭐ 35,507 | 2026-08-02 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | ⭐ 35,029 | 2026-08-19 | 19 |
+| [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | ⭐ 35,081 | 2026-08-19 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | ⭐ 1,680 | 2026-08-20 | 28 |
+| [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | ⭐ 1,683 | 2026-08-20 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jquery/jquery](../repos/jquery/jquery.md) | ⭐ 60,153 | 2026-10-14 | 11 |
+| [jquery/jquery](../repos/jquery/jquery.md) | ⭐ 60,050 | 2026-10-14 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [michael-denyer/pstack-claude](../repos/michael-denyer/pstack-claude.md) | ⭐ 4,954 | 2026-10-16 | 14 |
+| [michael-denyer/pstack-claude](../repos/michael-denyer/pstack-claude.md) | ⭐ 4,983 | 2026-10-16 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [babygoton/WorkDaddy](../repos/babygoton/WorkDaddy.md) | ⭐ 3,533 | 2026-11-07 | 10 |
+| [babygoton/WorkDaddy](../repos/babygoton/WorkDaddy.md) | ⭐ 3,552 | 2026-11-07 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [micromatch/picomatch](../repos/micromatch/picomatch.md) | ⭐ 1,342 | 2026-11-19 | 9 |
+| [micromatch/picomatch](../repos/micromatch/picomatch.md) | ⭐ 1,344 | 2026-11-19 | 10 |
 
 
 ---
@@ -58,7 +58,7 @@
 | [HunYiSage/dsh-purge](../repos/HunYiSage/dsh-purge.md) | ⭐ 19,085 | 2026-11-05 | DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [babygoton/WorkDaddy](../repos/babygoton/WorkDaddy.md) | ⭐ 3,533 | 2026-11-07 | WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存&#x2F;快捷提示... |
+| [babygoton/WorkDaddy](../repos/babygoton/WorkDaddy.md) | ⭐ 3,552 | 2026-11-07 | WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存&#x2F;快捷提示... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [cobusgreyling/grok-bot-templates](../repos/cobusgreyling/grok-bot-templates.md) | ⭐ 105 | 2026-11-07 | The engineering kit for Grok Bot templates. Spec, Bot Ready score, teams, skills, routines, and a... |
@@ -97,7 +97,7 @@
 | [bilawalsidhu/gods-eye-view](../repos/bilawalsidhu/gods-eye-view.md) | ⭐ 65,279 | 2026-08-27 | 16 |
 | [jgraph/drawio-desktop](../repos/jgraph/drawio-desktop.md) | ⭐ 63,817 | 2026-11-04 | 1 |
 | [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,485 | 2026-08-11 | 5 |
-| [jquery/jquery](../repos/jquery/jquery.md) | ⭐ 60,153 | 2026-10-14 | 11 |
+| [jquery/jquery](../repos/jquery/jquery.md) | ⭐ 60,050 | 2026-10-14 | 12 |
 | [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,296 | 2026-11-10 | 2 |
 
 ---
@@ -108,12 +108,12 @@
 |------------|---------------|-------|------------|-----------|
 | [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 39 | ⭐ 117,534 | 2026-08-05 | 2026-11-14 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
-| [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 28 | ⭐ 1,680 | 2026-08-20 | 2026-11-27 |
+| [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 29 | ⭐ 1,683 | 2026-08-20 | 2026-11-28 |
 | [byoungd/up](../repos/byoungd/up.md) | 22 | ⭐ 70,623 | 2026-08-01 | 2026-11-16 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | 22 | ⭐ 90,383 | 2026-08-04 | 2026-10-27 |
-| [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | 20 | ⭐ 35,494 | 2026-08-02 | 2026-11-27 |
+| [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | 21 | ⭐ 35,507 | 2026-08-02 | 2026-11-28 |
+| [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | 20 | ⭐ 35,081 | 2026-08-19 | 2026-11-28 |
 | [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | 19 | ⭐ 34,116 | 2026-08-08 | 2026-11-11 |
-| [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | 19 | ⭐ 35,029 | 2026-08-19 | 2026-11-27 |
 | [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | 19 | ⭐ 69,110 | 2026-08-28 | 2026-11-10 |
 | [bilawalsidhu/gods-eye-view](../repos/bilawalsidhu/gods-eye-view.md) | 16 | ⭐ 65,279 | 2026-08-27 | 2026-11-16 |
 
@@ -224,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.777Z*
+*Last updated: 2026-11-28T21:01:04.069Z*

@@ -9,7 +9,7 @@
 - **Total Repositories**: 2998
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-08-02
-- **Average Stars**: 15705
+- **Average Stars**: 15707
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 76,304 | Python |  |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 76,786 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,694 | TypeScript |  |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,605 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,708 | Rust |  |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,766 | Rust |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,538 | Java |  |
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,544 | Java |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,083 | Java |  |
+| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,085 | Java |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,839 | C++ |  |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,844 | C++ |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,632 | C# |  |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,641 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,746 | C# |  |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,752 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,276 | PHP |  |
+| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,280 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,069 | PHP |  |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,071 | PHP |  |
 
 
 ---
@@ -70,34 +70,34 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 76,304 | Python | 12 |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 76,786 | Python | 13 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,694 | TypeScript | 10 |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,605 | TypeScript | 11 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,708 | Rust | 9 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,766 | Rust | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,538 | Java | 9 |
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,544 | Java | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,083 | Java | 9 |
+| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,085 | Java | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,839 | C++ | 11 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,844 | C++ | 12 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,632 | C# | 10 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,641 | C# | 11 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,746 | C# | 9 |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,752 | C# | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,276 | PHP | 11 |
+| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,280 | PHP | 12 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,069 | PHP | 9 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,071 | PHP | 10 |
 
 ---
 
@@ -105,66 +105,66 @@
 
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [agentscope-ai/QwenPaw](../repos/agentscope-ai/QwenPaw.md) | ⭐ 36,879 | TypeScript | 2026-10-29 |
+| [vercel-labs/agent-desktop](../repos/vercel-labs/agent-desktop.md) | ⭐ 16,683 | Rust | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [openobserve/openobserve](../repos/openobserve/openobserve.md) | ⭐ 22,797 | TypeScript | 2026-10-29 |
+| [FlashML-org/FreeToken](../repos/FlashML-org/FreeToken.md) | ⭐ 16,598 | Python | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [prisma/orm](../repos/prisma/orm.md) | ⭐ 47,666 | TypeScript | 2026-10-29 |
+| [Orkas-AI/Orkas](../repos/Orkas-AI/Orkas.md) | ⭐ 9,302 | JavaScript | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [NVIDIA/cuda-rust](../repos/NVIDIA/cuda-rust.md) | ⭐ 3,883 | Rust | 2026-10-29 |
+| [DeanChensj/jiangshan-map](../repos/DeanChensj/jiangshan-map.md) | ⭐ 7,904 | JavaScript | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 16,148 | Rust | 2026-10-29 |
+| [cheaper-inference/OmniRoute](../repos/cheaper-inference/OmniRoute.md) | ⭐ 85,423 | TypeScript | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [hydro-project/infinity](../repos/hydro-project/infinity.md) | ⭐ 683 | Rust | 2026-10-29 |
+| [kgoedecke/doop](../repos/kgoedecke/doop.md) | ⭐ 1,551 | TypeScript | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [nearai/ironclaw](../repos/nearai/ironclaw.md) | ⭐ 12,689 | Rust | 2026-10-29 |
+| [Duecki1/CalibRaw](../repos/Duecki1/CalibRaw.md) | ⭐ 287 | Rust | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [hypery11/flipper-tesla-fsd](../repos/hypery11/flipper-tesla-fsd.md) | ⭐ 1,477 | C++ | 2026-10-29 |
+| [warmbly/warmbly](../repos/warmbly/warmbly.md) | ⭐ 894 | Go | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [ros-navigation/navigation2](../repos/ros-navigation/navigation2.md) | ⭐ 5,003 | C++ | 2026-10-29 |
+| [mayswind/ezbookkeeping](../repos/mayswind/ezbookkeeping.md) | ⭐ 5,957 | Go | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [npgsql/efcore.pg](../repos/npgsql/efcore.pg.md) | ⭐ 1,842 | C# | 2026-10-29 |
+| [xpzouying/xiaohongshu-mcp](../repos/xpzouying/xiaohongshu-mcp.md) | ⭐ 16,899 | Go | 2026-11-02 |
 
 ---
 
 ## 📅 Recent History
 
+### [2026-11-28](../archive/2026/11/2026-11-28.md)
+- 228 repositories trending
+- Top: firecrawl&#x2F;firecrawl
+
 ### [2026-11-27](../archive/2026/11/2026-11-27.md)
 - 227 repositories trending
-- Top: ossu&#x2F;computer-science
+- Top: firecrawl&#x2F;firecrawl
 
 ### [2026-11-26](../archive/2026/11/2026-11-26.md)
 - 229 repositories trending
-- Top: ossu&#x2F;computer-science
+- Top: firecrawl&#x2F;firecrawl
 
 ### [2026-11-25](../archive/2026/11/2026-11-25.md)
 - 229 repositories trending
-- Top: ossu&#x2F;computer-science
+- Top: firecrawl&#x2F;firecrawl
 
 ### [2026-11-24](../archive/2026/11/2026-11-24.md)
 - 229 repositories trending
-- Top: ossu&#x2F;computer-science
+- Top: firecrawl&#x2F;firecrawl
 
 ### [2026-11-23](../archive/2026/11/2026-11-23.md)
 - 229 repositories trending
-- Top: ossu&#x2F;computer-science
+- Top: firecrawl&#x2F;firecrawl
 
 ### [2026-11-22](../archive/2026/11/2026-11-22.md)
 - 229 repositories trending
-- Top: ossu&#x2F;computer-science
-
-### [2026-11-21](../archive/2026/11/2026-11-21.md)
-- 230 repositories trending
-- Top: ossu&#x2F;computer-science
+- Top: firecrawl&#x2F;firecrawl
 
 
 ---
@@ -175,16 +175,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 99 days | 2026-08-01 | 2026-11-27 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 99 days | 2026-08-01 | 2026-11-27 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 96 days | 2026-08-01 | 2026-11-27 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 96 days | 2026-08-01 | 2026-11-27 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 95 days | 2026-08-01 | 2026-11-27 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 93 days | 2026-08-01 | 2026-11-27 |
-| [vlang/v](../repos/vlang/v.md) | 92 days | 2026-08-01 | 2026-11-27 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 88 days | 2026-08-01 | 2026-11-27 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 86 days | 2026-08-01 | 2026-11-27 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 86 days | 2026-08-02 | 2026-11-27 |
+| [apache/spark](../repos/apache/spark.md) | 100 days | 2026-08-01 | 2026-11-28 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 100 days | 2026-08-01 | 2026-11-28 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 97 days | 2026-08-01 | 2026-11-28 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 97 days | 2026-08-01 | 2026-11-28 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 96 days | 2026-08-01 | 2026-11-28 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 94 days | 2026-08-01 | 2026-11-28 |
+| [vlang/v](../repos/vlang/v.md) | 93 days | 2026-08-01 | 2026-11-28 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 89 days | 2026-08-01 | 2026-11-28 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 87 days | 2026-08-01 | 2026-11-28 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 87 days | 2026-08-02 | 2026-11-28 |
 
 ---
 
@@ -200,7 +200,7 @@
 ### Trending Frequency
 - **Daily Average**: 229.3 repositories
 - **Peak Day**: 2026-08-19 (384 repositories)
-- **Growth Rate**: 9% this month
+- **Growth Rate**: 8% this month
 
 ---
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.551Z*
+*Last updated: 2026-11-28T21:01:03.843Z*

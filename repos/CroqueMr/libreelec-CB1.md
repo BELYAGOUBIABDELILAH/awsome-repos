@@ -1,6 +1,6 @@
 # CroqueMr&#x2F;libreelec-CB1
 
-> LibreELEC with High Quality Dolby Vision &amp; HDR10+ support for Intel, AMD, Nvidia, and more
+> LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR&#x2F;HDR rendering and Blu-ray menus for Intel, AMD and NVIDIA.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;CroqueMr&#x2F;libreelec-CB1) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Not specified |
-| **Stars** | ⭐ 443 |
+| **Stars** | ⭐ 451 |
 | **Forks** | 🍴 36 |
-| **Trending Days** | 2 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 26, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
-- **Longest Streak**: 2 days
+- **Trending Days**: 3
+- **Longest Streak**: 3 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 60&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-11-27T21:01:11.067Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-11-28T21:01:10.262Z*  
+*Data from 3 trending reports*

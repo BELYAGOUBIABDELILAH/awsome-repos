@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | LGPL-2.1 |
-| **Stars** | ⭐ 18,014 |
-| **Forks** | 🍴 1,220 |
-| **Trending Days** | 52 |
+| **Stars** | ⭐ 18,043 |
+| **Forks** | 🍴 1,226 |
+| **Trending Days** | 53 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 52
-- **Longest Streak**: 11 days
+- **Trending Days**: 53
+- **Longest Streak**: 12 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:06.369Z*  
-*Data from 52 trending reports*
+*Last updated: 2026-11-28T21:01:06.187Z*  
+*Data from 53 trending reports*

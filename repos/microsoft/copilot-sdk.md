@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Java |
+| **Language** | Rust |
 | **License** | MIT |
-| **Stars** | ⭐ 10,721 |
-| **Forks** | 🍴 1,540 |
-| **Trending Days** | 10 |
+| **Stars** | ⭐ 10,719 |
+| **Forks** | 🍴 1,543 |
+| **Trending Days** | 11 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 18, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Java or similar-topics*
+*Similar: Check repositories in Rust or similar-topics*
 
 ---
 
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 10
-- **Longest Streak**: 10 days
+- **Trending Days**: 11
+- **Longest Streak**: 11 days
 
 ---
 
@@ -68,12 +68,12 @@
 
 | Aspect | Rating | Details |
 |--------|--------|---------|
-| **Difficulty** | Beginner | Approachable with good examples |
+| **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
-| **Learning Curve** | Medium | Moderate learning investment |
+| **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
 - General purpose
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Java
+- Check similar projects in Rust
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:11.019Z*  
-*Data from 10 trending reports*
+*Last updated: 2026-11-28T21:01:10.223Z*  
+*Data from 11 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Elixir |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 9,330 |
-| **Forks** | 🍴 1,047 |
-| **Trending Days** | 86 |
+| **Stars** | ⭐ 9,331 |
+| **Forks** | 🍴 1,048 |
+| **Trending Days** | 87 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 86
-- **Longest Streak**: 26 days
+- **Trending Days**: 87
+- **Longest Streak**: 27 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:06.795Z*  
-*Data from 86 trending reports*
+*Last updated: 2026-11-28T21:01:06.530Z*  
+*Data from 87 trending reports*

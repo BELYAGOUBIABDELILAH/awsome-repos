@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 250
+- **Total Repositories**: 251
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-05
 
@@ -16,52 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,708 | 2026-08-01 | 27 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,766 | 2026-08-01 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wealthfolio/wealthfolio](../repos/wealthfolio/wealthfolio.md) | ⭐ 9,802 | 2026-08-02 | 13 |
+| [wealthfolio/wealthfolio](../repos/wealthfolio/wealthfolio.md) | ⭐ 9,822 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0xPlaygrounds/rig](../repos/0xPlaygrounds/rig.md) | ⭐ 9,289 | 2026-08-03 | 11 |
+| [0xPlaygrounds/rig](../repos/0xPlaygrounds/rig.md) | ⭐ 9,306 | 2026-08-03 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 45,934 | 2026-08-05 | 20 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 45,939 | 2026-08-05 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,547 | 2026-08-05 | 16 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,565 | 2026-08-05 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,106 | 2026-08-08 | 15 |
+| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,233 | 2026-08-08 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [louis-e/arnis](../repos/louis-e/arnis.md) | ⭐ 18,871 | 2026-08-09 | 15 |
+| [louis-e/arnis](../repos/louis-e/arnis.md) | ⭐ 18,882 | 2026-08-09 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [janhq/jan](../repos/janhq/jan.md) | ⭐ 46,244 | 2026-08-26 | 12 |
+| [janhq/jan](../repos/janhq/jan.md) | ⭐ 46,262 | 2026-08-26 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,595 | 2026-11-18 | 10 |
+| [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,602 | 2026-11-18 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [perspective-dev/perspective](../repos/perspective-dev/perspective.md) | ⭐ 11,830 | 2026-11-19 | 9 |
+| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,719 | 2026-11-18 | 11 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [NVIDIA/cuda-rust](../repos/NVIDIA/cuda-rust.md) | ⭐ 3,883 | 2026-10-29 | NVIDIA&#39;s CUDA platform for Rust. Host runtime crates plus Tile (cutile-rs) and SIMT (cuda-oxide) ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 16,148 | 2026-10-29 | Beta: The truly free, open-source, local-first, cross-platform video editor. Scriptable through a... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [hydro-project/infinity](../repos/hydro-project/infinity.md) | ⭐ 683 | 2026-10-29 | An agent runtime and tool protocol for principled agent concurrency |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [nearai/ironclaw](../repos/nearai/ironclaw.md) | ⭐ 12,689 | 2026-10-29 | IronClaw is an Agent OS focused on privacy, security and extensibility |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [vercel-labs/agent-desktop](../repos/vercel-labs/agent-desktop.md) | ⭐ 16,683 | 2026-11-02 | Computer use CLI for AI agents |
@@ -80,6 +68,18 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [serde-rs/serde](../repos/serde-rs/serde.md) | ⭐ 11,056 | 2026-11-07 | Serialization framework for Rust |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Universal-Debloater-Alliance/universal-android-debloater-next-generation](../repos/Universal-Debloater-Alliance/universal-android-debloater-next-generation.md) | ⭐ 10,027 | 2026-11-09 | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [infosave2007/aivpn](../repos/infosave2007/aivpn.md) | ⭐ 879 | 2026-11-09 |  AI-VPN that makes your traffic invisible to deep packet inspection |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ooolabdev/ooosplat](../repos/ooolabdev/ooosplat.md) | ⭐ 2,437 | 2026-11-09 | A local desktop app that turns videos and images into 3D Gaussian Splats in one click. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ViceVerse-cz/Serein](../repos/ViceVerse-cz/Serein.md) | ⭐ 1,419 | 2026-11-09 | Tiny, Performant &amp; 100% Native client for Discord made in Rust |
 
 
 ---
@@ -116,15 +116,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 30 | ⭐ 112,097 | 2026-08-05 | 2026-11-17 |
-| [t8y2/dbx](../repos/t8y2/dbx.md) | 27 | ⭐ 31,708 | 2026-08-01 | 2026-11-27 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | 28 | ⭐ 31,766 | 2026-08-01 | 2026-11-28 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 25 | ⭐ 104,032 | 2026-08-09 | 2026-11-11 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 23 | ⭐ 50,290 | 2026-08-02 | 2026-11-12 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 20 | ⭐ 45,934 | 2026-08-05 | 2026-11-27 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 21 | ⭐ 45,939 | 2026-08-05 | 2026-11-28 |
 | [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | 20 | ⭐ 11,934 | 2026-08-26 | 2026-11-07 |
 | [openai/codex](../repos/openai/codex.md) | 19 | ⭐ 133,337 | 2026-08-01 | 2026-11-05 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | 17 | ⭐ 40,565 | 2026-08-05 | 2026-11-28 |
 | [tinyhumansai/openhuman](../repos/tinyhumansai/openhuman.md) | 17 | ⭐ 42,354 | 2026-08-10 | 2026-10-26 |
-| [rust-lang/rust](../repos/rust-lang/rust.md) | 16 | ⭐ 122,230 | 2026-07-30 | 2026-11-18 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:03.826Z*
+*Last updated: 2026-11-28T21:01:04.133Z*

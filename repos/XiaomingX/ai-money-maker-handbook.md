@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | CSS |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 8,251 |
-| **Forks** | 🍴 765 |
-| **Trending Days** | 40 |
+| **Stars** | ⭐ 8,296 |
+| **Forks** | 🍴 769 |
+| **Trending Days** | 41 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 10, 2026 |
-| **Last Seen** | Nov 27, 2026 |
+| **Last Seen** | Nov 28, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 40
-- **Longest Streak**: 11 days
+- **Trending Days**: 41
+- **Longest Streak**: 12 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-27T21:01:08.050Z*  
-*Data from 40 trending reports*
+*Last updated: 2026-11-28T21:01:07.564Z*  
+*Data from 41 trending reports*
