@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,247 | 2026-08-01 | 67 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,278 | 2026-08-01 | 68 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,338 | 2026-08-01 | 25 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,343 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/oss-fuzz](../repos/google/oss-fuzz.md) | ⭐ 12,993 | 2026-08-04 | 21 |
+| [google/oss-fuzz](../repos/google/oss-fuzz.md) | ⭐ 12,996 | 2026-08-04 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cloudflare/skills](../repos/cloudflare/skills.md) | ⭐ 3,504 | 2026-08-05 | 26 |
+| [cloudflare/skills](../repos/cloudflare/skills.md) | ⭐ 3,517 | 2026-08-05 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,933 | 2026-09-02 | 17 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,935 | 2026-09-02 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [itsnotkubrick/3X-UI_KIT](../repos/itsnotkubrick/3X-UI_KIT.md) | ⭐ 765 | 2026-10-15 | 15 |
+| [itsnotkubrick/3X-UI_KIT](../repos/itsnotkubrick/3X-UI_KIT.md) | ⭐ 767 | 2026-10-15 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | ⭐ 2,934 | 2026-10-22 | 18 |
+| [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | ⭐ 2,947 | 2026-10-22 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [orwa-mahmoud/nightshift](../repos/orwa-mahmoud/nightshift.md) | ⭐ 536 | 2026-11-09 | 4 |
+| [orwa-mahmoud/nightshift](../repos/orwa-mahmoud/nightshift.md) | ⭐ 511 | 2026-11-09 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,058 | 2026-11-19 | 10 |
+| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,068 | 2026-11-19 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [home-assistant/apps](../repos/home-assistant/apps.md) | ⭐ 2,280 | 2026-11-19 | 9 |
+| [home-assistant/apps](../repos/home-assistant/apps.md) | ⭐ 2,280 | 2026-11-19 | 10 |
 
 
 ---
@@ -64,7 +64,7 @@
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | An open-source Chinese font derived from Fontworks&#39; Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [orwa-mahmoud/nightshift](../repos/orwa-mahmoud/nightshift.md) | ⭐ 536 | 2026-11-09 | Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an au... |
+| [orwa-mahmoud/nightshift](../repos/orwa-mahmoud/nightshift.md) | ⭐ 511 | 2026-11-09 | Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an au... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [htr-tech/nexphisher](../repos/htr-tech/nexphisher.md) | ⭐ 3,939 | 2026-11-10 | Advanced Phishing tool |
@@ -90,7 +90,7 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 113,950 | 2026-08-07 | 6 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 110,960 | 2026-10-27 | 1 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,247 | 2026-08-01 | 67 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,278 | 2026-08-01 | 68 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,756 | 2026-08-04 | 10 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,188 | 2026-08-07 | 3 |
 | [dockur/windows](../repos/dockur/windows.md) | ⭐ 53,702 | 2026-08-06 | 15 |
@@ -99,7 +99,7 @@
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,152 | 2026-08-20 | 15 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | ⭐ 33,123 | 2026-08-02 | 22 |
-| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,933 | 2026-09-02 | 17 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,935 | 2026-09-02 | 18 |
 | [mbadolato/iTerm2-Color-Schemes](../repos/mbadolato/iTerm2-Color-Schemes.md) | ⭐ 27,102 | 2026-08-02 | 1 |
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,538 | 2026-08-04 | 16 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 67 | ⭐ 96,247 | 2026-08-01 | 2026-11-28 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 68 | ⭐ 96,278 | 2026-08-01 | 2026-11-29 |
+| [cloudflare/skills](../repos/cloudflare/skills.md) | 27 | ⭐ 3,517 | 2026-08-05 | 2026-11-29 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 27 | ⭐ 8,876 | 2026-08-12 | 2026-11-14 |
-| [cloudflare/skills](../repos/cloudflare/skills.md) | 26 | ⭐ 3,504 | 2026-08-05 | 2026-11-28 |
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 25 | ⭐ 2,338 | 2026-08-01 | 2026-11-28 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 26 | ⭐ 2,343 | 2026-08-01 | 2026-11-29 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
-| [google/oss-fuzz](../repos/google/oss-fuzz.md) | 21 | ⭐ 12,993 | 2026-08-04 | 2026-11-28 |
-| [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 18 | ⭐ 2,934 | 2026-10-22 | 2026-11-28 |
+| [google/oss-fuzz](../repos/google/oss-fuzz.md) | 22 | ⭐ 12,996 | 2026-08-04 | 2026-11-29 |
+| [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 19 | ⭐ 2,947 | 2026-10-22 | 2026-11-29 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | 18 | ⭐ 29,935 | 2026-09-02 | 2026-11-29 |
 | [kodekloudhub/certified-kubernetes-administrator-course](../repos/kodekloudhub/certified-kubernetes-administrator-course.md) | 17 | ⭐ 11,015 | 2026-08-07 | 2026-11-10 |
 | [rawfilejson/awesome-osint-arsenal](../repos/rawfilejson/awesome-osint-arsenal.md) | 17 | ⭐ 3,982 | 2026-08-19 | 2026-11-16 |
-| [omacom/omarchy](../repos/omacom/omarchy.md) | 17 | ⭐ 46,666 | 2026-08-29 | 2026-11-09 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:04.139Z*
+*Last updated: 2026-11-29T21:00:56.869Z*

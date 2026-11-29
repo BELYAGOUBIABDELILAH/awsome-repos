@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 3,504 |
-| **Forks** | 🍴 370 |
-| **Trending Days** | 26 |
+| **Stars** | ⭐ 3,517 |
+| **Forks** | 🍴 372 |
+| **Trending Days** | 27 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 26
-- **Longest Streak**: 10 days
+- **Trending Days**: 27
+- **Longest Streak**: 11 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:07.052Z*  
-*Data from 26 trending reports*
+*Last updated: 2026-11-29T21:00:59.716Z*  
+*Data from 27 trending reports*

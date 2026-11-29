@@ -9,7 +9,7 @@
 - **Total Repositories**: 598
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 22085
+- **Average Stars**: 22091
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 76,786 | Python |  |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 77,387 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,766 | Rust |  |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,834 | Rust |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,641 | C# |  |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,667 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,873 | Ruby |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,878 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,673 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,668 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,678 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,427 | Lua |  |
+| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,431 | Lua |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,043 | C |  |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,067 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,557 | Perl |  |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,558 | Perl |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,474 | HTML |  |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,510 | HTML |  |
 
 
 ---
@@ -55,9 +55,9 @@
 |------------|-------|----------|------------|---------------|
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 440,692 | TypeScript | 2026-10-06 | 11 |
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 243,012 | Python | 2026-08-01 | 17 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 212,211 | TypeScript | 2026-08-07 | 18 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 212,879 | TypeScript | 2026-08-07 | 19 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | TypeScript | 2026-08-11 | 9 |
-| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 198,847 | Python | 2026-09-07 | 13 |
+| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 198,985 | Python | 2026-09-07 | 14 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | Python | 2026-08-06 | 9 |
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 186,884 | Go | 2026-08-01 | 28 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | Python | 2026-07-31 | 12 |
@@ -70,34 +70,34 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 76,786 | Python | 13 |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 77,387 | Python | 14 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,766 | Rust | 10 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,834 | Rust | 11 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,641 | C# | 11 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,667 | C# | 12 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,873 | Ruby | 17 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,878 | Ruby | 18 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,673 | Scala | 13 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,673 | Scala | 14 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,668 | Scala | 27 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,678 | Scala | 28 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,427 | Lua | 10 |
+| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,431 | Lua | 11 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,043 | C | 12 |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,067 | C | 13 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,557 | Perl | 10 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,558 | Perl | 11 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,474 | HTML | 11 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,510 | HTML | 12 |
 
 ---
 
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-11-29](../archive/2026/11/2026-11-29.md)
+- 52 repositories trending
+- Top: firecrawl&#x2F;firecrawl
+
 ### [2026-11-28](../archive/2026/11/2026-11-28.md)
 - 52 repositories trending
 - Top: firecrawl&#x2F;firecrawl
@@ -162,10 +166,6 @@
 - 51 repositories trending
 - Top: firecrawl&#x2F;firecrawl
 
-### [2026-11-22](../archive/2026/11/2026-11-22.md)
-- 51 repositories trending
-- Top: firecrawl&#x2F;firecrawl
-
 
 ---
 
@@ -175,16 +175,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 100 days | 2026-08-01 | 2026-11-28 |
-| [vlang/v](../repos/vlang/v.md) | 93 days | 2026-08-01 | 2026-11-28 |
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 80 days | 2026-08-01 | 2026-11-28 |
-| [joernio/joern](../repos/joernio/joern.md) | 76 days | 2026-08-01 | 2026-11-28 |
+| [apache/spark](../repos/apache/spark.md) | 101 days | 2026-08-01 | 2026-11-29 |
+| [vlang/v](../repos/vlang/v.md) | 94 days | 2026-08-01 | 2026-11-29 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 81 days | 2026-08-01 | 2026-11-29 |
+| [joernio/joern](../repos/joernio/joern.md) | 77 days | 2026-08-01 | 2026-11-29 |
 | [vim/vim](../repos/vim/vim.md) | 76 days | 2026-08-01 | 2026-11-18 |
-| [wrf-model/WRF](../repos/wrf-model/WRF.md) | 74 days | 2026-08-04 | 2026-11-28 |
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | 60 days | 2026-08-01 | 2026-11-28 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 59 days | 2026-08-01 | 2026-11-28 |
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | 53 days | 2026-08-01 | 2026-11-28 |
-| [Kong/kong](../repos/Kong/kong.md) | 48 days | 2026-08-01 | 2026-11-28 |
+| [wrf-model/WRF](../repos/wrf-model/WRF.md) | 75 days | 2026-08-04 | 2026-11-29 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | 61 days | 2026-08-01 | 2026-11-29 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 60 days | 2026-08-01 | 2026-11-29 |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | 54 days | 2026-08-01 | 2026-11-29 |
+| [Kong/kong](../repos/Kong/kong.md) | 49 days | 2026-08-01 | 2026-11-29 |
 
 ---
 
@@ -198,7 +198,7 @@
 - **C**: 43 repositories (7%)
 
 ### Trending Frequency
-- **Daily Average**: 42.9 repositories
+- **Daily Average**: 43 repositories
 - **Peak Day**: 2026-08-19 (67 repositories)
 - **Growth Rate**: 10% this month
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:03.690Z*
+*Last updated: 2026-11-29T21:00:56.493Z*

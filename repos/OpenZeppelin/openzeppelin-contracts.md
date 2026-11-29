@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Solidity |
 | **License** | MIT |
-| **Stars** | ⭐ 27,371 |
-| **Forks** | 🍴 12,416 |
-| **Trending Days** | 100 |
+| **Stars** | ⭐ 27,369 |
+| **Forks** | 🍴 12,419 |
+| **Trending Days** | 101 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 100
-- **Longest Streak**: 27 days
+- **Trending Days**: 101
+- **Longest Streak**: 28 days
 
 ---
 
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 27,371+ stars, strong contributor base |
+| **Community** | Very Active | 27,369+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.314Z*  
-*Data from 100 trending reports*
+*Last updated: 2026-11-29T21:00:58.954Z*  
+*Data from 101 trending reports*

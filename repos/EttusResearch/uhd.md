@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Verilog |
 | **License** | Other |
-| **Stars** | ⭐ 1,304 |
-| **Forks** | 🍴 794 |
-| **Trending Days** | 68 |
+| **Stars** | ⭐ 1,305 |
+| **Forks** | 🍴 795 |
+| **Trending Days** | 69 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 68
-- **Longest Streak**: 12 days
+- **Trending Days**: 69
+- **Longest Streak**: 13 days
 
 ---
 
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 1,304+ stars, strong contributor base |
+| **Community** | Very Active | 1,305+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.340Z*  
-*Data from 68 trending reports*
+*Last updated: 2026-11-29T21:00:58.978Z*  
+*Data from 69 trending reports*

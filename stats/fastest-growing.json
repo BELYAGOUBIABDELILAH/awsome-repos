@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:01:10.723Z",
+  "generated_at": "2026-11-29T21:01:03.375Z",
   "total_count": 100,
   "repositories": [
     {
@@ -1226,6 +1226,19 @@
     },
     {
       "rank": 95,
+      "full_name": "NYLLON-SOFTWARE/SignuDoc",
+      "owner": "NYLLON-SOFTWARE",
+      "name": "SignuDoc",
+      "stars": 3779,
+      "estimated_initial_stars": 3679,
+      "growth": 100,
+      "growth_rate": 100,
+      "language": "TypeScript",
+      "first_seen": "2026-11-28",
+      "trending_days": 2
+    },
+    {
+      "rank": 96,
       "full_name": "jwt/ruby-jwt",
       "owner": "jwt",
       "name": "ruby-jwt",
@@ -1238,7 +1251,7 @@
       "trending_days": 2
     },
     {
-      "rank": 96,
+      "rank": 97,
       "full_name": "CopilotC-Nvim/CopilotChat.nvim",
       "owner": "CopilotC-Nvim",
       "name": "CopilotChat.nvim",
@@ -1251,7 +1264,7 @@
       "trending_days": 2
     },
     {
-      "rank": 97,
+      "rank": 98,
       "full_name": "erigontech/erigon",
       "owner": "erigontech",
       "name": "erigon",
@@ -1264,7 +1277,7 @@
       "trending_days": 2
     },
     {
-      "rank": 98,
+      "rank": 99,
       "full_name": "tutti-os/tutti",
       "owner": "tutti-os",
       "name": "tutti",
@@ -1277,7 +1290,7 @@
       "trending_days": 2
     },
     {
-      "rank": 99,
+      "rank": 100,
       "full_name": "AIDotNet/OpenDeepWiki",
       "owner": "AIDotNet",
       "name": "OpenDeepWiki",
@@ -1287,19 +1300,6 @@
       "growth_rate": 100,
       "language": "C#",
       "first_seen": "2026-08-06",
-      "trending_days": 2
-    },
-    {
-      "rank": 100,
-      "full_name": "bowenliang123/dsh-context",
-      "owner": "bowenliang123",
-      "name": "dsh-context",
-      "stars": 3474,
-      "estimated_initial_stars": 3374,
-      "growth": 100,
-      "growth_rate": 100,
-      "language": "TypeScript",
-      "first_seen": "2026-10-22",
       "trending_days": 2
     }
   ]

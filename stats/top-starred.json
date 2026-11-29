@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T21:01:10.699Z",
+  "generated_at": "2026-11-29T21:01:03.349Z",
   "total_count": 100,
   "repositories": [
     {
@@ -114,6 +114,16 @@
     },
     {
       "rank": 12,
+      "full_name": "firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "stars": 212879,
+      "language": "TypeScript",
+      "first_seen": "2026-08-07",
+      "trending_days": 19
+    },
+    {
+      "rank": 13,
       "full_name": "vuejs/vue",
       "owner": "vuejs",
       "name": "vue",
@@ -123,24 +133,14 @@
       "trending_days": 2
     },
     {
-      "rank": 13,
-      "full_name": "firecrawl/firecrawl",
-      "owner": "firecrawl",
-      "name": "firecrawl",
-      "stars": 212211,
-      "language": "TypeScript",
-      "first_seen": "2026-08-07",
-      "trending_days": 18
-    },
-    {
       "rank": 14,
       "full_name": "ossu/computer-science",
       "owner": "ossu",
       "name": "computer-science",
-      "stars": 211643,
+      "stars": 211680,
       "language": "HTML",
       "first_seen": "2026-08-03",
-      "trending_days": 35
+      "trending_days": 36
     },
     {
       "rank": 15,
@@ -164,6 +164,16 @@
     },
     {
       "rank": 17,
+      "full_name": "microsoft/markitdown",
+      "owner": "microsoft",
+      "name": "markitdown",
+      "stars": 198985,
+      "language": "Python",
+      "first_seen": "2026-09-07",
+      "trending_days": 14
+    },
+    {
+      "rank": 18,
       "full_name": "yt-dlp/yt-dlp",
       "owner": "yt-dlp",
       "name": "yt-dlp",
@@ -171,16 +181,6 @@
       "language": "Python",
       "first_seen": "2026-08-02",
       "trending_days": 8
-    },
-    {
-      "rank": 18,
-      "full_name": "microsoft/markitdown",
-      "owner": "microsoft",
-      "name": "markitdown",
-      "stars": 198847,
-      "language": "Python",
-      "first_seen": "2026-09-07",
-      "trending_days": 13
     },
     {
       "rank": 19,
@@ -287,10 +287,10 @@
       "full_name": "github/spec-kit",
       "owner": "github",
       "name": "spec-kit",
-      "stars": 152667,
+      "stars": 152894,
       "language": "Python",
       "first_seen": "2026-08-14",
-      "trending_days": 23
+      "trending_days": 24
     },
     {
       "rank": 30,
@@ -467,10 +467,10 @@
       "full_name": "earendil-works/pi",
       "owner": "earendil-works",
       "name": "pi",
-      "stars": 124504,
+      "stars": 124697,
       "language": "TypeScript",
       "first_seen": "2026-08-07",
-      "trending_days": 22
+      "trending_days": 23
     },
     {
       "rank": 48,
@@ -507,10 +507,10 @@
       "full_name": "2dust/v2rayN",
       "owner": "2dust",
       "name": "v2rayN",
-      "stars": 121661,
+      "stars": 121742,
       "language": "C#",
       "first_seen": "2026-08-02",
-      "trending_days": 46
+      "trending_days": 47
     },
     {
       "rank": 52,
@@ -734,6 +734,16 @@
     },
     {
       "rank": 74,
+      "full_name": "localsend/localsend",
+      "owner": "localsend",
+      "name": "localsend",
+      "stars": 101471,
+      "language": "Dart",
+      "first_seen": "2026-08-02",
+      "trending_days": 55
+    },
+    {
+      "rank": 75,
       "full_name": "angular/angular",
       "owner": "angular",
       "name": "angular",
@@ -741,16 +751,6 @@
       "language": "TypeScript",
       "first_seen": "2026-08-04",
       "trending_days": 9
-    },
-    {
-      "rank": 75,
-      "full_name": "localsend/localsend",
-      "owner": "localsend",
-      "name": "localsend",
-      "stars": 101303,
-      "language": "Dart",
-      "first_seen": "2026-08-02",
-      "trending_days": 54
     },
     {
       "rank": 76,
@@ -817,10 +817,10 @@
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96247,
+      "stars": 96278,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 67
+      "trending_days": 68
     },
     {
       "rank": 83,

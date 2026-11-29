@@ -14,11 +14,11 @@
 | **License** | MIT |
 | **Stars** | ⭐ 17,961 |
 | **Forks** | 🍴 1,098 |
-| **Trending Days** | 28 |
+| **Trending Days** | 29 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 28
-- **Longest Streak**: 10 days
+- **Trending Days**: 29
+- **Longest Streak**: 11 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.762Z*  
-*Data from 28 trending reports*
+*Last updated: 2026-11-29T21:00:59.402Z*  
+*Data from 29 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 101,303 |
-| **Forks** | 🍴 5,864 |
-| **Trending Days** | 54 |
+| **Stars** | ⭐ 101,471 |
+| **Forks** | 🍴 5,881 |
+| **Trending Days** | 55 |
 | **Peak Rank** | #9 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -49,8 +49,8 @@
 ### Highlights
 
 - **Peak Rank**: #9
-- **Trending Days**: 54
-- **Longest Streak**: 10 days
+- **Trending Days**: 55
+- **Longest Streak**: 11 days
 
 ---
 
@@ -72,7 +72,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 101,303+ stars, strong contributor base |
+| **Community** | Very Active | 101,471+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.503Z*  
-*Data from 54 trending reports*
+*Last updated: 2026-11-29T21:00:59.138Z*  
+*Data from 55 trending reports*

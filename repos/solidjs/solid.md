@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 37,005 |
-| **Forks** | 🍴 1,220 |
-| **Trending Days** | 13 |
+| **Stars** | ⭐ 37,024 |
+| **Forks** | 🍴 1,222 |
+| **Trending Days** | 14 |
 | **Peak Rank** | #19 |
 
 | **First Seen** | Sep 9, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -48,8 +48,8 @@
 ### Highlights
 
 - **Peak Rank**: #19
-- **Trending Days**: 13
-- **Longest Streak**: 11 days
+- **Trending Days**: 14
+- **Longest Streak**: 12 days
 
 ---
 
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:08.959Z*  
-*Data from 13 trending reports*
+*Last updated: 2026-11-29T21:01:01.565Z*  
+*Data from 14 trending reports*

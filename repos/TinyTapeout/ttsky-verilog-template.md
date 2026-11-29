@@ -13,12 +13,12 @@
 | **Language** | Verilog |
 | **License** | Apache-2.0 |
 | **Stars** | ⭐ 71 |
-| **Forks** | 🍴 549 |
-| **Trending Days** | 34 |
+| **Forks** | 🍴 551 |
+| **Trending Days** | 35 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 14, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 34
-- **Longest Streak**: 10 days
+- **Trending Days**: 35
+- **Longest Streak**: 11 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:07.816Z*  
-*Data from 34 trending reports*
+*Last updated: 2026-11-29T21:01:00.540Z*  
+*Data from 35 trending reports*

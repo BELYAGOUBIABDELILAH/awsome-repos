@@ -14,11 +14,11 @@
 | **License** | AGPL-3.0 |
 | **Stars** | ⭐ 224 |
 | **Forks** | 🍴 44 |
-| **Trending Days** | 96 |
+| **Trending Days** | 97 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 96
-- **Longest Streak**: 27 days
+- **Trending Days**: 97
+- **Longest Streak**: 28 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.315Z*  
-*Data from 96 trending reports*
+*Last updated: 2026-11-29T21:00:58.954Z*  
+*Data from 97 trending reports*

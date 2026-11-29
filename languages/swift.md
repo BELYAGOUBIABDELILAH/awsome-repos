@@ -16,25 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | ⭐ 4,379 | 2026-08-01 | 26 |
+| [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | ⭐ 4,401 | 2026-08-01 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | ⭐ 14,288 | 2026-08-17 | 15 |
+| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | ⭐ 14,299 | 2026-08-17 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 2,353 | 2026-09-13 | 23 |
+| [jipika/WaifuX](../repos/jipika/WaifuX.md) | ⭐ 1,723 | 2026-08-20 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [suversal/WrapPin](../repos/suversal/WrapPin.md) | ⭐ 1,385 | 2026-11-15 | 13 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 2,399 | 2026-09-13 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,647 | 2026-11-17 | 12 |
+| [suversal/WrapPin](../repos/suversal/WrapPin.md) | ⭐ 1,393 | 2026-11-15 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gauthierpiarrette/highball](../repos/gauthierpiarrette/highball.md) | ⭐ 2,375 | 2026-11-19 | 10 |
+| [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,656 | 2026-11-17 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [driceroland/Search](../repos/driceroland/Search.md) | ⭐ 4,353 | 2026-11-20 | 8 |
+| [gauthierpiarrette/highball](../repos/gauthierpiarrette/highball.md) | ⭐ 2,387 | 2026-11-19 | 11 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [driceroland/Search](../repos/driceroland/Search.md) | ⭐ 4,411 | 2026-11-20 | 9 |
 
 
 ---
@@ -58,7 +61,7 @@
 | [chocoford/ExcalidrawZ](../repos/chocoford/ExcalidrawZ.md) | ⭐ 1,898 | 2026-11-14 | Excalidraw app for mac. Powered by pure SwiftUI. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [suversal/WrapPin](../repos/suversal/WrapPin.md) | ⭐ 1,385 | 2026-11-15 | iOS 27+ 本机虚拟定位与步行路线测试工具 |
+| [suversal/WrapPin](../repos/suversal/WrapPin.md) | ⭐ 1,393 | 2026-11-15 | iOS 27+ 本机虚拟定位与步行路线测试工具 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [drumih/turbo-fieldfare](../repos/drumih/turbo-fieldfare.md) | ⭐ 7,424 | 2026-11-15 | Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook |
@@ -70,7 +73,7 @@
 | [Xplo8E/Liter8](../repos/Xplo8E/Liter8.md) | ⭐ 235 | 2026-11-16 | Tethered iOS 27 jailbreak  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,647 | 2026-11-17 | An ultra-light MacOS utility that helps hide menu bar icons |
+| [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,656 | 2026-11-17 | An ultra-light MacOS utility that helps hide menu bar icons |
 
 
 ---
@@ -93,7 +96,7 @@
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,685 | 2026-08-01 | 4 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
-| [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,647 | 2026-11-17 | 12 |
+| [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,656 | 2026-11-17 | 13 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 15,451 | 2026-09-21 | 16 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,311 | 2026-08-24 | 13 |
@@ -108,9 +111,9 @@
 |------------|---------------|-------|------------|-----------|
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 33 | ⭐ 14,103 | 2026-08-01 | 2026-11-11 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 28 | ⭐ 28,794 | 2026-08-01 | 2026-11-14 |
-| [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 26 | ⭐ 4,379 | 2026-08-01 | 2026-11-28 |
+| [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 27 | ⭐ 4,401 | 2026-08-01 | 2026-11-29 |
 | [apple/container](../repos/apple/container.md) | 25 | ⭐ 51,943 | 2026-08-01 | 2026-11-18 |
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 23 | ⭐ 2,353 | 2026-09-13 | 2026-11-28 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 24 | ⭐ 2,399 | 2026-09-13 | 2026-11-29 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 22 | ⭐ 14,999 | 2026-08-04 | 2026-10-29 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 19 | ⭐ 9,443 | 2026-08-02 | 2026-11-16 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 18 | ⭐ 70,542 | 2026-08-05 | 2026-11-06 |
@@ -224,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:04.144Z*
+*Last updated: 2026-11-29T21:00:56.873Z*

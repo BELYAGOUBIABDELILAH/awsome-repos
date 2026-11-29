@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | CoffeeScript |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 22,606 |
-| **Forks** | 🍴 3,651 |
-| **Trending Days** | 42 |
+| **Stars** | ⭐ 22,604 |
+| **Forks** | 🍴 3,653 |
+| **Trending Days** | 43 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 42
-- **Longest Streak**: 10 days
+- **Trending Days**: 43
+- **Longest Streak**: 11 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.308Z*  
-*Data from 42 trending reports*
+*Last updated: 2026-11-29T21:00:58.948Z*  
+*Data from 43 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | CSS |
 | **License** | MIT |
-| **Stars** | ⭐ 62,454 |
-| **Forks** | 🍴 3,439 |
-| **Trending Days** | 57 |
+| **Stars** | ⭐ 62,902 |
+| **Forks** | 🍴 3,479 |
+| **Trending Days** | 58 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -51,8 +51,8 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 57
-- **Longest Streak**: 12 days
+- **Trending Days**: 58
+- **Longest Streak**: 13 days
 
 ---
 
@@ -95,5 +95,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.552Z*  
-*Data from 57 trending reports*
+*Last updated: 2026-11-29T21:00:59.185Z*  
+*Data from 58 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | MIT |
-| **Stars** | ⭐ 577 |
-| **Forks** | 🍴 104 |
-| **Trending Days** | 10 |
+| **Stars** | ⭐ 580 |
+| **Forks** | 🍴 107 |
+| **Trending Days** | 11 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 19, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 10
-- **Longest Streak**: 10 days
+- **Trending Days**: 11
+- **Longest Streak**: 11 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:10.250Z*  
-*Data from 10 trending reports*
+*Last updated: 2026-11-29T21:01:02.889Z*  
+*Data from 11 trending reports*

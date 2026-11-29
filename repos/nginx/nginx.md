@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | BSD-2-Clause |
-| **Stars** | ⭐ 33,744 |
-| **Forks** | 🍴 8,523 |
-| **Trending Days** | 19 |
+| **Stars** | ⭐ 33,851 |
+| **Forks** | 🍴 8,579 |
+| **Trending Days** | 20 |
 | **Peak Rank** | #7 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -43,7 +43,6 @@
 
 ## Trending Timeline
 
-**Nov 19, 2026** — Rank #7 (+66 ⭐)  
 **Nov 20, 2026** — Rank #7 (+246 ⭐)  
 **Nov 21, 2026** — Rank #7 (+195 ⭐)  
 **Nov 22, 2026** — Rank #7 (+168 ⭐)  
@@ -53,12 +52,13 @@
 **Nov 26, 2026** — Rank #7 (+150 ⭐)  
 **Nov 27, 2026** — Rank #7 (+148 ⭐)  
 **Nov 28, 2026** — Rank #7 (+131 ⭐)  
+**Nov 29, 2026** — Rank #7 (+96 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #7
-- **Trending Days**: 19
-- **Longest Streak**: 10 days
+- **Trending Days**: 20
+- **Longest Streak**: 11 days
 
 ---
 
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.424Z*  
-*Data from 19 trending reports*
+*Last updated: 2026-11-29T21:00:59.061Z*  
+*Data from 20 trending reports*

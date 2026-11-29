@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 10
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-11-28
+- **Last Updated**: 2026-11-29
 
 ---
 
@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,360 | 2026-08-01 | 80 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,368 | 2026-08-01 | 81 |
 
 
 ---
@@ -32,7 +32,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,360 | 2026-08-01 | 80 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,368 | 2026-08-01 | 81 |
 | [metacraft-labs/codetracer](../repos/metacraft-labs/codetracer.md) | ⭐ 1,301 | 2026-08-14 | 2 |
 | [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 669 | 2026-08-02 | 27 |
 | [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 634 | 2026-08-05 | 3 |
@@ -49,7 +49,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 80 | ⭐ 18,360 | 2026-08-01 | 2026-11-28 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 81 | ⭐ 18,368 | 2026-08-01 | 2026-11-29 |
 | [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | 27 | ⭐ 669 | 2026-08-02 | 2026-11-15 |
 | [nim-lang/packages](../repos/nim-lang/packages.md) | 16 | ⭐ 502 | 2026-08-01 | 2026-10-12 |
 | [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | 15 | ⭐ 249 | 2026-08-05 | 2026-10-17 |
@@ -77,4 +77,4 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:04.101Z*
+*Last updated: 2026-11-29T21:00:56.841Z*

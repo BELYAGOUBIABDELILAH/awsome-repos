@@ -13,12 +13,12 @@
 | **Language** | Scala |
 | **License** | BSD-3-Clause |
 | **Stars** | ⭐ 2,474 |
-| **Forks** | 🍴 948 |
-| **Trending Days** | 40 |
+| **Forks** | 🍴 949 |
+| **Trending Days** | 41 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 40
-- **Longest Streak**: 11 days
+- **Trending Days**: 41
+- **Longest Streak**: 12 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.710Z*  
-*Data from 40 trending reports*
+*Last updated: 2026-11-29T21:00:59.346Z*  
+*Data from 41 trending reports*

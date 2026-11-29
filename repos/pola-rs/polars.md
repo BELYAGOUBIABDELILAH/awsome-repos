@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | MIT |
-| **Stars** | ⭐ 40,565 |
-| **Forks** | 🍴 3,275 |
-| **Trending Days** | 17 |
+| **Stars** | ⭐ 40,585 |
+| **Forks** | 🍴 3,279 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Nov 28, 2026 |
+| **Last Seen** | Nov 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 17
-- **Longest Streak**: 10 days
+- **Trending Days**: 18
+- **Longest Streak**: 11 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-28T21:01:06.978Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-11-29T21:00:59.641Z*  
+*Data from 18 trending reports*
