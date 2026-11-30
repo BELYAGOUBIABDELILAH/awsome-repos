@@ -6,7 +6,7 @@
 
 [![Daily Updates](https://img.shields.io/github/actions/workflow/status/BELYAGOUBIABDELILAH/awsome-repos/process-trending.yml?branch=main&label=Daily%20Updates&style=flat-square&logo=github)](https://github.com/BELYAGOUBIABDELILAH/awsome-repos/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-01696f?style=flat-square)](./LICENSE)
-[![Repositories](https://img.shields.io/badge/Repositories-4690-2d6a4f?style=flat-square)](./stats/)
+[![Repositories](https://img.shields.io/badge/Repositories-4692-2d6a4f?style=flat-square)](./stats/)
 [![Languages](https://img.shields.io/badge/Languages-62-e07b39?style=flat-square)](./languages/)
 
 ---
@@ -32,20 +32,20 @@
 
 ---
 
-## 📅 Today's Trending · November 29, 2026
+## 📅 Today's Trending · November 30, 2026
 
 | Repository | Stars | Language | Description |
 |---|---:|---|---|
-| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | ⭐ 68k | Python | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything... |
-| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | ⭐ 73k | Python | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
-| [cursor/plugins](https://github.com/cursor/plugins) | ⭐ 20k | TypeScript | Cursor plugin specification and official plugins |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 213k | TypeScript | Knowledge infrastructure to make your agents smarter. Search, scrape and access ... |
+| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | ⭐ 69k | Python | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything... |
+| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | ⭐ 74k | Python | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. |
+| [cursor/plugins](https://github.com/cursor/plugins) | ⭐ 21k | TypeScript | Cursor plugin specification and official plugins |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | ⭐ 214k | TypeScript | Knowledge infrastructure to make your agents smarter. Search, scrape and access ... |
 | [nginx/nginx](https://github.com/nginx/nginx) | ⭐ 34k | C | The official NGINX Open Source repository. |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | ⭐ 13k | C++ | OpenVINO™ is an open source toolkit for optimizing and deploying AI inference |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | ⭐ 77k | Python | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark... |
-| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | ⭐ 14k | TypeScript | A library of Agent Skills designed to work with the Stitch MCP server. Each skil... |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | ⭐ 78k | Python | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymark... |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | ⭐ 15k | TypeScript | A library of Agent Skills designed to work with the Stitch MCP server. Each skil... |
 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre) | ⭐ 17k | Python | The open-source agent for CI/CD reliability. |
-| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | ⭐ 21k | Python | The only downloader you need. 下载器的集大成者。 |
+| [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | ⭐ 22k | Python | The only downloader you need. 下载器的集大成者。 |
 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | ⭐ 19k | Python | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP se... |
 | [Imbad0202/academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | ⭐ 59k | Python | Academic Research Skills for Claude Code: research → write → review → revise → f... |
 | [apache/airflow](https://github.com/apache/airflow) | ⭐ 48k | Python | Apache Airflow - A platform to programmatically author, schedule, and monitor wo... |
@@ -53,12 +53,12 @@
 | [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | ⭐ 10k | Python | The 100 line AI agent that solves GitHub issues or helps you in your command lin... |
 | [pytorch/torchtitan](https://github.com/pytorch/torchtitan) | ⭐ 6k | Python | A PyTorch native platform for training generative AI models |
 | [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | ⭐ 2k | Python | Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and mor... |
-| [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | ⭐ 5k | Python | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as lit... |
+| [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | ⭐ 6k | Python | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as lit... |
 | [superdesigndev/treg](https://github.com/superdesigndev/treg) | ⭐ 10k | Python | OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn |
 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | ⭐ 44k | Python | Training-free language model modification: Remove censorship, suppress slop, red... |
-| [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | ⭐ 4k | Python | MCP server integration for DaVinci Resolve Studio |
+| [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | ⭐ 5k | Python | MCP server integration for DaVinci Resolve Studio |
 | [github/spec-kit](https://github.com/github/spec-kit) | ⭐ 153k | Python | 💫 Toolkit to help you get started with SDD or any other process! |
-| [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) | ⭐ 6k | Python | let your agent control your phone |
+| [phone-harness/phone-harness](https://github.com/phone-harness/phone-harness) | ⭐ 7k | Python | let your agent control your phone |
 | [odoo/odoo](https://github.com/odoo/odoo) | ⭐ 56k | Python | Odoo. Open Source Apps To Grow Your Business. |
 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | ⭐ 37k | Python | Build and run agents you can see, understand and trust. |
 | [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) | ⭐ 7k | Python | PaperOrchestra is a multi-agent framework for automated AI research paper writin... |
@@ -95,11 +95,11 @@
 | [Tencent/LoopForge](https://github.com/Tencent/LoopForge) | ⭐ 6k | Go | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex an... |
 | [agent-substrate/substrate](https://github.com/agent-substrate/substrate) | ⭐ 9k | Go | Agent Substrate: the core system |
 | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | ⭐ 11k | Go | Modern Docker Management, Designed for Everyone |
-| [multica-ai/multica](https://github.com/multica-ai/multica) | ⭐ 58k | Go | Shared task board where people and AI coding agents work as teammates. Source-av... |
+| [multica-ai/multica](https://github.com/multica-ai/multica) | ⭐ 59k | Go | Shared task board where people and AI coding agents work as teammates. Source-av... |
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | ⭐ 18k | Go | Secure, Fast, and Extensible Sandbox runtime for AI agents. |
 | [nats-io/nats-server](https://github.com/nats-io/nats-server) | ⭐ 21k | Go | High-Performance server for NATS.io, the cloud and edge native messaging system. |
 | [gastownhall/beads](https://github.com/gastownhall/beads) | ⭐ 29k | Go | Beads - A memory upgrade for your coding agent |
-| [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | ⭐ 13k | Go | Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents. |
+| [TencentCloud/CubeSandbox](https://github.com/TencentCloud/CubeSandbox) | ⭐ 14k | Go | Instant, Concurrent, Secure & Lightweight Sandbox for AI Agents. |
 | [Autumn-27/ScopeSentry](https://github.com/Autumn-27/ScopeSentry) | ⭐ 3k | Go | ScopeSentry-Cyberspace mapping, subdomain enumeration, port scanning, sensitive ... |
 | [putyy/res-downloader](https://github.com/putyy/res-downloader) | ⭐ 22k | Go | 视频号、小程序、抖音、快手、小红书、直播流、m3u8、酷狗、QQ音乐等常见网络资源下载! |
 | [openjdk/jdk](https://github.com/openjdk/jdk) | ⭐ 24k | Java | JDK main-line development https://openjdk.org/projects/jdk |
@@ -108,7 +108,7 @@
 | [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) | ⭐ 11k | Rust | Multi-platform SDK for integrating GitHub Copilot Agent into apps and services |
 | [DependencyTrack/dependency-track](https://github.com/DependencyTrack/dependency-track) | ⭐ 5k | Java | Dependency-Track is an intelligent Component Analysis platform that allows organ... |
 | [Aizistral-Studios/No-Chat-Reports](https://github.com/Aizistral-Studios/No-Chat-Reports) | ⭐ 1k | Java | Disable Player Chat Reporting and make user messages untrackable. |
-| [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) | ⭐ 729 | Java | Dual pane Android file manager with focus on APKs |
+| [AbdurazaaqMohammed/MP-Manager](https://github.com/AbdurazaaqMohammed/MP-Manager) | ⭐ 741 | Java | Dual pane Android file manager with focus on APKs |
 | [apache/polaris](https://github.com/apache/polaris) | ⭐ 2k | Java | Apache Polaris, the interoperable, open source catalog for Apache Iceberg |
 | [apache/skywalking](https://github.com/apache/skywalking) | ⭐ 25k | Java | APM, Application Performance Monitoring System |
 | [strimzi/strimzi-kafka-operator](https://github.com/strimzi/strimzi-kafka-operator) | ⭐ 6k | Java | Apache Kafka® running on Kubernetes |
@@ -121,17 +121,18 @@
 | [apache/solr](https://github.com/apache/solr) | ⭐ 2k | Java | Apache Solr open-source search software |
 | [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5) | ⭐ 63k | C++ | Tool for automatic PS5 executables porting to Linux and Windows |
 | [microsoft/BitNet](https://github.com/microsoft/BitNet) | ⭐ 43k | C++ | Official inference framework for 1-bit LLMs |
-| [intrinsic-ai/intrinsic-core](https://github.com/intrinsic-ai/intrinsic-core) | ⭐ 814 | C++ | Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, rea... |
+| [intrinsic-ai/intrinsic-core](https://github.com/intrinsic-ai/intrinsic-core) | ⭐ 818 | C++ | Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, rea... |
 | [k2-fsa/sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx) | ⭐ 16k | C++ | Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source ... |
 | [gabime/spdlog](https://github.com/gabime/spdlog) | ⭐ 30k | C++ | Fast C++ logging library. |
 | [incoai/splash](https://github.com/incoai/splash) | ⭐ 3k | C++ | A local inference engine for Apple silicon, built around the model. |
 | [hypery11/flipper-tesla-fsd](https://github.com/hypery11/flipper-tesla-fsd) | ⭐ 2k | C++ | Tesla Mod — Flipper Zero & ESP32. Nag killer, FSD region unlock, track mode, BMS... |
 | [kvcache-ai/Mooncake](https://github.com/kvcache-ai/Mooncake) | ⭐ 7k | C++ | Mooncake is the serving platform for Kimi, a leading LLM service provided by Moo... |
 | [google/perfetto](https://github.com/google/perfetto) | ⭐ 7k | C++ | Production-grade client-side tracing, profiling, and analysis for complex softwa... |
+| [Jetsku/KytyPS5](https://github.com/Jetsku/KytyPS5) | ⭐ 649 | C++ | Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitiz... |
 | [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) | ⭐ 17k | C | Primary Git Repository for the Zephyr Project. Zephyr is a new generation, scala... |
 | [php/php-src](https://github.com/php/php-src) | ⭐ 42k | C | The PHP Interpreter |
 | [LiberNT/LiberNT](https://github.com/LiberNT/LiberNT) | ⭐ 2k | C | A free Windows-compatible Operating System |
-| [CroqueMr/libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1) | ⭐ 458 | Python | LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR/HDR rendering and Blu-ra... |
+| [CroqueMr/libreelec-CB1](https://github.com/CroqueMr/libreelec-CB1) | ⭐ 466 | Python | LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR/HDR rendering and Blu-ra... |
 | [meta/zstd](https://github.com/meta/zstd) | ⭐ 28k | C | Zstandard - Fast real-time compression algorithm |
 | [semgrep/semgrep](https://github.com/semgrep/semgrep) | ⭐ 18k | C | Lightweight static analysis for many languages. Find bug variants with patterns ... |
 | [madler/zlib](https://github.com/madler/zlib) | ⭐ 7k | C | A massively spiffy yet delicately unobtrusive compression library. |
@@ -140,6 +141,7 @@
 | [pgvector/pgvector](https://github.com/pgvector/pgvector) | ⭐ 24k | C | Open-source vector similarity search for Postgres |
 | [libsdl-org/SDL](https://github.com/libsdl-org/SDL) | ⭐ 17k | C | Simple DirectMedia Layer |
 | [flipperdevices/flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware) | ⭐ 17k | C | Flipper Zero firmware source code |
+| [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) | ⭐ 14k | C# | Free, open-source Windows optimization tool for performance, privacy, and simpli... |
 | [builtbybel/FluentCleaner](https://github.com/builtbybel/FluentCleaner) | ⭐ 8k | C# | FluentCleaner is the transparent, community-powered CCleaner alternative for Win... |
 | [2dust/v2rayN](https://github.com/2dust/v2rayN) | ⭐ 122k | C# | A GUI client for Windows, Linux and macOS, support Xray and sing-box and others |
 | [SubtitleEdit/subtitleedit](https://github.com/SubtitleEdit/subtitleedit) | ⭐ 15k | C# | the subtitle editor :) |
@@ -170,7 +172,6 @@
 | [docusealco/docuseal](https://github.com/docusealco/docuseal) | ⭐ 19k | Ruby | Open source DocuSign alternative. Create, fill, and sign digital documents ✍️ |
 | [zammad/zammad](https://github.com/zammad/zammad) | ⭐ 6k | Ruby | Zammad is a web based open source helpdesk/customer support system. |
 | [forem/forem](https://github.com/forem/forem) | ⭐ 23k | Ruby | For empowering community 🌱 |
-| [rubysec/ruby-advisory-db](https://github.com/rubysec/ruby-advisory-db) | ⭐ 1k | Ruby | A database of vulnerable Ruby Gems |
 | [ruby/rubygems](https://github.com/ruby/rubygems) | ⭐ 4k | Ruby | Library packaging and distribution for Ruby. |
 | [github/explore](https://github.com/github/explore) | ⭐ 5k | Ruby | Community-curated topic and collection pages on GitHub |
 | [huginn/huginn](https://github.com/huginn/huginn) | ⭐ 51k | Ruby | Create agents that monitor and act on your behalf.  Your agents are standing by! |
@@ -184,18 +185,17 @@
 | [driceroland/Search](https://github.com/driceroland/Search) | ⭐ 4k | Swift | A small, fast WebKit browser for macOS, by Office Commun. |
 | [suversal/WrapPin](https://github.com/suversal/WrapPin) | ⭐ 1k | Swift | iOS 27+ 本机虚拟定位与步行路线测试工具 |
 | [seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack) | ⭐ 14k | Swift | Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth dev... |
-| [jipika/WaifuX](https://github.com/jipika/WaifuX) | ⭐ 2k | Swift | macos (mac) Wallhaven · MotionBG · Anime | 壁纸 · 动态壁纸 · 番剧 |
 | [FrizzleM/SideInstaller](https://github.com/FrizzleM/SideInstaller) | ⭐ 2k | Swift | An an app that installs Sidestore on iOS 27, fully on-device  |
 | [sw33tLie/macshot](https://github.com/sw33tLie/macshot) | ⭐ 4k | Swift | Feature-packed native macOS screenshot & recording tool: annotate, auto-redact P... |
 | [gauthierpiarrette/highball](https://github.com/gauthierpiarrette/highball) | ⭐ 2k | Swift | Run Windows games on Apple Silicon — free, open source, with an open compatibili... |
-| [ianshulyadav/PixelMusic](https://github.com/ianshulyadav/PixelMusic) | ⭐ 475 | Kotlin | Pixel Music is an open-source Android music player. Stream YouTube Music & Teleg... |
+| [ianshulyadav/PixelMusic](https://github.com/ianshulyadav/PixelMusic) | ⭐ 481 | Kotlin | Pixel Music is an open-source Android music player. Stream YouTube Music & Teleg... |
 | [N3urda/hongguoTV](https://github.com/N3urda/hongguoTV) | ⭐ 2k | Kotlin | 安卓 TV 红果短剧客户端 |
 | [bannedbook/fanqiang](https://github.com/bannedbook/fanqiang) | ⭐ 58k | Kotlin | 翻墙-科学上网 |
 | [google-ai-edge/gallery](https://github.com/google-ai-edge/gallery) | ⭐ 26k | Kotlin | A gallery that showcases on-device ML/GenAI use cases and allows people to try a... |
 | [Akshayykadam/PixelBoard](https://github.com/Akshayykadam/PixelBoard) | ⭐ 2k | Java | Unlock Google 11's Gemini "Rambler" Natural Voice Dictation & AI Writing Tools o... |
 | [SukiSU-Nova/SukiSU-Nova](https://github.com/SukiSU-Nova/SukiSU-Nova) | ⭐ 8k | Kotlin | Kernel-based Android Root Solution & KPM |
-| [madkongo/CallVault](https://github.com/madkongo/CallVault) | ⭐ 319 | Kotlin | FOSS call recorder for Android, no root or PC — records both sides of a call on ... |
-| [justshivv/Opentune](https://github.com/justshivv/Opentune) | ⭐ 527 | Kotlin | A free, open-source Android music app with no ads, synced lyrics, background pla... |
+| [madkongo/CallVault](https://github.com/madkongo/CallVault) | ⭐ 322 | Kotlin | FOSS call recorder for Android, no root or PC — records both sides of a call on ... |
+| [justshivv/Opentune](https://github.com/justshivv/Opentune) | ⭐ 566 | Kotlin | A free, open-source Android music app with no ads, synced lyrics, background pla... |
 | [EchoMusicApp/Echo-Music](https://github.com/EchoMusicApp/Echo-Music) | ⭐ 3k | Kotlin | An YouTube Music Client |
 | [cwuom/NeriPlayer](https://github.com/cwuom/NeriPlayer) | ⭐ 5k | Kotlin | A native Android audio player that combines multi-source streaming, local contro... |
 | [rikkahub/rikkahub](https://github.com/rikkahub/rikkahub) | ⭐ 9k | Kotlin | RikkaHub is an Android APP that supports for multiple LLM providers. |
@@ -214,7 +214,7 @@
 | [ucb-bar/chipyard](https://github.com/ucb-bar/chipyard) | ⭐ 2k | Scala | An Agile RISC-V SoC Design Framework with in-order cores, out-of-order cores, ac... |
 | [nvm-sh/nvm](https://github.com/nvm-sh/nvm) | ⭐ 96k | Shell | Node Version Manager - POSIX-compliant bash script to manage multiple active nod... |
 | [liandu2024/Open-Box](https://github.com/liandu2024/Open-Box) | ⭐ 3k | Shell | Open-Box 一体化透明代理：OpenWrt / Debian / Ubuntu / Docker；自有程序闭源，第三方组件遵守原许可。 |
-| [itsnotkubrick/3X-UI_KIT](https://github.com/itsnotkubrick/3X-UI_KIT) | ⭐ 767 | Shell | No description |
+| [itsnotkubrick/3X-UI_KIT](https://github.com/itsnotkubrick/3X-UI_KIT) | ⭐ 768 | Shell | No description |
 | [microsoft/azure-skills](https://github.com/microsoft/azure-skills) | ⭐ 2k | JavaScript | Official agent plugin providing skills and MCP server configurations for Azure s... |
 | [233boy/v2ray](https://github.com/233boy/v2ray) | ⭐ 30k | Shell | 最好用的 V2Ray 一键安装脚本 & 管理脚本 |
 | [cloudflare/skills](https://github.com/cloudflare/skills) | ⭐ 4k | Shell | Skills for teaching agents how to build on Cloudflare. |
@@ -222,18 +222,18 @@
 | [StressOzz/Zapret-Manager](https://github.com/StressOzz/Zapret-Manager) | ⭐ 2k | Shell | Универсальный менеджер для обхода блокировок на OpenWrt |
 | [google/oss-fuzz](https://github.com/google/oss-fuzz) | ⭐ 13k | Shell | OSS-Fuzz - continuous fuzzing for open source software. |
 | [expo/skills](https://github.com/expo/skills) | ⭐ 4k | Python | A collection of AI agent skills for working with Expo projects and Expo Applicat... |
-| [orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift) | ⭐ 511 | Shell | Brainstorm, compare approaches, and agree on a plan and what evidence to collect... |
+| [orwa-mahmoud/nightshift](https://github.com/orwa-mahmoud/nightshift) | ⭐ 558 | Shell | Brainstorm, compare approaches, and agree on a plan and what evidence to collect... |
 | [home-assistant/apps](https://github.com/home-assistant/apps) | ⭐ 2k | Shell | :toolbox: The official Apps repository for Home Assistant |
 | [Chevey339/kelivo](https://github.com/Chevey339/kelivo) | ⭐ 5k | Dart | A Flutter LLM Chat Client. Support Mobile & Desktop. |
 | [z7786/wenxi](https://github.com/z7786/wenxi) | ⭐ 2k | Dart | 文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端 |
-| [rusty4444/ares](https://github.com/rusty4444/ares) | ⭐ 580 | Dart | Ares (formerly Hermes Android) - Android client for Hermes Agent. Chat with your... |
+| [rusty4444/ares](https://github.com/rusty4444/ares) | ⭐ 582 | Dart | Ares (formerly Hermes Android) - Android client for Hermes Agent. Chat with your... |
 | [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) | ⭐ 80k | Dart | Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborat... |
 | [ch6vip/novel-sound](https://github.com/ch6vip/novel-sound) | ⭐ 2k | Dart | 「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android / Windows ... |
-| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 101k | Dart | An open-source cross-platform alternative to AirDrop |
+| [localsend/localsend](https://github.com/localsend/localsend) | ⭐ 102k | Dart | An open-source cross-platform alternative to AirDrop |
 | [KaringX/clashmi](https://github.com/KaringX/clashmi) | ⭐ 11k | Dart | Clash Mihomo for iOS/MacOS/Android/Windows/Linux |
-| [AneryCoft/course_helper](https://github.com/AneryCoft/course_helper) | ⭐ 541 | Dart | 学习通/雨课堂课程管理，支持签到、随堂练习等功能 |
+| [AneryCoft/course_helper](https://github.com/AneryCoft/course_helper) | ⭐ 550 | Dart | 学习通/雨课堂课程管理，支持签到、随堂练习等功能 |
 | [sass/dart-sass](https://github.com/sass/dart-sass) | ⭐ 4k | Dart | The reference implementation of Sass, written in Dart. |
-| [liuchuancong/pure_live_TV](https://github.com/liuchuancong/pure_live_TV) | ⭐ 929 | Dart | 纯粹直播:哔哩哔哩/虎牙/斗鱼/快手/抖音/网易cc/M38自定义源应有尽有。 |
+| [liuchuancong/pure_live_TV](https://github.com/liuchuancong/pure_live_TV) | ⭐ 930 | Dart | 纯粹直播:哔哩哔哩/虎牙/斗鱼/快手/抖音/网易cc/M38自定义源应有尽有。 |
 | [InlitX/GymMane](https://github.com/InlitX/GymMane) | ⭐ 2k | Dart |  Offline gym log for Android. No account, no ads, no internet. |
 | [GhostenEditor/Ghosten-Player](https://github.com/GhostenEditor/Ghosten-Player) | ⭐ 3k | Dart | 一个视频播放器，支持网盘直连、元数据刮削、IPTV、文件管理等 /   A video player that supports direct connecti... |
 | [jinworks/CellChat](https://github.com/jinworks/CellChat) | ⭐ 697 | R | R toolkit for inference, visualization and analysis of cell-cell communication f... |
@@ -242,7 +242,7 @@
 | [tidyverse/dplyr](https://github.com/tidyverse/dplyr) | ⭐ 5k | R | dplyr: A grammar of data manipulation |
 | [r-spatial/sf](https://github.com/r-spatial/sf) | ⭐ 1k | R | Simple Features for R |
 | [rstudio/shiny](https://github.com/rstudio/shiny) | ⭐ 6k | R | Easy interactive web applications with R |
-| [nflverse/nflverse-data](https://github.com/nflverse/nflverse-data) | ⭐ 452 | R | Automated nflverse data repository |
+| [nflverse/nflverse-data](https://github.com/nflverse/nflverse-data) | ⭐ 453 | R | Automated nflverse data repository |
 | [rstudio/rmarkdown](https://github.com/rstudio/rmarkdown) | ⭐ 3k | R | Dynamic Documents for R |
 | [StructuralEquationModels/StructuralEquationModels.jl](https://github.com/StructuralEquationModels/StructuralEquationModels.jl) | ⭐ 56 | Julia | A fast and flexible Structural Equation Modelling Framework |
 | [nvim-lua/kickstart.nvim](https://github.com/nvim-lua/kickstart.nvim) | ⭐ 32k | Lua | A launch point for your personal nvim configuration |
@@ -254,11 +254,11 @@
 | [PathOfBuildingCommunity/PathOfBuilding](https://github.com/PathOfBuildingCommunity/PathOfBuilding) | ⭐ 6k | Lua | Offline build planner for Path of Exile. |
 | [amzxyz/rime-wanxiang](https://github.com/amzxyz/rime-wanxiang) | ⭐ 5k | Lua | 「万象拼音」：把算法留在幕后，把纯粹还给指尖，用更优质的数据，接管你的候选。 |
 | [bol-van/zapret-win-bundle](https://github.com/bol-van/zapret-win-bundle) | ⭐ 2k | Lua | zapret and blockcheck binary bundle for windows |
-| [AnkioTomas/moon](https://github.com/AnkioTomas/moon) | ⭐ 495 | Lua | 把 KOReader 变成真正属于你的阅读系统 |
+| [AnkioTomas/moon](https://github.com/AnkioTomas/moon) | ⭐ 497 | Lua | 把 KOReader 变成真正属于你的阅读系统 |
 | [forest0xia/dota2bot-OpenHyperAI](https://github.com/forest0xia/dota2bot-OpenHyperAI) | ⭐ 308 | Lua | A beta Dota2 Bot Script aims to provide better bot game experience |
 | [FrSkyRC/ETHOS-Feedback-Community](https://github.com/FrSkyRC/ETHOS-Feedback-Community) | ⭐ 252 | Lua | Feedback & suggestions are welcomed here for ETHOS by FrSky |
 | [folke/snacks.nvim](https://github.com/folke/snacks.nvim) | ⭐ 8k | Lua | 🍿 A collection of QoL plugins for Neovim |
-| [Questie/QuestieDB](https://github.com/Questie/QuestieDB) | ⭐ 26 | Lua | No description |
+| [Questie/QuestieDB](https://github.com/Questie/QuestieDB) | ⭐ 27 | Lua | No description |
 | [koreader/koreader](https://github.com/koreader/koreader) | ⭐ 31k | Lua | An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more format... |
 | [nvim-telescope/telescope.nvim](https://github.com/nvim-telescope/telescope.nvim) | ⭐ 20k | Lua | Find, Filter, Preview, Pick. All lua, all the time. |
 | [reanimate/reanimate](https://github.com/reanimate/reanimate) | ⭐ 1k | Haskell | Haskell library for building declarative animations based on SVG graphics |
@@ -266,7 +266,7 @@
 | [IntersectMBO/cardano-node](https://github.com/IntersectMBO/cardano-node) | ⭐ 3k | Haskell | The core component that is used to participate in a Cardano decentralised blockc... |
 | [teslamate-org/teslamate](https://github.com/teslamate-org/teslamate) | ⭐ 9k | Elixir | A self-hosted data logger for your Tesla  🚘 [main maintainer=@JakobLichterfeld] |
 | [livebook-dev/livebook](https://github.com/livebook-dev/livebook) | ⭐ 6k | Elixir | Automate code & data workflows with interactive Elixir notebooks |
-| [AndrewDryga/emisar](https://github.com/AndrewDryga/emisar) | ⭐ 474 | Elixir | Let AI agents investigate and operate infrastructure through declared actions, b... |
+| [AFK-surf/Comma](https://github.com/AFK-surf/Comma) | ⭐ 768 | Elixir | Best free & open source super agent. Always-on, proactive, sessionless. Browser,... |
 | [Spectral-Finance/lux](https://github.com/Spectral-Finance/lux) | ⭐ 143 | Elixir | Lux is an open-source framework for building multi-agent, swarmed intelligence b... |
 | [elixir-lang/elixir](https://github.com/elixir-lang/elixir) | ⭐ 27k | Elixir | Simple from zero to scale |
 | [phoenixframework/phoenix](https://github.com/phoenixframework/phoenix) | ⭐ 23k | Elixir | Peace of mind from prototype to production |
@@ -284,8 +284,8 @@
 | [processone/ejabberd](https://github.com/processone/ejabberd) | ⭐ 7k | Erlang | Robust, Ubiquitous and Massively Scalable Messaging Platform (XMPP, MQTT, SIP Se... |
 | [emqx/emqx](https://github.com/emqx/emqx) | ⭐ 17k | Erlang | The most scalable and reliable MQTT broker for AI, IoT, IIoT and connected vehic... |
 | [apache/couchdb](https://github.com/apache/couchdb) | ⭐ 7k | Erlang | Seamless multi-primary syncing database with an intuitive HTTP/JSON API, designe... |
-| [docker-library/repo-info](https://github.com/docker-library/repo-info) | ⭐ 612 | Perl | Extended information (especially license and layer details) about the published ... |
-| [glpi-project/glpi-agent](https://github.com/glpi-project/glpi-agent) | ⭐ 524 | Perl | GLPI Agent |
+| [docker-library/repo-info](https://github.com/docker-library/repo-info) | ⭐ 613 | Perl | Extended information (especially license and layer details) about the published ... |
+| [glpi-project/glpi-agent](https://github.com/glpi-project/glpi-agent) | ⭐ 526 | Perl | GLPI Agent |
 | [OpenKore/openkore](https://github.com/OpenKore/openkore) | ⭐ 2k | Perl | A free/open source client and automation tool for Ragnarok Online |
 | [exiftool/exiftool](https://github.com/exiftool/exiftool) | ⭐ 5k | Perl | ExifTool meta information reader/writer |
 | [Perl/perl5](https://github.com/Perl/perl5) | ⭐ 2k | Perl | 🐪 The Perl programming language |
@@ -298,10 +298,10 @@
 | [ossu/computer-science](https://github.com/ossu/computer-science) | ⭐ 212k | HTML | 🎓 Path to a free self-taught education in Computer Science! |
 | [lewislulu/html-ppt-skill](https://github.com/lewislulu/html-ppt-skill) | ⭐ 9k | HTML | HTML PPT Studio — AgentSkill with 24 themes, 31 layouts, 20+ animations for buil... |
 | [xbtlin/ai-berkshire](https://github.com/xbtlin/ai-berkshire) | ⭐ 17k | HTML | AI 时代的伯克希尔：基于 Claude Code / Codex 的价值投资研究框架。巴菲特·芒格·段永平·李录四大师方法论 + 多Agent并行研究。| A... |
-| [paullarionov/claude-certified-architect](https://github.com/paullarionov/claude-certified-architect) | ⭐ 5k | HTML | This repository contains study materials for the **Claude Certified Architect — ... |
+| [paullarionov/claude-certified-architect](https://github.com/paullarionov/claude-certified-architect) | ⭐ 6k | HTML | This repository contains study materials for the **Claude Certified Architect — ... |
 | [plannotator/effective-html](https://github.com/plannotator/effective-html) | ⭐ 4k | HTML | Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plan... |
 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | ⭐ 8k | CSS | ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Si... |
-| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | ⭐ 63k | CSS | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
+| [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | ⭐ 64k | CSS | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. |
 | [spring-projects/spring-petclinic](https://github.com/spring-projects/spring-petclinic) | ⭐ 10k | CSS | A sample Spring-based application |
 | [IBM/plex](https://github.com/IBM/plex) | ⭐ 12k | CSS | The package of IBM’s typeface, IBM Plex. |
 | [animate-css/animate.css](https://github.com/animate-css/animate.css) | ⭐ 83k | CSS | 🍿 A cross-browser library of CSS animations. As easy to use as an easy thing. |
@@ -327,7 +327,7 @@
 | [realm/realm-swift](https://github.com/realm/realm-swift) | ⭐ 17k | Objective-C | Realm is a mobile database: a replacement for Core Data & SQLite |
 | [google/GoogleUtilities](https://github.com/google/GoogleUtilities) | ⭐ 136 | Objective-C | No description |
 | [vercel-labs/fx](https://github.com/vercel-labs/fx) | ⭐ 4k | Zig | Unix like coding agent |
-| [antflydb/antfly](https://github.com/antflydb/antfly) | ⭐ 527 | Zig | No description |
+| [antflydb/antfly](https://github.com/antflydb/antfly) | ⭐ 530 | Zig | No description |
 | [karlseguin/websocket.zig](https://github.com/karlseguin/websocket.zig) | ⭐ 529 | Zig | A websocket implementation for zig |
 | [natecraddock/ziglua](https://github.com/natecraddock/ziglua) | ⭐ 553 | Zig | Zig bindings for the Lua C API |
 | [tigerbeetle/tigerbeetle](https://github.com/tigerbeetle/tigerbeetle) | ⭐ 18k | Zig | The financial transactions database designed for mission critical safety and per... |
@@ -337,7 +337,7 @@
 | [vercel-labs/native](https://github.com/vercel-labs/native) | ⭐ 8k | Zig | Toolkit for building native desktop apps |
 | [mitchellh/libxev](https://github.com/mitchellh/libxev) | ⭐ 4k | Zig | libxev is a cross-platform, high-performance event loop that provides abstractio... |
 | [ghostty-org/ghostty](https://github.com/ghostty-org/ghostty) | ⭐ 65k | Zig | 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that us... |
-| [beamivalice/sushi](https://github.com/beamivalice/sushi) | ⭐ 541 | Zig | Sushi engine runs very high quality quant model in Apple Silicon, using both STQ... |
+| [beamivalice/sushi](https://github.com/beamivalice/sushi) | ⭐ 548 | Zig | Sushi engine runs very high quality quant model in Apple Silicon, using both STQ... |
 | [github/copilot.vim](https://github.com/github/copilot.vim) | ⭐ 12k | Vim Script | Neovim plugin for GitHub Copilot |
 | [vim-airline/vim-airline](https://github.com/vim-airline/vim-airline) | ⭐ 18k | Vim Script | lean & mean status/tabline for vim that's light as air |
 | [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | ⭐ 9k | PowerShell | game of active directory |
@@ -346,8 +346,8 @@
 | [microsoft/hve-core](https://github.com/microsoft/hve-core) | ⭐ 2k | PowerShell | A refined collection of Hypervelocity Engineering components (instructions, prom... |
 | [jenkinsci/docker](https://github.com/jenkinsci/docker) | ⭐ 8k | PowerShell | Docker official jenkins repo |
 | [microsoft/sql-server-samples](https://github.com/microsoft/sql-server-samples) | ⭐ 11k | PowerShell | Azure Data SQL Samples - Official Microsoft GitHub Repository containing code sa... |
-| [microsoft/fabric-toolbox](https://github.com/microsoft/fabric-toolbox) | ⭐ 954 | PowerShell | Fabric toolbox is a repository of tools, accelerators, scripts, and samples to a... |
-| [Dunterbabochka/zapret2-next](https://github.com/Dunterbabochka/zapret2-next) | ⭐ 47 | PowerShell | Windows-friendly Zapret 2 bundle with familiar batch launchers |
+| [microsoft/fabric-toolbox](https://github.com/microsoft/fabric-toolbox) | ⭐ 955 | PowerShell | Fabric toolbox is a repository of tools, accelerators, scripts, and samples to a... |
+| [Dunterbabochka/zapret2-next](https://github.com/Dunterbabochka/zapret2-next) | ⭐ 49 | PowerShell | Windows-friendly Zapret 2 bundle with familiar batch launchers |
 | [apache/groovy](https://github.com/apache/groovy) | ⭐ 5k | Groovy | Apache Groovy: A powerful multi-faceted programming language for the JVM platfor... |
 | [apache/bigtop](https://github.com/apache/bigtop) | ⭐ 681 | Groovy | Bigtop is an Apache Foundation project for Infrastructure Engineers and Data Sci... |
 | [gradle/gradle](https://github.com/gradle/gradle) | ⭐ 19k | Groovy | Adaptable, fast automation for all |
@@ -357,10 +357,10 @@
 | [ROCm/rocm-libraries](https://github.com/ROCm/rocm-libraries) | ⭐ 482 | Assembly | super repo for rocm libraries |
 | [openhwfoundation/cva6](https://github.com/openhwfoundation/cva6) | ⭐ 3k | Assembly | The CORE-V CVA6 is a highly configurable, 6-stage RISC-V core for both applicati... |
 | [Rangi42/polishedcrystal](https://github.com/Rangi42/polishedcrystal) | ⭐ 2k | Assembly | An upgrade to Pokémon Crystal. Brings features and content up to date, and adds ... |
-| [espressif/esp-dl](https://github.com/espressif/esp-dl) | ⭐ 1k | Assembly | Espressif deep-learning library for AIoT applications |
+| [espressif/esp-dl](https://github.com/espressif/esp-dl) | ⭐ 1k | C++ | Espressif deep-learning library for AIoT applications |
 | [hiteshchoudhary/open-source-contribution](https://github.com/hiteshchoudhary/open-source-contribution) | ⭐ 548 | Assembly | A repo to contribute in open source via README only. A dream repo for open sourc... |
-| [apache/arrow-go](https://github.com/apache/arrow-go) | ⭐ 423 | Assembly | Official Go implementation of Apache Arrow |
-| [aws/aws-lc](https://github.com/aws/aws-lc) | ⭐ 872 | Assembly | AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptogr... |
+| [apache/arrow-go](https://github.com/apache/arrow-go) | ⭐ 424 | Assembly | Official Go implementation of Apache Arrow |
+| [aws/aws-lc](https://github.com/aws/aws-lc) | ⭐ 873 | Assembly | AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptogr... |
 | [vxunderground/MalwareSourceCode](https://github.com/vxunderground/MalwareSourceCode) | ⭐ 19k | Assembly | Collection of malware source code for a variety of platforms in an array of diff... |
 | [riscv-software-src/riscv-tests](https://github.com/riscv-software-src/riscv-tests) | ⭐ 1k | Assembly | No description |
 | [pret/pokeheartgold](https://github.com/pret/pokeheartgold) | ⭐ 772 | Assembly | Decompilation of Pokemon HeartGold/SoulSilver |
@@ -375,7 +375,7 @@
 | [MetOffice/jules](https://github.com/MetOffice/jules) | ⭐ 29 | Fortran | The Joint UK Land Environment Simulator |
 | [NGEET/fates](https://github.com/NGEET/fates) | ⭐ 131 | Fortran | repository for the Functionally Assembled Terrestrial Ecosystem Simulator (FATES... |
 | [MetOffice/lfric_core](https://github.com/MetOffice/lfric_core) | ⭐ 28 | Fortran | LFRic Infrastructure |
-| [grimme-lab/xtb](https://github.com/grimme-lab/xtb) | ⭐ 891 | Fortran | Semiempirical Extended Tight-Binding Program Package |
+| [grimme-lab/xtb](https://github.com/grimme-lab/xtb) | ⭐ 892 | Fortran | Semiempirical Extended Tight-Binding Program Package |
 | [MetOffice/lfric_apps](https://github.com/MetOffice/lfric_apps) | ⭐ 33 | Fortran | LFRic Applications |
 | [nim-lang/Nim](https://github.com/nim-lang/Nim) | ⭐ 18k | Nim | Nim is a statically typed compiled systems programming language. It combines suc... |
 | [Inochi2D/inochi2d](https://github.com/Inochi2D/inochi2d) | ⭐ 2k | D | Inochi2D SDK - Bring your characters to life |
@@ -398,7 +398,7 @@
 | [matlab/matlab-agentic-toolkit](https://github.com/matlab/matlab-agentic-toolkit) | ⭐ 1k | MATLAB | The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, makin... |
 | [spm/spm](https://github.com/spm/spm) | ⭐ 225 | MATLAB | SPM (Statistical Parametric Mapping) - Development Version |
 
-[📄 View full daily report →](./archive/2026/11/2026-11-29.md)
+[📄 View full daily report →](./archive/2026/11/2026-11-30.md)
 
 ---
 
@@ -408,7 +408,7 @@
 
 | 🗂️ Repositories | 💻 Languages | 🏷️ Topics |
 | :---: | :---: | :---: |
-| <sub style="font-size:14px">Indexed & Analyzed</sub><br><strong style="font-size:28px;color:#2d6a4f">4690</strong> | <sub style="font-size:14px">Languages Covered</sub><br><strong style="font-size:28px;color:#e07b39">62</strong> | <sub style="font-size:14px">Topics Tracked</sub><br><strong style="font-size:28px;color:#01696f">11506</strong> |
+| <sub style="font-size:14px">Indexed & Analyzed</sub><br><strong style="font-size:28px;color:#2d6a4f">4692</strong> | <sub style="font-size:14px">Languages Covered</sub><br><strong style="font-size:28px;color:#e07b39">62</strong> | <sub style="font-size:14px">Topics Tracked</sub><br><strong style="font-size:28px;color:#01696f">11509</strong> |
 
 > 🔄 **Daily updates** via automated workflow &nbsp;•&nbsp; ⏳ **Historical data** since July 2026
 

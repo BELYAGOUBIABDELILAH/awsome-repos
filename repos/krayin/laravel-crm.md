@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PHP |
 | **License** | MIT |
-| **Stars** | ⭐ 24,230 |
-| **Forks** | 🍴 1,705 |
-| **Trending Days** | 39 |
+| **Stars** | ⭐ 24,235 |
+| **Forks** | 🍴 1,709 |
+| **Trending Days** | 40 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 39
-- **Longest Streak**: 11 days
+- **Trending Days**: 40
+- **Longest Streak**: 12 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:59.926Z*  
-*Data from 39 trending reports*
+*Last updated: 2026-11-30T21:01:04.382Z*  
+*Data from 40 trending reports*

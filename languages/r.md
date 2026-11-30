@@ -16,28 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,624 | 2026-08-01 | 68 |
+| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,624 | 2026-08-01 | 69 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 697 | 2026-08-01 | 73 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 697 | 2026-08-01 | 74 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,821 | 2026-08-01 | 62 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,822 | 2026-08-01 | 63 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,707 | 2026-08-02 | 47 |
+| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,707 | 2026-08-02 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,089 | 2026-08-04 | 47 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,089 | 2026-08-04 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 33 |
+| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | ⭐ 452 | 2026-08-08 | 71 |
+| [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | ⭐ 453 | 2026-08-08 | 72 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,071 | 2026-08-08 | 25 |
+| [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,071 | 2026-08-08 | 26 |
 
 
 ---
@@ -80,19 +80,19 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,028 | 2026-08-04 | 37 |
-| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,707 | 2026-08-02 | 47 |
+| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,707 | 2026-08-02 | 48 |
 | [hadley/r4ds](../repos/hadley/r4ds.md) | ⭐ 5,187 | 2026-08-04 | 23 |
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,089 | 2026-08-04 | 47 |
-| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,624 | 2026-08-01 | 68 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,089 | 2026-08-04 | 48 |
+| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,624 | 2026-08-01 | 69 |
 | [briatte/awesome-network-analysis](../repos/briatte/awesome-network-analysis.md) | ⭐ 4,134 | 2026-10-18 | 2 |
 | [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,929 | 2026-08-04 | 36 |
-| [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,071 | 2026-08-08 | 25 |
-| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,821 | 2026-08-01 | 62 |
+| [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,071 | 2026-08-08 | 26 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,822 | 2026-08-01 | 63 |
 | [r-lib/devtools](../repos/r-lib/devtools.md) | ⭐ 2,525 | 2026-11-06 | 1 |
 | [rstudio/gt](../repos/rstudio/gt.md) | ⭐ 2,161 | 2026-11-06 | 1 |
 | [rstudio/reticulate](../repos/rstudio/reticulate.md) | ⭐ 1,766 | 2026-11-06 | 1 |
 | [jokergoo/ComplexHeatmap](../repos/jokergoo/ComplexHeatmap.md) | ⭐ 1,554 | 2026-09-01 | 1 |
-| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 33 |
+| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 34 |
 | [tidyverse/tidyr](../repos/tidyverse/tidyr.md) | ⭐ 1,446 | 2026-11-06 | 2 |
 | [rstudio/renv](../repos/rstudio/renv.md) | ⭐ 1,166 | 2026-08-06 | 2 |
 | [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | 2026-11-06 | 1 |
@@ -106,16 +106,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 73 | ⭐ 697 | 2026-08-01 | 2026-11-29 |
-| [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 71 | ⭐ 452 | 2026-08-08 | 2026-11-29 |
-| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 68 | ⭐ 4,624 | 2026-08-01 | 2026-11-29 |
-| [satijalab/seurat](../repos/satijalab/seurat.md) | 62 | ⭐ 2,821 | 2026-08-01 | 2026-11-29 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 74 | ⭐ 697 | 2026-08-01 | 2026-11-30 |
+| [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 72 | ⭐ 453 | 2026-08-08 | 2026-11-30 |
+| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 69 | ⭐ 4,624 | 2026-08-01 | 2026-11-30 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | 63 | ⭐ 2,822 | 2026-08-01 | 2026-11-30 |
 | [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 53 | ⭐ 896 | 2026-08-01 | 2026-11-17 |
-| [rstudio/shiny](../repos/rstudio/shiny.md) | 47 | ⭐ 5,707 | 2026-08-02 | 2026-11-29 |
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 47 | ⭐ 5,089 | 2026-08-04 | 2026-11-29 |
+| [rstudio/shiny](../repos/rstudio/shiny.md) | 48 | ⭐ 5,707 | 2026-08-02 | 2026-11-30 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 48 | ⭐ 5,089 | 2026-08-04 | 2026-11-30 |
 | [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 37 | ⭐ 7,028 | 2026-08-04 | 2026-11-17 |
 | [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 36 | ⭐ 3,929 | 2026-08-04 | 2026-11-18 |
-| [r-spatial/sf](../repos/r-spatial/sf.md) | 33 | ⭐ 1,461 | 2026-08-04 | 2026-11-29 |
+| [r-spatial/sf](../repos/r-spatial/sf.md) | 34 | ⭐ 1,461 | 2026-08-04 | 2026-11-30 |
 
 ---
 
@@ -162,4 +162,4 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:56.859Z*
+*Last updated: 2026-11-30T21:01:01.314Z*

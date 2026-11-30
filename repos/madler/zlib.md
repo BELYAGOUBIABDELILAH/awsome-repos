@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | Other |
-| **Stars** | ⭐ 7,277 |
-| **Forks** | 🍴 2,922 |
-| **Trending Days** | 26 |
+| **Stars** | ⭐ 7,282 |
+| **Forks** | 🍴 2,926 |
+| **Trending Days** | 27 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 26
-- **Longest Streak**: 11 days
+- **Trending Days**: 27
+- **Longest Streak**: 12 days
 
 ---
 
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 7,277+ stars, strong contributor base |
+| **Community** | Very Active | 7,282+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:59.916Z*  
-*Data from 26 trending reports*
+*Last updated: 2026-11-30T21:01:04.371Z*  
+*Data from 27 trending reports*

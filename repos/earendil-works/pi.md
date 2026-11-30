@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 124,697 |
-| **Forks** | 🍴 16,126 |
-| **Trending Days** | 23 |
+| **Stars** | ⭐ 124,906 |
+| **Forks** | 🍴 16,161 |
+| **Trending Days** | 24 |
 | **Peak Rank** | #10 |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -49,8 +49,8 @@
 ### Highlights
 
 - **Peak Rank**: #10
-- **Trending Days**: 23
-- **Longest Streak**: 11 days
+- **Trending Days**: 24
+- **Longest Streak**: 12 days
 
 ---
 
@@ -72,7 +72,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 124,697+ stars, strong contributor base |
+| **Community** | Very Active | 124,906+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:59.880Z*  
-*Data from 23 trending reports*
+*Last updated: 2026-11-30T21:01:04.340Z*  
+*Data from 24 trending reports*

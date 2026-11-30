@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Scala |
 | **License** | MulanPSL-2.0 |
-| **Stars** | ⭐ 7,440 |
+| **Stars** | ⭐ 7,441 |
 | **Forks** | 🍴 991 |
-| **Trending Days** | 80 |
+| **Trending Days** | 81 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 80
-- **Longest Streak**: 21 days
+- **Trending Days**: 81
+- **Longest Streak**: 22 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:58.763Z*  
-*Data from 80 trending reports*
+*Last updated: 2026-11-30T21:01:03.229Z*  
+*Data from 81 trending reports*

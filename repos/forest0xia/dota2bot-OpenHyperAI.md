@@ -13,12 +13,12 @@
 | **Language** | Lua |
 | **License** | MIT |
 | **Stars** | ⭐ 308 |
-| **Forks** | 🍴 87 |
-| **Trending Days** | 67 |
+| **Forks** | 🍴 88 |
+| **Trending Days** | 68 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 67
-- **Longest Streak**: 16 days
+- **Trending Days**: 68
+- **Longest Streak**: 17 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:58.811Z*  
-*Data from 67 trending reports*
+*Last updated: 2026-11-30T21:01:03.276Z*  
+*Data from 68 trending reports*

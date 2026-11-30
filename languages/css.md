@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 81
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-11-29
+- **Last Updated**: 2026-11-30
 
 ---
 
@@ -16,22 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 62,902 | 2026-08-02 | 58 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 63,547 | 2026-08-02 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,684 | 2026-08-05 | 43 |
+| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,686 | 2026-08-05 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,083 | 2026-08-06 | 45 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,091 | 2026-08-06 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,811 | 2026-08-06 | 27 |
+| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,814 | 2026-08-06 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,365 | 2026-08-10 | 42 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,406 | 2026-08-10 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,567 | 2026-09-02 | 17 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,567 | 2026-09-02 | 18 |
 
 
 ---
@@ -52,8 +52,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,083 | 2026-08-06 | 45 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 62,902 | 2026-08-02 | 58 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,091 | 2026-08-06 | 46 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 63,547 | 2026-08-02 | 59 |
 | [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,480 | 2026-08-01 | 15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,470 | 2026-08-04 | 35 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
@@ -62,16 +62,16 @@
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
 | [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,877 | 2026-08-04 | 9 |
-| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,811 | 2026-08-06 | 27 |
+| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,814 | 2026-08-06 | 28 |
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
 | [jdan/98.css](../repos/jdan/98.css.md) | ⭐ 11,557 | 2026-08-09 | 3 |
 | [StylishThemes/GitHub-Dark](../repos/StylishThemes/GitHub-Dark.md) | ⭐ 9,966 | 2026-08-19 | 3 |
-| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,684 | 2026-08-05 | 43 |
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,567 | 2026-09-02 | 17 |
+| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,686 | 2026-08-05 | 44 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,567 | 2026-09-02 | 18 |
 | [troxler/awesome-css-frameworks](../repos/troxler/awesome-css-frameworks.md) | ⭐ 9,495 | 2026-08-23 | 2 |
 | [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,427 | 2026-08-01 | 19 |
 | [barryclark/jekyll-now](../repos/barryclark/jekyll-now.md) | ⭐ 8,407 | 2026-08-03 | 8 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,365 | 2026-08-10 | 42 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,406 | 2026-08-10 | 43 |
 
 ---
 
@@ -80,14 +80,14 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 65 | ⭐ 1,494 | 2026-08-01 | 2026-11-18 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 58 | ⭐ 62,902 | 2026-08-02 | 2026-11-29 |
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | 45 | ⭐ 83,083 | 2026-08-06 | 2026-11-29 |
-| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 43 | ⭐ 9,684 | 2026-08-05 | 2026-11-29 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 42 | ⭐ 8,365 | 2026-08-10 | 2026-11-29 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 59 | ⭐ 63,547 | 2026-08-02 | 2026-11-30 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | 46 | ⭐ 83,091 | 2026-08-06 | 2026-11-30 |
+| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 44 | ⭐ 9,686 | 2026-08-05 | 2026-11-30 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 43 | ⭐ 8,406 | 2026-08-10 | 2026-11-30 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 40 | ⭐ 923 | 2026-08-01 | 2026-11-15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 35 | ⭐ 45,470 | 2026-08-04 | 2026-11-14 |
 | [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 29 | ⭐ 1,431 | 2026-08-01 | 2026-10-22 |
-| [IBM/plex](../repos/IBM/plex.md) | 27 | ⭐ 11,811 | 2026-08-06 | 2026-11-29 |
+| [IBM/plex](../repos/IBM/plex.md) | 28 | ⭐ 11,814 | 2026-08-06 | 2026-11-30 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | 23 | ⭐ 12,511 | 2026-08-01 | 2026-10-09 |
 
 ---
@@ -178,4 +178,4 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:56.789Z*
+*Last updated: 2026-11-30T21:01:01.245Z*

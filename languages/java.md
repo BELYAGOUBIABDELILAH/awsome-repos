@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,545 | 2026-08-01 | 27 |
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,556 | 2026-08-01 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,090 | 2026-08-01 | 28 |
+| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,096 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kestra-io/kestra](../repos/kestra-io/kestra.md) | ⭐ 30,393 | 2026-08-04 | 37 |
+| [kestra-io/kestra](../repos/kestra-io/kestra.md) | ⭐ 30,404 | 2026-08-04 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,571 | 2026-08-04 | 26 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,578 | 2026-08-04 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openjdk/jdk](../repos/openjdk/jdk.md) | ⭐ 23,596 | 2026-08-04 | 22 |
+| [openjdk/jdk](../repos/openjdk/jdk.md) | ⭐ 23,599 | 2026-08-04 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,299 | 2026-08-05 | 27 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,300 | 2026-08-05 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,455 | 2026-08-05 | 23 |
+| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,459 | 2026-08-05 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,841 | 2026-08-19 | 19 |
+| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,843 | 2026-08-19 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/fineract](../repos/apache/fineract.md) | ⭐ 2,682 | 2026-08-27 | 19 |
+| [apache/fineract](../repos/apache/fineract.md) | ⭐ 2,688 | 2026-08-27 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AbdurazaaqMohammed/MP-Manager](../repos/AbdurazaaqMohammed/MP-Manager.md) | ⭐ 729 | 2026-09-27 | 19 |
+| [AbdurazaaqMohammed/MP-Manager](../repos/AbdurazaaqMohammed/MP-Manager.md) | ⭐ 741 | 2026-09-27 | 20 |
 
 
 ---
@@ -76,7 +76,7 @@
 | [graphhopper/graphhopper](../repos/graphhopper/graphhopper.md) | ⭐ 6,806 | 2026-11-10 | Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [apache/solr](../repos/apache/solr.md) | ⭐ 1,710 | 2026-11-12 | Apache Solr open-source search software |
+| [apache/solr](../repos/apache/solr.md) | ⭐ 1,711 | 2026-11-12 | Apache Solr open-source search software |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [apache/zookeeper](../repos/apache/zookeeper.md) | ⭐ 12,834 | 2026-11-13 | Apache ZooKeeper |
@@ -95,7 +95,7 @@
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,230 | 2026-08-04 | 14 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
 | [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,311 | 2026-08-08 | 12 |
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,571 | 2026-08-04 | 26 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,578 | 2026-08-04 | 27 |
 | [google/guava](../repos/google/guava.md) | ⭐ 51,912 | 2026-08-02 | 12 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
 | [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,481 | 2026-08-07 | 14 |
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [kestra-io/kestra](../repos/kestra-io/kestra.md) | 37 | ⭐ 30,393 | 2026-08-04 | 2026-11-29 |
+| [kestra-io/kestra](../repos/kestra-io/kestra.md) | 38 | ⭐ 30,404 | 2026-08-04 | 2026-11-30 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 32 | ⭐ 99,333 | 2026-08-03 | 2026-11-10 |
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 28 | ⭐ 14,090 | 2026-08-01 | 2026-11-29 |
+| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 29 | ⭐ 14,096 | 2026-08-01 | 2026-11-30 |
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 28 | ⭐ 4,556 | 2026-08-01 | 2026-11-30 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 28 | ⭐ 78,658 | 2026-08-02 | 2026-11-18 |
-| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 27 | ⭐ 4,545 | 2026-08-01 | 2026-11-29 |
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 27 | ⭐ 12,299 | 2026-08-05 | 2026-11-29 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 28 | ⭐ 12,300 | 2026-08-05 | 2026-11-30 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 27 | ⭐ 52,578 | 2026-08-04 | 2026-11-30 |
 | [ashishps1/awesome-low-level-design](../repos/ashishps1/awesome-low-level-design.md) | 26 | ⭐ 28,137 | 2026-08-02 | 2026-11-17 |
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 26 | ⭐ 52,571 | 2026-08-04 | 2026-11-29 |
 | [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | 25 | ⭐ 36,419 | 2026-08-04 | 2026-11-17 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:56.821Z*
+*Last updated: 2026-11-30T21:01:01.277Z*

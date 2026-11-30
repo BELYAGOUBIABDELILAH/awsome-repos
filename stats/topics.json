@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:01:03.399Z",
+  "generated_at": "2026-11-30T21:01:07.703Z",
   "total_topics": 100,
   "topics": [
     {
@@ -99,7 +99,7 @@
     },
     {
       "topic": "golang",
-      "repository_count": 112,
+      "repository_count": 113,
       "percentage": 2.4
     },
     {
@@ -118,13 +118,13 @@
       "percentage": 2.2
     },
     {
-      "topic": "kubernetes",
+      "topic": "agent",
       "repository_count": 98,
       "percentage": 2.1
     },
     {
-      "topic": "agent",
-      "repository_count": 97,
+      "topic": "kubernetes",
+      "repository_count": 98,
       "percentage": 2.1
     },
     {

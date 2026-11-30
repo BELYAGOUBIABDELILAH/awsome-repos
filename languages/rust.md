@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,834 | 2026-08-01 | 29 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,946 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wealthfolio/wealthfolio](../repos/wealthfolio/wealthfolio.md) | ⭐ 9,828 | 2026-08-02 | 15 |
+| [wealthfolio/wealthfolio](../repos/wealthfolio/wealthfolio.md) | ⭐ 9,835 | 2026-08-02 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0xPlaygrounds/rig](../repos/0xPlaygrounds/rig.md) | ⭐ 9,312 | 2026-08-03 | 13 |
+| [0xPlaygrounds/rig](../repos/0xPlaygrounds/rig.md) | ⭐ 9,327 | 2026-08-03 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 45,945 | 2026-08-05 | 22 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 45,947 | 2026-08-05 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,585 | 2026-08-05 | 18 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,604 | 2026-08-05 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,300 | 2026-08-08 | 17 |
+| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,328 | 2026-08-08 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [louis-e/arnis](../repos/louis-e/arnis.md) | ⭐ 18,897 | 2026-08-09 | 17 |
+| [louis-e/arnis](../repos/louis-e/arnis.md) | ⭐ 18,919 | 2026-08-09 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [janhq/jan](../repos/janhq/jan.md) | ⭐ 46,284 | 2026-08-26 | 14 |
+| [janhq/jan](../repos/janhq/jan.md) | ⭐ 46,303 | 2026-08-26 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,611 | 2026-11-18 | 12 |
+| [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,622 | 2026-11-18 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,723 | 2026-11-18 | 12 |
+| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,724 | 2026-11-18 | 13 |
 
 
 ---
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
+| [t8y2/dbx](../repos/t8y2/dbx.md) | 30 | ⭐ 31,946 | 2026-08-01 | 2026-11-30 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 30 | ⭐ 112,097 | 2026-08-05 | 2026-11-17 |
-| [t8y2/dbx](../repos/t8y2/dbx.md) | 29 | ⭐ 31,834 | 2026-08-01 | 2026-11-29 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 25 | ⭐ 104,032 | 2026-08-09 | 2026-11-11 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 23 | ⭐ 50,290 | 2026-08-02 | 2026-11-12 |
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 22 | ⭐ 45,945 | 2026-08-05 | 2026-11-29 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 23 | ⭐ 45,947 | 2026-08-05 | 2026-11-30 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
 | [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | 20 | ⭐ 11,934 | 2026-08-26 | 2026-11-07 |
 | [openai/codex](../repos/openai/codex.md) | 19 | ⭐ 133,337 | 2026-08-01 | 2026-11-05 |
-| [pola-rs/polars](../repos/pola-rs/polars.md) | 18 | ⭐ 40,585 | 2026-08-05 | 2026-11-29 |
-| [malisper/pgrust](../repos/malisper/pgrust.md) | 17 | ⭐ 6,300 | 2026-08-08 | 2026-11-29 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | 19 | ⭐ 40,604 | 2026-08-05 | 2026-11-30 |
+| [malisper/pgrust](../repos/malisper/pgrust.md) | 18 | ⭐ 6,328 | 2026-08-08 | 2026-11-30 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:56.864Z*
+*Last updated: 2026-11-30T21:01:01.319Z*

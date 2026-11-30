@@ -13,12 +13,12 @@
 | **Language** | Verilog |
 | **License** | Other |
 | **Stars** | ⭐ 827 |
-| **Forks** | 🍴 561 |
-| **Trending Days** | 66 |
+| **Forks** | 🍴 562 |
+| **Trending Days** | 67 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 66
-- **Longest Streak**: 13 days
+- **Trending Days**: 67
+- **Longest Streak**: 14 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:58.980Z*  
-*Data from 66 trending reports*
+*Last updated: 2026-11-30T21:01:03.445Z*  
+*Data from 67 trending reports*

@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 58,366 | 2026-08-01 | 40 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 58,503 | 2026-08-01 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 8,591 | 2026-08-02 | 38 |
+| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 8,645 | 2026-08-02 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,234 | 2026-08-04 | 28 |
+| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,259 | 2026-08-04 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [getarcaneapp/arcane](../repos/getarcaneapp/arcane.md) | ⭐ 10,711 | 2026-08-06 | 19 |
+| [getarcaneapp/arcane](../repos/getarcaneapp/arcane.md) | ⭐ 10,740 | 2026-08-06 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 35,266 | 2026-08-06 | 29 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 35,337 | 2026-08-06 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [putyy/res-downloader](../repos/putyy/res-downloader.md) | ⭐ 21,643 | 2026-08-10 | 15 |
+| [putyy/res-downloader](../repos/putyy/res-downloader.md) | ⭐ 21,664 | 2026-08-10 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nats-io/nats-server](../repos/nats-io/nats-server.md) | ⭐ 21,226 | 2026-08-11 | 19 |
+| [nats-io/nats-server](../repos/nats-io/nats-server.md) | ⭐ 21,249 | 2026-08-11 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | ⭐ 13,490 | 2026-08-19 | 23 |
+| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | ⭐ 13,500 | 2026-08-19 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Autumn-27/ScopeSentry](../repos/Autumn-27/ScopeSentry.md) | ⭐ 2,740 | 2026-10-11 | 15 |
+| [Autumn-27/ScopeSentry](../repos/Autumn-27/ScopeSentry.md) | ⭐ 2,757 | 2026-10-11 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,010 | 2026-11-09 | 15 |
+| [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,032 | 2026-11-09 | 16 |
 
 
 ---
@@ -102,7 +102,7 @@
 | [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 67,560 | 2026-08-11 | 9 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 58,366 | 2026-08-01 | 40 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 58,503 | 2026-08-01 | 41 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 54,160 | 2026-08-20 | 24 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,668 | 2026-08-22 | 7 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 52,173 | 2026-08-01 | 24 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | 40 | ⭐ 58,366 | 2026-08-01 | 2026-11-29 |
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 38 | ⭐ 8,591 | 2026-08-02 | 2026-11-29 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | 41 | ⭐ 58,503 | 2026-08-01 | 2026-11-30 |
+| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 39 | ⭐ 8,645 | 2026-08-02 | 2026-11-30 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 30 | ⭐ 35,337 | 2026-08-06 | 2026-11-30 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 29 | ⭐ 37,394 | 2026-08-01 | 2026-11-13 |
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 29 | ⭐ 35,266 | 2026-08-06 | 2026-11-29 |
+| [gastownhall/beads](../repos/gastownhall/beads.md) | 29 | ⭐ 29,259 | 2026-08-04 | 2026-11-30 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 28 | ⭐ 186,884 | 2026-08-01 | 2026-11-13 |
-| [gastownhall/beads](../repos/gastownhall/beads.md) | 28 | ⭐ 29,234 | 2026-08-04 | 2026-11-29 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 24 | ⭐ 52,173 | 2026-08-01 | 2026-11-18 |
+| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 24 | ⭐ 13,500 | 2026-08-19 | 2026-11-30 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 24 | ⭐ 54,160 | 2026-08-20 | 2026-11-18 |
-| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 23 | ⭐ 13,490 | 2026-08-19 | 2026-11-29 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:56.813Z*
+*Last updated: 2026-11-30T21:01:01.269Z*

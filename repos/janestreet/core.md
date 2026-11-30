@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | OCaml |
 | **License** | MIT |
-| **Stars** | ⭐ 1,394 |
-| **Forks** | 🍴 139 |
-| **Trending Days** | 14 |
+| **Stars** | ⭐ 1,395 |
+| **Forks** | 🍴 141 |
+| **Trending Days** | 15 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 13, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 14
-- **Longest Streak**: 13 days
+- **Trending Days**: 15
+- **Longest Streak**: 14 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:01:02.781Z*  
-*Data from 14 trending reports*
+*Last updated: 2026-11-30T21:01:07.061Z*  
+*Data from 15 trending reports*

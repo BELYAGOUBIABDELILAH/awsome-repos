@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Assembly |
+| **Language** | C++ |
 | **License** | MIT |
-| **Stars** | ⭐ 1,240 |
+| **Stars** | ⭐ 1,242 |
 | **Forks** | 🍴 235 |
-| **Trending Days** | 53 |
+| **Trending Days** | 54 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Assembly or similar-topics*
+*Similar: Check repositories in C++ or similar-topics*
 
 ---
 
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 53
-- **Longest Streak**: 13 days
+- **Trending Days**: 54
+- **Longest Streak**: 14 days
 
 ---
 
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Assembly
+- Check similar projects in C++
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:58.934Z*  
-*Data from 53 trending reports*
+*Last updated: 2026-11-30T21:01:03.402Z*  
+*Data from 54 trending reports*

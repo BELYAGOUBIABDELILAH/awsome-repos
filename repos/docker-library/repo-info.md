@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Perl |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 612 |
+| **Stars** | ⭐ 613 |
 | **Forks** | 🍴 358 |
-| **Trending Days** | 19 |
+| **Trending Days** | 20 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 12, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 19
-- **Longest Streak**: 12 days
+- **Trending Days**: 20
+- **Longest Streak**: 13 days
 
 ---
 
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 612+ stars, strong contributor base |
+| **Community** | Very Active | 613+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:01:01.665Z*  
-*Data from 19 trending reports*
+*Last updated: 2026-11-30T21:01:05.941Z*  
+*Data from 20 trending reports*

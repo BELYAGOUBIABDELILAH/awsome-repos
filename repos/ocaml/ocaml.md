@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | OCaml |
 | **License** | Other |
-| **Stars** | ⭐ 6,652 |
-| **Forks** | 🍴 1,390 |
-| **Trending Days** | 77 |
+| **Stars** | ⭐ 6,654 |
+| **Forks** | 🍴 1,392 |
+| **Trending Days** | 78 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 77
-- **Longest Streak**: 14 days
+- **Trending Days**: 78
+- **Longest Streak**: 15 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:58.841Z*  
-*Data from 77 trending reports*
+*Last updated: 2026-11-30T21:01:03.306Z*  
+*Data from 78 trending reports*

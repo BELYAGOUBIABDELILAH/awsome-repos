@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | JavaScript |
 | **License** | Not specified |
-| **Stars** | ⭐ 35,160 |
-| **Forks** | 🍴 3,068 |
-| **Trending Days** | 21 |
+| **Stars** | ⭐ 35,236 |
+| **Forks** | 🍴 3,073 |
+| **Trending Days** | 22 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 19, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 21
-- **Longest Streak**: 11 days
+- **Trending Days**: 22
+- **Longest Streak**: 12 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:01:00.715Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-11-30T21:01:05.062Z*  
+*Data from 22 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 43,906 |
-| **Forks** | 🍴 6,126 |
-| **Trending Days** | 21 |
+| **Stars** | ⭐ 44,065 |
+| **Forks** | 🍴 6,616 |
+| **Trending Days** | 22 |
 | **Peak Rank** | #6 |
 
 | **First Seen** | Aug 29, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -49,8 +49,8 @@
 ### Highlights
 
 - **Peak Rank**: #6
-- **Trending Days**: 21
-- **Longest Streak**: 12 days
+- **Trending Days**: 22
+- **Longest Streak**: 13 days
 
 ---
 
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:01:01.223Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-11-30T21:01:05.495Z*  
+*Data from 22 trending reports*

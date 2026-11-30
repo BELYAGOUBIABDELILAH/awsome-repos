@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,668 | 2026-08-01 | 47 |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,675 | 2026-08-01 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,158 | 2026-08-01 | 44 |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,162 | 2026-08-01 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,878 | 2026-08-01 | 60 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,881 | 2026-08-01 | 61 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,856 | 2026-08-01 | 67 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,882 | 2026-08-01 | 68 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [antiwork/gumroad](../repos/antiwork/gumroad.md) | ⭐ 10,233 | 2026-08-01 | 42 |
+| [antiwork/gumroad](../repos/antiwork/gumroad.md) | ⭐ 10,239 | 2026-08-01 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,882 | 2026-08-01 | 50 |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,883 | 2026-08-01 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | ⭐ 1,083 | 2026-08-01 | 53 |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,203 | 2026-08-02 | 50 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,198 | 2026-08-02 | 49 |
+| [puma/puma](../repos/puma/puma.md) | ⭐ 7,934 | 2026-08-04 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [puma/puma](../repos/puma/puma.md) | ⭐ 7,933 | 2026-08-04 | 21 |
+| [forem/forem](../repos/forem/forem.md) | ⭐ 22,839 | 2026-08-04 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [forem/forem](../repos/forem/forem.md) | ⭐ 22,839 | 2026-08-04 | 33 |
+| [ruby/rubygems](../repos/ruby/rubygems.md) | ⭐ 3,995 | 2026-08-04 | 25 |
 
 
 ---
@@ -81,7 +81,7 @@
 |------------|-------|------------|---------------|
 | [rails/rails](../repos/rails/rails.md) | ⭐ 59,048 | 2026-08-02 | 58 |
 | [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,793 | 2026-08-03 | 30 |
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,668 | 2026-08-01 | 47 |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,675 | 2026-08-01 | 48 |
 | [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,094 | 2026-08-01 | 57 |
 | [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,403 | 2026-08-04 | 48 |
 | [rapid7/metasploit-framework](../repos/rapid7/metasploit-framework.md) | ⭐ 39,562 | 2026-08-01 | 42 |
@@ -89,10 +89,10 @@
 | [matteocrippa/awesome-swift](../repos/matteocrippa/awesome-swift.md) | ⭐ 26,364 | 2026-09-27 | 9 |
 | [gitlabhq/gitlabhq](../repos/gitlabhq/gitlabhq.md) | ⭐ 24,565 | 2026-08-01 | 19 |
 | [heartcombo/devise](../repos/heartcombo/devise.md) | ⭐ 24,355 | 2026-09-08 | 5 |
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,878 | 2026-08-01 | 60 |
-| [forem/forem](../repos/forem/forem.md) | ⭐ 22,839 | 2026-08-04 | 33 |
-| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,198 | 2026-08-02 | 49 |
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,856 | 2026-08-01 | 67 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,881 | 2026-08-01 | 61 |
+| [forem/forem](../repos/forem/forem.md) | ⭐ 22,839 | 2026-08-04 | 34 |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,203 | 2026-08-02 | 50 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,882 | 2026-08-01 | 68 |
 | [postalserver/postal](../repos/postalserver/postal.md) | ⭐ 16,957 | 2026-08-04 | 22 |
 | [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 15,960 | 2026-08-02 | 47 |
 | [spree/spree](../repos/spree/spree.md) | ⭐ 15,849 | 2026-08-01 | 43 |
@@ -106,16 +106,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [opf/openproject](../repos/opf/openproject.md) | 67 | ⭐ 17,856 | 2026-08-01 | 2026-11-29 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 60 | ⭐ 23,878 | 2026-08-01 | 2026-11-29 |
+| [opf/openproject](../repos/opf/openproject.md) | 68 | ⭐ 17,882 | 2026-08-01 | 2026-11-30 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 61 | ⭐ 23,881 | 2026-08-01 | 2026-11-30 |
 | [rails/rails](../repos/rails/rails.md) | 58 | ⭐ 59,048 | 2026-08-02 | 2026-11-18 |
 | [discourse/discourse](../repos/discourse/discourse.md) | 57 | ⭐ 48,094 | 2026-08-01 | 2026-11-18 |
 | [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | 53 | ⭐ 1,083 | 2026-08-01 | 2026-11-29 |
-| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | 50 | ⭐ 5,882 | 2026-08-01 | 2026-11-29 |
-| [docusealco/docuseal](../repos/docusealco/docuseal.md) | 49 | ⭐ 19,198 | 2026-08-02 | 2026-11-29 |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | 51 | ⭐ 5,883 | 2026-08-01 | 2026-11-30 |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | 50 | ⭐ 19,203 | 2026-08-02 | 2026-11-30 |
+| [huginn/huginn](../repos/huginn/huginn.md) | 48 | ⭐ 50,675 | 2026-08-01 | 2026-11-30 |
 | [fastlane/fastlane](../repos/fastlane/fastlane.md) | 48 | ⭐ 42,403 | 2026-08-04 | 2026-11-18 |
-| [huginn/huginn](../repos/huginn/huginn.md) | 47 | ⭐ 50,668 | 2026-08-01 | 2026-11-29 |
-| [we-promise/sure](../repos/we-promise/sure.md) | 47 | ⭐ 15,960 | 2026-08-02 | 2026-11-16 |
+| [github/explore](../repos/github/explore.md) | 48 | ⭐ 4,972 | 2026-08-09 | 2026-11-30 |
 
 ---
 
@@ -224,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:56.862Z*
+*Last updated: 2026-11-30T21:01:01.317Z*

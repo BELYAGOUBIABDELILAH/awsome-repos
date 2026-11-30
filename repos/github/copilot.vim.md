@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Vim Script |
 | **License** | Other |
-| **Stars** | ⭐ 11,728 |
-| **Forks** | 🍴 849 |
-| **Trending Days** | 81 |
+| **Stars** | ⭐ 11,730 |
+| **Forks** | 🍴 850 |
+| **Trending Days** | 82 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 81
-- **Longest Streak**: 13 days
+- **Trending Days**: 82
+- **Longest Streak**: 14 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:58.906Z*  
-*Data from 81 trending reports*
+*Last updated: 2026-11-30T21:01:03.373Z*  
+*Data from 82 trending reports*

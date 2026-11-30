@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 10,711 |
-| **Forks** | 🍴 604 |
-| **Trending Days** | 19 |
+| **Stars** | ⭐ 10,740 |
+| **Forks** | 🍴 582 |
+| **Trending Days** | 20 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Go or compose*
+*Similar: Check repositories in Go or always-free*
 
 ---
 
@@ -50,15 +50,15 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 19
-- **Longest Streak**: 14 days
+- **Trending Days**: 20
+- **Longest Streak**: 15 days
 
 ---
 
 ## Categories
 
 ### Topics
-[`compose`](../../topics/compose.md) [`container-management`](../../topics/container-management.md) [`containers`](../../topics/containers.md) [`docker`](../../topics/docker.md) [`docker-compose`](../../topics/docker-compose.md) [`docker-management`](../../topics/docker-management.md) [`go`](../../topics/go.md) [`self-hosted`](../../topics/self-hosted.md) [`sveltekit`](../../topics/sveltekit.md) [`typescript`](../../topics/typescript.md) [`web-ui`](../../topics/web-ui.md) 
+[`always-free`](../../topics/always-free.md) [`bsd-3-clause`](../../topics/bsd-3-clause.md) [`commercial-ready`](../../topics/commercial-ready.md) [`compose`](../../topics/compose.md) [`container-management`](../../topics/container-management.md) [`containers`](../../topics/containers.md) [`docker`](../../topics/docker.md) [`docker-compose`](../../topics/docker-compose.md) [`docker-management`](../../topics/docker-management.md) [`enterprise`](../../topics/enterprise.md) [`go`](../../topics/go.md) [`self-hosted`](../../topics/self-hosted.md) [`sveltekit`](../../topics/sveltekit.md) [`typescript`](../../topics/typescript.md) [`web-ui`](../../topics/web-ui.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Web Development` `Frontend Development` `Containers &amp; Orchestration` `Systems Programming` 
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:00:59.775Z*  
-*Data from 19 trending reports*
+*Last updated: 2026-11-30T21:01:04.235Z*  
+*Data from 20 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | D |
 | **License** | BSD-2-Clause |
-| **Stars** | ⭐ 1,890 |
+| **Stars** | ⭐ 1,893 |
 | **Forks** | 🍴 77 |
-| **Trending Days** | 14 |
+| **Trending Days** | 15 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 14, 2026 |
-| **Last Seen** | Nov 29, 2026 |
+| **Last Seen** | Nov 30, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 14
-- **Longest Streak**: 11 days
+- **Trending Days**: 15
+- **Longest Streak**: 12 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-29T21:01:02.801Z*  
-*Data from 14 trending reports*
+*Last updated: 2026-11-30T21:01:07.082Z*  
+*Data from 15 trending reports*
