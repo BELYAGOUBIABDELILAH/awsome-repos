@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T21:01:07.703Z",
+  "generated_at": "2026-12-02T21:01:25.665Z",
   "total_topics": 100,
   "topics": [
     {
       "topic": "hacktoberfest",
-      "repository_count": 307,
+      "repository_count": 306,
       "percentage": 6.5
     },
     {
@@ -29,13 +29,13 @@
     },
     {
       "topic": "mcp",
-      "repository_count": 174,
+      "repository_count": 175,
       "percentage": 3.7
     },
     {
       "topic": "ai-agents",
-      "repository_count": 171,
-      "percentage": 3.6
+      "repository_count": 172,
+      "percentage": 3.7
     },
     {
       "topic": "python",
@@ -134,7 +134,7 @@
     },
     {
       "topic": "agents",
-      "repository_count": 88,
+      "repository_count": 89,
       "percentage": 1.9
     },
     {
@@ -238,12 +238,17 @@
       "percentage": 1.2
     },
     {
+      "topic": "rag",
+      "repository_count": 55,
+      "percentage": 1.2
+    },
+    {
       "topic": "terminal",
       "repository_count": 55,
       "percentage": 1.2
     },
     {
-      "topic": "rag",
+      "topic": "agentic-ai",
       "repository_count": 54,
       "percentage": 1.2
     },
@@ -251,11 +256,6 @@
       "topic": "mcp-server",
       "repository_count": 54,
       "percentage": 1.2
-    },
-    {
-      "topic": "agentic-ai",
-      "repository_count": 53,
-      "percentage": 1.1
     },
     {
       "topic": "lua",
@@ -383,12 +383,12 @@
       "percentage": 0.8
     },
     {
-      "topic": "electron",
+      "topic": "neovim-plugin",
       "repository_count": 37,
       "percentage": 0.8
     },
     {
-      "topic": "neovim-plugin",
+      "topic": "electron",
       "repository_count": 37,
       "percentage": 0.8
     },
@@ -403,12 +403,12 @@
       "percentage": 0.8
     },
     {
-      "topic": "chatgpt",
-      "repository_count": 36,
-      "percentage": 0.8
+      "topic": "markdown",
+      "repository_count": 35,
+      "percentage": 0.7
     },
     {
-      "topic": "markdown",
+      "topic": "chatgpt",
       "repository_count": 35,
       "percentage": 0.7
     },

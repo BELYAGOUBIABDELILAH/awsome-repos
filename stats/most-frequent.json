@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:01:07.661Z",
+  "generated_at": "2026-12-02T21:01:25.618Z",
   "total_count": 100,
   "repositories": [
     {
@@ -7,411 +7,423 @@
       "full_name": "apache/spark",
       "owner": "apache",
       "name": "spark",
-      "trending_days": 102,
-      "stars": 44687,
+      "trending_days": 103,
+      "stars": 44709,
       "language": "Scala",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 2,
       "full_name": "OpenZeppelin/openzeppelin-contracts",
       "owner": "OpenZeppelin",
       "name": "openzeppelin-contracts",
-      "trending_days": 102,
-      "stars": 27371,
+      "trending_days": 103,
+      "stars": 27372,
       "language": "Solidity",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 3,
       "full_name": "metabase/metabase",
       "owner": "metabase",
       "name": "metabase",
-      "trending_days": 99,
-      "stars": 50686,
+      "trending_days": 100,
+      "stars": 50770,
       "language": "Clojure",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 4,
       "full_name": "The-OpenROAD-Project/OpenROAD",
       "owner": "The-OpenROAD-Project",
       "name": "OpenROAD",
-      "trending_days": 99,
-      "stars": 3339,
+      "trending_days": 100,
+      "stars": 3346,
       "language": "Verilog",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 5,
       "full_name": "dapphub/ds-test",
       "owner": "dapphub",
       "name": "ds-test",
-      "trending_days": 99,
+      "trending_days": 100,
       "stars": 241,
       "language": "Solidity",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 6,
       "full_name": "foundry-rs/forge-std",
       "owner": "foundry-rs",
       "name": "forge-std",
-      "trending_days": 98,
+      "trending_days": 99,
       "stars": 1066,
       "language": "Solidity",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 7,
       "full_name": "a16z/erc4626-tests",
       "owner": "a16z",
       "name": "erc4626-tests",
-      "trending_days": 98,
+      "trending_days": 99,
       "stars": 224,
       "language": "Solidity",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 8,
       "full_name": "ghostty-org/ghostty",
       "owner": "ghostty-org",
       "name": "ghostty",
-      "trending_days": 97,
-      "stars": 64646,
+      "trending_days": 98,
+      "stars": 64729,
       "language": "Zig",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 9,
       "full_name": "logseq/logseq",
       "owner": "logseq",
       "name": "logseq",
-      "trending_days": 96,
-      "stars": 45765,
+      "trending_days": 97,
+      "stars": 45779,
       "language": "Clojure",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 19
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 10,
       "full_name": "vlang/v",
       "owner": "vlang",
       "name": "v",
-      "trending_days": 95,
-      "stars": 38166,
+      "trending_days": 96,
+      "stars": 38181,
       "language": "V",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 11,
       "full_name": "gradle/gradle",
       "owner": "gradle",
       "name": "gradle",
-      "trending_days": 95,
-      "stars": 18960,
+      "trending_days": 96,
+      "stars": 18965,
       "language": "Groovy",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 12,
       "full_name": "tigerbeetle/tigerbeetle",
       "owner": "tigerbeetle",
       "name": "tigerbeetle",
-      "trending_days": 93,
-      "stars": 17528,
+      "trending_days": 94,
+      "stars": 17563,
       "language": "Zig",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 13,
       "full_name": "penpot/penpot",
       "owner": "penpot",
       "name": "penpot",
-      "trending_days": 91,
-      "stars": 62963,
+      "trending_days": 92,
+      "stars": 63082,
       "language": "Clojure",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 22
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 14,
       "full_name": "emqx/emqx",
       "owner": "emqx",
       "name": "emqx",
-      "trending_days": 89,
-      "stars": 16967,
+      "trending_days": 90,
+      "stars": 16973,
       "language": "Erlang",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 13
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 15,
       "full_name": "teslamate-org/teslamate",
       "owner": "teslamate-org",
       "name": "teslamate",
-      "trending_days": 89,
-      "stars": 9339,
+      "trending_days": 90,
+      "stars": 9350,
       "language": "Elixir",
       "first_seen": "2026-08-02",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 16,
       "full_name": "elixir-lang/elixir",
       "owner": "elixir-lang",
       "name": "elixir",
-      "trending_days": 88,
-      "stars": 26802,
+      "trending_days": 89,
+      "stars": 26831,
       "language": "Elixir",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 19
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 17,
       "full_name": "transmissions11/solmate",
       "owner": "transmissions11",
       "name": "solmate",
-      "trending_days": 88,
+      "trending_days": 89,
       "stars": 4292,
       "language": "Solidity",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 18,
       "full_name": "ROCm/rocm-libraries",
       "owner": "ROCm",
       "name": "rocm-libraries",
-      "trending_days": 88,
-      "stars": 482,
+      "trending_days": 89,
+      "stars": 487,
       "language": "Assembly",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 19,
       "full_name": "E3SM-Project/E3SM",
       "owner": "E3SM-Project",
       "name": "E3SM",
-      "trending_days": 88,
-      "stars": 452,
+      "trending_days": 89,
+      "stars": 453,
       "language": "Fortran",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 17
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 20,
       "full_name": "koalaman/shellcheck",
       "owner": "koalaman",
       "name": "shellcheck",
-      "trending_days": 87,
-      "stars": 40409,
+      "trending_days": 88,
+      "stars": 40414,
       "language": "Haskell",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 21,
       "full_name": "opengrep/opengrep",
       "owner": "opengrep",
       "name": "opengrep",
-      "trending_days": 87,
-      "stars": 3421,
+      "trending_days": 88,
+      "stars": 3429,
       "language": "OCaml",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 22,
       "full_name": "lichess-org/lila",
       "owner": "lichess-org",
       "name": "lila",
-      "trending_days": 86,
-      "stars": 19050,
+      "trending_days": 87,
+      "stars": 19062,
       "language": "Scala",
       "first_seen": "2026-08-02",
-      "last_seen": "2026-11-30",
-      "current_streak": 15
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 23,
       "full_name": "delta-io/delta",
       "owner": "delta-io",
       "name": "delta",
-      "trending_days": 85,
-      "stars": 9086,
+      "trending_days": 86,
+      "stars": 9092,
       "language": "Scala",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 25
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 24,
       "full_name": "nim-lang/Nim",
       "owner": "nim-lang",
       "name": "Nim",
-      "trending_days": 82,
-      "stars": 18379,
+      "trending_days": 83,
+      "stars": 18410,
       "language": "Nim",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 15
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 25,
       "full_name": "github/copilot.vim",
       "owner": "github",
       "name": "copilot.vim",
-      "trending_days": 82,
+      "trending_days": 83,
       "stars": 11730,
       "language": "Vim Script",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 26,
       "full_name": "exiftool/exiftool",
       "owner": "exiftool",
       "name": "exiftool",
-      "trending_days": 82,
-      "stars": 5337,
+      "trending_days": 83,
+      "stars": 5345,
       "language": "Perl",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 13
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 27,
       "full_name": "OpenXiangShan/XiangShan",
       "owner": "OpenXiangShan",
       "name": "XiangShan",
-      "trending_days": 81,
-      "stars": 7441,
+      "trending_days": 82,
+      "stars": 7445,
       "language": "Scala",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 22
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 28,
       "full_name": "apache/gluten",
       "owner": "apache",
       "name": "gluten",
-      "trending_days": 80,
-      "stars": 1631,
+      "trending_days": 81,
+      "stars": 1632,
       "language": "Scala",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 15
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 29,
       "full_name": "brendangregg/FlameGraph",
       "owner": "brendangregg",
       "name": "FlameGraph",
-      "trending_days": 78,
-      "stars": 19860,
+      "trending_days": 79,
+      "stars": 19863,
       "language": "Perl",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 30,
       "full_name": "ocaml/ocaml",
       "owner": "ocaml",
       "name": "ocaml",
-      "trending_days": 78,
-      "stars": 6654,
+      "trending_days": 79,
+      "stars": 6656,
       "language": "OCaml",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 15
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 31,
       "full_name": "YosysHQ/picorv32",
       "owner": "YosysHQ",
       "name": "picorv32",
-      "trending_days": 78,
-      "stars": 4401,
+      "trending_days": 79,
+      "stars": 4397,
       "language": "Verilog",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 18
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 32,
       "full_name": "joernio/joern",
       "owner": "joernio",
       "name": "joern",
-      "trending_days": 78,
-      "stars": 3678,
+      "trending_days": 79,
+      "stars": 3683,
       "language": "Scala",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 15
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 33,
       "full_name": "cp2k/cp2k",
       "owner": "cp2k",
       "name": "cp2k",
-      "trending_days": 78,
-      "stars": 1251,
+      "trending_days": 79,
+      "stars": 1252,
       "language": "Fortran",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 34,
       "full_name": "aws/aws-lc",
       "owner": "aws",
       "name": "aws-lc",
-      "trending_days": 77,
-      "stars": 873,
+      "trending_days": 78,
+      "stars": 875,
       "language": "Assembly",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 35,
+      "full_name": "wrf-model/WRF",
+      "owner": "wrf-model",
+      "name": "WRF",
+      "trending_days": 77,
+      "stars": 1819,
+      "language": "Fortran",
+      "first_seen": "2026-08-04",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 36,
       "full_name": "vim/vim",
       "owner": "vim",
       "name": "vim",
@@ -423,19 +435,19 @@
       "current_streak": 5
     },
     {
-      "rank": 36,
-      "full_name": "wrf-model/WRF",
-      "owner": "wrf-model",
-      "name": "WRF",
+      "rank": 37,
+      "full_name": "actions/runner-images",
+      "owner": "actions",
+      "name": "runner-images",
       "trending_days": 76,
-      "stars": 1816,
-      "language": "Fortran",
-      "first_seen": "2026-08-04",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "stars": 13636,
+      "language": "PowerShell",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
-      "rank": 37,
+      "rank": 38,
       "full_name": "tonsky/FiraCode",
       "owner": "tonsky",
       "name": "FiraCode",
@@ -447,19 +459,31 @@
       "current_streak": 4
     },
     {
-      "rank": 38,
-      "full_name": "actions/runner-images",
-      "owner": "actions",
-      "name": "runner-images",
+      "rank": 39,
+      "full_name": "apache/datafusion-comet",
+      "owner": "apache",
+      "name": "datafusion-comet",
       "trending_days": 75,
-      "stars": 13634,
-      "language": "PowerShell",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "stars": 1331,
+      "language": "Scala",
+      "first_seen": "2026-08-02",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
-      "rank": 39,
+      "rank": 40,
+      "full_name": "jinworks/CellChat",
+      "owner": "jinworks",
+      "name": "CellChat",
+      "trending_days": 75,
+      "stars": 697,
+      "language": "R",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 41,
       "full_name": "PostgREST/postgrest",
       "owner": "PostgREST",
       "name": "postgrest",
@@ -471,160 +495,136 @@
       "current_streak": 3
     },
     {
-      "rank": 40,
-      "full_name": "apache/datafusion-comet",
-      "owner": "apache",
-      "name": "datafusion-comet",
-      "trending_days": 74,
-      "stars": 1330,
-      "language": "Scala",
-      "first_seen": "2026-08-02",
-      "last_seen": "2026-11-30",
-      "current_streak": 13
-    },
-    {
-      "rank": 41,
-      "full_name": "jinworks/CellChat",
-      "owner": "jinworks",
-      "name": "CellChat",
-      "trending_days": 74,
-      "stars": 697,
-      "language": "R",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
-    },
-    {
       "rank": 42,
       "full_name": "Rangi42/polishedcrystal",
       "owner": "Rangi42",
       "name": "polishedcrystal",
-      "trending_days": 73,
-      "stars": 1702,
+      "trending_days": 74,
+      "stars": 1704,
       "language": "Assembly",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 23
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 43,
       "full_name": "Seafoam-Labs/Shelly-ALPM",
       "owner": "Seafoam-Labs",
       "name": "Shelly-ALPM",
-      "trending_days": 73,
-      "stars": 1307,
+      "trending_days": 74,
+      "stars": 1308,
       "language": "Zig",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 44,
       "full_name": "glpi-project/glpi-agent",
       "owner": "glpi-project",
       "name": "glpi-agent",
-      "trending_days": 73,
+      "trending_days": 74,
       "stars": 526,
       "language": "Perl",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 45,
       "full_name": "OpenZeppelin/openzeppelin-foundry-upgrades",
       "owner": "OpenZeppelin",
       "name": "openzeppelin-foundry-upgrades",
-      "trending_days": 73,
+      "trending_days": 74,
       "stars": 257,
       "language": "Solidity",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 29
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 46,
       "full_name": "google/GoogleDataTransport",
       "owner": "google",
       "name": "GoogleDataTransport",
-      "trending_days": 73,
+      "trending_days": 74,
       "stars": 61,
       "language": "Objective-C",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 47,
       "full_name": "vxunderground/MalwareSourceCode",
       "owner": "vxunderground",
       "name": "MalwareSourceCode",
-      "trending_days": 72,
-      "stars": 18971,
+      "trending_days": 73,
+      "stars": 18978,
       "language": "Assembly",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 15
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 48,
       "full_name": "vercel-labs/native",
       "owner": "vercel-labs",
       "name": "native",
-      "trending_days": 72,
-      "stars": 7867,
+      "trending_days": 73,
+      "stars": 7869,
       "language": "Zig",
       "first_seen": "2026-08-02",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 49,
       "full_name": "google/promises",
       "owner": "google",
       "name": "promises",
-      "trending_days": 72,
+      "trending_days": 73,
       "stars": 3828,
       "language": "Objective-C",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 50,
       "full_name": "nflverse/nflverse-data",
       "owner": "nflverse",
       "name": "nflverse-data",
-      "trending_days": 72,
-      "stars": 453,
+      "trending_days": 73,
+      "stars": 454,
       "language": "R",
       "first_seen": "2026-08-08",
-      "last_seen": "2026-11-30",
-      "current_streak": 15
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 51,
       "full_name": "google/gtm-session-fetcher",
       "owner": "google",
       "name": "gtm-session-fetcher",
-      "trending_days": 72,
+      "trending_days": 73,
       "stars": 292,
       "language": "Objective-C",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 52,
       "full_name": "google/GoogleUtilities",
       "owner": "google",
       "name": "GoogleUtilities",
-      "trending_days": 72,
+      "trending_days": 73,
       "stars": 136,
       "language": "Objective-C",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 53,
@@ -643,51 +643,63 @@
       "full_name": "EttusResearch/uhd",
       "owner": "EttusResearch",
       "name": "uhd",
-      "trending_days": 70,
-      "stars": 1305,
+      "trending_days": 71,
+      "stars": 1306,
       "language": "Verilog",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 55,
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "trending_days": 69,
-      "stars": 96302,
+      "trending_days": 70,
+      "stars": 96352,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 15
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 56,
       "full_name": "phoenixframework/phoenix",
       "owner": "phoenixframework",
       "name": "phoenix",
-      "trending_days": 69,
-      "stars": 23272,
+      "trending_days": 70,
+      "stars": 23299,
       "language": "Elixir",
       "first_seen": "2026-08-03",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 57,
       "full_name": "swirldev/swirl_courses",
       "owner": "swirldev",
       "name": "swirl_courses",
-      "trending_days": 69,
-      "stars": 4624,
+      "trending_days": 70,
+      "stars": 4625,
       "language": "R",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 58,
+      "full_name": "opf/openproject",
+      "owner": "opf",
+      "name": "openproject",
+      "trending_days": 69,
+      "stars": 17933,
+      "language": "Ruby",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 59,
       "full_name": "JuliaRegistries/General",
       "owner": "JuliaRegistries",
       "name": "General",
@@ -699,31 +711,43 @@
       "current_streak": 17
     },
     {
-      "rank": 59,
-      "full_name": "opf/openproject",
-      "owner": "opf",
-      "name": "openproject",
-      "trending_days": 68,
-      "stars": 17882,
-      "language": "Ruby",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
-    },
-    {
       "rank": 60,
       "full_name": "forest0xia/dota2bot-OpenHyperAI",
       "owner": "forest0xia",
       "name": "dota2bot-OpenHyperAI",
-      "trending_days": 68,
-      "stars": 308,
+      "trending_days": 69,
+      "stars": 312,
       "language": "Lua",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 17
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 61,
+      "full_name": "rundeck/rundeck",
+      "owner": "rundeck",
+      "name": "rundeck",
+      "trending_days": 68,
+      "stars": 6388,
+      "language": "Groovy",
+      "first_seen": "2026-08-02",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 62,
+      "full_name": "The-OpenROAD-Project/OpenROAD-flow-scripts",
+      "owner": "The-OpenROAD-Project",
+      "name": "OpenROAD-flow-scripts",
+      "trending_days": 68,
+      "stars": 830,
+      "language": "Verilog",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 63,
       "full_name": "twitter/the-algorithm",
       "owner": "twitter",
       "name": "the-algorithm",
@@ -733,30 +757,6 @@
       "first_seen": "2026-08-01",
       "last_seen": "2026-11-18",
       "current_streak": 1
-    },
-    {
-      "rank": 62,
-      "full_name": "rundeck/rundeck",
-      "owner": "rundeck",
-      "name": "rundeck",
-      "trending_days": 67,
-      "stars": 6388,
-      "language": "Groovy",
-      "first_seen": "2026-08-02",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
-    },
-    {
-      "rank": 63,
-      "full_name": "The-OpenROAD-Project/OpenROAD-flow-scripts",
-      "owner": "The-OpenROAD-Project",
-      "name": "OpenROAD-flow-scripts",
-      "trending_days": 67,
-      "stars": 827,
-      "language": "Verilog",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
     },
     {
       "rank": 64,
@@ -784,6 +784,18 @@
     },
     {
       "rank": 66,
+      "full_name": "OpenFAST/openfast",
+      "owner": "OpenFAST",
+      "name": "openfast",
+      "trending_days": 65,
+      "stars": 996,
+      "language": "Fortran",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 67,
       "full_name": "firezone/firezone",
       "owner": "firezone",
       "name": "firezone",
@@ -795,7 +807,7 @@
       "current_streak": 13
     },
     {
-      "rank": 67,
+      "rank": 68,
       "full_name": "kieraneglin/pinchflat",
       "owner": "kieraneglin",
       "name": "pinchflat",
@@ -807,43 +819,55 @@
       "current_streak": 5
     },
     {
-      "rank": 68,
-      "full_name": "OpenFAST/openfast",
-      "owner": "OpenFAST",
-      "name": "openfast",
-      "trending_days": 64,
-      "stars": 994,
-      "language": "Fortran",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
-    },
-    {
       "rank": 69,
       "full_name": "frappe/crm",
       "owner": "frappe",
       "name": "crm",
-      "trending_days": 63,
-      "stars": 4058,
+      "trending_days": 64,
+      "stars": 4071,
       "language": "Vue",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 70,
       "full_name": "satijalab/seurat",
       "owner": "satijalab",
       "name": "seurat",
-      "trending_days": 63,
+      "trending_days": 64,
       "stars": 2822,
       "language": "R",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 13
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 71,
+      "full_name": "microsoft/fabric-toolbox",
+      "owner": "microsoft",
+      "name": "fabric-toolbox",
+      "trending_days": 64,
+      "stars": 958,
+      "language": "PowerShell",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 72,
+      "full_name": "koreader/koreader",
+      "owner": "koreader",
+      "name": "koreader",
+      "trending_days": 63,
+      "stars": 31519,
+      "language": "Lua",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 73,
       "full_name": "apple/swift-crypto",
       "owner": "apple",
       "name": "swift-crypto",
@@ -855,43 +879,55 @@
       "current_streak": 1
     },
     {
-      "rank": 72,
-      "full_name": "microsoft/fabric-toolbox",
-      "owner": "microsoft",
-      "name": "fabric-toolbox",
-      "trending_days": 63,
-      "stars": 955,
-      "language": "PowerShell",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 13
-    },
-    {
-      "rank": 73,
-      "full_name": "koreader/koreader",
-      "owner": "koreader",
-      "name": "koreader",
-      "trending_days": 62,
-      "stars": 31466,
-      "language": "Lua",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
-    },
-    {
       "rank": 74,
       "full_name": "OpenKore/openkore",
       "owner": "OpenKore",
       "name": "openkore",
-      "trending_days": 62,
-      "stars": 1558,
+      "trending_days": 63,
+      "stars": 1560,
       "language": "Perl",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 75,
+      "full_name": "ruby/ruby",
+      "owner": "ruby",
+      "name": "ruby",
+      "trending_days": 62,
+      "stars": 23888,
+      "language": "Ruby",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 76,
+      "full_name": "firemodels/fds",
+      "owner": "firemodels",
+      "name": "fds",
+      "trending_days": 62,
+      "stars": 924,
+      "language": "Fortran",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 77,
+      "full_name": "NGEET/fates",
+      "owner": "NGEET",
+      "name": "fates",
+      "trending_days": 62,
+      "stars": 131,
+      "language": "Fortran",
+      "first_seen": "2026-08-02",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 78,
       "full_name": "SDWebImage/SDWebImage",
       "owner": "SDWebImage",
       "name": "SDWebImage",
@@ -903,19 +939,7 @@
       "current_streak": 2
     },
     {
-      "rank": 76,
-      "full_name": "ruby/ruby",
-      "owner": "ruby",
-      "name": "ruby",
-      "trending_days": 61,
-      "stars": 23881,
-      "language": "Ruby",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 19
-    },
-    {
-      "rank": 77,
+      "rank": 79,
       "full_name": "unclebob/swarm-forge",
       "owner": "unclebob",
       "name": "swarm-forge",
@@ -927,7 +951,7 @@
       "current_streak": 2
     },
     {
-      "rank": 78,
+      "rank": 80,
       "full_name": "monoscope-tech/monoscope",
       "owner": "monoscope-tech",
       "name": "monoscope",
@@ -939,31 +963,19 @@
       "current_streak": 9
     },
     {
-      "rank": 79,
-      "full_name": "firemodels/fds",
-      "owner": "firemodels",
-      "name": "fds",
-      "trending_days": 61,
-      "stars": 924,
-      "language": "Fortran",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
-    },
-    {
-      "rank": 80,
-      "full_name": "NGEET/fates",
-      "owner": "NGEET",
-      "name": "fates",
-      "trending_days": 61,
-      "stars": 131,
-      "language": "Fortran",
-      "first_seen": "2026-08-02",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
-    },
-    {
       "rank": 81,
+      "full_name": "Nutlope/hallmark",
+      "owner": "Nutlope",
+      "name": "hallmark",
+      "trending_days": 60,
+      "stars": 65129,
+      "language": "CSS",
+      "first_seen": "2026-08-02",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 82,
       "full_name": "iv-org/invidious",
       "owner": "iv-org",
       "name": "invidious",
@@ -975,31 +987,31 @@
       "current_streak": 7
     },
     {
-      "rank": 82,
-      "full_name": "Nutlope/hallmark",
-      "owner": "Nutlope",
-      "name": "hallmark",
-      "trending_days": 59,
-      "stars": 63547,
-      "language": "CSS",
-      "first_seen": "2026-08-02",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
-    },
-    {
       "rank": 83,
       "full_name": "scala/scala",
       "owner": "scala",
       "name": "scala",
-      "trending_days": 59,
-      "stars": 14543,
+      "trending_days": 60,
+      "stars": 14546,
       "language": "Scala",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 84,
+      "full_name": "bitdump/BLHeli",
+      "owner": "bitdump",
+      "name": "BLHeli",
+      "trending_days": 60,
+      "stars": 2242,
+      "language": "Assembly",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 85,
       "full_name": "open-goal/jak-project",
       "owner": "open-goal",
       "name": "jak-project",
@@ -1009,18 +1021,6 @@
       "first_seen": "2026-08-03",
       "last_seen": "2026-11-17",
       "current_streak": 4
-    },
-    {
-      "rank": 85,
-      "full_name": "bitdump/BLHeli",
-      "owner": "bitdump",
-      "name": "BLHeli",
-      "trending_days": 59,
-      "stars": 2239,
-      "language": "Assembly",
-      "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 13
     },
     {
       "rank": 86,
@@ -1048,6 +1048,18 @@
     },
     {
       "rank": 88,
+      "full_name": "matlab/matlab-agentic-toolkit",
+      "owner": "matlab",
+      "name": "matlab-agentic-toolkit",
+      "trending_days": 58,
+      "stars": 1401,
+      "language": "MATLAB",
+      "first_seen": "2026-09-10",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 89,
       "full_name": "flutter/flutter",
       "owner": "flutter",
       "name": "flutter",
@@ -1059,7 +1071,19 @@
       "current_streak": 3
     },
     {
-      "rank": 89,
+      "rank": 90,
+      "full_name": "localsend/localsend",
+      "owner": "localsend",
+      "name": "localsend",
+      "trending_days": 57,
+      "stars": 101938,
+      "language": "Dart",
+      "first_seen": "2026-08-02",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 91,
       "full_name": "discourse/discourse",
       "owner": "discourse",
       "name": "discourse",
@@ -1071,7 +1095,7 @@
       "current_streak": 1
     },
     {
-      "rank": 90,
+      "rank": 92,
       "full_name": "openai/symphony",
       "owner": "openai",
       "name": "symphony",
@@ -1083,7 +1107,7 @@
       "current_streak": 2
     },
     {
-      "rank": 91,
+      "rank": 93,
       "full_name": "BLAKE3-team/BLAKE3",
       "owner": "BLAKE3-team",
       "name": "BLAKE3",
@@ -1095,7 +1119,7 @@
       "current_streak": 2
     },
     {
-      "rank": 92,
+      "rank": 94,
       "full_name": "pret/pokered",
       "owner": "pret",
       "name": "pokered",
@@ -1107,7 +1131,7 @@
       "current_streak": 1
     },
     {
-      "rank": 93,
+      "rank": 95,
       "full_name": "neurosnap/zmx",
       "owner": "neurosnap",
       "name": "zmx",
@@ -1119,88 +1143,64 @@
       "current_streak": 1
     },
     {
-      "rank": 94,
-      "full_name": "matlab/matlab-agentic-toolkit",
-      "owner": "matlab",
-      "name": "matlab-agentic-toolkit",
-      "trending_days": 57,
-      "stars": 1370,
-      "language": "MATLAB",
-      "first_seen": "2026-09-10",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
-    },
-    {
-      "rank": 95,
-      "full_name": "localsend/localsend",
-      "owner": "localsend",
-      "name": "localsend",
-      "trending_days": 56,
-      "stars": 101622,
-      "language": "Dart",
-      "first_seen": "2026-08-02",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
-    },
-    {
       "rank": 96,
       "full_name": "ElmerCSC/elmerfem",
       "owner": "ElmerCSC",
       "name": "elmerfem",
-      "trending_days": 56,
-      "stars": 1797,
+      "trending_days": 57,
+      "stars": 1803,
       "language": "Fortran",
       "first_seen": "2026-08-04",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
       "rank": 97,
-      "full_name": "chen08209/FlClash",
-      "owner": "chen08209",
-      "name": "FlClash",
-      "trending_days": 55,
-      "stars": 65672,
-      "language": "Dart",
-      "first_seen": "2026-08-02",
-      "last_seen": "2026-11-26",
-      "current_streak": 9
-    },
-    {
-      "rank": 98,
       "full_name": "laravel/framework",
       "owner": "laravel",
       "name": "framework",
-      "trending_days": 55,
-      "stars": 35273,
+      "trending_days": 56,
+      "stars": 35337,
       "language": "PHP",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 13
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
-      "rank": 99,
+      "rank": 98,
       "full_name": "nvim-lua/kickstart.nvim",
       "owner": "nvim-lua",
       "name": "kickstart.nvim",
-      "trending_days": 55,
+      "trending_days": 56,
       "stars": 31731,
       "language": "Lua",
       "first_seen": "2026-08-04",
-      "last_seen": "2026-11-30",
-      "current_streak": 12
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     },
     {
-      "rank": 100,
+      "rank": 99,
       "full_name": "semgrep/semgrep",
       "owner": "semgrep",
       "name": "semgrep",
-      "trending_days": 55,
-      "stars": 18086,
+      "trending_days": 56,
+      "stars": 18150,
       "language": "C",
       "first_seen": "2026-08-01",
-      "last_seen": "2026-11-30",
-      "current_streak": 14
+      "last_seen": "2026-12-02",
+      "current_streak": 1
+    },
+    {
+      "rank": 100,
+      "full_name": "scala/scala3",
+      "owner": "scala",
+      "name": "scala3",
+      "trending_days": 56,
+      "stars": 6342,
+      "language": "Scala",
+      "first_seen": "2026-08-01",
+      "last_seen": "2026-12-02",
+      "current_streak": 1
     }
   ]
 }

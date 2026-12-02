@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | WTFPL |
-| **Stars** | ⭐ 1,291 |
-| **Forks** | 🍴 315 |
-| **Trending Days** | 13 |
+| **Stars** | ⭐ 1,293 |
+| **Forks** | 🍴 313 |
+| **Trending Days** | 14 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 18, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 13
+- **Trending Days**: 14
 - **Longest Streak**: 13 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:07.142Z*  
-*Data from 13 trending reports*
+*Last updated: 2026-12-02T21:01:25.028Z*  
+*Data from 14 trending reports*

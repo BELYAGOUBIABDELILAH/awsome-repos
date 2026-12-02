@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 206
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-11-30
+- **Last Updated**: 2026-12-02
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,698 | 2026-08-01 | 37 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,736 | 2026-08-01 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,764 | 2026-08-01 | 26 |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,769 | 2026-08-01 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | ⭐ 15,173 | 2026-08-01 | 36 |
+| [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | ⭐ 15,203 | 2026-08-01 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 121,817 | 2026-08-02 | 48 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 121,967 | 2026-08-02 | 49 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 7,830 | 2026-08-02 | 29 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 7,890 | 2026-08-02 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | ⭐ 13,668 | 2026-08-04 | 29 |
+| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | ⭐ 13,808 | 2026-08-04 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NickvisionApps/Parabolic](../repos/NickvisionApps/Parabolic.md) | ⭐ 7,851 | 2026-08-14 | 20 |
+| [NickvisionApps/Parabolic](../repos/NickvisionApps/Parabolic.md) | ⭐ 7,866 | 2026-08-14 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Cysharp/UniTask](../repos/Cysharp/UniTask.md) | ⭐ 11,326 | 2026-08-19 | 19 |
+| [Cysharp/UniTask](../repos/Cysharp/UniTask.md) | ⭐ 11,332 | 2026-08-19 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [STranslate/STranslate](../repos/STranslate/STranslate.md) | ⭐ 8,784 | 2026-09-08 | 18 |
+| [STranslate/STranslate](../repos/STranslate/STranslate.md) | ⭐ 8,801 | 2026-09-08 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [greenshot/greenshot](../repos/greenshot/greenshot.md) | ⭐ 5,303 | 2026-09-25 | 14 |
+| [greenshot/greenshot](../repos/greenshot/greenshot.md) | ⭐ 5,308 | 2026-09-25 | 15 |
 
 
 ---
@@ -73,7 +73,7 @@
 | [SakiRinn/LiveCaptions-Translator](../repos/SakiRinn/LiveCaptions-Translator.md) | ⭐ 4,091 | 2026-11-12 | Lightweight and powerful real-time audio&#x2F;speech translation tool based on Windows LiveCaptions. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [lay295/TwitchDownloader](../repos/lay295/TwitchDownloader.md) | ⭐ 4,164 | 2026-11-16 | Twitch VOD&#x2F;Clip Downloader - Chat Download&#x2F;Render&#x2F;Replay |
+| [lay295/TwitchDownloader](../repos/lay295/TwitchDownloader.md) | ⭐ 4,168 | 2026-11-16 | Twitch VOD&#x2F;Clip Downloader - Chat Download&#x2F;Render&#x2F;Replay |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [WalletWasabi/WalletWasabi](../repos/WalletWasabi/WalletWasabi.md) | ⭐ 2,636 | 2026-11-17 | Open-source, non-custodial, privacy preserving Bitcoin wallet for Windows, Linux, and Mac. |
@@ -88,14 +88,14 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 121,817 | 2026-08-02 | 48 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 121,967 | 2026-08-02 | 49 |
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 59,438 | 2026-08-02 | 26 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,176 | 2026-08-06 | 25 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 46,663 | 2026-08-01 | 18 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 40,927 | 2026-08-14 | 10 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,237 | 2026-08-03 | 18 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,524 | 2026-08-01 | 26 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,698 | 2026-08-01 | 37 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,736 | 2026-08-01 | 38 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
 | [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,177 | 2026-08-22 | 6 |
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
@@ -107,7 +107,7 @@
 | [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 25,767 | 2026-08-27 | 11 |
 | [dotnet/maui](../repos/dotnet/maui.md) | ⭐ 23,316 | 2026-08-04 | 5 |
 | [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,787 | 2026-08-01 | 13 |
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,764 | 2026-08-01 | 26 |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,769 | 2026-08-01 | 27 |
 
 ---
 
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 48 | ⭐ 121,817 | 2026-08-02 | 2026-11-30 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 49 | ⭐ 121,967 | 2026-08-02 | 2026-12-02 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
 | [dotnet/skills](../repos/dotnet/skills.md) | 44 | ⭐ 6,179 | 2026-08-03 | 2026-11-14 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 37 | ⭐ 33,698 | 2026-08-01 | 2026-11-30 |
-| [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 36 | ⭐ 15,173 | 2026-08-01 | 2026-11-30 |
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 29 | ⭐ 7,830 | 2026-08-02 | 2026-11-30 |
-| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 29 | ⭐ 13,668 | 2026-08-04 | 2026-11-30 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 38 | ⭐ 33,736 | 2026-08-01 | 2026-12-02 |
+| [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 37 | ⭐ 15,203 | 2026-08-01 | 2026-12-02 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 30 | ⭐ 7,890 | 2026-08-02 | 2026-12-02 |
+| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 30 | ⭐ 13,808 | 2026-08-04 | 2026-12-02 |
+| [bitwarden/server](../repos/bitwarden/server.md) | 27 | ⭐ 20,769 | 2026-08-01 | 2026-12-02 |
 | [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 27 | ⭐ 17,894 | 2026-08-02 | 2026-11-10 |
-| [bitwarden/server](../repos/bitwarden/server.md) | 26 | ⭐ 20,764 | 2026-08-01 | 2026-11-30 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 26 | ⭐ 38,524 | 2026-08-01 | 2026-11-14 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:01.240Z*
+*Last updated: 2026-12-02T21:01:18.118Z*

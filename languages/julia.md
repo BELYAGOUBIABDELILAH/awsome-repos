@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | ⭐ 56 | 2026-11-09 | 16 |
+| [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | ⭐ 56 | 2026-11-09 | 17 |
 
 
 ---
@@ -69,7 +69,7 @@
 |------------|---------------|-------|------------|-----------|
 | [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 69 | ⭐ 739 | 2026-08-01 | 2026-11-18 |
 | [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 39 | ⭐ 1,448 | 2026-08-02 | 2026-11-06 |
-| [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 16 | ⭐ 56 | 2026-11-09 | 2026-11-30 |
+| [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 17 | ⭐ 56 | 2026-11-09 | 2026-12-02 |
 | [CliMA/ClimaCoupler.jl](../repos/CliMA/ClimaCoupler.jl.md) | 15 | ⭐ 46 | 2026-08-02 | 2026-08-25 |
 | [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | 14 | ⭐ 126 | 2026-08-01 | 2026-09-12 |
 | [CliMA/ClimaCore.jl](../repos/CliMA/ClimaCore.jl.md) | 12 | ⭐ 117 | 2026-08-01 | 2026-09-12 |
@@ -111,4 +111,4 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:01.282Z*
+*Last updated: 2026-12-02T21:01:18.177Z*

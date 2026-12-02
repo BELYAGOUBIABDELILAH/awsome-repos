@@ -9,7 +9,7 @@
 - **Total Repositories**: 449
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 21689
+- **Average Stars**: 21697
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,675 | TypeScript |  |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,775 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,946 | Rust |  |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 32,211 | Rust |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,698 | C# |  |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,736 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,881 | Ruby |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,888 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,678 | Scala |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,683 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,687 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,709 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,433 | Lua |  |
+| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,440 | Lua |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,686 | Clojure |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,770 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,086 | C |  |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,150 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,128 | OCaml |  |
+| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,129 | OCaml |  |
 
 
 ---
@@ -56,7 +56,7 @@
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 440,692 | TypeScript | 2026-10-06 | 11 |
 | [donnemartin/system-design-primer](../repos/donnemartin/system-design-primer.md) | ⭐ 377,251 | Python | 2026-08-03 | 7 |
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 243,012 | Python | 2026-08-01 | 17 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 213,671 | TypeScript | 2026-08-07 | 20 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 215,281 | TypeScript | 2026-08-07 | 21 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | TypeScript | 2026-08-11 | 9 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | Python | 2026-08-06 | 9 |
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,291 | Dart | 2026-08-01 | 57 |
@@ -70,34 +70,34 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,675 | TypeScript | 13 |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,775 | TypeScript | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,946 | Rust | 12 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 32,211 | Rust | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,698 | C# | 13 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,736 | C# | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,881 | Ruby | 19 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,888 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,678 | Scala | 15 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,683 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,687 | Scala | 29 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,709 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,433 | Lua | 12 |
+| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,440 | Lua | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,686 | Clojure | 29 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,770 | Clojure | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,086 | C | 14 |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,150 | C | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,128 | OCaml | 12 |
+| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,129 | OCaml | 1 |
 
 ---
 
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-02](../archive/2026/12/2026-12-02.md)
+- 39 repositories trending
+- Top: firecrawl&#x2F;firecrawl
+
 ### [2026-11-30](../archive/2026/11/2026-11-30.md)
 - 39 repositories trending
 - Top: firecrawl&#x2F;firecrawl
@@ -158,14 +162,6 @@
 - 40 repositories trending
 - Top: firecrawl&#x2F;firecrawl
 
-### [2026-11-25](../archive/2026/11/2026-11-25.md)
-- 39 repositories trending
-- Top: firecrawl&#x2F;firecrawl
-
-### [2026-11-24](../archive/2026/11/2026-11-24.md)
-- 39 repositories trending
-- Top: firecrawl&#x2F;firecrawl
-
 
 ---
 
@@ -175,16 +171,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 102 days | 2026-08-01 | 2026-11-30 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 102 days | 2026-08-01 | 2026-11-30 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 99 days | 2026-08-01 | 2026-11-30 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 99 days | 2026-08-01 | 2026-11-30 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 98 days | 2026-08-01 | 2026-11-30 |
-| [joernio/joern](../repos/joernio/joern.md) | 78 days | 2026-08-01 | 2026-11-30 |
+| [apache/spark](../repos/apache/spark.md) | 103 days | 2026-08-01 | 2026-12-02 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 103 days | 2026-08-01 | 2026-12-02 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 100 days | 2026-08-01 | 2026-12-02 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 100 days | 2026-08-01 | 2026-12-02 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 99 days | 2026-08-01 | 2026-12-02 |
+| [joernio/joern](../repos/joernio/joern.md) | 79 days | 2026-08-01 | 2026-12-02 |
 | [vim/vim](../repos/vim/vim.md) | 76 days | 2026-08-01 | 2026-11-18 |
-| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 67 days | 2026-08-01 | 2026-11-30 |
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | 62 days | 2026-08-01 | 2026-11-30 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 61 days | 2026-08-01 | 2026-11-30 |
+| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 68 days | 2026-08-01 | 2026-12-02 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | 63 days | 2026-08-01 | 2026-12-02 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 62 days | 2026-08-01 | 2026-12-02 |
 
 ---
 
@@ -226,7 +222,7 @@
 - [paritytech/polkadot-sdk](../repos/paritytech/polkadot-sdk.md) - The Parity Polkadot Blockchain SDK
 - [git-ai-project/git-ai](../repos/git-ai-project/git-ai.md) - A Git extension for tracking the AI-generated code in your repos
 - [agentgateway/agentgateway](../repos/agentgateway/agentgateway.md) - Next Generation Agentic Proxy for AI Agents and MCP servers
-- [t8y2/dbx](../repos/t8y2/dbx.md) - 25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL,...
+- [t8y2/dbx](../repos/t8y2/dbx.md) - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLit...
 - [cocoindex-io/cocoindex](../repos/cocoindex-io/cocoindex.md) - Incremental engine for long horizon agents 🌟 Star if you like it!
 - [cube-js/cube](../repos/cube-js/cube.md) - 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
 - [Ed1s0nZ/CyberStrikeAI](../repos/Ed1s0nZ/CyberStrikeAI.md) - The system of action for AI-native cybersecurity—where intent becomes governed execution, evidenc...
@@ -314,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:01.027Z*
+*Last updated: 2026-12-02T21:01:17.858Z*

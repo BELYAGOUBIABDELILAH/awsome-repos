@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | CSS |
+| **Language** | Java |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 9,686 |
-| **Forks** | 🍴 31,299 |
-| **Trending Days** | 44 |
+| **Stars** | ⭐ 9,692 |
+| **Forks** | 🍴 31,322 |
+| **Trending Days** | 45 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in CSS or similar-topics*
+*Similar: Check repositories in Java or similar-topics*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 44
+- **Trending Days**: 45
 - **Longest Streak**: 13 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 9,686+ stars, strong contributor base |
+| **Community** | Very Active | 9,692+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in CSS
+- Check similar projects in Java
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:04.193Z*  
-*Data from 44 trending reports*
+*Last updated: 2026-12-02T21:01:21.712Z*  
+*Data from 45 trending reports*

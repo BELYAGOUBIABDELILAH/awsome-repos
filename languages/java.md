@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 239
+- **Total Repositories**: 240
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-10
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,556 | 2026-08-01 | 28 |
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,567 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,096 | 2026-08-01 | 29 |
+| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,104 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kestra-io/kestra](../repos/kestra-io/kestra.md) | ⭐ 30,404 | 2026-08-04 | 38 |
+| [kestra-io/kestra](../repos/kestra-io/kestra.md) | ⭐ 30,436 | 2026-08-04 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,578 | 2026-08-04 | 27 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,605 | 2026-08-04 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openjdk/jdk](../repos/openjdk/jdk.md) | ⭐ 23,599 | 2026-08-04 | 23 |
+| [openjdk/jdk](../repos/openjdk/jdk.md) | ⭐ 23,602 | 2026-08-04 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,300 | 2026-08-05 | 28 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,307 | 2026-08-05 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,459 | 2026-08-05 | 24 |
+| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,472 | 2026-08-05 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,843 | 2026-08-19 | 20 |
+| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,692 | 2026-08-05 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/fineract](../repos/apache/fineract.md) | ⭐ 2,688 | 2026-08-27 | 20 |
+| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,851 | 2026-08-19 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AbdurazaaqMohammed/MP-Manager](../repos/AbdurazaaqMohammed/MP-Manager.md) | ⭐ 741 | 2026-09-27 | 20 |
+| [apache/fineract](../repos/apache/fineract.md) | ⭐ 2,694 | 2026-08-27 | 21 |
 
 
 ---
@@ -76,7 +76,7 @@
 | [graphhopper/graphhopper](../repos/graphhopper/graphhopper.md) | ⭐ 6,806 | 2026-11-10 | Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [apache/solr](../repos/apache/solr.md) | ⭐ 1,711 | 2026-11-12 | Apache Solr open-source search software |
+| [apache/solr](../repos/apache/solr.md) | ⭐ 1,712 | 2026-11-12 | Apache Solr open-source search software |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [apache/zookeeper](../repos/apache/zookeeper.md) | ⭐ 12,834 | 2026-11-13 | Apache ZooKeeper |
@@ -95,7 +95,7 @@
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,230 | 2026-08-04 | 14 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
 | [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,311 | 2026-08-08 | 12 |
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,578 | 2026-08-04 | 27 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,605 | 2026-08-04 | 28 |
 | [google/guava](../repos/google/guava.md) | ⭐ 51,912 | 2026-08-02 | 12 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
 | [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,481 | 2026-08-07 | 14 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [kestra-io/kestra](../repos/kestra-io/kestra.md) | 38 | ⭐ 30,404 | 2026-08-04 | 2026-11-30 |
+| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 45 | ⭐ 9,692 | 2026-08-05 | 2026-12-02 |
+| [kestra-io/kestra](../repos/kestra-io/kestra.md) | 39 | ⭐ 30,436 | 2026-08-04 | 2026-12-02 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 32 | ⭐ 99,333 | 2026-08-03 | 2026-11-10 |
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 29 | ⭐ 14,096 | 2026-08-01 | 2026-11-30 |
-| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 28 | ⭐ 4,556 | 2026-08-01 | 2026-11-30 |
+| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 30 | ⭐ 14,104 | 2026-08-01 | 2026-12-02 |
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 29 | ⭐ 4,567 | 2026-08-01 | 2026-12-02 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 29 | ⭐ 12,307 | 2026-08-05 | 2026-12-02 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 28 | ⭐ 78,658 | 2026-08-02 | 2026-11-18 |
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 28 | ⭐ 12,300 | 2026-08-05 | 2026-11-30 |
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 27 | ⭐ 52,578 | 2026-08-04 | 2026-11-30 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 28 | ⭐ 52,605 | 2026-08-04 | 2026-12-02 |
 | [ashishps1/awesome-low-level-design](../repos/ashishps1/awesome-low-level-design.md) | 26 | ⭐ 28,137 | 2026-08-02 | 2026-11-17 |
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | 25 | ⭐ 36,419 | 2026-08-04 | 2026-11-17 |
 
 ---
 
@@ -200,6 +200,7 @@
 - [StarRocks/starrocks](../repos/StarRocks/starrocks.md) - The world&#39;s fastest open query engine for sub-second analytics both on and off the data lakehouse...
 - [apache/rocketmq](../repos/apache/rocketmq.md) - Apache RocketMQ is a cloud native messaging and streaming platform, making it simple to build eve...
 - [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) - LangChain4j is an idiomatic, open-source Java library for building LLM-powered applications on th...
+- [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) - A sample Spring-based application
 - [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) - 🔥 官方推荐 🔥 RuoYi-Vue 全新 Pro 版本，优化重构所有功能。基于 Spring Boot + MyBatis Plus + Vue &amp; Element 实现的后台管理系统 +...
 - [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) - Demonstrate all the questions on LeetCode in the form of animation.（用动画的形式呈现解LeetCode题目的思路,完整单步&#x2F;回...
 - [mateaix/mateclaw](../repos/mateaix/mateclaw.md) - 🤖 MateClaw — Your second brain with Multi-Agent Orchestration, MCP Protocol, Skills &amp; Memory, Dr...
@@ -229,8 +230,7 @@
 - [conductor-oss/conductor](../repos/conductor-oss/conductor.md) - Conductor is an event driven agentic workflow engine providing durable and highly resilient execu...
 - [languagetool-org/languagetool](../repos/languagetool-org/languagetool.md) - Style and Grammar Checker for 25+ Languages
 - [navinreddy20/Javacode](../repos/navinreddy20/Javacode.md) - 
-- [ReChronoRain/HyperCeiler](../repos/ReChronoRain/HyperCeiler.md) - HyperOS enhancement module - Make HyperOS Great Again!
 
 ---
 
-*Last updated: 2026-11-30T21:01:01.277Z*
+*Last updated: 2026-12-02T21:01:18.171Z*

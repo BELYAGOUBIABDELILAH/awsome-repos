@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Kotlin |
 | **License** | Not specified |
-| **Stars** | ⭐ 58,372 |
-| **Forks** | 🍴 8,871 |
-| **Trending Days** | 32 |
+| **Stars** | ⭐ 58,426 |
+| **Forks** | 🍴 8,872 |
+| **Trending Days** | 33 |
 | **Peak Rank** | #11 |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #11
-- **Trending Days**: 32
+- **Trending Days**: 33
 - **Longest Streak**: 14 days
 
 ---
@@ -75,7 +75,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:04.281Z*  
-*Data from 32 trending reports*
+*Last updated: 2026-12-02T21:01:21.812Z*  
+*Data from 33 trending reports*

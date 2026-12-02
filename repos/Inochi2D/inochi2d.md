@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | D |
 | **License** | BSD-2-Clause |
-| **Stars** | ⭐ 1,893 |
-| **Forks** | 🍴 77 |
-| **Trending Days** | 15 |
+| **Stars** | ⭐ 1,894 |
+| **Forks** | 🍴 80 |
+| **Trending Days** | 16 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 14, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 15
+- **Trending Days**: 16
 - **Longest Streak**: 12 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Very Active | Updated within last week |
+| **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:07.082Z*  
-*Data from 15 trending reports*
+*Last updated: 2026-12-02T21:01:24.965Z*  
+*Data from 16 trending reports*

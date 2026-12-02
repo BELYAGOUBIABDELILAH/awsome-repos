@@ -9,7 +9,7 @@
 - **Total Repositories**: 142
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-16
-- **Average Stars**: 15511
+- **Average Stars**: 15523
 
 ---
 
@@ -17,28 +17,28 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 78,134 | Python |  |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 79,496 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,881 | Ruby |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,888 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,678 | Scala |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,683 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,687 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,709 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,686 | Clojure |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,770 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,086 | C |  |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,150 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,707 | R |  |
+| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | R |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,211 | Vue |  |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,216 | Vue |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,089 | R |  |
@@ -56,12 +56,12 @@
 | [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 154,980 | C | 2026-08-07 | 20 |
 | [pytorch/pytorch](../repos/pytorch/pytorch.md) | ⭐ 104,706 | Python | 2026-07-30 | 6 |
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 79,696 | C | 2026-08-02 | 21 |
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 78,134 | Python | 2026-08-01 | 25 |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 79,496 | Python | 2026-08-01 | 26 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | Go | 2026-08-07 | 2 |
 | [git/git](../repos/git/git.md) | ⭐ 64,135 | C | 2026-08-05 | 10 |
 | [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,296 | JavaScript | 2026-11-10 | 2 |
 | [K-Dense-AI/scientific-agent-skills](../repos/K-Dense-AI/scientific-agent-skills.md) | ⭐ 52,636 | Python | 2026-08-03 | 16 |
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,686 | Clojure | 2026-08-01 | 99 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,770 | Clojure | 2026-08-01 | 100 |
 | [pandas-dev/pandas](../repos/pandas-dev/pandas.md) | ⭐ 50,466 | Python | 2026-08-04 | 2 |
 
 ---
@@ -70,34 +70,34 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 78,134 | Python | 15 |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 79,496 | Python | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,881 | Ruby | 19 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,888 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,678 | Scala | 15 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,683 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,687 | Scala | 29 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,709 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,686 | Clojure | 29 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,770 | Clojure | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,086 | C | 14 |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,150 | C | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,707 | R | 15 |
+| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | R | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,211 | Vue | 12 |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,216 | Vue | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,089 | R | 17 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,089 | R | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | R | 14 |
+| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | R | 1 |
 
 ---
 
@@ -108,7 +108,7 @@
 | [microsoft/AL-Go](../repos/microsoft/AL-Go.md) | ⭐ 513 | PowerShell | 2026-11-05 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [apache/airflow](../repos/apache/airflow.md) | ⭐ 47,764 | Python | 2026-11-06 |
+| [apache/airflow](../repos/apache/airflow.md) | ⭐ 47,810 | Python | 2026-11-06 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [airbytehq/airbyte](../repos/airbytehq/airbyte.md) | ⭐ 22,329 | Python | 2026-11-06 |
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-02](../archive/2026/12/2026-12-02.md)
+- 15 repositories trending
+- Top: mvanhorn&#x2F;last30days-skill
+
 ### [2026-11-30](../archive/2026/11/2026-11-30.md)
 - 15 repositories trending
 - Top: mvanhorn&#x2F;last30days-skill
@@ -158,14 +162,6 @@
 - 15 repositories trending
 - Top: mvanhorn&#x2F;last30days-skill
 
-### [2026-11-25](../archive/2026/11/2026-11-25.md)
-- 15 repositories trending
-- Top: mvanhorn&#x2F;last30days-skill
-
-### [2026-11-24](../archive/2026/11/2026-11-24.md)
-- 15 repositories trending
-- Top: mvanhorn&#x2F;last30days-skill
-
 
 ---
 
@@ -175,15 +171,15 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 102 days | 2026-08-01 | 2026-11-30 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 99 days | 2026-08-01 | 2026-11-30 |
-| [joernio/joern](../repos/joernio/joern.md) | 78 days | 2026-08-01 | 2026-11-30 |
+| [apache/spark](../repos/apache/spark.md) | 103 days | 2026-08-01 | 2026-12-02 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 100 days | 2026-08-01 | 2026-12-02 |
+| [joernio/joern](../repos/joernio/joern.md) | 79 days | 2026-08-01 | 2026-12-02 |
 | [vim/vim](../repos/vim/vim.md) | 76 days | 2026-08-01 | 2026-11-18 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 61 days | 2026-08-01 | 2026-11-30 |
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | 55 days | 2026-08-01 | 2026-11-30 |
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 49 days | 2026-08-02 | 2026-11-30 |
-| [rstudio/shiny](../repos/rstudio/shiny.md) | 48 days | 2026-08-02 | 2026-11-30 |
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 48 days | 2026-08-04 | 2026-11-30 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 62 days | 2026-08-01 | 2026-12-02 |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | 56 days | 2026-08-01 | 2026-12-02 |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 50 days | 2026-08-02 | 2026-12-02 |
+| [rstudio/shiny](../repos/rstudio/shiny.md) | 49 days | 2026-08-02 | 2026-12-02 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 49 days | 2026-08-04 | 2026-12-02 |
 | [facebook/infer](../repos/facebook/infer.md) | 41 days | 2026-08-02 | 2026-10-25 |
 
 ---
@@ -314,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:00.962Z*
+*Last updated: 2026-12-02T21:01:17.786Z*

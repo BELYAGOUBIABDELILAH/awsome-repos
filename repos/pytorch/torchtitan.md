@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 6,016 |
-| **Forks** | 🍴 1,113 |
-| **Trending Days** | 12 |
+| **Stars** | ⭐ 6,041 |
+| **Forks** | 🍴 1,122 |
+| **Trending Days** | 13 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 19, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 12
+- **Trending Days**: 13
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:07.151Z*  
-*Data from 12 trending reports*
+*Last updated: 2026-12-02T21:01:25.038Z*  
+*Data from 13 trending reports*

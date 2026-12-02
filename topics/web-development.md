@@ -9,7 +9,7 @@
 - **Total Repositories**: 547
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 21533
+- **Average Stars**: 21542
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,675 | TypeScript |  |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,775 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,946 | Rust |  |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 32,211 | Rust |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,075 | PHP |  |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,085 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,675 | Ruby |  |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,687 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,162 | Ruby |  |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,167 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,881 | Ruby |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,888 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,882 | Ruby |  |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,933 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,678 | Scala |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,683 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,687 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,709 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,302 | Shell |  |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,352 | Shell |  |
 
 
 ---
@@ -58,7 +58,7 @@
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | Python | 2026-08-08 | 4 |
 | [react/react](../repos/react/react.md) | ⭐ 252,553 | JavaScript | 2026-08-04 | 8 |
 | [facebook/react](../repos/facebook/react.md) | ⭐ 219,500 | JavaScript | 2026-07-30 | 3 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 213,671 | TypeScript | 2026-08-07 | 20 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 215,281 | TypeScript | 2026-08-07 | 21 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | TypeScript | 2026-08-04 | 2 |
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,291 | Dart | 2026-08-01 | 57 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 158,228 | TypeScript | 2026-09-01 | 4 |
@@ -70,45 +70,39 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,675 | TypeScript | 13 |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,775 | TypeScript | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,946 | Rust | 12 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 32,211 | Rust | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,075 | PHP | 12 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,085 | PHP | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,675 | Ruby | 12 |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,687 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,162 | Ruby | 14 |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,167 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,881 | Ruby | 19 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,888 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,882 | Ruby | 12 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,933 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,678 | Scala | 15 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,683 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,687 | Scala | 29 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,709 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,302 | Shell | 15 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,352 | Shell | 1 |
 
 ---
 
 ## 🆕 New This Month
 
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [mayswind/ezbookkeeping](../repos/mayswind/ezbookkeeping.md) | ⭐ 5,957 | Go | 2026-11-02 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [ianshulyadav/PixelMusic](../repos/ianshulyadav/PixelMusic.md) | ⭐ 481 | Kotlin | 2026-11-02 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [lexmount/moli](../repos/lexmount/moli.md) | ⭐ 22,355 | Rust | 2026-11-03 |
@@ -133,10 +127,20 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [appsmithorg/appsmith](../repos/appsmithorg/appsmith.md) | ⭐ 41,176 | TypeScript | 2026-11-06 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [novuhq/novu](../repos/novuhq/novu.md) | ⭐ 40,294 | TypeScript | 2026-11-06 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [jetty/jetty.project](../repos/jetty/jetty.project.md) | ⭐ 4,096 | Java | 2026-11-06 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-02](../archive/2026/12/2026-12-02.md)
+- 51 repositories trending
+- Top: firecrawl&#x2F;firecrawl
 
 ### [2026-11-30](../archive/2026/11/2026-11-30.md)
 - 51 repositories trending
@@ -158,14 +162,6 @@
 - 51 repositories trending
 - Top: firecrawl&#x2F;firecrawl
 
-### [2026-11-25](../archive/2026/11/2026-11-25.md)
-- 51 repositories trending
-- Top: firecrawl&#x2F;firecrawl
-
-### [2026-11-24](../archive/2026/11/2026-11-24.md)
-- 52 repositories trending
-- Top: firecrawl&#x2F;firecrawl
-
 
 ---
 
@@ -175,15 +171,15 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 102 days | 2026-08-01 | 2026-11-30 |
-| [vlang/v](../repos/vlang/v.md) | 95 days | 2026-08-01 | 2026-11-30 |
-| [joernio/joern](../repos/joernio/joern.md) | 78 days | 2026-08-01 | 2026-11-30 |
+| [apache/spark](../repos/apache/spark.md) | 103 days | 2026-08-01 | 2026-12-02 |
+| [vlang/v](../repos/vlang/v.md) | 96 days | 2026-08-01 | 2026-12-02 |
+| [joernio/joern](../repos/joernio/joern.md) | 79 days | 2026-08-01 | 2026-12-02 |
 | [vim/vim](../repos/vim/vim.md) | 76 days | 2026-08-01 | 2026-11-18 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 69 days | 2026-08-01 | 2026-11-30 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 69 days | 2026-08-03 | 2026-11-30 |
-| [opf/openproject](../repos/opf/openproject.md) | 68 days | 2026-08-01 | 2026-11-30 |
-| [frappe/crm](../repos/frappe/crm.md) | 63 days | 2026-08-01 | 2026-11-30 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 61 days | 2026-08-01 | 2026-11-30 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 70 days | 2026-08-01 | 2026-12-02 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 70 days | 2026-08-03 | 2026-12-02 |
+| [opf/openproject](../repos/opf/openproject.md) | 69 days | 2026-08-01 | 2026-12-02 |
+| [frappe/crm](../repos/frappe/crm.md) | 64 days | 2026-08-01 | 2026-12-02 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 62 days | 2026-08-01 | 2026-12-02 |
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 61 days | 2026-08-01 | 2026-11-18 |
 
 ---
@@ -198,7 +194,7 @@
 - **Go**: 40 repositories (7%)
 
 ### Trending Frequency
-- **Daily Average**: 43.8 repositories
+- **Daily Average**: 43.9 repositories
 - **Peak Day**: 2026-11-06 (80 repositories)
 - **Growth Rate**: 8% this month
 
@@ -221,7 +217,7 @@
 - [appwrite/appwrite](../repos/appwrite/appwrite.md) - The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging...
 - [clockworklabs/SpacetimeDB](../repos/clockworklabs/SpacetimeDB.md) - Development at the speed of light
 - [tursodatabase/turso](../repos/tursodatabase/turso.md) - A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of...
-- [t8y2/dbx](../repos/t8y2/dbx.md) - 25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL,...
+- [t8y2/dbx](../repos/t8y2/dbx.md) - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLit...
 - [superradcompany/microsandbox](../repos/superradcompany/microsandbox.md) - 🧱 Easy fast local-first microVM runtime and library
 - [heroiclabs/nakama](../repos/heroiclabs/nakama.md) - Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and socia...
 - [nianzhibai/91](../repos/nianzhibai/91.md) - nine one
@@ -314,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:00.981Z*
+*Last updated: 2026-12-02T21:01:17.807Z*

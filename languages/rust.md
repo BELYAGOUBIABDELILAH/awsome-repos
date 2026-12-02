@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 31,946 | 2026-08-01 | 30 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 32,211 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wealthfolio/wealthfolio](../repos/wealthfolio/wealthfolio.md) | ⭐ 9,835 | 2026-08-02 | 16 |
+| [wealthfolio/wealthfolio](../repos/wealthfolio/wealthfolio.md) | ⭐ 9,870 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0xPlaygrounds/rig](../repos/0xPlaygrounds/rig.md) | ⭐ 9,327 | 2026-08-03 | 14 |
+| [0xPlaygrounds/rig](../repos/0xPlaygrounds/rig.md) | ⭐ 9,361 | 2026-08-03 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 45,947 | 2026-08-05 | 23 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 45,963 | 2026-08-05 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,604 | 2026-08-05 | 19 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,667 | 2026-08-05 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,328 | 2026-08-08 | 18 |
+| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,369 | 2026-08-08 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [louis-e/arnis](../repos/louis-e/arnis.md) | ⭐ 18,919 | 2026-08-09 | 18 |
+| [louis-e/arnis](../repos/louis-e/arnis.md) | ⭐ 18,978 | 2026-08-09 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [janhq/jan](../repos/janhq/jan.md) | ⭐ 46,303 | 2026-08-26 | 15 |
+| [janhq/jan](../repos/janhq/jan.md) | ⭐ 46,350 | 2026-08-26 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,622 | 2026-11-18 | 13 |
+| [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,657 | 2026-11-18 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,724 | 2026-11-18 | 13 |
+| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,733 | 2026-11-18 | 14 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [vercel-labs/agent-desktop](../repos/vercel-labs/agent-desktop.md) | ⭐ 16,683 | 2026-11-02 | Computer use CLI for AI agents |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Duecki1/CalibRaw](../repos/Duecki1/CalibRaw.md) | ⭐ 287 | 2026-11-02 | Free, open-source RAW editor for Linux, Android, Windows and macOS. GPU-accelerated, non-destruct... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [lexmount/moli](../repos/lexmount/moli.md) | ⭐ 22,355 | 2026-11-03 | Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ViceVerse-cz/Serein](../repos/ViceVerse-cz/Serein.md) | ⭐ 1,419 | 2026-11-09 | Tiny, Performant &amp; 100% Native client for Discord made in Rust |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [alvr-org/ALVR](../repos/alvr-org/ALVR.md) | ⭐ 8,078 | 2026-11-10 | Stream VR games from your PC to your headset via Wi-Fi |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ja7ad/hydra](../repos/ja7ad/hydra.md) | ⭐ 1,408 | 2026-11-11 | A fast, resilient, multi-source file retriever and download engine |
 
 
 ---
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | 30 | ⭐ 31,946 | 2026-08-01 | 2026-11-30 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | 31 | ⭐ 32,211 | 2026-08-01 | 2026-12-02 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 30 | ⭐ 112,097 | 2026-08-05 | 2026-11-17 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 25 | ⭐ 104,032 | 2026-08-09 | 2026-11-11 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 24 | ⭐ 45,963 | 2026-08-05 | 2026-12-02 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 23 | ⭐ 50,290 | 2026-08-02 | 2026-11-12 |
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 23 | ⭐ 45,947 | 2026-08-05 | 2026-11-30 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | 20 | ⭐ 40,667 | 2026-08-05 | 2026-12-02 |
 | [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | 20 | ⭐ 11,934 | 2026-08-26 | 2026-11-07 |
 | [openai/codex](../repos/openai/codex.md) | 19 | ⭐ 133,337 | 2026-08-01 | 2026-11-05 |
-| [pola-rs/polars](../repos/pola-rs/polars.md) | 19 | ⭐ 40,604 | 2026-08-05 | 2026-11-30 |
-| [malisper/pgrust](../repos/malisper/pgrust.md) | 18 | ⭐ 6,328 | 2026-08-08 | 2026-11-30 |
+| [malisper/pgrust](../repos/malisper/pgrust.md) | 19 | ⭐ 6,369 | 2026-08-08 | 2026-12-02 |
 
 ---
 
@@ -146,7 +146,7 @@
 - [nolabs-ai/nono](../repos/nolabs-ai/nono.md) - secure multiplexed execution paths for agents - zero trust, zero setup, zero latency.
 - [agentgateway/agentgateway](../repos/agentgateway/agentgateway.md) - Next Generation Agentic Proxy for AI Agents and MCP servers
 - [microsoft/mxc](../repos/microsoft/mxc.md) - Policy-driven, layered isolation and containment 
-- [t8y2/dbx](../repos/t8y2/dbx.md) - 25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL,...
+- [t8y2/dbx](../repos/t8y2/dbx.md) - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLit...
 - [cocoindex-io/cocoindex](../repos/cocoindex-io/cocoindex.md) - Incremental engine for long horizon agents 🌟 Star if you like it!
 - [googleworkspace/cli](../repos/googleworkspace/cli.md) - Google Workspace CLI — one command-line tool for Drive, Gmail, Calendar, Sheets, Docs, Chat, Admi...
 - [huggingface/candle](../repos/huggingface/candle.md) - Minimalist ML framework for Rust
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:01.319Z*
+*Last updated: 2026-12-02T21:01:18.226Z*

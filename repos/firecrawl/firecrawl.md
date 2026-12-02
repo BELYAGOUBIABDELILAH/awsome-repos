@@ -1,6 +1,6 @@
 # firecrawl&#x2F;firecrawl
 
-> Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+> Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;firecrawl&#x2F;firecrawl) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 213,671 |
-| **Forks** | 🍴 11,364 |
-| **Trending Days** | 20 |
+| **Stars** | ⭐ 215,281 |
+| **Forks** | 🍴 11,480 |
+| **Trending Days** | 21 |
 | **Peak Rank** | #6 |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -43,7 +43,6 @@
 
 ## Trending Timeline
 
-**Nov 21, 2026** — Rank #6 (+999 ⭐)  
 **Nov 22, 2026** — Rank #6 (+910 ⭐)  
 **Nov 23, 2026** — Rank #6 (+920 ⭐)  
 **Nov 24, 2026** — Rank #6 (+990 ⭐)  
@@ -53,11 +52,12 @@
 **Nov 28, 2026** — Rank #6 (+717 ⭐)  
 **Nov 29, 2026** — Rank #6 (+657 ⭐)  
 **Nov 30, 2026** — Rank #6 (+796 ⭐)  
+**Dec 2, 2026** — Rank #6 (+842 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #6
-- **Trending Days**: 20
+- **Trending Days**: 21
 - **Longest Streak**: 12 days
 
 ---
@@ -80,7 +80,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 213,671+ stars, strong contributor base |
+| **Community** | Very Active | 215,281+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:04.338Z*  
-*Data from 20 trending reports*
+*Last updated: 2026-12-02T21:01:21.881Z*  
+*Data from 21 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Other |
-| **Stars** | ⭐ 29,861 |
-| **Forks** | 🍴 5,333 |
-| **Trending Days** | 28 |
+| **Stars** | ⭐ 29,889 |
+| **Forks** | 🍴 5,331 |
+| **Trending Days** | 29 |
 | **Peak Rank** | #10 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #10
-- **Trending Days**: 28
+- **Trending Days**: 29
 - **Longest Streak**: 14 days
 
 ---
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:03.135Z*  
-*Data from 28 trending reports*
+*Last updated: 2026-12-02T21:01:20.498Z*  
+*Data from 29 trending reports*

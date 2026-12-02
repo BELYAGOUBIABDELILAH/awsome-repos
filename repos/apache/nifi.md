@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 6,347 |
-| **Forks** | 🍴 3,010 |
-| **Trending Days** | 14 |
+| **Stars** | ⭐ 6,352 |
+| **Forks** | 🍴 3,011 |
+| **Trending Days** | 15 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 23, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 14
+- **Trending Days**: 15
 - **Longest Streak**: 12 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`apache`](../../topics/apache.md) [`hacktoberfest`](../../topics/hacktoberfest.md) [`java`](../../topics/java.md) [`nifi`](../../topics/nifi.md) 
+[`apache`](../../topics/apache.md) [`java`](../../topics/java.md) [`nifi`](../../topics/nifi.md) 
 
 ### Curated Categories
 `Systems Programming` 
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 6,347+ stars, strong contributor base |
+| **Community** | Very Active | 6,352+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:06.715Z*  
-*Data from 14 trending reports*
+*Last updated: 2026-12-02T21:01:24.578Z*  
+*Data from 15 trending reports*

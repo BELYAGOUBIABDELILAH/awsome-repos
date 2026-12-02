@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 13,459 |
-| **Forks** | 🍴 2,721 |
-| **Trending Days** | 24 |
+| **Stars** | ⭐ 13,472 |
+| **Forks** | 🍴 2,730 |
+| **Trending Days** | 25 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Java or anthropic*
+*Similar: Check repositories in Java or agentic-ai*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 24
+- **Trending Days**: 25
 - **Longest Streak**: 12 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`anthropic`](../../topics/anthropic.md) [`chatgpt`](../../topics/chatgpt.md) [`chroma`](../../topics/chroma.md) [`embeddings`](../../topics/embeddings.md) [`gemini`](../../topics/gemini.md) [`gpt`](../../topics/gpt.md) [`huggingface`](../../topics/huggingface.md) [`java`](../../topics/java.md) [`langchain`](../../topics/langchain.md) [`llama`](../../topics/llama.md) [`llm`](../../topics/llm.md) [`llms`](../../topics/llms.md) [`milvus`](../../topics/milvus.md) [`ollama`](../../topics/ollama.md) [`onnx`](../../topics/onnx.md) [`openai`](../../topics/openai.md) [`openai-api`](../../topics/openai-api.md) [`pgvector`](../../topics/pgvector.md) [`pinecone`](../../topics/pinecone.md) [`vector-database`](../../topics/vector-database.md) 
+[`agentic-ai`](../../topics/agentic-ai.md) [`agents`](../../topics/agents.md) [`ai-agents`](../../topics/ai-agents.md) [`anthropic`](../../topics/anthropic.md) [`embeddings`](../../topics/embeddings.md) [`function-calling`](../../topics/function-calling.md) [`gemini`](../../topics/gemini.md) [`generative-ai`](../../topics/generative-ai.md) [`java`](../../topics/java.md) [`jvm`](../../topics/jvm.md) [`langchain`](../../topics/langchain.md) [`llm`](../../topics/llm.md) [`mcp`](../../topics/mcp.md) [`ollama`](../../topics/ollama.md) [`openai`](../../topics/openai.md) [`quarkus`](../../topics/quarkus.md) [`rag`](../../topics/rag.md) [`spring-boot`](../../topics/spring-boot.md) [`tool-calling`](../../topics/tool-calling.md) [`vector-database`](../../topics/vector-database.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Backend Development` `Databases` `Systems Programming` 
+`Artificial Intelligence` `Large Language Models` `Generative AI` `Databases` `Systems Programming` 
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:04.107Z*  
-*Data from 24 trending reports*
+*Last updated: 2026-12-02T21:01:21.629Z*  
+*Data from 25 trending reports*

@@ -1,6 +1,6 @@
 # rusty4444&#x2F;ares
 
-> Ares (formerly Hermes Android) - Android client for Hermes Agent. Chat with your Hermes sessions from a phone or tablet over local Wi-Fi or a private Tailscale network.
+> Ares (formerly Hermes Android): one free, open-source Hermes Agent app for Android, iPhone, iPad, Mac and Windows. Chat with your own Hermes from any screen.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;rusty4444&#x2F;ares) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | MIT |
-| **Stars** | ⭐ 582 |
-| **Forks** | 🍴 107 |
-| **Trending Days** | 12 |
+| **Stars** | ⭐ 610 |
+| **Forks** | 🍴 108 |
+| **Trending Days** | 13 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 19, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 12
+- **Trending Days**: 13
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:07.170Z*  
-*Data from 12 trending reports*
+*Last updated: 2026-12-02T21:01:25.058Z*  
+*Data from 13 trending reports*

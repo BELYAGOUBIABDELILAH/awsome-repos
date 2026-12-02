@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | MIT |
-| **Stars** | ⭐ 96,302 |
-| **Forks** | 🍴 10,707 |
-| **Trending Days** | 69 |
+| **Stars** | ⭐ 96,352 |
+| **Forks** | 🍴 10,706 |
+| **Trending Days** | 70 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 30, 2026 |
+| **Last Seen** | Dec 2, 2026 |
 
 
 ---
@@ -52,7 +52,7 @@
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 69
+- **Trending Days**: 70
 - **Longest Streak**: 15 days
 
 ---
@@ -96,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-11-30T21:01:03.244Z*  
-*Data from 69 trending reports*
+*Last updated: 2026-12-02T21:01:20.625Z*  
+*Data from 70 trending reports*
