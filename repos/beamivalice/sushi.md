@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Zig |
 | **License** | Other |
-| **Stars** | ⭐ 566 |
-| **Forks** | 🍴 51 |
-| **Trending Days** | 12 |
+| **Stars** | ⭐ 591 |
+| **Forks** | 🍴 54 |
+| **Trending Days** | 13 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 20, 2026 |
-| **Last Seen** | Dec 2, 2026 |
+| **Last Seen** | Dec 3, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 12
+- **Trending Days**: 13
 - **Longest Streak**: 11 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:25.063Z*  
-*Data from 12 trending reports*
+*Last updated: 2026-12-03T21:01:19.326Z*  
+*Data from 13 trending reports*

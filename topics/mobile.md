@@ -9,7 +9,7 @@
 - **Total Repositories**: 624
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 13725
+- **Average Stars**: 13727
 
 ---
 
@@ -17,28 +17,28 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,775 | TypeScript |  |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,813 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,085 | PHP |  |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,088 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,888 | Ruby |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,891 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,683 | Scala |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,689 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,709 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,714 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 79,889 | Dart |  |
+| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 79,926 | Dart |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,770 | Clojure |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,781 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,150 | C |  |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,174 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) | ⭐ 28 | Objective-C |  |
@@ -70,34 +70,34 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,775 | TypeScript | 1 |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,813 | TypeScript | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,085 | PHP | 1 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,088 | PHP | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,888 | Ruby | 1 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,891 | Ruby | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,683 | Scala | 1 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,689 | Scala | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,709 | Scala | 1 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,714 | Scala | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 79,889 | Dart | 1 |
+| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 79,926 | Dart | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,770 | Clojure | 1 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,781 | Clojure | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,150 | C | 1 |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,174 | C | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) | ⭐ 28 | Objective-C | 1 |
+| [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) | ⭐ 28 | Objective-C | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | Objective-C | 1 |
+| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | Objective-C | 2 |
 
 ---
 
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-03](../archive/2026/12/2026-12-03.md)
+- 44 repositories trending
+- Top: localsend&#x2F;localsend
+
 ### [2026-12-02](../archive/2026/12/2026-12-02.md)
 - 44 repositories trending
 - Top: localsend&#x2F;localsend
@@ -158,10 +162,6 @@
 - 44 repositories trending
 - Top: localsend&#x2F;localsend
 
-### [2026-11-26](../archive/2026/11/2026-11-26.md)
-- 45 repositories trending
-- Top: localsend&#x2F;localsend
-
 
 ---
 
@@ -171,15 +171,15 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 103 days | 2026-08-01 | 2026-12-02 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 100 days | 2026-08-01 | 2026-12-02 |
-| [gradle/gradle](../repos/gradle/gradle.md) | 96 days | 2026-08-01 | 2026-12-02 |
-| [vlang/v](../repos/vlang/v.md) | 96 days | 2026-08-01 | 2026-12-02 |
-| [joernio/joern](../repos/joernio/joern.md) | 79 days | 2026-08-01 | 2026-12-02 |
+| [apache/spark](../repos/apache/spark.md) | 104 days | 2026-08-01 | 2026-12-03 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 101 days | 2026-08-01 | 2026-12-03 |
+| [gradle/gradle](../repos/gradle/gradle.md) | 97 days | 2026-08-01 | 2026-12-03 |
+| [vlang/v](../repos/vlang/v.md) | 97 days | 2026-08-01 | 2026-12-03 |
+| [joernio/joern](../repos/joernio/joern.md) | 80 days | 2026-08-01 | 2026-12-03 |
 | [vim/vim](../repos/vim/vim.md) | 76 days | 2026-08-01 | 2026-11-18 |
-| [google/promises](../repos/google/promises.md) | 73 days | 2026-08-01 | 2026-12-02 |
+| [google/promises](../repos/google/promises.md) | 74 days | 2026-08-01 | 2026-12-03 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 63 days | 2026-08-01 | 2026-12-03 |
 | [apple/swift-crypto](../repos/apple/swift-crypto.md) | 63 days | 2026-08-01 | 2026-11-14 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 62 days | 2026-08-01 | 2026-12-02 |
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 61 days | 2026-08-01 | 2026-11-18 |
 
 ---
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:17.841Z*
+*Last updated: 2026-12-03T21:01:11.524Z*

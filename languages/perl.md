@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 41
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-02
+- **Last Updated**: 2026-12-03
 
 ---
 
@@ -16,28 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,863 | 2026-08-01 | 79 |
+| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,863 | 2026-08-01 | 80 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 526 | 2026-08-01 | 74 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 527 | 2026-08-01 | 75 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,560 | 2026-08-01 | 63 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,560 | 2026-08-01 | 64 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,718 | 2026-08-01 | 55 |
+| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,719 | 2026-08-01 | 56 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,345 | 2026-08-01 | 83 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,350 | 2026-08-01 | 84 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | ⭐ 276 | 2026-08-02 | 49 |
+| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | ⭐ 276 | 2026-08-02 | 50 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,368 | 2026-08-03 | 53 |
+| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,367 | 2026-08-03 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [docker-library/repo-info](../repos/docker-library/repo-info.md) | ⭐ 613 | 2026-09-12 | 21 |
+| [docker-library/repo-info](../repos/docker-library/repo-info.md) | ⭐ 613 | 2026-09-12 | 22 |
 
 
 ---
@@ -58,19 +58,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,863 | 2026-08-01 | 79 |
+| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,863 | 2026-08-01 | 80 |
 | [so-fancy/diff-so-fancy](../repos/so-fancy/diff-so-fancy.md) | ⭐ 18,090 | 2026-09-07 | 1 |
 | [major/MySQLTuner-perl](../repos/major/MySQLTuner-perl.md) | ⭐ 9,477 | 2026-09-04 | 5 |
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,345 | 2026-08-01 | 83 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,350 | 2026-08-01 | 84 |
 | [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,027 | 2026-08-02 | 37 |
 | [rsnapshot/rsnapshot](../repos/rsnapshot/rsnapshot.md) | ⭐ 3,683 | 2026-09-21 | 1 |
 | [ddclient/ddclient](../repos/ddclient/ddclient.md) | ⭐ 3,517 | 2026-08-10 | 5 |
 | [mojolicious/mojo](../repos/mojolicious/mojo.md) | ⭐ 2,758 | 2026-10-09 | 8 |
 | [szTheory/exifcleaner](../repos/szTheory/exifcleaner.md) | ⭐ 2,680 | 2026-08-01 | 32 |
-| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,368 | 2026-08-03 | 53 |
+| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,367 | 2026-08-03 | 54 |
 | [LMS-Community/slimserver](../repos/LMS-Community/slimserver.md) | ⭐ 1,816 | 2026-08-09 | 16 |
-| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,718 | 2026-08-01 | 55 |
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,560 | 2026-08-01 | 63 |
+| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,719 | 2026-08-01 | 56 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,560 | 2026-08-01 | 64 |
 | [mrash/fwknop](../repos/mrash/fwknop.md) | ⭐ 1,441 | 2026-08-22 | 3 |
 | [brucemiller/LaTeXML](../repos/brucemiller/LaTeXML.md) | ⭐ 1,325 | 2026-11-06 | 2 |
 | [asbru-cm/asbru-cm](../repos/asbru-cm/asbru-cm.md) | ⭐ 1,294 | 2026-08-03 | 3 |
@@ -85,13 +85,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 83 | ⭐ 5,345 | 2026-08-01 | 2026-12-02 |
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | 79 | ⭐ 19,863 | 2026-08-01 | 2026-12-02 |
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 74 | ⭐ 526 | 2026-08-01 | 2026-12-02 |
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | 63 | ⭐ 1,560 | 2026-08-01 | 2026-12-02 |
-| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | 55 | ⭐ 1,718 | 2026-08-01 | 2026-12-02 |
-| [Perl/perl5](../repos/Perl/perl5.md) | 53 | ⭐ 2,368 | 2026-08-03 | 2026-12-02 |
-| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | 49 | ⭐ 276 | 2026-08-02 | 2026-12-02 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 84 | ⭐ 5,350 | 2026-08-01 | 2026-12-03 |
+| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | 80 | ⭐ 19,863 | 2026-08-01 | 2026-12-03 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 75 | ⭐ 527 | 2026-08-01 | 2026-12-03 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | 64 | ⭐ 1,560 | 2026-08-01 | 2026-12-03 |
+| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | 56 | ⭐ 1,719 | 2026-08-01 | 2026-12-03 |
+| [Perl/perl5](../repos/Perl/perl5.md) | 54 | ⭐ 2,367 | 2026-08-03 | 2026-12-03 |
+| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | 50 | ⭐ 276 | 2026-08-02 | 2026-12-03 |
 | [holzschu/a-shell](../repos/holzschu/a-shell.md) | 37 | ⭐ 4,027 | 2026-08-02 | 2026-11-18 |
 | [znuny/Znuny](../repos/znuny/Znuny.md) | 32 | ⭐ 613 | 2026-08-01 | 2026-11-15 |
 | [szTheory/exifcleaner](../repos/szTheory/exifcleaner.md) | 32 | ⭐ 2,680 | 2026-08-01 | 2026-09-14 |
@@ -144,4 +144,4 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:18.208Z*
+*Last updated: 2026-12-03T21:01:11.930Z*

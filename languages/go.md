@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 354
+- **Total Repositories**: 355
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-11-13
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 58,842 | 2026-08-01 | 42 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,006 | 2026-08-01 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 8,722 | 2026-08-02 | 40 |
+| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 8,749 | 2026-08-02 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,325 | 2026-08-04 | 30 |
+| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,358 | 2026-08-04 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [getarcaneapp/arcane](../repos/getarcaneapp/arcane.md) | ⭐ 10,786 | 2026-08-06 | 21 |
+| [getarcaneapp/arcane](../repos/getarcaneapp/arcane.md) | ⭐ 10,809 | 2026-08-06 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 35,545 | 2026-08-06 | 31 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 35,635 | 2026-08-06 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [putyy/res-downloader](../repos/putyy/res-downloader.md) | ⭐ 21,704 | 2026-08-10 | 17 |
+| [putyy/res-downloader](../repos/putyy/res-downloader.md) | ⭐ 21,720 | 2026-08-10 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nats-io/nats-server](../repos/nats-io/nats-server.md) | ⭐ 21,293 | 2026-08-11 | 21 |
+| [nats-io/nats-server](../repos/nats-io/nats-server.md) | ⭐ 21,307 | 2026-08-11 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | ⭐ 13,533 | 2026-08-19 | 25 |
+| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | ⭐ 13,547 | 2026-08-19 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Autumn-27/ScopeSentry](../repos/Autumn-27/ScopeSentry.md) | ⭐ 2,779 | 2026-10-11 | 17 |
+| [Autumn-27/ScopeSentry](../repos/Autumn-27/ScopeSentry.md) | ⭐ 2,792 | 2026-10-11 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,112 | 2026-11-09 | 17 |
+| [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,138 | 2026-11-09 | 18 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [qax-os/excelize](../repos/qax-os/excelize.md) | ⭐ 21,095 | 2026-11-03 | Go language library for reading and writing Microsoft Excel™ (XLAM &#x2F; XLSM &#x2F; XLSX &#x2F; XLTM &#x2F; XLTX) s... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [gdy666/lucky](../repos/gdy666/lucky.md) | ⭐ 8,327 | 2026-11-03 | 软硬路由公网神器,ipv6&#x2F;ipv4 端口转发,反向代理,DDNS,WOL,ipv4 stun内网穿透,cron,acme,rclone,ftp,webdav,filebrowser |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [influxdata/telegraf](../repos/influxdata/telegraf.md) | ⭐ 17,895 | 2026-11-04 | Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [grafana/mimir](../repos/grafana/mimir.md) | ⭐ 5,277 | 2026-11-06 | Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage f... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [google-gemini/gemini-api-cli](../repos/google-gemini/gemini-api-cli.md) | ⭐ 469 | 2026-11-07 | An (experimental) CLI for the Gemini API |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,138 | 2026-11-09 | Secure, Fast, and Extensible Sandbox runtime for AI agents. |
 
 
 ---
@@ -102,7 +102,7 @@
 | [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 67,560 | 2026-08-11 | 9 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 58,842 | 2026-08-01 | 42 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,006 | 2026-08-01 | 43 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 54,160 | 2026-08-20 | 24 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,668 | 2026-08-22 | 7 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 52,173 | 2026-08-01 | 24 |
@@ -115,14 +115,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | 42 | ⭐ 58,842 | 2026-08-01 | 2026-12-02 |
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 40 | ⭐ 8,722 | 2026-08-02 | 2026-12-02 |
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 31 | ⭐ 35,545 | 2026-08-06 | 2026-12-02 |
-| [gastownhall/beads](../repos/gastownhall/beads.md) | 30 | ⭐ 29,325 | 2026-08-04 | 2026-12-02 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | 43 | ⭐ 59,006 | 2026-08-01 | 2026-12-03 |
+| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 41 | ⭐ 8,749 | 2026-08-02 | 2026-12-03 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 32 | ⭐ 35,635 | 2026-08-06 | 2026-12-03 |
+| [gastownhall/beads](../repos/gastownhall/beads.md) | 31 | ⭐ 29,358 | 2026-08-04 | 2026-12-03 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 29 | ⭐ 37,394 | 2026-08-01 | 2026-11-13 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 28 | ⭐ 186,884 | 2026-08-01 | 2026-11-13 |
-| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 25 | ⭐ 13,533 | 2026-08-19 | 2026-12-02 |
+| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 24 | ⭐ 52,173 | 2026-08-01 | 2026-11-18 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 24 | ⭐ 54,160 | 2026-08-20 | 2026-11-18 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:18.159Z*
+*Last updated: 2026-12-03T21:01:11.881Z*

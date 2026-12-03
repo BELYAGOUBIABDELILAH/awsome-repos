@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:01:25.616Z",
+  "generated_at": "2026-12-03T21:01:19.890Z",
   "total_count": 100,
   "repositories": [
     {
@@ -117,10 +117,10 @@
       "full_name": "firecrawl/firecrawl",
       "owner": "firecrawl",
       "name": "firecrawl",
-      "stars": 215281,
+      "stars": 216159,
       "language": "TypeScript",
       "first_seen": "2026-08-07",
-      "trending_days": 21
+      "trending_days": 22
     },
     {
       "rank": 13,
@@ -137,10 +137,10 @@
       "full_name": "ossu/computer-science",
       "owner": "ossu",
       "name": "computer-science",
-      "stars": 211844,
+      "stars": 212128,
       "language": "HTML",
       "first_seen": "2026-08-03",
-      "trending_days": 38
+      "trending_days": 39
     },
     {
       "rank": 15,
@@ -167,10 +167,10 @@
       "full_name": "microsoft/markitdown",
       "owner": "microsoft",
       "name": "markitdown",
-      "stars": 199495,
+      "stars": 199662,
       "language": "Python",
       "first_seen": "2026-09-07",
-      "trending_days": 16
+      "trending_days": 17
     },
     {
       "rank": 18,
@@ -287,10 +287,10 @@
       "full_name": "github/spec-kit",
       "owner": "github",
       "name": "spec-kit",
-      "stars": 153493,
+      "stars": 153674,
       "language": "Python",
       "first_seen": "2026-08-14",
-      "trending_days": 26
+      "trending_days": 27
     },
     {
       "rank": 30,
@@ -467,10 +467,10 @@
       "full_name": "earendil-works/pi",
       "owner": "earendil-works",
       "name": "pi",
-      "stars": 125283,
+      "stars": 125467,
       "language": "TypeScript",
       "first_seen": "2026-08-07",
-      "trending_days": 25
+      "trending_days": 26
     },
     {
       "rank": 48,
@@ -507,10 +507,10 @@
       "full_name": "2dust/v2rayN",
       "owner": "2dust",
       "name": "v2rayN",
-      "stars": 121967,
+      "stars": 122049,
       "language": "C#",
       "first_seen": "2026-08-02",
-      "trending_days": 49
+      "trending_days": 50
     },
     {
       "rank": 52,
@@ -737,10 +737,10 @@
       "full_name": "localsend/localsend",
       "owner": "localsend",
       "name": "localsend",
-      "stars": 101938,
+      "stars": 102103,
       "language": "Dart",
       "first_seen": "2026-08-02",
-      "trending_days": 57
+      "trending_days": 58
     },
     {
       "rank": 75,
@@ -817,10 +817,10 @@
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96352,
+      "stars": 96364,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 70
+      "trending_days": 71
     },
     {
       "rank": 83,

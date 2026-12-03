@@ -1,6 +1,6 @@
 # mvanhorn&#x2F;last30days-skill
 
-> AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+> The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;mvanhorn&#x2F;last30days-skill) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 79,496 |
-| **Forks** | 🍴 7,248 |
-| **Trending Days** | 26 |
+| **Stars** | ⭐ 80,166 |
+| **Forks** | 🍴 7,379 |
+| **Trending Days** | 27 |
 | **Peak Rank** | #2 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 2, 2026 |
+| **Last Seen** | Dec 3, 2026 |
 
 
 ---
@@ -43,7 +43,6 @@
 
 ## Trending Timeline
 
-**Nov 22, 2026** — Rank #10 (+673 ⭐)  
 **Nov 23, 2026** — Rank #10 (+790 ⭐)  
 **Nov 24, 2026** — Rank #10 (+695 ⭐)  
 **Nov 25, 2026** — Rank #10 (+950 ⭐)  
@@ -53,11 +52,12 @@
 **Nov 29, 2026** — Rank #10 (+556 ⭐)  
 **Nov 30, 2026** — Rank #10 (+768 ⭐)  
 **Dec 2, 2026** — Rank #10 (+691 ⭐)  
+**Dec 3, 2026** — Rank #10 (+687 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #2
-- **Trending Days**: 26
+- **Trending Days**: 27
 - **Longest Streak**: 15 days
 
 ---
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:20.373Z*  
-*Data from 26 trending reports*
+*Last updated: 2026-12-03T21:01:14.208Z*  
+*Data from 27 trending reports*

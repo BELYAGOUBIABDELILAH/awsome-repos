@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:01:25.665Z",
+  "generated_at": "2026-12-03T21:01:19.940Z",
   "total_topics": 100,
   "topics": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "topic": "llm",
-      "repository_count": 209,
+      "repository_count": 211,
       "percentage": 4.5
     },
     {
@@ -29,7 +29,7 @@
     },
     {
       "topic": "mcp",
-      "repository_count": 175,
+      "repository_count": 176,
       "percentage": 3.7
     },
     {
@@ -104,12 +104,12 @@
     },
     {
       "topic": "security",
-      "repository_count": 104,
+      "repository_count": 105,
       "percentage": 2.2
     },
     {
       "topic": "cli",
-      "repository_count": 102,
+      "repository_count": 103,
       "percentage": 2.2
     },
     {
@@ -164,8 +164,8 @@
     },
     {
       "topic": "ai-agent",
-      "repository_count": 77,
-      "percentage": 1.6
+      "repository_count": 78,
+      "percentage": 1.7
     },
     {
       "topic": "react",
@@ -233,12 +233,12 @@
       "percentage": 1.2
     },
     {
-      "topic": "vue",
-      "repository_count": 55,
+      "topic": "rag",
+      "repository_count": 56,
       "percentage": 1.2
     },
     {
-      "topic": "rag",
+      "topic": "vue",
       "repository_count": 55,
       "percentage": 1.2
     },
@@ -248,12 +248,12 @@
       "percentage": 1.2
     },
     {
-      "topic": "agentic-ai",
-      "repository_count": 54,
+      "topic": "mcp-server",
+      "repository_count": 55,
       "percentage": 1.2
     },
     {
-      "topic": "mcp-server",
+      "topic": "agentic-ai",
       "repository_count": 54,
       "percentage": 1.2
     },
@@ -398,14 +398,14 @@
       "percentage": 0.8
     },
     {
-      "topic": "awesome-list",
+      "topic": "markdown",
       "repository_count": 36,
       "percentage": 0.8
     },
     {
-      "topic": "markdown",
-      "repository_count": 35,
-      "percentage": 0.7
+      "topic": "awesome-list",
+      "repository_count": 36,
+      "percentage": 0.8
     },
     {
       "topic": "chatgpt",
@@ -458,6 +458,11 @@
       "percentage": 0.7
     },
     {
+      "topic": "security-tools",
+      "repository_count": 32,
+      "percentage": 0.7
+    },
+    {
       "topic": "http",
       "repository_count": 31,
       "percentage": 0.7
@@ -489,11 +494,6 @@
     },
     {
       "topic": "cncf",
-      "repository_count": 31,
-      "percentage": 0.7
-    },
-    {
-      "topic": "security-tools",
       "repository_count": 31,
       "percentage": 0.7
     },

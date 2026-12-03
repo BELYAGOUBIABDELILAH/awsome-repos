@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 58,775 |
-| **Forks** | 🍴 5,921 |
-| **Trending Days** | 18 |
+| **Stars** | ⭐ 58,813 |
+| **Forks** | 🍴 5,923 |
+| **Trending Days** | 19 |
 | **Peak Rank** | #13 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 2, 2026 |
+| **Last Seen** | Dec 3, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #13
-- **Trending Days**: 18
+- **Trending Days**: 19
 - **Longest Streak**: 13 days
 
 ---
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:20.427Z*  
-*Data from 18 trending reports*
+*Last updated: 2026-12-03T21:01:14.259Z*  
+*Data from 19 trending reports*

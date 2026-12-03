@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 126
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-02
+- **Last Updated**: 2026-12-03
 
 ---
 
@@ -16,28 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | ⭐ 9,303 | 2026-08-01 | 23 |
+| [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | ⭐ 9,314 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,621 | 2026-08-01 | 38 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,635 | 2026-08-01 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 211,844 | 2026-08-03 | 38 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 212,128 | 2026-08-03 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aoaostar/legado](../repos/aoaostar/legado.md) | ⭐ 8,185 | 2026-09-07 | 20 |
+| [aoaostar/legado](../repos/aoaostar/legado.md) | ⭐ 8,235 | 2026-09-07 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | ⭐ 17,327 | 2026-09-14 | 24 |
+| [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | ⭐ 17,341 | 2026-09-14 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [plannotator/effective-html](../repos/plannotator/effective-html.md) | ⭐ 4,373 | 2026-11-06 | 17 |
+| [plannotator/effective-html](../repos/plannotator/effective-html.md) | ⭐ 4,376 | 2026-11-06 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [projectcontour/contour](../repos/projectcontour/contour.md) | ⭐ 3,975 | 2026-11-19 | 13 |
+| [projectcontour/contour](../repos/projectcontour/contour.md) | ⭐ 3,975 | 2026-11-19 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [paullarionov/claude-certified-architect](../repos/paullarionov/claude-certified-architect.md) | ⭐ 5,536 | 2026-11-25 | 7 |
+| [paullarionov/claude-certified-architect](../repos/paullarionov/claude-certified-architect.md) | ⭐ 5,548 | 2026-11-25 | 8 |
 
 
 ---
@@ -46,16 +46,10 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [ProletRevDicta/Prolet](../repos/ProletRevDicta/Prolet.md) | ⭐ 1,865 | 2026-11-03 | Historical documents (in Chinese) about the GPCR (Thanks Comrade RC MR HR etc.) |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Azure/Azure-Sentinel](../repos/Azure/Azure-Sentinel.md) | ⭐ 6,249 | 2026-11-03 | Cloud-native SIEM for intelligent security analytics for your entire enterprise. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [alshedivat/al-folio](../repos/alshedivat/al-folio.md) | ⭐ 16,310 | 2026-11-04 | A beautiful, simple, clean, and responsive Jekyll theme for academics |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [plannotator/effective-html](../repos/plannotator/effective-html.md) | ⭐ 4,373 | 2026-11-06 | Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams. |
+| [plannotator/effective-html](../repos/plannotator/effective-html.md) | ⭐ 4,376 | 2026-11-06 | Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [naveedharri/baalda](../repos/naveedharri/baalda.md) | ⭐ 287 | 2026-11-06 | The team second brain. Plain Markdown files on your disk, edited together in real time, and read ... |
@@ -74,6 +68,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [fanhao375/microduck-replica](../repos/fanhao375/microduck-replica.md) | ⭐ 1,657 | 2026-11-11 | Microduck 复刻：飞特 HD-1910 整机已实机验证（站立、行走、前滚翻起身）。镜像、Studio 网页中控、CAD&#x2F;BOM、装配教程、电路工程与训练平台 | Microduck ro... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 75,766 | 2026-11-13 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 149 | 2026-11-13 | GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team for especially restri... |
 
 
 ---
@@ -82,11 +82,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 211,844 | 2026-08-03 | 38 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 212,128 | 2026-08-03 | 39 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 141,705 | 2026-08-08 | 18 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 76,773 | 2026-08-19 | 10 |
 | [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 75,766 | 2026-11-13 | 2 |
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,621 | 2026-08-01 | 38 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,635 | 2026-08-01 | 39 |
 | [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,685 | 2026-08-01 | 11 |
 | [cathrynlavery/diagram-design](../repos/cathrynlavery/diagram-design.md) | ⭐ 43,224 | 2026-08-12 | 13 |
 | [QSCTech/zju-icicles](../repos/QSCTech/zju-icicles.md) | ⭐ 41,365 | 2026-09-03 | 5 |
@@ -109,11 +109,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 38 | ⭐ 69,621 | 2026-08-01 | 2026-12-02 |
-| [ossu/computer-science](../repos/ossu/computer-science.md) | 38 | ⭐ 211,844 | 2026-08-03 | 2026-12-02 |
-| [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 24 | ⭐ 17,327 | 2026-09-14 | 2026-12-02 |
-| [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 23 | ⭐ 9,303 | 2026-08-01 | 2026-12-02 |
-| [aoaostar/legado](../repos/aoaostar/legado.md) | 20 | ⭐ 8,185 | 2026-09-07 | 2026-12-02 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 39 | ⭐ 69,635 | 2026-08-01 | 2026-12-03 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | 39 | ⭐ 212,128 | 2026-08-03 | 2026-12-03 |
+| [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
+| [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
+| [aoaostar/legado](../repos/aoaostar/legado.md) | 21 | ⭐ 8,235 | 2026-09-07 | 2026-12-03 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | 19 | ⭐ 30,053 | 2026-08-04 | 2026-11-18 |
 | [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 18 | ⭐ 10,131 | 2026-08-01 | 2026-11-07 |
 | [averygan/reclip](../repos/averygan/reclip.md) | 18 | ⭐ 11,040 | 2026-08-03 | 2026-10-28 |
@@ -227,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:18.166Z*
+*Last updated: 2026-12-03T21:01:11.888Z*

@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 238
+**Gems Found**: 229
 
 ---
 
@@ -19,7 +19,7 @@
 |---|---|
 | ⭐ **Stars** | 1,024 |
 | 💻 **Language** | C++ |
-| 🏆 **Gem Score** | 88/100 |
+| 🏆 **Gem Score** | 87/100 |
 | 📈 **Trending Days** | 5 |
 | 📅 **First Seen** | Sep 3, 2026 |
 
@@ -91,27 +91,7 @@
 
 ---
 
-### 5. [huangruiteng&#x2F;loopx](../../repos/huangruiteng/loopx.md)
-
-**Long-horizon agent control plane for durable, governed work across Codex, Claude Code, and other harnesses.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,605 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 80/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Aug 4, 2026 |
-
-**Why it's a gem**: High growth velocity (+658 stars&#x2F;day) • Trending 6 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/huangruiteng/loopx.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;huangruiteng&#x2F;loopx)
-
----
-
-### 6. [alielsokary&#x2F;CaskHub](../../repos/alielsokary/CaskHub.md)
+### 5. [alielsokary&#x2F;CaskHub](../../repos/alielsokary/CaskHub.md)
 
 **Native GUI for Homebrew Casks**
 
@@ -128,6 +108,26 @@
 **Best for**: 
 
 [View Passport](../../repos/alielsokary/CaskHub.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;alielsokary&#x2F;CaskHub)
+
+---
+
+### 6. [huangruiteng&#x2F;loopx](../../repos/huangruiteng/loopx.md)
+
+**Long-horizon agent control plane for durable, governed work across Codex, Claude Code, and other harnesses.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 5,605 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 79/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Aug 4, 2026 |
+
+**Why it's a gem**: High growth velocity (+658 stars&#x2F;day) • Trending 6 times • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/huangruiteng/loopx.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;huangruiteng&#x2F;loopx)
 
 ---
 
@@ -259,7 +259,7 @@
 |---|---|
 | ⭐ **Stars** | 9,651 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 76/100 |
+| 🏆 **Gem Score** | 75/100 |
 | 📈 **Trending Days** | 5 |
 | 📅 **First Seen** | Aug 12, 2026 |
 
@@ -271,27 +271,7 @@
 
 ---
 
-### 14. [huggingface&#x2F;funes](../../repos/huggingface/funes.md)
-
-**Durable, searchable memory of your past agent sessions.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 342 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 76/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 7, 2026 |
-
-**Why it's a gem**: High growth velocity (+46 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/huggingface/funes.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;huggingface&#x2F;funes)
-
----
-
-### 15. [aipoch&#x2F;open-science](../../repos/aipoch/open-science.md)
+### 14. [aipoch&#x2F;open-science](../../repos/aipoch/open-science.md)
 
 **The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python&#x2F;R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.**
 
@@ -311,27 +291,27 @@
 
 ---
 
-### 16. [crivion&#x2F;laranode](../../repos/crivion/laranode.md)
+### 15. [huggingface&#x2F;funes](../../repos/huggingface/funes.md)
 
-**Free Hosting Panel - Easily manage your VPS&#x2F;dedicated machine with Laranode (a cPanel&#x2F;Plesk alternative) **
+**Durable, searchable memory of your past agent sessions.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1,493 |
-| 💻 **Language** | PHP |
+| ⭐ **Stars** | 342 |
+| 💻 **Language** | Rust |
 | 🏆 **Gem Score** | 75/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 20, 2026 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 7, 2026 |
 
-**Why it's a gem**: High growth velocity (+227 stars&#x2F;day) • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+46 stars&#x2F;day) • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/crivion/laranode.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;crivion&#x2F;laranode)
+[View Passport](../../repos/huggingface/funes.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;huggingface&#x2F;funes)
 
 ---
 
-### 17. [cobusgreyling&#x2F;loop-engineering](../../repos/cobusgreyling/loop-engineering.md)
+### 16. [cobusgreyling&#x2F;loop-engineering](../../repos/cobusgreyling/loop-engineering.md)
 
 **Practical patterns, starters &amp; CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (inspired by Addy Osmani and Boris Cherny). Includes loop-audit, loop-init, loop-cost.**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [Sumanth077&#x2F;Hands-On-AI-Engineering](../../repos/Sumanth077/Hands-On-AI-Engineering.md)
+### 17. [Sumanth077&#x2F;Hands-On-AI-Engineering](../../repos/Sumanth077/Hands-On-AI-Engineering.md)
 
 **A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.**
 
@@ -371,27 +351,27 @@
 
 ---
 
-### 19. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 18. [crivion&#x2F;laranode](../../repos/crivion/laranode.md)
 
-**Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
+**Free Hosting Panel - Easily manage your VPS&#x2F;dedicated machine with Laranode (a cPanel&#x2F;Plesk alternative) **
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4,477 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 73/100 |
-| 📈 **Trending Days** | 11 |
-| 📅 **First Seen** | Aug 2, 2026 |
+| ⭐ **Stars** | 1,493 |
+| 💻 **Language** | PHP |
+| 🏆 **Gem Score** | 74/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 20, 2026 |
 
-**Why it's a gem**: Trending 11 times • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+227 stars&#x2F;day) • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/embabel/embabel-agent.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;embabel&#x2F;embabel-agent)
+[View Passport](../../repos/crivion/laranode.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;crivion&#x2F;laranode)
 
 ---
 
-### 20. [FB208&#x2F;OpenBidKit_Yibiao](../../repos/FB208/OpenBidKit_Yibiao.md)
+### 19. [FB208&#x2F;OpenBidKit_Yibiao](../../repos/FB208/OpenBidKit_Yibiao.md)
 
 **开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用**
 
@@ -411,6 +391,26 @@
 
 ---
 
+### 20. [raine&#x2F;workmux](../../repos/raine/workmux.md)
+
+**git worktrees + tmux windows for zero-friction parallel dev**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,581 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 73/100 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Sep 1, 2026 |
+
+**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 4 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/raine/workmux.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;raine&#x2F;workmux)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-02T21:01:25.383Z*  
+*Generated: 2026-12-03T21:01:19.657Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | ⭐ 17,119 | 2026-08-01 | 25 |
+| [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | ⭐ 17,127 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [php/php-src](../repos/php/php-src.md) | ⭐ 41,889 | 2026-08-01 | 27 |
+| [php/php-src](../repos/php/php-src.md) | ⭐ 41,890 | 2026-08-01 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,150 | 2026-08-01 | 56 |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,174 | 2026-08-01 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nginx/nginx](../repos/nginx/nginx.md) | ⭐ 34,250 | 2026-08-02 | 22 |
+| [nginx/nginx](../repos/nginx/nginx.md) | ⭐ 34,343 | 2026-08-02 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flipperdevices/flipperzero-firmware](../repos/flipperdevices/flipperzero-firmware.md) | ⭐ 17,088 | 2026-08-03 | 16 |
+| [flipperdevices/flipperzero-firmware](../repos/flipperdevices/flipperzero-firmware.md) | ⭐ 17,099 | 2026-08-03 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,243 | 2026-08-06 | 44 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,252 | 2026-08-06 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [madler/zlib](../repos/madler/zlib.md) | ⭐ 7,313 | 2026-08-07 | 28 |
+| [madler/zlib](../repos/madler/zlib.md) | ⭐ 7,326 | 2026-08-07 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [espressif/esp-idf](../repos/espressif/esp-idf.md) | ⭐ 19,659 | 2026-08-12 | 24 |
+| [espressif/esp-idf](../repos/espressif/esp-idf.md) | ⭐ 19,668 | 2026-08-12 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pgvector/pgvector](../repos/pgvector/pgvector.md) | ⭐ 23,907 | 2026-08-12 | 25 |
+| [pgvector/pgvector](../repos/pgvector/pgvector.md) | ⭐ 23,918 | 2026-08-12 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meta/zstd](../repos/meta/zstd.md) | ⭐ 28,430 | 2026-11-07 | 14 |
+| [meta/zstd](../repos/meta/zstd.md) | ⭐ 28,453 | 2026-11-07 | 15 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [YizhengWw/HachimoDock](../repos/YizhengWw/HachimoDock.md) | ⭐ 853 | 2026-11-03 | A desktop pet that reacts to your Claude Code sessions in real-time — thinking, typing,  juggling... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [FareedKhan-dev/kimi-k3-in-c](../repos/FareedKhan-dev/kimi-k3-in-c.md) | ⭐ 11,318 | 2026-11-04 | A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C... |
@@ -67,7 +64,7 @@
 | [openssh/openssh-portable](../repos/openssh/openssh-portable.md) | ⭐ 4,098 | 2026-11-06 | Portable OpenSSH |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [meta/zstd](../repos/meta/zstd.md) | ⭐ 28,430 | 2026-11-07 | Zstandard - Fast real-time compression algorithm |
+| [meta/zstd](../repos/meta/zstd.md) | ⭐ 28,453 | 2026-11-07 | Zstandard - Fast real-time compression algorithm |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [zeldaret/oot](../repos/zeldaret/oot.md) | ⭐ 5,711 | 2026-11-07 | Decompilation of The Legend of Zelda: Ocarina of Time |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [aircrack-ng/aircrack-ng](../repos/aircrack-ng/aircrack-ng.md) | ⭐ 7,928 | 2026-11-17 | WiFi security auditing tools suite |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 2,571 | 2026-11-19 | A free Windows-compatible Operating System |
 
 
 ---
@@ -96,12 +96,12 @@
 | [git/git](../repos/git/git.md) | ⭐ 64,135 | 2026-08-05 | 10 |
 | [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 51,088 | 2026-09-01 | 26 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | ⭐ 48,774 | 2026-08-07 | 27 |
-| [php/php-src](../repos/php/php-src.md) | ⭐ 41,889 | 2026-08-01 | 27 |
+| [php/php-src](../repos/php/php-src.md) | ⭐ 41,890 | 2026-08-01 | 28 |
 | [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,334 | 2026-08-08 | 5 |
 | [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 37,982 | 2026-08-02 | 11 |
 | [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 35,813 | 2026-08-04 | 10 |
 | [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,019 | 2026-08-03 | 9 |
-| [nginx/nginx](../repos/nginx/nginx.md) | ⭐ 34,250 | 2026-08-02 | 22 |
+| [nginx/nginx](../repos/nginx/nginx.md) | ⭐ 34,343 | 2026-08-02 | 23 |
 | [valinet/ExplorerPatcher](../repos/valinet/ExplorerPatcher.md) | ⭐ 34,217 | 2026-09-06 | 5 |
 | [kingToolbox/WindTerm](../repos/kingToolbox/WindTerm.md) | ⭐ 32,509 | 2026-08-01 | 6 |
 | [lizongying/my-tv](../repos/lizongying/my-tv.md) | ⭐ 31,960 | 2026-08-17 | 2 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | 56 | ⭐ 18,150 | 2026-08-01 | 2026-12-02 |
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 44 | ⭐ 17,243 | 2026-08-06 | 2026-12-02 |
-| [madler/zlib](../repos/madler/zlib.md) | 28 | ⭐ 7,313 | 2026-08-07 | 2026-12-02 |
-| [php/php-src](../repos/php/php-src.md) | 27 | ⭐ 41,889 | 2026-08-01 | 2026-12-02 |
+| [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 | ⭐ 18,174 | 2026-08-01 | 2026-12-03 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 45 | ⭐ 17,252 | 2026-08-06 | 2026-12-03 |
+| [madler/zlib](../repos/madler/zlib.md) | 29 | ⭐ 7,326 | 2026-08-07 | 2026-12-03 |
+| [php/php-src](../repos/php/php-src.md) | 28 | ⭐ 41,890 | 2026-08-01 | 2026-12-03 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | 27 | ⭐ 48,774 | 2026-08-07 | 2026-11-17 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | 26 | ⭐ 140,879 | 2026-08-01 | 2026-11-11 |
+| [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | 26 | ⭐ 17,127 | 2026-08-01 | 2026-12-03 |
+| [pgvector/pgvector](../repos/pgvector/pgvector.md) | 26 | ⭐ 23,918 | 2026-08-12 | 2026-12-03 |
 | [JustVugg/colibri](../repos/JustVugg/colibri.md) | 26 | ⭐ 51,088 | 2026-09-01 | 2026-11-14 |
-| [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | 25 | ⭐ 17,119 | 2026-08-01 | 2026-12-02 |
-| [pgvector/pgvector](../repos/pgvector/pgvector.md) | 25 | ⭐ 23,907 | 2026-08-12 | 2026-12-02 |
-| [espressif/esp-idf](../repos/espressif/esp-idf.md) | 24 | ⭐ 19,659 | 2026-08-12 | 2026-12-02 |
+| [espressif/esp-idf](../repos/espressif/esp-idf.md) | 25 | ⭐ 19,668 | 2026-08-12 | 2026-12-03 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:18.112Z*
+*Last updated: 2026-12-03T21:01:11.831Z*

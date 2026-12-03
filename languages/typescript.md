@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 335
+- **Total Repositories**: 336
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 21,046 | 2026-08-01 | 39 |
+| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 21,348 | 2026-08-01 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,775 | 2026-08-01 | 18 |
+| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,813 | 2026-08-01 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | ⭐ 79,431 | 2026-08-01 | 40 |
+| [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | ⭐ 79,497 | 2026-08-01 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 215,281 | 2026-08-07 | 21 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | 2026-08-07 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,283 | 2026-08-07 | 25 |
+| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [twentyhq/twenty](../repos/twentyhq/twenty.md) | ⭐ 61,817 | 2026-08-12 | 21 |
+| [twentyhq/twenty](../repos/twentyhq/twenty.md) | ⭐ 61,861 | 2026-08-12 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | ⭐ 15,653 | 2026-08-22 | 25 |
+| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | ⭐ 16,074 | 2026-08-22 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mastra-ai/mastra](../repos/mastra-ai/mastra.md) | ⭐ 29,973 | 2026-08-25 | 15 |
+| [mastra-ai/mastra](../repos/mastra-ai/mastra.md) | ⭐ 29,995 | 2026-08-25 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tianma-if/edgeever](../repos/tianma-if/edgeever.md) | ⭐ 3,879 | 2026-08-27 | 15 |
+| [tianma-if/edgeever](../repos/tianma-if/edgeever.md) | ⭐ 3,931 | 2026-08-27 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [solidjs/solid](../repos/solidjs/solid.md) | ⭐ 37,074 | 2026-09-09 | 16 |
+| [solidjs/solid](../repos/solidjs/solid.md) | ⭐ 37,083 | 2026-09-09 | 17 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [spotify/portal-ai-plugins](../repos/spotify/portal-ai-plugins.md) | ⭐ 3,148 | 2026-11-03 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [jo-duchan/tapflow](../repos/jo-duchan/tapflow.md) | ⭐ 1,587 | 2026-11-04 | Self-hosted iOS &amp; Android simulator streaming for the whole team |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [chaitin/MonkeyCode](../repos/chaitin/MonkeyCode.md) | ⭐ 5,090 | 2026-11-07 | 企业级 AI 办公工作台 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Unleash/unleash](../repos/Unleash/unleash.md) | ⭐ 14,168 | 2026-11-07 | Open-source feature management platform |
 
 
 ---
@@ -89,7 +89,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 440,692 | 2026-10-06 | 11 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 215,281 | 2026-08-07 | 21 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | 2026-08-07 | 22 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
@@ -98,7 +98,7 @@
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 140,636 | 2026-08-02 | 19 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 127,723 | 2026-08-11 | 26 |
-| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,283 | 2026-08-07 | 25 |
+| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 118,331 | 2026-08-17 | 5 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 110,330 | 2026-08-02 | 11 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 40 | ⭐ 79,431 | 2026-08-01 | 2026-12-02 |
-| [cursor/plugins](../repos/cursor/plugins.md) | 39 | ⭐ 21,046 | 2026-08-01 | 2026-12-02 |
+| [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
+| [cursor/plugins](../repos/cursor/plugins.md) | 40 | ⭐ 21,348 | 2026-08-01 | 2026-12-03 |
+| [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 26 | ⭐ 127,723 | 2026-08-11 | 2026-11-17 |
-| [earendil-works/pi](../repos/earendil-works/pi.md) | 25 | ⭐ 125,283 | 2026-08-07 | 2026-12-02 |
-| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 25 | ⭐ 15,653 | 2026-08-22 | 2026-12-02 |
+| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 26 | ⭐ 16,074 | 2026-08-22 | 2026-12-03 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 22 | ⭐ 54,008 | 2026-08-07 | 2026-11-17 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | 22 | ⭐ 216,159 | 2026-08-07 | 2026-12-03 |
+| [twentyhq/twenty](../repos/twentyhq/twenty.md) | 22 | ⭐ 61,861 | 2026-08-12 | 2026-12-03 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 21 | ⭐ 154,905 | 2026-08-07 | 2026-11-07 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | 21 | ⭐ 215,281 | 2026-08-07 | 2026-12-02 |
-| [twentyhq/twenty](../repos/twentyhq/twenty.md) | 21 | ⭐ 61,817 | 2026-08-12 | 2026-12-02 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:18.242Z*
+*Last updated: 2026-12-03T21:01:11.967Z*

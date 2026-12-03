@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 74,760 |
-| **Forks** | 🍴 9,910 |
-| **Trending Days** | 19 |
+| **Stars** | ⭐ 75,251 |
+| **Forks** | 🍴 9,968 |
+| **Trending Days** | 20 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Sep 1, 2026 |
-| **Last Seen** | Dec 2, 2026 |
+| **Last Seen** | Dec 3, 2026 |
 
 
 ---
@@ -43,7 +43,6 @@
 
 ## Trending Timeline
 
-**Nov 22, 2026** — Rank #4 (+473 ⭐)  
 **Nov 23, 2026** — Rank #4 (+828 ⭐)  
 **Nov 24, 2026** — Rank #4 (+727 ⭐)  
 **Nov 25, 2026** — Rank #4 (+828 ⭐)  
@@ -53,11 +52,12 @@
 **Nov 29, 2026** — Rank #4 (+355 ⭐)  
 **Nov 30, 2026** — Rank #4 (+683 ⭐)  
 **Dec 2, 2026** — Rank #4 (+557 ⭐)  
+**Dec 3, 2026** — Rank #4 (+512 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 19
+- **Trending Days**: 20
 - **Longest Streak**: 14 days
 
 ---
@@ -82,7 +82,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Very Active | Updated within last week |
+| **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:23.257Z*  
-*Data from 19 trending reports*
+*Last updated: 2026-12-03T21:01:17.307Z*  
+*Data from 20 trending reports*

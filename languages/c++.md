@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,889 | 2026-08-01 | 29 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,901 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [espressif/esp-dl](../repos/espressif/esp-dl.md) | ⭐ 1,247 | 2026-08-01 | 55 |
+| [espressif/esp-dl](../repos/espressif/esp-dl.md) | ⭐ 1,250 | 2026-08-01 | 56 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/perfetto](../repos/google/perfetto.md) | ⭐ 6,883 | 2026-08-07 | 20 |
+| [google/perfetto](../repos/google/perfetto.md) | ⭐ 6,889 | 2026-08-07 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | ⭐ 13,592 | 2026-08-07 | 22 |
+| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | ⭐ 13,729 | 2026-08-07 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [k2-fsa/sherpa-onnx](../repos/k2-fsa/sherpa-onnx.md) | ⭐ 16,396 | 2026-08-07 | 16 |
+| [k2-fsa/sherpa-onnx](../repos/k2-fsa/sherpa-onnx.md) | ⭐ 16,416 | 2026-08-07 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,592 | 2026-08-09 | 29 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,600 | 2026-08-09 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kvcache-ai/Mooncake](../repos/kvcache-ai/Mooncake.md) | ⭐ 7,184 | 2026-08-15 | 21 |
+| [kvcache-ai/Mooncake](../repos/kvcache-ai/Mooncake.md) | ⭐ 7,190 | 2026-08-15 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,624 | 2026-10-06 | 30 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hypery11/flipper-tesla-fsd](../repos/hypery11/flipper-tesla-fsd.md) | ⭐ 1,748 | 2026-10-29 | 14 |
+| [hypery11/flipper-tesla-fsd](../repos/hypery11/flipper-tesla-fsd.md) | ⭐ 1,801 | 2026-10-29 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,150 | 2026-11-18 | 14 |
+| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,170 | 2026-11-18 | 15 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Adaptix-Framework/AdaptixC2](../repos/Adaptix-Framework/AdaptixC2.md) | ⭐ 3,823 | 2026-11-03 | AdaptixC2 is a highly modular advanced redteam toolkit |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [jimmgreen/pulse](../repos/jimmgreen/pulse.md) | ⭐ 1,743 | 2026-11-03 | 为 Windows 打造的现代文件管理器，让浏览、搜索和整理文件更顺手。  |   QQ Group  1043250162 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [luanti-org/luanti](../repos/luanti-org/luanti.md) | ⭐ 13,818 | 2026-11-05 | Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and g... |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [melonDS-emu/melonDS](../repos/melonDS-emu/melonDS.md) | ⭐ 5,194 | 2026-11-09 | DS emulator, sorta |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [skizzophrenic/SquachWatch-CYD](../repos/skizzophrenic/SquachWatch-CYD.md) | ⭐ 494 | 2026-11-09 | SquachWatch is a firmware for the Cheap Yellow Display that gamifies detecting things like Flock ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [mg-chao/snow-shot](../repos/mg-chao/snow-shot.md) | ⭐ 6,948 | 2026-11-11 | Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and ma... |
 
 
 ---
@@ -98,14 +98,14 @@
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,136 | 2026-08-08 | 19 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,174 | 2026-08-01 | 22 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,624 | 2026-10-06 | 30 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 50,787 | 2026-08-03 | 13 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,405 | 2026-08-02 | 10 |
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 43,449 | 2026-11-15 | 1 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,592 | 2026-08-09 | 29 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,600 | 2026-08-09 | 30 |
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 42,460 | 2026-08-19 | 14 |
 | [facebookresearch/faiss](../repos/facebookresearch/faiss.md) | ⭐ 41,612 | 2026-08-06 | 7 |
 
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [espressif/esp-dl](../repos/espressif/esp-dl.md) | 55 | ⭐ 1,247 | 2026-08-01 | 2026-12-02 |
+| [espressif/esp-dl](../repos/espressif/esp-dl.md) | 56 | ⭐ 1,250 | 2026-08-01 | 2026-12-03 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 40 | ⭐ 135,648 | 2026-08-01 | 2026-11-18 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 30 | ⭐ 63,624 | 2026-10-06 | 2026-12-02 |
-| [gabime/spdlog](../repos/gabime/spdlog.md) | 29 | ⭐ 29,889 | 2026-08-01 | 2026-12-02 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | 30 | ⭐ 29,901 | 2026-08-01 | 2026-12-03 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | 30 | ⭐ 42,600 | 2026-08-09 | 2026-12-03 |
 | [google/googletest](../repos/google/googletest.md) | 29 | ⭐ 39,737 | 2026-08-04 | 2026-11-13 |
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | 29 | ⭐ 42,592 | 2026-08-09 | 2026-12-02 |
+| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | 23 | ⭐ 13,729 | 2026-08-07 | 2026-12-03 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 22 | ⭐ 72,174 | 2026-08-01 | 2026-11-14 |
-| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | 22 | ⭐ 13,592 | 2026-08-07 | 2026-12-02 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:18.123Z*
+*Last updated: 2026-12-03T21:01:11.846Z*

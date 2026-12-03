@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 32,211 | 2026-08-01 | 31 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 32,335 | 2026-08-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wealthfolio/wealthfolio](../repos/wealthfolio/wealthfolio.md) | ⭐ 9,870 | 2026-08-02 | 17 |
+| [wealthfolio/wealthfolio](../repos/wealthfolio/wealthfolio.md) | ⭐ 9,877 | 2026-08-02 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0xPlaygrounds/rig](../repos/0xPlaygrounds/rig.md) | ⭐ 9,361 | 2026-08-03 | 15 |
+| [0xPlaygrounds/rig](../repos/0xPlaygrounds/rig.md) | ⭐ 9,375 | 2026-08-03 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 45,963 | 2026-08-05 | 24 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 45,966 | 2026-08-05 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,667 | 2026-08-05 | 20 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,692 | 2026-08-05 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,369 | 2026-08-08 | 19 |
+| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,388 | 2026-08-08 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [louis-e/arnis](../repos/louis-e/arnis.md) | ⭐ 18,978 | 2026-08-09 | 19 |
+| [louis-e/arnis](../repos/louis-e/arnis.md) | ⭐ 18,991 | 2026-08-09 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [janhq/jan](../repos/janhq/jan.md) | ⭐ 46,350 | 2026-08-26 | 16 |
+| [janhq/jan](../repos/janhq/jan.md) | ⭐ 46,374 | 2026-08-26 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,657 | 2026-11-18 | 14 |
+| [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,659 | 2026-11-18 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,733 | 2026-11-18 | 14 |
+| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,740 | 2026-11-18 | 15 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [lexmount/moli](../repos/lexmount/moli.md) | ⭐ 22,355 | 2026-11-03 | Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [herdrdev/herdr](../repos/herdrdev/herdr.md) | ⭐ 49,394 | 2026-11-03 | the runtime your coding agents live on |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [tembo/voxl](../repos/tembo/voxl.md) | ⭐ 1,158 | 2026-11-05 | extremely fast web remote desktop streaming |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ja7ad/hydra](../repos/ja7ad/hydra.md) | ⭐ 1,408 | 2026-11-11 | A fast, resilient, multi-source file retriever and download engine |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [aimod-cc/Agent2API](../repos/aimod-cc/Agent2API.md) | ⭐ 2,462 | 2026-11-13 | Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI c... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [verus-lang/verus](../repos/verus-lang/verus.md) | ⭐ 3,780 | 2026-11-14 | Verified Rust for low-level systems code |
 
 
 ---
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | 31 | ⭐ 32,211 | 2026-08-01 | 2026-12-02 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | 32 | ⭐ 32,335 | 2026-08-01 | 2026-12-03 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 30 | ⭐ 112,097 | 2026-08-05 | 2026-11-17 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 25 | ⭐ 45,966 | 2026-08-05 | 2026-12-03 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 25 | ⭐ 104,032 | 2026-08-09 | 2026-11-11 |
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 24 | ⭐ 45,963 | 2026-08-05 | 2026-12-02 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 23 | ⭐ 50,290 | 2026-08-02 | 2026-11-12 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
-| [pola-rs/polars](../repos/pola-rs/polars.md) | 20 | ⭐ 40,667 | 2026-08-05 | 2026-12-02 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | 21 | ⭐ 40,692 | 2026-08-05 | 2026-12-03 |
+| [malisper/pgrust](../repos/malisper/pgrust.md) | 20 | ⭐ 6,388 | 2026-08-08 | 2026-12-03 |
+| [louis-e/arnis](../repos/louis-e/arnis.md) | 20 | ⭐ 18,991 | 2026-08-09 | 2026-12-03 |
 | [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | 20 | ⭐ 11,934 | 2026-08-26 | 2026-11-07 |
-| [openai/codex](../repos/openai/codex.md) | 19 | ⭐ 133,337 | 2026-08-01 | 2026-11-05 |
-| [malisper/pgrust](../repos/malisper/pgrust.md) | 19 | ⭐ 6,369 | 2026-08-08 | 2026-12-02 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-02T21:01:18.226Z*
+*Last updated: 2026-12-03T21:01:11.951Z*
