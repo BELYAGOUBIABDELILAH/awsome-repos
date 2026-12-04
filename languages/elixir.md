@@ -16,25 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,833 | 2026-08-01 | 90 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,850 | 2026-08-01 | 91 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,354 | 2026-08-02 | 91 |
+| [operately/operately](../repos/operately/operately.md) | ⭐ 631 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,306 | 2026-08-03 | 71 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,316 | 2026-08-03 | 72 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 5,985 | 2026-08-05 | 24 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Spectral-Finance/lux](../repos/Spectral-Finance/lux.md) | ⭐ 143 | 2026-09-12 | 22 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [agentjido/jido](../repos/agentjido/jido.md) | ⭐ 1,932 | 2026-11-19 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [AFK-surf/Comma](../repos/AFK-surf/Comma.md) | ⭐ 801 | 2026-11-30 | 3 |
+| [AFK-surf/Comma](../repos/AFK-surf/Comma.md) | ⭐ 814 | 2026-11-30 | 4 |
 
 
 ---
@@ -52,7 +43,7 @@
 | [AndrewDryga/emisar](../repos/AndrewDryga/emisar.md) | ⭐ 474 | 2026-11-21 | Let AI agents investigate and operate infrastructure through declared actions, bounded by policy ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [AFK-surf/Comma](../repos/AFK-surf/Comma.md) | ⭐ 801 | 2026-11-30 | Best free &amp; open source super agent. Always-on, proactive, sessionless. Browser, computer use, fi... |
+| [AFK-surf/Comma](../repos/AFK-surf/Comma.md) | ⭐ 814 | 2026-11-30 | Best free &amp; open source super agent. Always-on, proactive, sessionless. Browser, computer use, fi... |
 
 
 ---
@@ -63,8 +54,8 @@
 |------------|-------|------------|---------------|
 | [anoma/anoma](../repos/anoma/anoma.md) | ⭐ 33,620 | 2026-09-04 | 4 |
 | [openai/symphony](../repos/openai/symphony.md) | ⭐ 27,756 | 2026-08-01 | 57 |
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,833 | 2026-08-01 | 90 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,306 | 2026-08-03 | 71 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,850 | 2026-08-01 | 91 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,316 | 2026-08-03 | 72 |
 | [h4cc/awesome-elixir](../repos/h4cc/awesome-elixir.md) | ⭐ 13,166 | 2026-09-08 | 1 |
 | [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,354 | 2026-08-02 | 91 |
 | [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,191 | 2026-08-02 | 64 |
@@ -88,9 +79,9 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 91 | ⭐ 26,850 | 2026-08-01 | 2026-12-04 |
 | [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 91 | ⭐ 9,354 | 2026-08-02 | 2026-12-03 |
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 90 | ⭐ 26,833 | 2026-08-01 | 2026-12-03 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 71 | ⭐ 23,306 | 2026-08-03 | 2026-12-03 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 72 | ⭐ 23,316 | 2026-08-03 | 2026-12-04 |
 | [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 64 | ⭐ 5,467 | 2026-08-01 | 2026-11-16 |
 | [firezone/firezone](../repos/firezone/firezone.md) | 64 | ⭐ 9,191 | 2026-08-02 | 2026-11-18 |
 | [openai/symphony](../repos/openai/symphony.md) | 57 | ⭐ 27,756 | 2026-08-01 | 2026-10-20 |
@@ -112,7 +103,7 @@
 - [open-telemetry/opentelemetry-erlang-contrib](../repos/open-telemetry/opentelemetry-erlang-contrib.md) - OpenTelemetry instrumentation for Erlang &amp; Elixir
 - [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) - Your next YouTube media manager
 - [duffelhq/paginator](../repos/duffelhq/paginator.md) - Cursor-based pagination for Elixir Ecto
-- [operately/operately](../repos/operately/operately.md) - The open source company operating system.
+- [operately/operately](../repos/operately/operately.md) - Open source company operating system that brings goals, projects, and KPIs together—without chasi...
 - [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) - A self-hosted data logger for your Tesla  🚘 [main maintainer&#x3D;@JakobLichterfeld]
 - [OffchainLabs/blockscout](../repos/OffchainLabs/blockscout.md) - 
 - [firezone/firezone](../repos/firezone/firezone.md) - Blazing-fast remote access
@@ -158,4 +149,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.872Z*
+*Last updated: 2026-12-04T21:01:23.712Z*

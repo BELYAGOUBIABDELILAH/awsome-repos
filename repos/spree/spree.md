@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 15,849 |
-| **Forks** | 🍴 5,320 |
-| **Trending Days** | 43 |
+| **Stars** | ⭐ 15,872 |
+| **Forks** | 🍴 5,330 |
+| **Trending Days** | 44 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 18, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Ruby or b2b-commerce*
+*Similar: Check repositories in Ruby or ai-agents*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 43
+- **Trending Days**: 44
 - **Longest Streak**: 5 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`b2b-commerce`](../../topics/b2b-commerce.md) [`e-commerce`](../../topics/e-commerce.md) [`ecommerce`](../../topics/ecommerce.md) [`ecommerce-api`](../../topics/ecommerce-api.md) [`ecommerce-framework`](../../topics/ecommerce-framework.md) [`ecommerce-platform`](../../topics/ecommerce-platform.md) [`headless`](../../topics/headless.md) [`headless-commerce`](../../topics/headless-commerce.md) [`headless-ecommerce`](../../topics/headless-ecommerce.md) [`marketplace`](../../topics/marketplace.md) [`multi-tenant`](../../topics/multi-tenant.md) [`multi-vendor`](../../topics/multi-vendor.md) [`multi-vendor-ecommerce`](../../topics/multi-vendor-ecommerce.md) [`open-source`](../../topics/open-source.md) [`spree-commerce`](../../topics/spree-commerce.md) 
+[`ai-agents`](../../topics/ai-agents.md) [`b2b-commerce`](../../topics/b2b-commerce.md) [`docker`](../../topics/docker.md) [`e-commerce`](../../topics/e-commerce.md) [`ecommerce`](../../topics/ecommerce.md) [`ecommerce-api`](../../topics/ecommerce-api.md) [`ecommerce-framework`](../../topics/ecommerce-framework.md) [`ecommerce-platform`](../../topics/ecommerce-platform.md) [`headless`](../../topics/headless.md) [`headless-commerce`](../../topics/headless-commerce.md) [`headless-ecommerce`](../../topics/headless-ecommerce.md) [`marketplace`](../../topics/marketplace.md) [`mcp-server`](../../topics/mcp-server.md) [`multi-tenant`](../../topics/multi-tenant.md) [`multi-vendor`](../../topics/multi-vendor.md) [`multi-vendor-ecommerce`](../../topics/multi-vendor-ecommerce.md) [`open-source`](../../topics/open-source.md) [`rest-api`](../../topics/rest-api.md) [`spree-commerce`](../../topics/spree-commerce.md) [`typescript`](../../topics/typescript.md) 
 
 ### Curated Categories
-`Backend Development` `Systems Programming` 
+`Artificial Intelligence` `Backend Development` `Containers &amp; Orchestration` `Systems Programming` 
 
 ---
 
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 15,849+ stars, strong contributor base |
+| **Community** | Very Active | 15,872+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:14.406Z*  
-*Data from 43 trending reports*
+*Last updated: 2026-12-04T21:01:26.307Z*  
+*Data from 44 trending reports*

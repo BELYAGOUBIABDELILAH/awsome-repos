@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 362
+- **Total Repositories**: 363
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 17554
+- **Average Stars**: 17518
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,891 | Ruby |  |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,890 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,887 | Ruby |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,690 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,689 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,721 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,714 | Scala |  |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,789 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,781 | Clojure |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,402 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,174 | C |  |
+| [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,054 | Assembly |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,560 | Perl |  |
+| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,707 | Assembly |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | ⭐ 1,308 | Zig |  |
+| [vlang/v](../repos/vlang/v.md) | ⭐ 38,182 | V |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,704 | Assembly |  |
+| [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 29,920 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vlang/v](../repos/vlang/v.md) | ⭐ 38,181 | V |  |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,073 | Scala |  |
 
 
 ---
@@ -73,16 +73,16 @@
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,891 | Ruby | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,887 | Ruby | 2 |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,890 | Ruby | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,689 | Scala | 2 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,690 | Scala | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,714 | Scala | 2 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,721 | Scala | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,781 | Clojure | 2 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,789 | Clojure | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,174 | C | 2 |
@@ -94,24 +94,15 @@
 | [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | ⭐ 1,308 | Zig | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,704 | Assembly | 2 |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,402 | Vim Script | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [vlang/v](../repos/vlang/v.md) | ⭐ 38,181 | V | 2 |
+| [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,054 | Assembly | 1 |
 
 ---
 
 ## 🆕 New This Month
 
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [scenario-labs/skills](../repos/scenario-labs/skills.md) | ⭐ 2,975 | Python | 2026-11-04 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [jgraph/drawio-desktop](../repos/jgraph/drawio-desktop.md) | ⭐ 63,817 | JavaScript | 2026-11-04 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [canassa/betrayal-at-krondor](../repos/canassa/betrayal-at-krondor.md) | ⭐ 35 | Assembly | 2026-11-04 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [luanti-org/luanti](../repos/luanti-org/luanti.md) | ⭐ 13,818 | C++ | 2026-11-05 |
@@ -133,10 +124,23 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [rstudio/gt](../repos/rstudio/gt.md) | ⭐ 2,161 | R | 2026-11-06 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [r-lib/devtools](../repos/r-lib/devtools.md) | ⭐ 2,525 | R | 2026-11-06 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [tidyverse/tidyr](../repos/tidyverse/tidyr.md) | ⭐ 1,446 | R | 2026-11-06 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | R | 2026-11-06 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-04](../archive/2026/12/2026-12-04.md)
+- 16 repositories trending
+- Top: logseq&#x2F;logseq
 
 ### [2026-12-03](../archive/2026/12/2026-12-03.md)
 - 26 repositories trending
@@ -158,10 +162,6 @@
 - 27 repositories trending
 - Top: boykopovar&#x2F;AnyPS5
 
-### [2026-11-27](../archive/2026/11/2026-11-27.md)
-- 27 repositories trending
-- Top: boykopovar&#x2F;AnyPS5
-
 
 ---
 
@@ -171,14 +171,14 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 104 days | 2026-08-01 | 2026-12-03 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 98 days | 2026-08-01 | 2026-12-03 |
-| [vlang/v](../repos/vlang/v.md) | 97 days | 2026-08-01 | 2026-12-03 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | 88 days | 2026-08-02 | 2026-12-03 |
-| [joernio/joern](../repos/joernio/joern.md) | 80 days | 2026-08-01 | 2026-12-03 |
-| [vim/vim](../repos/vim/vim.md) | 76 days | 2026-08-01 | 2026-11-18 |
+| [apache/spark](../repos/apache/spark.md) | 105 days | 2026-08-01 | 2026-12-04 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 99 days | 2026-08-01 | 2026-12-04 |
+| [vlang/v](../repos/vlang/v.md) | 98 days | 2026-08-01 | 2026-12-04 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | 89 days | 2026-08-02 | 2026-12-04 |
+| [joernio/joern](../repos/joernio/joern.md) | 81 days | 2026-08-01 | 2026-12-04 |
+| [vim/vim](../repos/vim/vim.md) | 77 days | 2026-08-01 | 2026-12-04 |
+| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 76 days | 2026-08-01 | 2026-12-04 |
 | [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | 75 days | 2026-08-01 | 2026-12-03 |
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 75 days | 2026-08-01 | 2026-12-03 |
 | [OpenKore/openkore](../repos/OpenKore/openkore.md) | 64 days | 2026-08-01 | 2026-12-03 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 63 days | 2026-08-01 | 2026-12-03 |
 
@@ -194,7 +194,7 @@
 - **Rust**: 15 repositories (4%)
 
 ### Trending Frequency
-- **Daily Average**: 30.8 repositories
+- **Daily Average**: 30.6 repositories
 - **Peak Day**: 2026-08-24 (49 repositories)
 - **Growth Rate**: 9% this month
 
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.592Z*
+*Last updated: 2026-12-04T21:01:23.461Z*

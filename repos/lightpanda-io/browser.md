@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Zig |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 42,223 |
-| **Forks** | 🍴 2,137 |
-| **Trending Days** | 71 |
+| **Stars** | ⭐ 42,885 |
+| **Forks** | 🍴 2,171 |
+| **Trending Days** | 72 |
 | **Peak Rank** | #12 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 18, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #12
-- **Trending Days**: 71
+- **Trending Days**: 72
 - **Longest Streak**: 6 days
 
 ---
@@ -73,7 +73,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:15.021Z*  
-*Data from 71 trending reports*
+*Last updated: 2026-12-04T21:01:26.932Z*  
+*Data from 72 trending reports*

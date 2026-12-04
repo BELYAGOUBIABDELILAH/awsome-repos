@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 200
+- **Total Repositories**: 201
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-12
 
@@ -16,31 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | ⭐ 35,669 | 2026-08-02 | 25 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 103,355 | 2026-08-04 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | ⭐ 35,413 | 2026-08-19 | 24 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 122,627 | 2026-08-05 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | ⭐ 1,692 | 2026-08-20 | 33 |
+| [remoteintech/remote-jobs](../repos/remoteintech/remote-jobs.md) | ⭐ 41,360 | 2026-08-19 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jquery/jquery](../repos/jquery/jquery.md) | ⭐ 60,157 | 2026-10-14 | 16 |
+| [poteto/hiring-without-whiteboards](../repos/poteto/hiring-without-whiteboards.md) | ⭐ 53,875 | 2026-08-26 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [michael-denyer/pstack-claude](../repos/michael-denyer/pstack-claude.md) | ⭐ 5,192 | 2026-10-16 | 19 |
+| [michael-denyer/pstack-claude](../repos/michael-denyer/pstack-claude.md) | ⭐ 5,237 | 2026-10-16 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [micromatch/picomatch](../repos/micromatch/picomatch.md) | ⭐ 1,353 | 2026-11-19 | 14 |
+| [Parcha-ai/agentrun](../repos/Parcha-ai/agentrun.md) | ⭐ 1,359 | 2026-12-04 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [jgraph/drawio-desktop](../repos/jgraph/drawio-desktop.md) | ⭐ 63,817 | 2026-11-04 | Official electron build of draw.io |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [HunYiSage/dsh-purge](../repos/HunYiSage/dsh-purge.md) | ⭐ 19,085 | 2026-11-05 | DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts... |
@@ -68,6 +65,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Minglink/dsh-infinite-gen-5](../repos/Minglink/dsh-infinite-gen-5.md) | ⭐ 4,534 | 2026-11-17 | DeepSeek v4.1 flash 最强逆向工具（无限五代）     求 Star 收藏 ⭐欢迎大家提交项目的改进 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [aliyun/ai-agent-handbook](../repos/aliyun/ai-agent-handbook.md) | ⭐ 3,440 | 2026-11-17 | A practical guide to building enterprise AI agents across their full lifecycle. |
 
 
 ---
@@ -81,11 +81,11 @@
 | [Snailclimb/JavaGuide](../repos/Snailclimb/JavaGuide.md) | ⭐ 158,907 | 2026-08-06 | 4 |
 | [airbnb/javascript](../repos/airbnb/javascript.md) | ⭐ 148,139 | 2026-08-12 | 2 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 143,756 | 2026-07-30 | 15 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 117,534 | 2026-08-05 | 39 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 122,627 | 2026-08-05 | 40 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 103,355 | 2026-08-04 | 23 |
 | [react/create-react-app](../repos/react/create-react-app.md) | ⭐ 103,296 | 2026-08-06 | 1 |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft/Web-Dev-For-Beginners.md) | ⭐ 96,607 | 2026-08-06 | 3 |
 | [ryanmcdermott/clean-code-javascript](../repos/ryanmcdermott/clean-code-javascript.md) | ⭐ 94,755 | 2026-08-04 | 1 |
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 90,383 | 2026-08-04 | 22 |
 | [FortAwesome/Font-Awesome](../repos/FortAwesome/Font-Awesome.md) | ⭐ 77,000 | 2026-08-09 | 2 |
 | [byoungd/up](../repos/byoungd/up.md) | ⭐ 70,623 | 2026-08-01 | 22 |
 | [expressjs/express](../repos/expressjs/express.md) | ⭐ 69,675 | 2026-08-04 | 5 |
@@ -103,16 +103,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 39 | ⭐ 117,534 | 2026-08-05 | 2026-11-14 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 40 | ⭐ 122,627 | 2026-08-05 | 2026-12-04 |
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
 | [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | 25 | ⭐ 35,669 | 2026-08-02 | 2026-12-03 |
 | [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | 24 | ⭐ 35,413 | 2026-08-19 | 2026-12-03 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | 23 | ⭐ 103,355 | 2026-08-04 | 2026-12-04 |
 | [byoungd/up](../repos/byoungd/up.md) | 22 | ⭐ 70,623 | 2026-08-01 | 2026-11-16 |
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | 22 | ⭐ 90,383 | 2026-08-04 | 2026-10-27 |
+| [michael-denyer/pstack-claude](../repos/michael-denyer/pstack-claude.md) | 20 | ⭐ 5,237 | 2026-10-16 | 2026-12-04 |
 | [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | 19 | ⭐ 34,116 | 2026-08-08 | 2026-11-11 |
 | [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | 19 | ⭐ 69,110 | 2026-08-28 | 2026-11-10 |
-| [michael-denyer/pstack-claude](../repos/michael-denyer/pstack-claude.md) | 19 | ⭐ 5,192 | 2026-10-16 | 2026-12-03 |
 
 ---
 
@@ -151,7 +151,7 @@
 - [worldwonderer/oh-story-claudecode](../repos/worldwonderer/oh-story-claudecode.md) - 网文&#x2F;小说写作 skill 包，覆盖长篇与短篇网络小说的扫榜、拆文、写作、去AI味、封面图全流程 | An all-in-one skill pack for long- and short-f...
 - [react/react](../repos/react/react.md) - The library for web and native user interfaces.
 - [Dailin521/codex-provider-sync](../repos/Dailin521/codex-provider-sync.md) - Synchronize Codex session provider metadata across rollout files and SQLite state.
-- [tt-a1i/archify](../repos/tt-a1i/archify.md) - Turn any idea, plan, or codebase into a beautiful interactive diagram. An agent skill for Claude ...
+- [tt-a1i/archify](../repos/tt-a1i/archify.md) - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types...
 - [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) - Production-grade engineering skills for AI coding agents.
 - [eze-is/web-access](../repos/eze-is/web-access.md) - 给 Claude Code 装上完整联网能力的 skill：三层通道调度 + 浏览器 CDP + 并行分治
 - [xuanyustudio/LocalMiniDrama](../repos/xuanyustudio/LocalMiniDrama.md) - 🎬 seedance2接入  开源本地 AI 短剧 &amp; 漫剧生成工具 —— 从故事到成片一站式完成，数据不出本机，短剧工作流管理平台，高灵活度，AI真人剧，AI漫剧本地搞定。 Open-sou...
@@ -221,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.896Z*
+*Last updated: 2026-12-04T21:01:23.735Z*

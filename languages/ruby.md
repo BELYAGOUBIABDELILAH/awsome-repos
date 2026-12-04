@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 114
+- **Total Repositories**: 115
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-18
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,686 | 2026-08-01 | 50 |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,175 | 2026-08-01 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,175 | 2026-08-01 | 47 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,985 | 2026-08-01 | 71 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,891 | 2026-08-01 | 63 |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,872 | 2026-08-01 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,960 | 2026-08-01 | 70 |
+| [instructure/canvas-lms](../repos/instructure/canvas-lms.md) | ⭐ 6,938 | 2026-08-01 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [antiwork/gumroad](../repos/antiwork/gumroad.md) | ⭐ 10,259 | 2026-08-01 | 45 |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,890 | 2026-08-01 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,887 | 2026-08-01 | 53 |
+| [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 19,114 | 2026-08-02 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,218 | 2026-08-02 | 52 |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,226 | 2026-08-02 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [puma/puma](../repos/puma/puma.md) | ⭐ 7,935 | 2026-08-04 | 24 |
+| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,812 | 2026-08-03 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [forem/forem](../repos/forem/forem.md) | ⭐ 22,837 | 2026-08-04 | 36 |
+| [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,580 | 2026-08-04 | 49 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruby/rubygems](../repos/ruby/rubygems.md) | ⭐ 3,993 | 2026-08-04 | 27 |
+| [postalserver/postal](../repos/postalserver/postal.md) | ⭐ 17,008 | 2026-08-04 | 23 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [CMSgov/price-transparency-guide](../repos/CMSgov/price-transparency-guide.md) | ⭐ 462 | 2026-11-04 | The technical implementation guide for the tri-departmental price transparency rule. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [lineofflight/frankfurter](../repos/lineofflight/frankfurter.md) | ⭐ 2,100 | 2026-11-05 | 💱 Currency data API |
@@ -70,7 +67,10 @@
 | [inspec/inspec](../repos/inspec/inspec.md) | ⭐ 3,105 | 2026-11-15 | InSpec: Auditing and Testing Framework |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [eventmachine/eventmachine](../repos/eventmachine/eventmachine.md) | ⭐ 4,280 | 2026-11-17 | EventMachine: fast, simple event-processing library for Ruby programs |
+| [eventmachine/eventmachine](../repos/eventmachine/eventmachine.md) | ⭐ 4,281 | 2026-11-17 | EventMachine: fast, simple event-processing library for Ruby programs |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [tmm1/rbtrace](../repos/tmm1/rbtrace.md) | ⭐ 1,721 | 2026-12-04 | like strace, but for ruby code |
 
 
 ---
@@ -80,10 +80,10 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [rails/rails](../repos/rails/rails.md) | ⭐ 59,048 | 2026-08-02 | 58 |
-| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,793 | 2026-08-03 | 30 |
+| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,812 | 2026-08-03 | 31 |
 | [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,686 | 2026-08-01 | 50 |
 | [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,094 | 2026-08-01 | 57 |
-| [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,403 | 2026-08-04 | 48 |
+| [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,580 | 2026-08-04 | 49 |
 | [rapid7/metasploit-framework](../repos/rapid7/metasploit-framework.md) | ⭐ 39,562 | 2026-08-01 | 42 |
 | [hashicorp/vagrant](../repos/hashicorp/vagrant.md) | ⭐ 27,231 | 2026-08-05 | 17 |
 | [matteocrippa/awesome-swift](../repos/matteocrippa/awesome-swift.md) | ⭐ 26,364 | 2026-09-27 | 9 |
@@ -91,11 +91,11 @@
 | [heartcombo/devise](../repos/heartcombo/devise.md) | ⭐ 24,355 | 2026-09-08 | 5 |
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,891 | 2026-08-01 | 63 |
 | [forem/forem](../repos/forem/forem.md) | ⭐ 22,837 | 2026-08-04 | 36 |
-| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,218 | 2026-08-02 | 52 |
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,960 | 2026-08-01 | 70 |
-| [postalserver/postal](../repos/postalserver/postal.md) | ⭐ 16,957 | 2026-08-04 | 22 |
-| [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 15,960 | 2026-08-02 | 47 |
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,849 | 2026-08-01 | 43 |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,226 | 2026-08-02 | 53 |
+| [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 19,114 | 2026-08-02 | 48 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,985 | 2026-08-01 | 71 |
+| [postalserver/postal](../repos/postalserver/postal.md) | ⭐ 17,008 | 2026-08-04 | 23 |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,872 | 2026-08-01 | 44 |
 | [CocoaPods/CocoaPods](../repos/CocoaPods/CocoaPods.md) | ⭐ 14,833 | 2026-09-02 | 5 |
 | [neutraltone/awesome-stock-resources](../repos/neutraltone/awesome-stock-resources.md) | ⭐ 14,815 | 2026-09-04 | 11 |
 | [basecamp/kamal](../repos/basecamp/kamal.md) | ⭐ 14,727 | 2026-08-12 | 18 |
@@ -106,16 +106,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [opf/openproject](../repos/opf/openproject.md) | 70 | ⭐ 17,960 | 2026-08-01 | 2026-12-03 |
+| [opf/openproject](../repos/opf/openproject.md) | 71 | ⭐ 17,985 | 2026-08-01 | 2026-12-04 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 63 | ⭐ 23,891 | 2026-08-01 | 2026-12-03 |
 | [rails/rails](../repos/rails/rails.md) | 58 | ⭐ 59,048 | 2026-08-02 | 2026-11-18 |
 | [discourse/discourse](../repos/discourse/discourse.md) | 57 | ⭐ 48,094 | 2026-08-01 | 2026-11-18 |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | 54 | ⭐ 5,890 | 2026-08-01 | 2026-12-04 |
 | [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | 54 | ⭐ 1,082 | 2026-08-01 | 2026-12-02 |
-| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | 53 | ⭐ 5,887 | 2026-08-01 | 2026-12-03 |
-| [docusealco/docuseal](../repos/docusealco/docuseal.md) | 52 | ⭐ 19,218 | 2026-08-02 | 2026-12-03 |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | 53 | ⭐ 19,226 | 2026-08-02 | 2026-12-04 |
 | [huginn/huginn](../repos/huginn/huginn.md) | 50 | ⭐ 50,686 | 2026-08-01 | 2026-12-03 |
 | [github/explore](../repos/github/explore.md) | 50 | ⭐ 4,974 | 2026-08-09 | 2026-12-03 |
-| [fastlane/fastlane](../repos/fastlane/fastlane.md) | 48 | ⭐ 42,403 | 2026-08-04 | 2026-11-18 |
+| [fastlane/fastlane](../repos/fastlane/fastlane.md) | 49 | ⭐ 42,580 | 2026-08-04 | 2026-12-04 |
 
 ---
 
@@ -224,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.946Z*
+*Last updated: 2026-12-04T21:01:23.779Z*

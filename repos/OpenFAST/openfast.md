@@ -13,12 +13,12 @@
 | **Language** | Fortran |
 | **License** | Apache-2.0 |
 | **Stars** | ⭐ 996 |
-| **Forks** | 🍴 555 |
-| **Trending Days** | 66 |
+| **Forks** | 🍴 554 |
+| **Trending Days** | 67 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 66
+- **Trending Days**: 67
 - **Longest Streak**: 14 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:14.679Z*  
-*Data from 66 trending reports*
+*Last updated: 2026-12-04T21:01:26.587Z*  
+*Data from 67 trending reports*

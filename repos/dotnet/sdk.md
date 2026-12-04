@@ -1,6 +1,6 @@
 # dotnet&#x2F;sdk
 
-> Core functionality needed to create .NET Core projects, that is shared between Visual Studio and CLI
+> Core functionality needed to create .NET projects, that is shared between Visual Studio and CLI
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;dotnet&#x2F;sdk) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | MIT |
-| **Stars** | ⭐ 3,247 |
-| **Forks** | 🍴 1,304 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 3,254 |
+| **Forks** | 🍴 1,320 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 11, 2026 |
-| **Last Seen** | Nov 6, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 3,247+ stars, strong contributor base |
+| **Community** | Very Active | 3,254+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 80&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-03T21:01:16.321Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-04T21:01:28.233Z*  
+*Data from 6 trending reports*

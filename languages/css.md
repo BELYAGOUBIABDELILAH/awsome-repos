@@ -16,19 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 66,139 | 2026-08-02 | 61 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 66,853 | 2026-08-02 | 62 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,098 | 2026-08-06 | 48 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,821 | 2026-08-06 | 30 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,740 | 2026-08-10 | 45 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,575 | 2026-09-02 | 20 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,803 | 2026-08-10 | 46 |
 
 
 ---
@@ -47,7 +38,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,098 | 2026-08-06 | 48 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 66,139 | 2026-08-02 | 61 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 66,853 | 2026-08-02 | 62 |
 | [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,480 | 2026-08-01 | 15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,470 | 2026-08-04 | 35 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
@@ -63,7 +54,7 @@
 | [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,575 | 2026-09-02 | 20 |
 | [troxler/awesome-css-frameworks](../repos/troxler/awesome-css-frameworks.md) | ⭐ 9,495 | 2026-08-23 | 2 |
 | [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,427 | 2026-08-01 | 19 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,740 | 2026-08-10 | 45 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,803 | 2026-08-10 | 46 |
 | [barryclark/jekyll-now](../repos/barryclark/jekyll-now.md) | ⭐ 8,407 | 2026-08-03 | 8 |
 | [primefaces/primereact](../repos/primefaces/primereact.md) | ⭐ 8,311 | 2026-08-08 | 10 |
 
@@ -74,9 +65,9 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 65 | ⭐ 1,494 | 2026-08-01 | 2026-11-18 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 61 | ⭐ 66,139 | 2026-08-02 | 2026-12-03 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 62 | ⭐ 66,853 | 2026-08-02 | 2026-12-04 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 45 | ⭐ 8,740 | 2026-08-10 | 2026-12-03 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 46 | ⭐ 8,803 | 2026-08-10 | 2026-12-04 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 40 | ⭐ 923 | 2026-08-01 | 2026-11-15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 35 | ⭐ 45,470 | 2026-08-04 | 2026-11-14 |
 | [IBM/plex](../repos/IBM/plex.md) | 30 | ⭐ 11,821 | 2026-08-06 | 2026-12-03 |
@@ -171,4 +162,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.849Z*
+*Last updated: 2026-12-04T21:01:23.690Z*

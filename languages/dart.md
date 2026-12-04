@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 121
+- **Total Repositories**: 122
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-18
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 79,926 | 2026-08-01 | 52 |
+| [flutter/packages](../repos/flutter/packages.md) | ⭐ 5,351 | 2026-08-01 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 102,103 | 2026-08-02 | 58 |
+| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 45,163 | 2026-08-01 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | ⭐ 4,880 | 2026-08-02 | 44 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 21,746 | 2026-08-02 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KaringX/clashmi](../repos/KaringX/clashmi.md) | ⭐ 10,957 | 2026-08-02 | 32 |
+| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 34,786 | 2026-08-02 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sass/dart-sass](../repos/sass/dart-sass.md) | ⭐ 4,241 | 2026-08-04 | 15 |
+| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | ⭐ 4,888 | 2026-08-02 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [InlitX/GymMane](../repos/InlitX/GymMane.md) | ⭐ 2,062 | 2026-10-13 | 28 |
+| [raoxwup/haka_comic](../repos/raoxwup/haka_comic.md) | ⭐ 1,810 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AneryCoft/course_helper](../repos/AneryCoft/course_helper.md) | ⭐ 572 | 2026-10-14 | 22 |
+| [sass/dart-sass](../repos/sass/dart-sass.md) | ⭐ 4,242 | 2026-08-04 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GhostenEditor/Ghosten-Player](../repos/GhostenEditor/Ghosten-Player.md) | ⭐ 3,492 | 2026-10-21 | 17 |
+| [InlitX/streak](../repos/InlitX/streak.md) | ⭐ 1,322 | 2026-08-23 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ch6vip/novel-sound](../repos/ch6vip/novel-sound.md) | ⭐ 1,914 | 2026-11-13 | 17 |
+| [DonutWare/Fladder](../repos/DonutWare/Fladder.md) | ⭐ 2,765 | 2026-08-25 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [z7786/wenxi](../repos/z7786/wenxi.md) | ⭐ 2,555 | 2026-11-19 | 14 |
+| [z7786/wenxi](../repos/z7786/wenxi.md) | ⭐ 2,597 | 2026-11-19 | 15 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [openAnimeFlow/AnimeFlow](../repos/openAnimeFlow/AnimeFlow.md) | ⭐ 547 | 2026-11-04 | 跨平台看番 、追番软件,对接Bangumi服务同步用户收藏数据,对接弹弹Play提供弹幕体验，为您提供流畅的观影体验 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Eslamasabry/opencode-mobile-next](../repos/Eslamasabry/opencode-mobile-next.md) | ⭐ 62 | 2026-11-06 | Run Claude Code and OpenCode on your Android phone, no computer needed. Or follow and steer agent... |
@@ -73,13 +70,16 @@
 | [ComicSparks/pikapika](../repos/ComicSparks/pikapika.md) | ⭐ 8,411 | 2026-11-17 | bika 哔咔 全平台客户端。A comic browser，support Android &#x2F; iOS &#x2F; MacOS &#x2F; Windows &#x2F; Linux. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [z7786/wenxi](../repos/z7786/wenxi.md) | ⭐ 2,555 | 2026-11-19 | 文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端 |
+| [z7786/wenxi](../repos/z7786/wenxi.md) | ⭐ 2,597 | 2026-11-19 | 文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [rusty4444/ares](../repos/rusty4444/ares.md) | ⭐ 621 | 2026-11-19 | Ares (formerly Hermes Android): one free, open-source Hermes Agent app for Android, iPhone, iPad,... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [liuchuancong/pure_live_TV](../repos/liuchuancong/pure_live_TV.md) | ⭐ 936 | 2026-11-19 | 纯粹直播:哔哩哔哩&#x2F;虎牙&#x2F;斗鱼&#x2F;快手&#x2F;抖音&#x2F;网易cc&#x2F;M38自定义源应有尽有。 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Xanerix/guoapp](../repos/Xanerix/guoapp.md) | ⭐ 4,365 | 2026-12-02 | Flutter 多端独立影视应用 |
 
 
 ---
@@ -93,11 +93,11 @@
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 79,926 | 2026-08-01 | 52 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | ⭐ 65,672 | 2026-08-02 | 55 |
 | [KRTirtho/spotube](../repos/KRTirtho/spotube.md) | ⭐ 49,303 | 2026-08-04 | 20 |
-| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 42,769 | 2026-08-01 | 45 |
-| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 34,082 | 2026-08-02 | 53 |
+| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 45,163 | 2026-08-01 | 46 |
+| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 34,786 | 2026-08-02 | 54 |
 | [GopeedLab/gopeed](../repos/GopeedLab/gopeed.md) | ⭐ 27,719 | 2026-09-06 | 22 |
 | [mitesh77/Best-Flutter-UI-Templates](../repos/mitesh77/Best-Flutter-UI-Templates.md) | ⭐ 22,819 | 2026-08-01 | 2 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 20,960 | 2026-08-02 | 44 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 21,746 | 2026-08-02 | 45 |
 | [flutter/samples](../repos/flutter/samples.md) | ⭐ 19,271 | 2026-08-06 | 6 |
 | [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,247 | 2026-08-01 | 27 |
 | [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,158 | 2026-08-02 | 46 |
@@ -118,12 +118,12 @@
 | [localsend/localsend](../repos/localsend/localsend.md) | 58 | ⭐ 102,103 | 2026-08-02 | 2026-12-03 |
 | [flutter/flutter](../repos/flutter/flutter.md) | 57 | ⭐ 181,291 | 2026-08-01 | 2026-11-18 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | 55 | ⭐ 65,672 | 2026-08-02 | 2026-11-26 |
-| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | 53 | ⭐ 34,082 | 2026-08-02 | 2026-11-16 |
+| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | 54 | ⭐ 34,786 | 2026-08-02 | 2026-12-04 |
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | 52 | ⭐ 79,926 | 2026-08-01 | 2026-12-03 |
+| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | 46 | ⭐ 45,163 | 2026-08-01 | 2026-12-04 |
 | [KaringX/karing](../repos/KaringX/karing.md) | 46 | ⭐ 16,158 | 2026-08-02 | 2026-11-14 |
-| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | 45 | ⭐ 42,769 | 2026-08-01 | 2026-11-16 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 44 | ⭐ 20,960 | 2026-08-02 | 2026-11-16 |
-| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | 44 | ⭐ 4,880 | 2026-08-02 | 2026-12-03 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 45 | ⭐ 21,746 | 2026-08-02 | 2026-12-04 |
+| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | 45 | ⭐ 4,888 | 2026-08-02 | 2026-12-04 |
 | [KaringX/clashmi](../repos/KaringX/clashmi.md) | 32 | ⭐ 10,957 | 2026-08-02 | 2026-12-03 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.869Z*
+*Last updated: 2026-12-04T21:01:23.709Z*

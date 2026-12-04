@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | R |
 | **License** | LGPL-3.0 |
-| **Stars** | ⭐ 562 |
-| **Forks** | 🍴 176 |
-| **Trending Days** | 14 |
+| **Stars** | ⭐ 563 |
+| **Forks** | 🍴 179 |
+| **Trending Days** | 15 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 11, 2026 |
-| **Last Seen** | Nov 6, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 14
+- **Trending Days**: 15
 - **Longest Streak**: 5 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 562+ stars, strong contributor base |
+| **Community** | Very Active | 563+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Slow | Occasional updates |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:18.496Z*  
-*Data from 14 trending reports*
+*Last updated: 2026-12-04T21:01:30.537Z*  
+*Data from 15 trending reports*

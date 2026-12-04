@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,006 | 2026-08-01 | 43 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,181 | 2026-08-01 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 8,749 | 2026-08-02 | 41 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 38,859 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,358 | 2026-08-04 | 31 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 35,696 | 2026-08-06 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [getarcaneapp/arcane](../repos/getarcaneapp/arcane.md) | ⭐ 10,809 | 2026-08-06 | 22 |
+| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,017 | 2026-08-07 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 35,635 | 2026-08-06 | 32 |
+| [project-zot/zot](../repos/project-zot/zot.md) | ⭐ 3,127 | 2026-09-04 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [putyy/res-downloader](../repos/putyy/res-downloader.md) | ⭐ 21,720 | 2026-08-10 | 18 |
+| [goreleaser/goreleaser](../repos/goreleaser/goreleaser.md) | ⭐ 16,184 | 2026-09-14 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nats-io/nats-server](../repos/nats-io/nats-server.md) | ⭐ 21,307 | 2026-08-11 | 22 |
+| [weave-os/router](../repos/weave-os/router.md) | ⭐ 5,701 | 2026-09-19 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | ⭐ 13,547 | 2026-08-19 | 26 |
+| [slavakurilyak/awesome-ai-agents](../repos/slavakurilyak/awesome-ai-agents.md) | ⭐ 3,061 | 2026-10-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Autumn-27/ScopeSentry](../repos/Autumn-27/ScopeSentry.md) | ⭐ 2,792 | 2026-10-11 | 18 |
+| [helm/helm](../repos/helm/helm.md) | ⭐ 30,582 | 2026-10-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,138 | 2026-11-09 | 18 |
+| [kyverno/kyverno](../repos/kyverno/kyverno.md) | ⭐ 8,413 | 2026-10-08 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [influxdata/telegraf](../repos/influxdata/telegraf.md) | ⭐ 17,895 | 2026-11-04 | Agent for collecting, processing, aggregating, and writing metrics, logs, and other arbitrary data. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [mcpjungle/MCPJungle](../repos/mcpjungle/MCPJungle.md) | ⭐ 1,585 | 2026-11-04 | One place to manage &amp; connect to all your MCP servers |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [hashicorp/terraform-provider-azurerm](../repos/hashicorp/terraform-provider-azurerm.md) | ⭐ 4,982 | 2026-11-05 | Terraform provider for Azure Resource Manager |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,138 | 2026-11-09 | Secure, Fast, and Extensible Sandbox runtime for AI agents. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [k0sproject/k0s](../repos/k0sproject/k0s.md) | ⭐ 6,583 | 2026-11-10 | k0s - The Zero Friction Kubernetes |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [dsx-ai-factory/run-ai](../repos/dsx-ai-factory/run-ai.md) | ⭐ 756 | 2026-11-10 | Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the contr... |
 
 
 ---
@@ -102,7 +102,7 @@
 | [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 67,560 | 2026-08-11 | 9 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,006 | 2026-08-01 | 43 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,181 | 2026-08-01 | 44 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 54,160 | 2026-08-20 | 24 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,668 | 2026-08-22 | 7 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 52,173 | 2026-08-01 | 24 |
@@ -115,11 +115,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | 43 | ⭐ 59,006 | 2026-08-01 | 2026-12-03 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | 44 | ⭐ 59,181 | 2026-08-01 | 2026-12-04 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 41 | ⭐ 8,749 | 2026-08-02 | 2026-12-03 |
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 32 | ⭐ 35,635 | 2026-08-06 | 2026-12-03 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 33 | ⭐ 35,696 | 2026-08-06 | 2026-12-04 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 31 | ⭐ 29,358 | 2026-08-04 | 2026-12-03 |
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 29 | ⭐ 37,394 | 2026-08-01 | 2026-11-13 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 28 | ⭐ 186,884 | 2026-08-01 | 2026-11-13 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.881Z*
+*Last updated: 2026-12-04T21:01:23.721Z*

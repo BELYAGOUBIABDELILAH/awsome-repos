@@ -11,14 +11,14 @@
 | | |
 |---|---|
 | **Language** | Ruby |
-| **License** | Other |
-| **Stars** | ⭐ 5,323 |
-| **Forks** | 🍴 1,403 |
-| **Trending Days** | 3 |
+| **License** | BSD-3-Clause |
+| **Stars** | ⭐ 5,346 |
+| **Forks** | 🍴 1,410 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Aug 28, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-03T21:01:15.883Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-04T21:01:27.786Z*  
+*Data from 4 trending reports*

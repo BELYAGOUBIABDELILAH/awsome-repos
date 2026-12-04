@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Crystal |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 26,090 |
-| **Forks** | 🍴 2,922 |
-| **Trending Days** | 60 |
+| **Stars** | ⭐ 26,323 |
+| **Forks** | 🍴 2,946 |
+| **Trending Days** | 61 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 18, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 60
+- **Trending Days**: 61
 - **Longest Streak**: 8 days
 
 ---
@@ -75,7 +75,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:14.683Z*  
-*Data from 60 trending reports*
+*Last updated: 2026-12-04T21:01:26.591Z*  
+*Data from 61 trending reports*

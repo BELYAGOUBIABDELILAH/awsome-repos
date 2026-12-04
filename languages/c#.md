@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 206
+- **Total Repositories**: 208
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-03
+- **Last Updated**: 2026-12-04
 
 ---
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,761 | 2026-08-01 | 39 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,772 | 2026-08-01 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,776 | 2026-08-01 | 28 |
+| [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,808 | 2026-08-01 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | ⭐ 15,215 | 2026-08-01 | 38 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,563 | 2026-08-01 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,049 | 2026-08-02 | 50 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,123 | 2026-08-02 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 7,923 | 2026-08-02 | 31 |
+| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,485 | 2026-08-02 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | ⭐ 13,874 | 2026-08-04 | 31 |
+| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,448 | 2026-08-03 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NickvisionApps/Parabolic](../repos/NickvisionApps/Parabolic.md) | ⭐ 7,879 | 2026-08-14 | 22 |
+| [dotnet/sdk](../repos/dotnet/sdk.md) | ⭐ 3,254 | 2026-08-11 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Cysharp/UniTask](../repos/Cysharp/UniTask.md) | ⭐ 11,330 | 2026-08-19 | 21 |
+| [Azure/azure-sdk-for-net](../repos/Azure/azure-sdk-for-net.md) | ⭐ 6,076 | 2026-08-12 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [STranslate/STranslate](../repos/STranslate/STranslate.md) | ⭐ 8,810 | 2026-09-08 | 20 |
+| [luolangaga/tubatools](../repos/luolangaga/tubatools.md) | ⭐ 6,731 | 2026-08-12 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [greenshot/greenshot](../repos/greenshot/greenshot.md) | ⭐ 5,310 | 2026-09-25 | 16 |
+| [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,359 | 2026-08-22 | 7 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 7,201 | 2026-11-04 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [MoFeng2223/BrimDeck](../repos/MoFeng2223/BrimDeck.md) | ⭐ 764 | 2026-11-06 | A Dynamic Island for Windows 11 with AI coding tool quotas, usage tracking, music controls, and m... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Unity-Technologies/unity-agent-plugin](../repos/Unity-Technologies/unity-agent-plugin.md) | ⭐ 657 | 2026-11-18 | Unity plugin for third-party agent platforms |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [dlsandy/Transub-Player](../repos/dlsandy/Transub-Player.md) | ⭐ 1,652 | 2026-11-19 | Open a video. Subtitles follow. Windows player with live dual-language subtitles. |
 
 
 ---
@@ -88,25 +88,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,049 | 2026-08-02 | 50 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,123 | 2026-08-02 | 51 |
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 59,438 | 2026-08-02 | 26 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,176 | 2026-08-06 | 25 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 46,663 | 2026-08-01 | 18 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 40,927 | 2026-08-14 | 10 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,237 | 2026-08-03 | 18 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,524 | 2026-08-01 | 26 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,761 | 2026-08-01 | 39 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,563 | 2026-08-01 | 27 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,772 | 2026-08-01 | 40 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
-| [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,177 | 2026-08-22 | 6 |
+| [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,359 | 2026-08-22 | 7 |
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
 | [dnSpy/dnSpy](../repos/dnSpy/dnSpy.md) | ⭐ 29,693 | 2026-08-08 | 2 |
 | [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,786 | 2026-08-05 | 17 |
 | [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 27,572 | 2026-08-10 | 11 |
+| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,485 | 2026-08-02 | 12 |
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,100 | 2026-08-01 | 14 |
-| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,091 | 2026-08-02 | 11 |
-| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 25,767 | 2026-08-27 | 11 |
+| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,072 | 2026-08-27 | 12 |
 | [dotnet/maui](../repos/dotnet/maui.md) | ⭐ 23,316 | 2026-08-04 | 5 |
-| [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,787 | 2026-08-01 | 13 |
+| [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,808 | 2026-08-01 | 14 |
 | [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,776 | 2026-08-01 | 28 |
 
 ---
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 50 | ⭐ 122,049 | 2026-08-02 | 2026-12-03 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 51 | ⭐ 122,123 | 2026-08-02 | 2026-12-04 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
-| [dotnet/skills](../repos/dotnet/skills.md) | 44 | ⭐ 6,179 | 2026-08-03 | 2026-11-14 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 39 | ⭐ 33,761 | 2026-08-01 | 2026-12-03 |
+| [dotnet/skills](../repos/dotnet/skills.md) | 45 | ⭐ 6,448 | 2026-08-03 | 2026-12-04 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 40 | ⭐ 33,772 | 2026-08-01 | 2026-12-04 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 31 | ⭐ 7,923 | 2026-08-02 | 2026-12-03 |
 | [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 31 | ⭐ 13,874 | 2026-08-04 | 2026-12-03 |
 | [bitwarden/server](../repos/bitwarden/server.md) | 28 | ⭐ 20,776 | 2026-08-01 | 2026-12-03 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 27 | ⭐ 38,563 | 2026-08-01 | 2026-12-04 |
 | [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 27 | ⭐ 17,894 | 2026-08-02 | 2026-11-10 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 26 | ⭐ 38,524 | 2026-08-01 | 2026-11-14 |
 
 ---
 
@@ -212,12 +212,12 @@
 - [dpadGuy/SalsaNOW](../repos/dpadGuy/SalsaNOW.md) - SalsaNOW, the tool that sets up your GeForce NOW session experiences into local ones !
 - [builtbybel/FlyOOBE](../repos/builtbybel/FlyOOBE.md) - Fly through your Windows 11 setup 🐝
 - [Decimation/SmartImage](../repos/Decimation/SmartImage.md) - Reverse image search tool (SauceNao, IQDB, Ascii2D, trace.moe, and more)
-- [dotnet/sdk](../repos/dotnet/sdk.md) - Core functionality needed to create .NET Core projects, that is shared between Visual Studio and CLI
+- [dotnet/sdk](../repos/dotnet/sdk.md) - Core functionality needed to create .NET projects, that is shared between Visual Studio and CLI
 - [Tichau/FileConverter](../repos/Tichau/FileConverter.md) - File Converter is a very simple tool which allows you to convert and compress files using the con...
 - [rmcrackan/Libation](../repos/rmcrackan/Libation.md) - Libation: Liberate your Library
 - [TechnitiumSoftware/DnsServer](../repos/TechnitiumSoftware/DnsServer.md) - Technitium DNS Server
 - [Azure/azure-sdk-for-net](../repos/Azure/azure-sdk-for-net.md) - This repository is for active development of the Azure SDK for .NET. For consumers of the SDK we ...
-- [luolangaga/tubatools](../repos/luolangaga/tubatools.md) - 这是图吧工具箱基于 WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用功能，更可满...
+- [luolangaga/tubatools](../repos/luolangaga/tubatools.md) - 这是基于图吧工具箱的使用WinUI 3 全新重构的版本，一款由社区驱动、深度契合 Windows 11 设计美学的现代化工具箱。它不仅确保你始终使用最新版本的工具，还集成了更加丰富的实用内置 f...
 - [TheJoeFin/Text-Grab](../repos/TheJoeFin/Text-Grab.md) - Use OCR in Windows quickly and easily with Text Grab. With optional background process and notifi...
 - [indiff/qttabbar](../repos/indiff/qttabbar.md) - QTTabBar is a small tool that allows you to use tab multi label function in Windows Explorer.   h...
 - [Unity-Technologies/skills](../repos/Unity-Technologies/skills.md) - A collection of reusable skills for AI coding agents — prompts, slash commands, and tools built f...
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.841Z*
+*Last updated: 2026-12-04T21:01:23.683Z*

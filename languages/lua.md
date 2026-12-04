@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 139
+- **Total Repositories**: 141
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,549 | 2026-08-01 | 64 |
+| [stevearc/conform.nvim](../repos/stevearc/conform.nvim.md) | ⭐ 5,514 | 2026-08-01 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,398 | 2026-08-01 | 41 |
+| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,740 | 2026-08-04 | 58 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,441 | 2026-08-01 | 52 |
+| [mason-org/mason.nvim](../repos/mason-org/mason.nvim.md) | ⭐ 10,629 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | ⭐ 314 | 2026-08-01 | 70 |
+| [stevearc/oil.nvim](../repos/stevearc/oil.nvim.md) | ⭐ 7,099 | 2026-08-04 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | ⭐ 5,288 | 2026-08-01 | 40 |
+| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,362 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | ⭐ 4,373 | 2026-08-03 | 39 |
+| [folke/lazy.nvim](../repos/folke/lazy.nvim.md) | ⭐ 21,877 | 2026-08-06 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,733 | 2026-08-04 | 57 |
+| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | ⭐ 8,257 | 2026-08-08 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [folke/lazy.nvim](../repos/folke/lazy.nvim.md) | ⭐ 21,858 | 2026-08-06 | 27 |
+| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,983 | 2026-08-11 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | ⭐ 8,254 | 2026-08-08 | 42 |
+| [PortsMaster/PortMaster-New](../repos/PortsMaster/PortMaster-New.md) | ⭐ 438 | 2026-08-29 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PathOfBuildingCommunity/PathOfBuilding](../repos/PathOfBuildingCommunity/PathOfBuilding.md) | ⭐ 5,564 | 2026-08-09 | 34 |
+| [folke/which-key.nvim](../repos/folke/which-key.nvim.md) | ⭐ 7,448 | 2026-09-03 | 3 |
 
 
 ---
@@ -89,25 +89,25 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,441 | 2026-08-01 | 52 |
-| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,733 | 2026-08-04 | 57 |
+| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 37,339 | 2026-09-12 | 2 |
+| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,740 | 2026-08-04 | 58 |
 | [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,549 | 2026-08-01 | 64 |
 | [NvChad/NvChad](../repos/NvChad/NvChad.md) | ⭐ 28,507 | 2026-10-01 | 2 |
 | [nagadomi/waifu2x](../repos/nagadomi/waifu2x.md) | ⭐ 28,218 | 2026-08-01 | 2 |
 | [LazyVim/LazyVim](../repos/LazyVim/LazyVim.md) | ⭐ 27,836 | 2026-08-04 | 33 |
-| [folke/lazy.nvim](../repos/folke/lazy.nvim.md) | ⭐ 21,858 | 2026-08-06 | 27 |
+| [folke/lazy.nvim](../repos/folke/lazy.nvim.md) | ⭐ 21,877 | 2026-08-06 | 28 |
 | [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,090 | 2026-08-03 | 29 |
-| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,967 | 2026-08-11 | 32 |
+| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,983 | 2026-08-11 | 33 |
 | [LunarVim/LunarVim](../repos/LunarVim/LunarVim.md) | ⭐ 19,254 | 2026-10-23 | 1 |
 | [yetone/avante.nvim](../repos/yetone/avante.nvim.md) | ⭐ 18,120 | 2026-08-03 | 5 |
 | [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,398 | 2026-08-01 | 41 |
 | [xmake-io/xmake](../repos/xmake-io/xmake.md) | ⭐ 12,281 | 2026-08-04 | 17 |
-| [mason-org/mason.nvim](../repos/mason-org/mason.nvim.md) | ⭐ 10,533 | 2026-08-04 | 8 |
+| [Sjj1024/PakePlus-Android](../repos/Sjj1024/PakePlus-Android.md) | ⭐ 11,479 | 2026-12-04 | 1 |
+| [mason-org/mason.nvim](../repos/mason-org/mason.nvim.md) | ⭐ 10,629 | 2026-08-04 | 9 |
 | [nvim-mini/mini.nvim](../repos/nvim-mini/mini.nvim.md) | ⭐ 9,669 | 2026-08-26 | 17 |
 | [nvim-tree/nvim-tree.lua](../repos/nvim-tree/nvim-tree.lua.md) | ⭐ 8,666 | 2026-08-05 | 8 |
+| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,362 | 2026-08-05 | 6 |
 | [ntop/ntopng](../repos/ntop/ntopng.md) | ⭐ 8,359 | 2026-08-02 | 16 |
-| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,254 | 2026-08-05 | 5 |
-| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | ⭐ 8,254 | 2026-08-08 | 42 |
-| [nvim-lualine/lualine.nvim](../repos/nvim-lualine/lualine.nvim.md) | ⭐ 8,125 | 2026-09-05 | 3 |
 
 ---
 
@@ -117,9 +117,9 @@
 |------------|---------------|-------|------------|-----------|
 | [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | 70 | ⭐ 314 | 2026-08-01 | 2026-12-03 |
 | [koreader/koreader](../repos/koreader/koreader.md) | 64 | ⭐ 31,549 | 2026-08-01 | 2026-12-03 |
-| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | 57 | ⭐ 31,733 | 2026-08-04 | 2026-12-03 |
+| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | 58 | ⭐ 31,740 | 2026-08-04 | 2026-12-04 |
 | [Kong/kong](../repos/Kong/kong.md) | 52 | ⭐ 44,441 | 2026-08-01 | 2026-12-03 |
-| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | 42 | ⭐ 8,254 | 2026-08-08 | 2026-12-03 |
+| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | 43 | ⭐ 8,257 | 2026-08-08 | 2026-12-04 |
 | [apache/apisix](../repos/apache/apisix.md) | 41 | ⭐ 17,398 | 2026-08-01 | 2026-12-03 |
 | [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | 40 | ⭐ 5,288 | 2026-08-01 | 2026-12-03 |
 | [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | 39 | ⭐ 4,373 | 2026-08-03 | 2026-12-03 |
@@ -225,12 +225,12 @@
 - [IntQuant/noita_entangled_worlds](../repos/IntQuant/noita_entangled_worlds.md) - True coop multiplayer mod for Noita.
 - [rittermod/FS25_RealisticLivestockRM](../repos/rittermod/FS25_RealisticLivestockRM.md) - FS25_RealisticLivestock - Ritter version
 - [rafamadriz/friendly-snippets](../repos/rafamadriz/friendly-snippets.md) - Set of preconfigured snippets for different languages. 
+- [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) - 
 - [public-transport/transitous](../repos/public-transport/transitous.md) - Free and open public transport routing.
 - [loki79uk/FS25_UniversalAutoload](../repos/loki79uk/FS25_UniversalAutoload.md) - Mod for FS25. Please download latest release below.
 - [nvim-tree/nvim-web-devicons](../repos/nvim-tree/nvim-web-devicons.md) - Provides Nerd Font icons (glyphs) for use by neovim plugins
 - [Questie/Questie](../repos/Questie/Questie.md) - Questie: The WoW Classic quest helper
-- [bryanthaboi/gen1recomp](../repos/bryanthaboi/gen1recomp.md) - Gen1Recomp - A native Lua &#x2F; LÖVE2D recreation of Gen 1, 2, and 3 Poke
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.908Z*
+*Last updated: 2026-12-04T21:01:23.745Z*

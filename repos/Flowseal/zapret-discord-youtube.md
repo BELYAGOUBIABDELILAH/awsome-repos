@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Batchfile |
+| **Language** | Lua |
 | **License** | Other |
-| **Stars** | ⭐ 33,199 |
-| **Forks** | 🍴 2,540 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 37,339 |
+| **Forks** | 🍴 2,799 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Sep 12, 2026 |
-| **Last Seen** | Sep 12, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Batchfile or similar-topics*
+*Similar: Check repositories in Lua or similar-topics*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,15 +81,15 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Batchfile
+- Check similar projects in Lua
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #5)
 
 
 ---
 
-*Last updated: 2026-12-03T21:01:17.782Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-04T21:01:29.753Z*  
+*Data from 2 trending reports*

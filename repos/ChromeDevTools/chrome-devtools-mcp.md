@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 58,009 |
-| **Forks** | 🍴 4,868 |
-| **Trending Days** | 20 |
+| **Stars** | ⭐ 60,564 |
+| **Forks** | 🍴 4,888 |
+| **Trending Days** | 21 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 17, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -49,11 +49,12 @@
 **Nov 14, 2026** — Rank #4 (+673 ⭐)  
 **Nov 15, 2026** — Rank #5 (+718 ⭐)  
 **Nov 16, 2026** — Rank #13 (+837 ⭐)  
+**Dec 4, 2026** — Rank #9 (+156 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 20
+- **Trending Days**: 21
 - **Longest Streak**: 6 days
 
 ---
@@ -78,7 +79,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -97,5 +98,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:14.252Z*  
-*Data from 20 trending reports*
+*Last updated: 2026-12-04T21:01:26.142Z*  
+*Data from 21 trending reports*

@@ -1,6 +1,6 @@
 # stablyai&#x2F;orca
 
-> Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. Available on desktop, mobile and remote runtime.
+> Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;stablyai&#x2F;orca) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 127,723 |
-| **Forks** | 🍴 8,100 |
-| **Trending Days** | 26 |
+| **Stars** | ⭐ 156,329 |
+| **Forks** | 🍴 10,043 |
+| **Trending Days** | 27 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Aug 11, 2026 |
-| **Last Seen** | Nov 17, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -53,7 +53,7 @@
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 26
+- **Trending Days**: 27
 - **Longest Streak**: 10 days
 
 ---
@@ -76,9 +76,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 127,723+ stars, strong contributor base |
+| **Community** | Very Active | 156,329+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -97,5 +97,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:16.262Z*  
-*Data from 26 trending reports*
+*Last updated: 2026-12-04T21:01:28.168Z*  
+*Data from 27 trending reports*

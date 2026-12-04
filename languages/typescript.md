@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 336
+- **Total Repositories**: 341
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 21,348 | 2026-08-01 | 40 |
+| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 21,629 | 2026-08-01 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,813 | 2026-08-01 | 19 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 60,564 | 2026-08-01 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | ⭐ 79,497 | 2026-08-01 | 41 |
+| [CopilotKit/CopilotKit](../repos/CopilotKit/CopilotKit.md) | ⭐ 39,136 | 2026-08-07 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | 2026-08-07 | 22 |
+| [deepcoldy/botmux](../repos/deepcoldy/botmux.md) | ⭐ 2,310 | 2026-08-07 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
+| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,022 | 2026-08-08 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [twentyhq/twenty](../repos/twentyhq/twenty.md) | ⭐ 61,861 | 2026-08-12 | 22 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 156,329 | 2026-08-11 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | ⭐ 16,074 | 2026-08-22 | 26 |
+| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 17,077 | 2026-09-13 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mastra-ai/mastra](../repos/mastra-ai/mastra.md) | ⭐ 29,995 | 2026-08-25 | 16 |
+| [meta/astryx](../repos/meta/astryx.md) | ⭐ 34,912 | 2026-11-06 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tianma-if/edgeever](../repos/tianma-if/edgeever.md) | ⭐ 3,931 | 2026-08-27 | 16 |
+| [WhiteTowerAI/ohmygame](../repos/WhiteTowerAI/ohmygame.md) | ⭐ 5,320 | 2026-11-10 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [solidjs/solid](../repos/solidjs/solid.md) | ⭐ 37,083 | 2026-09-09 | 17 |
+| [margelo/nitro-ui](../repos/margelo/nitro-ui.md) | ⭐ 1,601 | 2026-12-04 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [jo-duchan/tapflow](../repos/jo-duchan/tapflow.md) | ⭐ 1,587 | 2026-11-04 | Self-hosted iOS &amp; Android simulator streaming for the whole team |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [KenKaiii/gg-framework](../repos/KenKaiii/gg-framework.md) | ⭐ 201 | 2026-11-05 | The coding agent that gets more out of your AI subscription. Fastest and leanest of 20 agents tes... |
@@ -67,7 +64,7 @@
 | [elder-plinius/T3MP3ST](../repos/elder-plinius/T3MP3ST.md) | ⭐ 6,972 | 2026-11-06 | autonomous red teaming platform; multi-agent offensive-security meta-harness |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [meta/astryx](../repos/meta/astryx.md) | ⭐ 26,380 | 2026-11-06 | An open source design system that&#39;s fully customizable and agent ready |
+| [meta/astryx](../repos/meta/astryx.md) | ⭐ 34,912 | 2026-11-06 | An open source design system that&#39;s fully customizable and agent ready |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [appsmithorg/appsmith](../repos/appsmithorg/appsmith.md) | ⭐ 41,176 | 2026-11-06 | Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Unleash/unleash](../repos/Unleash/unleash.md) | ⭐ 14,168 | 2026-11-07 | Open-source feature management platform |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Marker-Inc-Korea/AutoRAG](../repos/Marker-Inc-Korea/AutoRAG.md) | ⭐ 5,400 | 2026-11-07 | Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important ... |
 
 
 ---
@@ -94,11 +94,12 @@
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 158,228 | 2026-09-01 | 4 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 156,329 | 2026-08-11 | 27 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 154,905 | 2026-08-07 | 21 |
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 140,636 | 2026-08-02 | 19 |
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 127,723 | 2026-08-11 | 26 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
+| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,022 | 2026-08-08 | 17 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 118,331 | 2026-08-17 | 5 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 110,330 | 2026-08-02 | 11 |
@@ -107,7 +108,6 @@
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | 2026-10-15 | 2 |
 | [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) | ⭐ 98,649 | 2026-08-04 | 6 |
 | [puppeteer/puppeteer](../repos/puppeteer/puppeteer.md) | ⭐ 95,488 | 2026-08-22 | 1 |
-| [OpenHands/OpenHands](../repos/OpenHands/OpenHands.md) | ⭐ 91,672 | 2026-08-14 | 4 |
 
 ---
 
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
+| [cursor/plugins](../repos/cursor/plugins.md) | 41 | ⭐ 21,629 | 2026-08-01 | 2026-12-04 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
-| [cursor/plugins](../repos/cursor/plugins.md) | 40 | ⭐ 21,348 | 2026-08-01 | 2026-12-03 |
+| [stablyai/orca](../repos/stablyai/orca.md) | 27 | ⭐ 156,329 | 2026-08-11 | 2026-12-04 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
-| [stablyai/orca](../repos/stablyai/orca.md) | 26 | ⭐ 127,723 | 2026-08-11 | 2026-11-17 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 26 | ⭐ 16,074 | 2026-08-22 | 2026-12-03 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 22 | ⭐ 54,008 | 2026-08-07 | 2026-11-17 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | 22 | ⭐ 216,159 | 2026-08-07 | 2026-12-03 |
 | [twentyhq/twenty](../repos/twentyhq/twenty.md) | 22 | ⭐ 61,861 | 2026-08-12 | 2026-12-03 |
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | 21 | ⭐ 154,905 | 2026-08-07 | 2026-11-07 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 21 | ⭐ 60,564 | 2026-08-01 | 2026-12-04 |
 
 ---
 
@@ -194,7 +194,8 @@
 - [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to...
 - [CopilotKit/CopilotKit](../repos/CopilotKit/CopilotKit.md) - The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and more.  Makers o...
 - [earendil-works/pi](../repos/earendil-works/pi.md) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
-- [deepcoldy/botmux](../repos/deepcoldy/botmux.md) - Bridge Feishu&#x2F;Lark to AI coding CLIs — Claude Code, Codex, Gemini, OpenCode… every DM, group or t...
+- [deepcoldy/botmux](../repos/deepcoldy/botmux.md) - Bridge Feishu&#x2F;Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every...
+- [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) - TradingAgents: Towards Agentic Finance Research
 - [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) - Write HTML. Render video. Built for agents.
 - [remnawave/panel](../repos/remnawave/panel.md) - A powerful proxy management tool, built on top of Xray-core, with a focus on simplicity and ease ...
 - [jordanrendric/claude-video-vision](../repos/jordanrendric/claude-video-vision.md) - Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction...
@@ -209,7 +210,7 @@
 - [apify/crawlee](../repos/apify/crawlee.md) - Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In ...
 - [brightdata/cli](../repos/brightdata/cli.md) - Official Bright Data CLI - scrape, search, and extract structured web data directly from your ter...
 - [ruvnet/ruflo](../repos/ruvnet/ruflo.md) - 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous work...
-- [stablyai/orca](../repos/stablyai/orca.md) - Orca lets you run a fleet of coding agents (e.g. Claude Code, Codex) with your own subscription. ...
+- [stablyai/orca](../repos/stablyai/orca.md) - Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex)...
 - [anthropics/cwc-workshops](../repos/anthropics/cwc-workshops.md) - 
 - [lfnovo/open-notebook](../repos/lfnovo/open-notebook.md) - An Open Source implementation of Notebook LM with more flexibility and features
 - [garrytan/gbrain](../repos/garrytan/gbrain.md) - Garry&#39;s Opinionated OpenClaw&#x2F;Hermes Agent Brain
@@ -229,8 +230,7 @@
 - [Jakubantalik/Libraries](../repos/Jakubantalik/Libraries.md) - Collection of effects for React: Border beam, Liquid Gooey
 - [every-app/open-seo](../repos/every-app/open-seo.md) - Open source alternative to Semrush and Ahrefs
 - [documenso/documenso](../repos/documenso/documenso.md) - The Open Source DocuSign Alternative.
-- [vercel-labs/deepsec](../repos/vercel-labs/deepsec.md) - Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.967Z*
+*Last updated: 2026-12-04T21:01:23.797Z*

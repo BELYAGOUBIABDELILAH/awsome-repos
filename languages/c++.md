@@ -16,34 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,901 | 2026-08-01 | 30 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,214 | 2026-08-01 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [espressif/esp-dl](../repos/espressif/esp-dl.md) | ⭐ 1,250 | 2026-08-01 | 56 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 90,988 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/perfetto](../repos/google/perfetto.md) | ⭐ 6,889 | 2026-08-07 | 21 |
+| [google/googletest](../repos/google/googletest.md) | ⭐ 39,824 | 2026-08-04 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | ⭐ 13,729 | 2026-08-07 | 23 |
+| [cloudflare/workerd](../repos/cloudflare/workerd.md) | ⭐ 9,536 | 2026-08-06 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [k2-fsa/sherpa-onnx](../repos/k2-fsa/sherpa-onnx.md) | ⭐ 16,416 | 2026-08-07 | 17 |
+| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,740 | 2026-08-19 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,600 | 2026-08-09 | 30 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [kvcache-ai/Mooncake](../repos/kvcache-ai/Mooncake.md) | ⭐ 7,190 | 2026-08-15 | 22 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [hypery11/flipper-tesla-fsd](../repos/hypery11/flipper-tesla-fsd.md) | ⭐ 1,801 | 2026-10-29 | 15 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,170 | 2026-11-18 | 15 |
+| [mg-chao/snow-shot](../repos/mg-chao/snow-shot.md) | ⭐ 8,210 | 2026-11-11 | 2 |
 
 
 ---
@@ -79,7 +67,7 @@
 | [skizzophrenic/SquachWatch-CYD](../repos/skizzophrenic/SquachWatch-CYD.md) | ⭐ 494 | 2026-11-09 | SquachWatch is a firmware for the Cheap Yellow Display that gamifies detecting things like Flock ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [mg-chao/snow-shot](../repos/mg-chao/snow-shot.md) | ⭐ 6,948 | 2026-11-11 | Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and ma... |
+| [mg-chao/snow-shot](../repos/mg-chao/snow-shot.md) | ⭐ 8,210 | 2026-11-11 | Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and ma... |
 
 
 ---
@@ -94,19 +82,19 @@
 | [electron/electron](../repos/electron/electron.md) | ⭐ 123,622 | 2026-08-01 | 7 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | 2026-08-01 | 14 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 90,617 | 2026-08-02 | 12 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 90,988 | 2026-08-02 | 13 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,136 | 2026-08-08 | 19 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,174 | 2026-08-01 | 22 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,214 | 2026-08-01 | 23 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 50,787 | 2026-08-03 | 13 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,405 | 2026-08-02 | 10 |
+| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,740 | 2026-08-19 | 15 |
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 43,449 | 2026-11-15 | 1 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,600 | 2026-08-09 | 30 |
-| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 42,460 | 2026-08-19 | 14 |
 | [facebookresearch/faiss](../repos/facebookresearch/faiss.md) | ⭐ 41,612 | 2026-08-06 | 7 |
 
 ---
@@ -121,10 +109,10 @@
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 30 | ⭐ 29,901 | 2026-08-01 | 2026-12-03 |
+| [google/googletest](../repos/google/googletest.md) | 30 | ⭐ 39,824 | 2026-08-04 | 2026-12-04 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 30 | ⭐ 42,600 | 2026-08-09 | 2026-12-03 |
-| [google/googletest](../repos/google/googletest.md) | 29 | ⭐ 39,737 | 2026-08-04 | 2026-11-13 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 23 | ⭐ 72,214 | 2026-08-01 | 2026-12-04 |
 | [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | 23 | ⭐ 13,729 | 2026-08-07 | 2026-12-03 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 22 | ⭐ 72,174 | 2026-08-01 | 2026-11-14 |
 
 ---
 
@@ -233,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.846Z*
+*Last updated: 2026-12-04T21:01:23.687Z*

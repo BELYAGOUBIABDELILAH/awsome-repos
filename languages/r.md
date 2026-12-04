@@ -16,37 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,626 | 2026-08-01 | 71 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 697 | 2026-08-01 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 697 | 2026-08-01 | 76 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,825 | 2026-08-01 | 66 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,823 | 2026-08-01 | 65 |
+| [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | ⭐ 454 | 2026-08-08 | 75 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | 2026-08-02 | 50 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,090 | 2026-08-04 | 50 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 36 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | ⭐ 454 | 2026-08-08 | 74 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,072 | 2026-08-08 | 28 |
+| [benjjneb/dada2](../repos/benjjneb/dada2.md) | ⭐ 563 | 2026-10-11 | 15 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [glmmTMB/glmmTMB](../repos/glmmTMB/glmmTMB.md) | ⭐ 391 | 2026-11-04 | glmmTMB |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [rstudio/gt](../repos/rstudio/gt.md) | ⭐ 2,161 | 2026-11-06 | Easily generate information-rich, publication-quality tables from R |
@@ -84,7 +69,7 @@
 | [briatte/awesome-network-analysis](../repos/briatte/awesome-network-analysis.md) | ⭐ 4,134 | 2026-10-18 | 2 |
 | [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,929 | 2026-08-04 | 36 |
 | [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,072 | 2026-08-08 | 28 |
-| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,823 | 2026-08-01 | 65 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,825 | 2026-08-01 | 66 |
 | [r-lib/devtools](../repos/r-lib/devtools.md) | ⭐ 2,525 | 2026-11-06 | 1 |
 | [rstudio/gt](../repos/rstudio/gt.md) | ⭐ 2,161 | 2026-11-06 | 1 |
 | [rstudio/reticulate](../repos/rstudio/reticulate.md) | ⭐ 1,766 | 2026-11-06 | 1 |
@@ -103,10 +88,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 76 | ⭐ 697 | 2026-08-01 | 2026-12-03 |
-| [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 74 | ⭐ 454 | 2026-08-08 | 2026-12-03 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 77 | ⭐ 697 | 2026-08-01 | 2026-12-04 |
+| [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 75 | ⭐ 454 | 2026-08-08 | 2026-12-04 |
 | [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 71 | ⭐ 4,626 | 2026-08-01 | 2026-12-03 |
-| [satijalab/seurat](../repos/satijalab/seurat.md) | 65 | ⭐ 2,823 | 2026-08-01 | 2026-12-03 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | 66 | ⭐ 2,825 | 2026-08-01 | 2026-12-04 |
 | [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 53 | ⭐ 896 | 2026-08-01 | 2026-11-17 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 50 | ⭐ 5,709 | 2026-08-02 | 2026-12-03 |
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 50 | ⭐ 5,090 | 2026-08-04 | 2026-12-03 |
@@ -159,4 +144,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.941Z*
+*Last updated: 2026-12-04T21:01:23.775Z*

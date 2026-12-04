@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 51,088 |
-| **Forks** | 🍴 6,095 |
-| **Trending Days** | 26 |
+| **Stars** | ⭐ 54,713 |
+| **Forks** | 🍴 6,592 |
+| **Trending Days** | 27 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Sep 1, 2026 |
-| **Last Seen** | Nov 14, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -52,7 +52,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 26
+- **Trending Days**: 27
 - **Longest Streak**: 4 days
 
 ---
@@ -77,7 +77,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -96,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:17.335Z*  
-*Data from 26 trending reports*
+*Last updated: 2026-12-04T21:01:29.296Z*  
+*Data from 27 trending reports*

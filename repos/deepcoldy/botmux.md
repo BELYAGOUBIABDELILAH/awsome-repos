@@ -1,6 +1,6 @@
 # deepcoldy&#x2F;botmux
 
-> Bridge Feishu&#x2F;Lark to AI coding CLIs — Claude Code, Codex, Gemini, OpenCode… every DM, group or topic spawns its own live-streaming CLI session
+> Bridge Feishu&#x2F;Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every DM, group or topic spawns its own live-streaming CLI session
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;deepcoldy&#x2F;botmux) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 998 |
-| **Forks** | 🍴 189 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 2,310 |
+| **Forks** | 🍴 526 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Aug 7, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or claude*
+*Similar: Check repositories in TypeScript or antigravity*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`claude`](../../topics/claude.md) [`claude-code`](../../topics/claude-code.md) [`codex`](../../topics/codex.md) [`feishu`](../../topics/feishu.md) [`gemini`](../../topics/gemini.md) [`lark`](../../topics/lark.md) [`opencode`](../../topics/opencode.md) 
+[`antigravity`](../../topics/antigravity.md) [`claude`](../../topics/claude.md) [`claude-code`](../../topics/claude-code.md) [`codex`](../../topics/codex.md) [`feishu`](../../topics/feishu.md) [`grok`](../../topics/grok.md) [`lark`](../../topics/lark.md) [`opencode`](../../topics/opencode.md) [`pi`](../../topics/pi.md) 
 
 ### Curated Categories
 `Large Language Models` `Systems Programming` 
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
+| **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-03T21:01:15.827Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-04T21:01:27.731Z*  
+*Data from 2 trending reports*

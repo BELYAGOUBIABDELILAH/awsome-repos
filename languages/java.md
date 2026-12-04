@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,574 | 2026-08-01 | 30 |
+| [OpenLineage/OpenLineage](../repos/OpenLineage/OpenLineage.md) | ⭐ 2,810 | 2026-08-01 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,111 | 2026-08-01 | 31 |
+| [apache/maven](../repos/apache/maven.md) | ⭐ 5,393 | 2026-08-01 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kestra-io/kestra](../repos/kestra-io/kestra.md) | ⭐ 30,442 | 2026-08-04 | 40 |
+| [osmandapp/OsmAnd](../repos/osmandapp/OsmAnd.md) | ⭐ 6,177 | 2026-08-02 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,617 | 2026-08-04 | 29 |
+| [iflytek/skillhub](../repos/iflytek/skillhub.md) | ⭐ 5,530 | 2026-08-04 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openjdk/jdk](../repos/openjdk/jdk.md) | ⭐ 23,605 | 2026-08-04 | 25 |
+| [kestra-io/kestra](../repos/kestra-io/kestra.md) | ⭐ 30,455 | 2026-08-04 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,313 | 2026-08-05 | 30 |
+| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,433 | 2026-08-04 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,478 | 2026-08-05 | 26 |
+| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,739 | 2026-08-05 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | ⭐ 9,694 | 2026-08-05 | 46 |
+| [apache/camel](../repos/apache/camel.md) | ⭐ 6,433 | 2026-08-05 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,853 | 2026-08-19 | 22 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,320 | 2026-08-05 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/fineract](../repos/apache/fineract.md) | ⭐ 2,695 | 2026-08-27 | 22 |
+| [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,734 | 2026-08-07 | 15 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [cyberkaida/reverse-engineering-assistant](../repos/cyberkaida/reverse-engineering-assistant.md) | ⭐ 935 | 2026-11-04 | MCP server for reverse engineering tasks in Ghidra 👩‍💻 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [dotnetdreamer/open-android-dex](../repos/dotnetdreamer/open-android-dex.md) | ⭐ 343 | 2026-11-04 | Turn any android phone into Desktop class experience including full linux environment without root |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [openrewrite/rewrite](../repos/openrewrite/rewrite.md) | ⭐ 3,941 | 2026-11-05 | Automated mass refactoring of source code. |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [apache/zookeeper](../repos/apache/zookeeper.md) | ⭐ 12,834 | 2026-11-13 | Apache ZooKeeper |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [gsantner/markor](../repos/gsantner/markor.md) | ⭐ 6,521 | 2026-11-14 | Text editor - Notes, ToDo &amp; Filemanager (for Android) - Markdown, todo.txt, plaintext, math, .. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [GrimAnticheat/Grim](../repos/GrimAnticheat/Grim.md) | ⭐ 1,809 | 2026-11-14 | Fully async, multithreaded, predictive, open source, 3.01 reach, 1.005 timer, 0.01% speed, 99.99%... |
 
 
 ---
@@ -92,15 +92,15 @@
 | [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,881 | 2026-08-04 | 25 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 78,658 | 2026-08-02 | 28 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
-| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,230 | 2026-08-04 | 14 |
+| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,433 | 2026-08-04 | 15 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
 | [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,311 | 2026-08-08 | 12 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,617 | 2026-08-04 | 29 |
 | [google/guava](../repos/google/guava.md) | ⭐ 51,912 | 2026-08-02 | 12 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
-| [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,481 | 2026-08-07 | 14 |
+| [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,734 | 2026-08-07 | 15 |
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
-| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,363 | 2026-08-05 | 22 |
+| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,739 | 2026-08-05 | 23 |
 | [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 40,546 | 2026-08-02 | 15 |
 | [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,516 | 2026-08-06 | 16 |
 | [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,150 | 2026-08-22 | 5 |
@@ -116,12 +116,12 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 46 | ⭐ 9,694 | 2026-08-05 | 2026-12-03 |
-| [kestra-io/kestra](../repos/kestra-io/kestra.md) | 40 | ⭐ 30,442 | 2026-08-04 | 2026-12-03 |
+| [kestra-io/kestra](../repos/kestra-io/kestra.md) | 41 | ⭐ 30,455 | 2026-08-04 | 2026-12-04 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 32 | ⭐ 99,333 | 2026-08-03 | 2026-11-10 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 31 | ⭐ 14,111 | 2026-08-01 | 2026-12-03 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 31 | ⭐ 12,320 | 2026-08-05 | 2026-12-04 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 30 | ⭐ 4,574 | 2026-08-01 | 2026-12-03 |
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 30 | ⭐ 12,313 | 2026-08-05 | 2026-12-03 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 29 | ⭐ 52,617 | 2026-08-04 | 2026-12-03 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 28 | ⭐ 78,658 | 2026-08-02 | 2026-11-18 |
 | [ashishps1/awesome-low-level-design](../repos/ashishps1/awesome-low-level-design.md) | 26 | ⭐ 28,137 | 2026-08-02 | 2026-11-17 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.893Z*
+*Last updated: 2026-12-04T21:01:23.731Z*

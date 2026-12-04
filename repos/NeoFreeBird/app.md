@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Logos |
+| **Language** | Objective-C |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 1,863 |
-| **Forks** | 🍴 168 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 2,173 |
+| **Forks** | 🍴 224 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 13, 2026 |
-| **Last Seen** | Oct 27, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Logos or freebird*
+*Similar: Check repositories in Objective-C or ipa*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 2 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`freebird`](../../topics/freebird.md) [`ipa`](../../topics/ipa.md) [`twitter`](../../topics/twitter.md) 
+[`ipa`](../../topics/ipa.md) [`tweak`](../../topics/tweak.md) [`twitter`](../../topics/twitter.md) 
 
 ### Curated Categories
 `General` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,15 +81,15 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Logos
+- Check similar projects in Objective-C
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 80&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-03T21:01:18.559Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-04T21:01:30.607Z*  
+*Data from 6 trending reports*

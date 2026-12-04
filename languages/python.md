@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 362
+- **Total Repositories**: 365
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,55 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 80,166 | 2026-08-01 | 27 |
+| [figma/mcp-server-guide](../repos/figma/mcp-server-guide.md) | ⭐ 2,271 | 2026-08-01 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [expo/skills](../repos/expo/skills.md) | ⭐ 4,289 | 2026-08-07 | 55 |
+| [usestrix/strix](../repos/usestrix/strix.md) | ⭐ 79,101 | 2026-08-04 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 153,674 | 2026-08-14 | 27 |
+| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 146,881 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | ⭐ 70,466 | 2026-08-15 | 28 |
+| [elder-plinius/OBLITERATUS](../repos/elder-plinius/OBLITERATUS.md) | ⭐ 10,075 | 2026-08-23 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tracer-Cloud/opensre](../repos/Tracer-Cloud/opensre.md) | ⭐ 17,977 | 2026-08-24 | 18 |
+| [airbytehq/airbyte](../repos/airbytehq/airbyte.md) | ⭐ 22,479 | 2026-11-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [p-e-w/heretic](../repos/p-e-w/heretic.md) | ⭐ 45,269 | 2026-08-29 | 24 |
+| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 20,352 | 2026-11-14 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | ⭐ 59,552 | 2026-09-01 | 21 |
+| [ManimCommunity/manim](../repos/ManimCommunity/manim.md) | ⭐ 43,447 | 2026-11-15 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jingyaogong/minimind](../repos/jingyaogong/minimind.md) | ⭐ 75,251 | 2026-09-01 | 20 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 158,723 | 2026-12-04 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 199,662 | 2026-09-07 | 17 |
+| [1c7/chinese-independent-developer](../repos/1c7/chinese-independent-developer.md) | ⭐ 62,503 | 2026-12-04 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zhouxiaoka/autoclip](../repos/zhouxiaoka/autoclip.md) | ⭐ 21,525 | 2026-09-20 | 17 |
+| [frappe/erpnext](../repos/frappe/erpnext.md) | ⭐ 41,877 | 2026-12-04 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [The-PR-Agent/pr-agent](../repos/The-PR-Agent/pr-agent.md) | ⭐ 15,068 | 2026-11-04 | 🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 12,858 | 2026-11-04 | 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [scenario-labs/skills](../repos/scenario-labs/skills.md) | ⭐ 2,975 | 2026-11-04 | Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right m... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Anil-matcha/open-duet](../repos/Anil-matcha/open-duet.md) | ⭐ 6,766 | 2026-11-04 | Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [labmlai/annotated_deep_learning_paper_implementations](../repos/labmlai/annotated_deep_learning_paper_implementations.md) | ⭐ 67,680 | 2026-11-04 | 🧑‍🏫 60+ Implementations&#x2F;tutorials of deep learning papers with side-by-side notes 📝; including... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [sandbox-quantum/switch](../repos/sandbox-quantum/switch.md) | ⭐ 3,933 | 2026-11-05 | Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with an... |
@@ -76,10 +61,25 @@
 | [python-poetry/poetry](../repos/python-poetry/poetry.md) | ⭐ 34,391 | 2026-11-06 | Python packaging and dependency management made easy |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [airbytehq/airbyte](../repos/airbytehq/airbyte.md) | ⭐ 22,329 | 2026-11-06 | Open-source data movement for ELT pipelines and AI agents — from APIs, databases &amp; files to wareh... |
+| [airbytehq/airbyte](../repos/airbytehq/airbyte.md) | ⭐ 22,479 | 2026-11-06 | Open-source data movement for ELT pipelines and AI agents — from APIs, databases &amp; files to wareh... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [onnx/onnx](../repos/onnx/onnx.md) | ⭐ 21,657 | 2026-11-06 | Open standard for machine learning interoperability |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [antoniaci/blackbird](../repos/antoniaci/blackbird.md) | ⭐ 9,856 | 2026-11-06 | An OSINT tool to search for accounts by username and email in social networks. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [mlflow/mlflow](../repos/mlflow/mlflow.md) | ⭐ 28,700 | 2026-11-06 | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [spotDL/spotify-downloader](../repos/spotDL/spotify-downloader.md) | ⭐ 26,729 | 2026-11-07 | Download your Spotify playlists and songs along with album art and metadata (from YouTube if a ma... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [googlecolab/google-colab-cli](../repos/googlecolab/google-colab-cli.md) | ⭐ 2,073 | 2026-11-08 | A CLI for interacting with Google Colab runtimes |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [bradautomates/claude-video](../repos/bradautomates/claude-video.md) | ⭐ 20,229 | 2026-11-08 | Give Claude the ability to watch any video. &#x2F;watch downloads, extracts frames, transcribes, hands... |
 
 
 ---
@@ -99,14 +99,14 @@
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 193,049 | 2026-08-11 | 13 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 158,723 | 2026-12-04 | 1 |
 | [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 153,674 | 2026-08-14 | 27 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 149,584 | 2026-08-03 | 12 |
-| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 143,038 | 2026-08-04 | 8 |
+| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 146,881 | 2026-08-04 | 9 |
 | [Comfy-Org/ComfyUI](../repos/Comfy-Org/ComfyUI.md) | ⭐ 141,991 | 2026-08-05 | 13 |
 | [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | ⭐ 139,731 | 2026-08-01 | 19 |
 | [krahets/hello-algo](../repos/krahets/hello-algo.md) | ⭐ 132,217 | 2026-08-04 | 17 |
 | [browser-use/browser-use](../repos/browser-use/browser-use.md) | ⭐ 120,731 | 2026-08-20 | 10 |
-| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 117,829 | 2026-08-08 | 16 |
 | [openai/whisper](../repos/openai/whisper.md) | ⭐ 113,019 | 2026-07-31 | 9 |
 
 ---
@@ -206,7 +206,6 @@
 - [p1ngul1n0/blackbird](../repos/p1ngul1n0/blackbird.md) - An OSINT tool to search for accounts by username and email in social networks.
 - [anthropics/claude-plugins-official](../repos/anthropics/claude-plugins-official.md) - Official, Anthropic-managed directory of high quality Claude Code Plugins.
 - [expo/skills](../repos/expo/skills.md) - A collection of AI agent skills for working with Expo projects and Expo Application Services
-- [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) - TradingAgents: Multi-Agents LLM Financial Trading Framework
 - [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) - Curated list of project-based tutorials
 - [kyutai-labs/pocket-tts](../repos/kyutai-labs/pocket-tts.md) - A TTS that fits in your CPU (and pocket)
 - [google-deepmind/weathernext](../repos/google-deepmind/weathernext.md) - 
@@ -230,7 +229,8 @@
 - [HKUDS/DeepTutor](../repos/HKUDS/DeepTutor.md) - DeepTutor: Lifelong Personalized Tutoring. https:&#x2F;&#x2F;deeptutor.info&#x2F;.
 - [LLMQuant/quant-mind](../repos/LLMQuant/quant-mind.md) - QuantMind is an agent-native knowledge extraction and retrieval framework for quantitative finance.
 - [AWeirdDev/flights](../repos/AWeirdDev/flights.md) - Fast, robust Google Flights scraper (API) for Python. (Probably)
+- [cactus-compute/needle](../repos/cactus-compute/needle.md) - Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, structured extraction a...
 
 ---
 
-*Last updated: 2026-12-03T21:01:11.936Z*
+*Last updated: 2026-12-04T21:01:23.770Z*

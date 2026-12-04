@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 15,960 |
-| **Forks** | 🍴 1,391 |
-| **Trending Days** | 47 |
+| **Stars** | ⭐ 19,114 |
+| **Forks** | 🍴 1,667 |
+| **Trending Days** | 48 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 16, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -52,7 +52,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 47
+- **Trending Days**: 48
 - **Longest Streak**: 9 days
 
 ---
@@ -77,7 +77,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -96,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:14.880Z*  
-*Data from 47 trending reports*
+*Last updated: 2026-12-04T21:01:26.787Z*  
+*Data from 48 trending reports*

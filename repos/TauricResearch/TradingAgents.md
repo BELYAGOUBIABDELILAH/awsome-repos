@@ -1,6 +1,6 @@
 # TauricResearch&#x2F;TradingAgents
 
-> TradingAgents: Multi-Agents LLM Financial Trading Framework
+> TradingAgents: Towards Agentic Finance Research
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;TauricResearch&#x2F;TradingAgents) 
 
@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Python |
+| **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 117,829 |
-| **Forks** | 🍴 22,548 |
-| **Trending Days** | 16 |
+| **Stars** | ⭐ 125,022 |
+| **Forks** | 🍴 23,895 |
+| **Trending Days** | 17 |
 | **Peak Rank** | #2 |
 
 | **First Seen** | Aug 8, 2026 |
-| **Last Seen** | Oct 28, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Python or agent*
+*Similar: Check repositories in TypeScript or agent*
 
 ---
 
@@ -50,11 +50,12 @@
 **Sep 14, 2026** — Rank #11 (+756 ⭐)  
 **Oct 25, 2026** — Rank #6 (+636 ⭐)  
 **Oct 26, 2026** — Rank #2 (+1376 ⭐)  
+**Dec 4, 2026** — Rank #10 (+212 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #2
-- **Trending Days**: 16
+- **Trending Days**: 17
 - **Longest Streak**: 4 days
 
 ---
@@ -77,9 +78,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 117,829+ stars, strong contributor base |
+| **Community** | Very Active | 125,022+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -88,7 +89,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Python
+- Check similar projects in TypeScript
 
 #### Metrics
 - **Hidden Gem**: ✗ No
@@ -98,5 +99,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:15.930Z*  
-*Data from 16 trending reports*
+*Last updated: 2026-12-04T21:01:27.830Z*  
+*Data from 17 trending reports*

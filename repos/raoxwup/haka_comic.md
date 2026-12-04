@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 1,713 |
-| **Forks** | 🍴 47 |
-| **Trending Days** | 12 |
+| **Stars** | ⭐ 1,810 |
+| **Forks** | 🍴 48 |
+| **Trending Days** | 13 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 8, 2026 |
+| **Last Seen** | Dec 4, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 12
+- **Trending Days**: 13
 - **Longest Streak**: 3 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`android-app`](../../topics/android-app.md) [`bika`](../../topics/bika.md) [`comic`](../../topics/comic.md) [`flutter`](../../topics/flutter.md) [`ios-app`](../../topics/ios-app.md) [`macos-app`](../../topics/macos-app.md) [`pica`](../../topics/pica.md) [`picacg`](../../topics/picacg.md) [`windows-app`](../../topics/windows-app.md) 
+[`android-app`](../../topics/android-app.md) [`bika`](../../topics/bika.md) [`comic`](../../topics/comic.md) [`flutter`](../../topics/flutter.md) [`ios-app`](../../topics/ios-app.md) [`linux-app`](../../topics/linux-app.md) [`macos-app`](../../topics/macos-app.md) [`pica`](../../topics/pica.md) [`picacg`](../../topics/picacg.md) [`windows-app`](../../topics/windows-app.md) 
 
 ### Curated Categories
 `Mobile Development` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-03T21:01:14.935Z*  
-*Data from 12 trending reports*
+*Last updated: 2026-12-04T21:01:26.845Z*  
+*Data from 13 trending reports*
