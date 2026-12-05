@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 29,947 |
-| **Forks** | 🍴 16,484 |
-| **Trending Days** | 21 |
+| **Stars** | ⭐ 29,961 |
+| **Forks** | 🍴 16,482 |
+| **Trending Days** | 22 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 2, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 21
+- **Trending Days**: 22
 - **Longest Streak**: 12 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 29,947+ stars, strong contributor base |
+| **Community** | Very Active | 29,961+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Inactive | No recent updates |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:29.370Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-12-05T21:01:05.063Z*  
+*Data from 22 trending reports*

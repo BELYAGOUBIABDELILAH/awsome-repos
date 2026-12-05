@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 217
+**Gems Found**: 200
 
 ---
 
@@ -51,27 +51,7 @@
 
 ---
 
-### 3. [pacifio&#x2F;atlas](../../repos/pacifio/atlas.md)
-
-**Source control for agents. Use multiple coding agents, track their changes and query them in one place**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 8,197 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 81/100 |
-| 📈 **Trending Days** | 8 |
-| 📅 **First Seen** | Aug 14, 2026 |
-
-**Why it's a gem**: High growth velocity (+571 stars&#x2F;day) • Trending 8 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/pacifio/atlas.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;pacifio&#x2F;atlas)
-
----
-
-### 4. [geo-tp&#x2F;ESP32-Bit-Pirate](../../repos/geo-tp/ESP32-Bit-Pirate.md)
+### 3. [geo-tp&#x2F;ESP32-Bit-Pirate](../../repos/geo-tp/ESP32-Bit-Pirate.md)
 
 **A Hardware Hacking Tool with Web-Based CLI That Speaks Every Protocol **
 
@@ -88,6 +68,26 @@
 **Best for**: 
 
 [View Passport](../../repos/geo-tp/ESP32-Bit-Pirate.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;geo-tp&#x2F;ESP32-Bit-Pirate)
+
+---
+
+### 4. [pacifio&#x2F;atlas](../../repos/pacifio/atlas.md)
+
+**Source control for agents. Use multiple coding agents, track their changes and query them in one place**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 8,197 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 80/100 |
+| 📈 **Trending Days** | 8 |
+| 📅 **First Seen** | Aug 14, 2026 |
+
+**Why it's a gem**: High growth velocity (+571 stars&#x2F;day) • Trending 8 times • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/pacifio/atlas.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;pacifio&#x2F;atlas)
 
 ---
 
@@ -291,27 +291,7 @@
 
 ---
 
-### 15. [FB208&#x2F;OpenBidKit_Yibiao](../../repos/FB208/OpenBidKit_Yibiao.md)
-
-**开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,854 |
-| 💻 **Language** | JavaScript |
-| 🏆 **Gem Score** | 73/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Aug 25, 2026 |
-
-**Why it's a gem**: High growth velocity (+46 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/FB208/OpenBidKit_Yibiao.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;FB208&#x2F;OpenBidKit_Yibiao)
-
----
-
-### 16. [raine&#x2F;workmux](../../repos/raine/workmux.md)
+### 15. [raine&#x2F;workmux](../../repos/raine/workmux.md)
 
 **git worktrees + tmux windows for zero-friction parallel dev**
 
@@ -331,27 +311,7 @@
 
 ---
 
-### 17. [nklmilojevic&#x2F;sofka](../../repos/nklmilojevic/sofka.md)
-
-**A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 793 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 73/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 6, 2026 |
-
-**Why it's a gem**: High growth velocity (+197 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/nklmilojevic/sofka.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;nklmilojevic&#x2F;sofka)
-
----
-
-### 18. [nab138&#x2F;iloader](../../repos/nab138/iloader.md)
+### 16. [nab138&#x2F;iloader](../../repos/nab138/iloader.md)
 
 **User friendly sideloader**
 
@@ -371,27 +331,7 @@
 
 ---
 
-### 19. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
-
-**洛雪音乐源**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 9,160 |
-| 💻 **Language** | JavaScript |
-| 🏆 **Gem Score** | 72/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Aug 2, 2026 |
-
-**Why it's a gem**: High growth velocity (+41 stars&#x2F;day) • Trending 5 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/pdone/lx-music-source.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;pdone&#x2F;lx-music-source)
-
----
-
-### 20. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 17. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
 
 **Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
 
@@ -411,6 +351,66 @@
 
 ---
 
+### 18. [FB208&#x2F;OpenBidKit_Yibiao](../../repos/FB208/OpenBidKit_Yibiao.md)
+
+**开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,854 |
+| 💻 **Language** | JavaScript |
+| 🏆 **Gem Score** | 72/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Aug 25, 2026 |
+
+**Why it's a gem**: High growth velocity (+46 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/FB208/OpenBidKit_Yibiao.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;FB208&#x2F;OpenBidKit_Yibiao)
+
+---
+
+### 19. [nklmilojevic&#x2F;sofka](../../repos/nklmilojevic/sofka.md)
+
+**A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 793 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 72/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 6, 2026 |
+
+**Why it's a gem**: High growth velocity (+197 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/nklmilojevic/sofka.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;nklmilojevic&#x2F;sofka)
+
+---
+
+### 20. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
+
+**Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 275 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 72/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 24, 2026 |
+
+**Why it's a gem**: High growth velocity (+79 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/aayushch/laya.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aayushch&#x2F;laya)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-04T21:01:31.815Z*  
+*Generated: 2026-12-05T21:01:07.300Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

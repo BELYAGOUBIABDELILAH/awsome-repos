@@ -16,25 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,635 | 2026-08-01 | 78 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,634 | 2026-08-01 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,707 | 2026-08-01 | 49 |
+| [actions/python-versions](../repos/actions/python-versions.md) | ⭐ 243 | 2026-08-03 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MicrosoftDocs/PowerShell-Docs](../repos/MicrosoftDocs/PowerShell-Docs.md) | ⭐ 2,589 | 2026-08-04 | 13 |
+| [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoftgraph/microsoft-graph-docs-contrib](../repos/microsoftgraph/microsoft-graph-docs-contrib.md) | ⭐ 155 | 2026-08-05 | 14 |
+| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,839 | 2026-08-11 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 22 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,453 | 2026-11-05 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,835 | 2026-08-11 | 39 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 489 | 2026-11-06 | 4 |
+| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 512 | 2026-11-06 | 5 |
 
 
 ---
@@ -43,13 +40,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,127 | 2026-11-05 | 🚀 An open and lightweight modification to Windows, designed to optimize performance, privacy and... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [microsoft/AL-Go](../repos/microsoft/AL-Go.md) | ⭐ 513 | 2026-11-05 | The plug-and-play DevOps solution for Business Central app development on GitHub |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 489 | 2026-11-06 | Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineer... |
+| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 512 | 2026-11-06 | Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineer... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [auto-yui-patch/fiddler-everywhere-patch-automated](../repos/auto-yui-patch/fiddler-everywhere-patch-automated.md) | ⭐ 814 | 2026-11-06 | Want Fiddler Everywhere Enterprise for Free? Then Patch it! Patch any version Automatically! |
@@ -68,10 +59,10 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,127 | 2026-11-05 | 10 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,453 | 2026-11-05 | 11 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,077 | 2026-08-02 | 20 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,635 | 2026-08-01 | 78 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,634 | 2026-08-01 | 79 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,323 | 2026-09-02 | 34 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
@@ -80,13 +71,13 @@
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,707 | 2026-08-01 | 49 |
 | [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 8,542 | 2026-10-23 | 14 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
-| [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 22 |
+| [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 23 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,178 | 2026-08-01 | 29 |
 | [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,590 | 2026-09-06 | 3 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | ⭐ 3,576 | 2026-08-01 | 29 |
 | [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,369 | 2026-10-29 | 1 |
 | [dataplat/dbatools](../repos/dataplat/dbatools.md) | ⭐ 2,857 | 2026-08-04 | 4 |
-| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,835 | 2026-08-11 | 39 |
+| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,839 | 2026-08-11 | 40 |
 
 ---
 
@@ -94,10 +85,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 78 | ⭐ 13,635 | 2026-08-01 | 2026-12-04 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 79 | ⭐ 13,634 | 2026-08-01 | 2026-12-05 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 65 | ⭐ 959 | 2026-08-01 | 2026-12-03 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 49 | ⭐ 8,707 | 2026-08-01 | 2026-12-04 |
-| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 39 | ⭐ 2,835 | 2026-08-11 | 2026-12-04 |
+| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 40 | ⭐ 2,839 | 2026-08-11 | 2026-12-05 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 37 | ⭐ 1,727 | 2026-08-03 | 2026-11-14 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 34 | ⭐ 11,323 | 2026-09-02 | 2026-12-03 |
 | [microsoft/hve-core](../repos/microsoft/hve-core.md) | 32 | ⭐ 1,660 | 2026-08-01 | 2026-12-03 |
@@ -171,7 +162,7 @@
 - [Azure/azure-sdk](../repos/Azure/azure-sdk.md) - This is the Azure SDK parent repository and mostly contains documentation around guidelines and p...
 - [pester/Pester](../repos/pester/Pester.md) - Pester is the ubiquitous test and mock framework for PowerShell.
 - [irzyxa/Volume2](../repos/irzyxa/Volume2.md) - Volume² - advanced Windows volume control.
-- [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) - 🚀 An open and lightweight modification to Windows, designed to optimize performance, privacy and...
+- [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) - An open and lightweight modification to Windows, designed to optimise performance, privacy and us...
 - [microsoft/AL-Go](../repos/microsoft/AL-Go.md) - The plug-and-play DevOps solution for Business Central app development on GitHub
 - [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) - Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineer...
 - [auto-yui-patch/fiddler-everywhere-patch-automated](../repos/auto-yui-patch/fiddler-everywhere-patch-automated.md) - Want Fiddler Everywhere Enterprise for Free? Then Patch it! Patch any version Automatically!
@@ -180,4 +171,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.767Z*
+*Last updated: 2026-12-05T21:00:59.560Z*

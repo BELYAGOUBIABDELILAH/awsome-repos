@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,439 | 2026-08-01 | 90 |
+| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,440 | 2026-08-01 | 91 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,129 | 2026-08-01 | 48 |
+| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,693 | 2026-08-01 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,944 | 2026-08-01 | 46 |
+| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,129 | 2026-08-01 | 49 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | ⭐ 1,344 | 2026-08-01 | 55 |
+| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,945 | 2026-08-01 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,660 | 2026-08-01 | 81 |
+| [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | ⭐ 1,347 | 2026-08-01 | 56 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [oxcaml/oxcaml](../repos/oxcaml/oxcaml.md) | ⭐ 958 | 2026-08-03 | 16 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,662 | 2026-08-01 | 82 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [oxcaml/oxcaml](../repos/oxcaml/oxcaml.md) | ⭐ 959 | 2026-08-03 | 17 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | ⭐ 6,484 | 2026-08-05 | 31 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [geocaml/ocaml-tiff](../repos/geocaml/ocaml-tiff.md) | ⭐ 21 | 2026-11-05 | Pure OCaml library for working with TIFF files |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [janestreet/core](../repos/janestreet/core.md) | ⭐ 1,401 | 2026-11-13 | Jane Street Capital&#39;s standard library overlay |
@@ -59,20 +62,20 @@
 | [facebook/infer](../repos/facebook/infer.md) | ⭐ 15,728 | 2026-08-02 | 41 |
 | [rescript-lang/rescript](../repos/rescript-lang/rescript.md) | ⭐ 7,485 | 2026-10-03 | 9 |
 | [facebook/pyre-check](../repos/facebook/pyre-check.md) | ⭐ 7,177 | 2026-09-02 | 3 |
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,660 | 2026-08-01 | 81 |
-| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | ⭐ 6,468 | 2026-08-05 | 30 |
-| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,670 | 2026-08-01 | 43 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,662 | 2026-08-01 | 82 |
+| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | ⭐ 6,484 | 2026-08-05 | 31 |
+| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,693 | 2026-08-01 | 44 |
 | [bcpierce00/unison](../repos/bcpierce00/unison.md) | ⭐ 5,560 | 2026-08-07 | 29 |
-| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,439 | 2026-08-01 | 90 |
+| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,440 | 2026-08-01 | 91 |
 | [mirage/mirage](../repos/mirage/mirage.md) | ⭐ 3,006 | 2026-10-07 | 1 |
 | [CatalaLang/catala](../repos/CatalaLang/catala.md) | ⭐ 2,418 | 2026-08-02 | 4 |
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,129 | 2026-08-01 | 48 |
-| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,944 | 2026-08-01 | 46 |
+| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,129 | 2026-08-01 | 49 |
+| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,945 | 2026-08-01 | 47 |
 | [savonet/liquidsoap](../repos/savonet/liquidsoap.md) | ⭐ 1,755 | 2026-08-10 | 6 |
 | [janestreet/bonsai](../repos/janestreet/bonsai.md) | ⭐ 1,465 | 2026-08-05 | 19 |
 | [janestreet/core](../repos/janestreet/core.md) | ⭐ 1,401 | 2026-11-13 | 17 |
 | [ocaml/opam](../repos/ocaml/opam.md) | ⭐ 1,389 | 2026-08-01 | 23 |
-| [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | ⭐ 1,344 | 2026-08-01 | 55 |
+| [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | ⭐ 1,347 | 2026-08-01 | 56 |
 | [stategraph/stategraph](../repos/stategraph/stategraph.md) | ⭐ 1,283 | 2026-08-09 | 2 |
 | [janestreet/hardcaml](../repos/janestreet/hardcaml.md) | ⭐ 1,213 | 2026-11-18 | 15 |
 
@@ -82,14 +85,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [opengrep/opengrep](../repos/opengrep/opengrep.md) | 90 | ⭐ 3,439 | 2026-08-01 | 2026-12-04 |
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 81 | ⭐ 6,660 | 2026-08-01 | 2026-12-04 |
-| [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | 55 | ⭐ 1,344 | 2026-08-01 | 2026-12-04 |
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | 48 | ⭐ 2,129 | 2026-08-01 | 2026-12-04 |
-| [ocaml/dune](../repos/ocaml/dune.md) | 46 | ⭐ 1,944 | 2026-08-01 | 2026-12-04 |
-| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | 43 | ⭐ 5,670 | 2026-08-01 | 2026-11-16 |
+| [opengrep/opengrep](../repos/opengrep/opengrep.md) | 91 | ⭐ 3,440 | 2026-08-01 | 2026-12-05 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 82 | ⭐ 6,662 | 2026-08-01 | 2026-12-05 |
+| [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | 56 | ⭐ 1,347 | 2026-08-01 | 2026-12-05 |
+| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | 49 | ⭐ 2,129 | 2026-08-01 | 2026-12-05 |
+| [ocaml/dune](../repos/ocaml/dune.md) | 47 | ⭐ 1,945 | 2026-08-01 | 2026-12-05 |
+| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | 44 | ⭐ 5,693 | 2026-08-01 | 2026-12-05 |
 | [facebook/infer](../repos/facebook/infer.md) | 41 | ⭐ 15,728 | 2026-08-02 | 2026-10-25 |
-| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | 30 | ⭐ 6,468 | 2026-08-05 | 2026-12-03 |
+| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | 31 | ⭐ 6,484 | 2026-08-05 | 2026-12-05 |
 | [bcpierce00/unison](../repos/bcpierce00/unison.md) | 29 | ⭐ 5,560 | 2026-08-07 | 2026-10-29 |
 | [semgrep/ocaml-tree-sitter-core](../repos/semgrep/ocaml-tree-sitter-core.md) | 24 | ⭐ 59 | 2026-08-01 | 2026-08-29 |
 
@@ -128,4 +131,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.755Z*
+*Last updated: 2026-12-05T21:00:59.548Z*

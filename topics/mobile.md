@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 635
+- **Total Repositories**: 642
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 13870
+- **Average Stars**: 13867
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,908 | Kotlin |  |
+| [alibaba/fastjson2](../repos/alibaba/fastjson2.md) | ⭐ 4,435 | Java |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,690 | Scala |  |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,084 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,721 | Scala |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,898 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 45,163 | Dart |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,693 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,793 | Clojure |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,729 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | Objective-C |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,805 | Clojure |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | ⭐ 33,897 | Dart |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) | ⭐ 28 | Objective-C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,611 | Objective-C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,402 | Vim Script |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,965 | Groovy |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,746 | Assembly |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,410 | Vim Script |  |
 
 
 ---
@@ -57,8 +57,8 @@
 | [react/react](../repos/react/react.md) | ⭐ 252,553 | JavaScript | 2026-08-04 | 8 |
 | [facebook/react](../repos/facebook/react.md) | ⭐ 219,500 | JavaScript | 2026-07-30 | 3 |
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,291 | Dart | 2026-08-01 | 57 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 158,723 | Python | 2026-12-04 | 1 |
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 156,329 | TypeScript | 2026-08-11 | 27 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,358 | Python | 2026-12-04 | 2 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 158,096 | TypeScript | 2026-08-11 | 28 |
 | [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 154,980 | C | 2026-08-07 | 20 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 143,756 | JavaScript | 2026-07-30 | 15 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 126,803 | C++ | 2026-08-04 | 7 |
@@ -73,19 +73,22 @@
 | [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,813 | TypeScript | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,088 | PHP | 2 |
+| [alibaba/fastjson2](../repos/alibaba/fastjson2.md) | ⭐ 4,435 | Java | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,891 | Ruby | 2 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,084 | PHP | 1 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,898 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,908 | Kotlin | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,690 | Scala | 3 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,693 | Scala | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,721 | Scala | 3 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,729 | Scala | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 79,926 | Dart | 2 |
@@ -94,18 +97,12 @@
 | [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 45,163 | Dart | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,793 | Clojure | 3 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,174 | C | 2 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,805 | Clojure | 4 |
 
 ---
 
 ## 🆕 New This Month
 
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [lynnswap/NeoSimulator](../repos/lynnswap/NeoSimulator.md) | ⭐ 180 | Swift | 2026-11-05 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [tldraw/tldraw](../repos/tldraw/tldraw.md) | ⭐ 51,342 | TypeScript | 2026-11-06 |
@@ -133,10 +130,17 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | R | 2026-11-06 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [Universal-Debloater-Alliance/universal-android-debloater-next-generation](../repos/Universal-Debloater-Alliance/universal-android-debloater-next-generation.md) | ⭐ 10,027 | Rust | 2026-11-09 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-05](../archive/2026/12/2026-12-05.md)
+- 60 repositories trending
+- Top: nextlevelbuilder&#x2F;ui-ux-pro-max-skill
 
 ### [2026-12-04](../archive/2026/12/2026-12-04.md)
 - 53 repositories trending
@@ -158,10 +162,6 @@
 - 45 repositories trending
 - Top: localsend&#x2F;localsend
 
-### [2026-11-28](../archive/2026/11/2026-11-28.md)
-- 44 repositories trending
-- Top: localsend&#x2F;localsend
-
 
 ---
 
@@ -171,32 +171,32 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 105 days | 2026-08-01 | 2026-12-04 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 102 days | 2026-08-01 | 2026-12-04 |
-| [gradle/gradle](../repos/gradle/gradle.md) | 98 days | 2026-08-01 | 2026-12-04 |
-| [vlang/v](../repos/vlang/v.md) | 98 days | 2026-08-01 | 2026-12-04 |
-| [joernio/joern](../repos/joernio/joern.md) | 81 days | 2026-08-01 | 2026-12-04 |
-| [vim/vim](../repos/vim/vim.md) | 77 days | 2026-08-01 | 2026-12-04 |
+| [apache/spark](../repos/apache/spark.md) | 106 days | 2026-08-01 | 2026-12-05 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 103 days | 2026-08-01 | 2026-12-05 |
+| [gradle/gradle](../repos/gradle/gradle.md) | 99 days | 2026-08-01 | 2026-12-05 |
+| [vlang/v](../repos/vlang/v.md) | 99 days | 2026-08-01 | 2026-12-05 |
+| [joernio/joern](../repos/joernio/joern.md) | 82 days | 2026-08-01 | 2026-12-05 |
+| [vim/vim](../repos/vim/vim.md) | 78 days | 2026-08-01 | 2026-12-05 |
 | [google/promises](../repos/google/promises.md) | 75 days | 2026-08-01 | 2026-12-04 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 64 days | 2026-08-01 | 2026-12-05 |
 | [apple/swift-crypto](../repos/apple/swift-crypto.md) | 64 days | 2026-08-01 | 2026-12-04 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 63 days | 2026-08-01 | 2026-12-03 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 62 days | 2026-08-01 | 2026-12-04 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 63 days | 2026-08-01 | 2026-12-05 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Kotlin**: 115 repositories (18%)
-- **Swift**: 79 repositories (12%)
-- **Dart**: 79 repositories (12%)
+- **Kotlin**: 117 repositories (18%)
+- **Swift**: 80 repositories (12%)
+- **Dart**: 80 repositories (12%)
 - **TypeScript**: 51 repositories (8%)
 - **C**: 49 repositories (8%)
 
 ### Trending Frequency
-- **Daily Average**: 51 repositories
-- **Peak Day**: 2026-08-19 (77 repositories)
-- **Growth Rate**: 8% this month
+- **Daily Average**: 51.4 repositories
+- **Peak Day**: 2026-08-19 (78 repositories)
+- **Growth Rate**: 9% this month
 
 ---
 
@@ -252,6 +252,7 @@
 - [microsoft/fluentui-system-icons](../repos/microsoft/fluentui-system-icons.md) - Fluent System Icons are a collection of familiar, friendly and modern icons from Microsoft.
 - [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) - 1,324-exercise fitness dataset — animation GIFs, 180×180 thumbnails, muscle-group &amp; equipment dat...
 - [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) - :tada: A magical vue admin                                                                https:&#x2F;...
+- [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) - All your music, in one refined player. An open-source desktop music player for macOS, Windows, an...
 - [aws-amplify/aws-sdk-ios](../repos/aws-amplify/aws-sdk-ios.md) - AWS SDK for iOS. For more information, see our web site:
 - [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) - Branch iOS SDK Swift Package Manager distribution
 - [google/promises](../repos/google/promises.md) - Promises is a modern framework that provides a synchronization construct for Swift and Objective-C.
@@ -288,7 +289,7 @@
 - [nextcloud/android](../repos/nextcloud/android.md) - 📱 Nextcloud Android app
 - [vivizzz007/vivi-music](../repos/vivizzz007/vivi-music.md) - Vivi-Music is an expressive Material 3–based YouTube Music client for Android.
 - [tailscale/tailscale-android](../repos/tailscale/tailscale-android.md) - Tailscale Android Client
-- [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) - Headunit App for displaying Android Auto
+- [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) - Headunit App for displaying Android Auto and Apple CarPlay
 - [GrapheneOS/Camera](../repos/GrapheneOS/Camera.md) - Modern camera app focused on privacy and security with QR &amp; barcode scanning.
 - [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) - Painless E2E Automation for Mobile and Web
 - [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) - An open-source Android app to let you browse YouTube and other services freely. 
@@ -306,8 +307,7 @@
 - [kodify-js/MovieDex](../repos/kodify-js/MovieDex.md) - MovieDex is an open-source Flutter application that allows users to explore and discover movies e...
 - [gokadzev/Musify](../repos/gokadzev/Musify.md) - Unlock the full potential of music: Stream effortlessly with one app!
 - [rstudio/shiny](../repos/rstudio/shiny.md) - Easy interactive web applications with R
-- [operately/operately](../repos/operately/operately.md) - Open source company operating system that brings goals, projects, and KPIs together—without chasi...
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.396Z*
+*Last updated: 2026-12-05T21:00:59.205Z*

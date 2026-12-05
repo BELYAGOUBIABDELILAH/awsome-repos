@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Erlang |
 | **License** | MIT |
-| **Stars** | ⭐ 69 |
+| **Stars** | ⭐ 70 |
 | **Forks** | 🍴 41 |
-| **Trending Days** | 27 |
+| **Trending Days** | 28 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 6, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 27
+- **Trending Days**: 28
 - **Longest Streak**: 6 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 69+ stars, strong contributor base |
+| **Community** | Very Active | 70+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Inactive | No recent updates |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:26.453Z*  
-*Data from 27 trending reports*
+*Last updated: 2026-12-05T21:01:02.222Z*  
+*Data from 28 trending reports*

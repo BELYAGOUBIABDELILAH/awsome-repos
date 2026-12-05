@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 365
+- **Total Repositories**: 367
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,43 +16,37 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [figma/mcp-server-guide](../repos/figma/mcp-server-guide.md) | ⭐ 2,271 | 2026-08-01 | 4 |
+| [figma/mcp-server-guide](../repos/figma/mcp-server-guide.md) | ⭐ 2,364 | 2026-08-01 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [usestrix/strix](../repos/usestrix/strix.md) | ⭐ 79,101 | 2026-08-04 | 13 |
+| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | ⭐ 77,158 | 2026-08-03 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 146,881 | 2026-08-04 | 9 |
+| [AgriciDaniel/claude-obsidian](../repos/AgriciDaniel/claude-obsidian.md) | ⭐ 16,973 | 2026-08-11 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elder-plinius/OBLITERATUS](../repos/elder-plinius/OBLITERATUS.md) | ⭐ 10,075 | 2026-08-23 | 5 |
+| [jundot/omlx](../repos/jundot/omlx.md) | ⭐ 24,428 | 2026-08-16 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [airbytehq/airbyte](../repos/airbytehq/airbyte.md) | ⭐ 22,479 | 2026-11-06 | 2 |
+| [datawhalechina/hello-agents](../repos/datawhalechina/hello-agents.md) | ⭐ 88,776 | 2026-09-02 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 20,352 | 2026-11-14 | 3 |
+| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 20,730 | 2026-11-14 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ManimCommunity/manim](../repos/ManimCommunity/manim.md) | ⭐ 43,447 | 2026-11-15 | 2 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,358 | 2026-12-04 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 158,723 | 2026-12-04 | 1 |
+| [karpathy/autoresearch](../repos/karpathy/autoresearch.md) | ⭐ 101,399 | 2026-12-05 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [1c7/chinese-independent-developer](../repos/1c7/chinese-independent-developer.md) | ⭐ 62,503 | 2026-12-04 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [frappe/erpnext](../repos/frappe/erpnext.md) | ⭐ 41,877 | 2026-12-04 | 1 |
+| [Jakeschincariol/instagram-agent-skill](../repos/Jakeschincariol/instagram-agent-skill.md) | ⭐ 12,209 | 2026-12-05 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [sandbox-quantum/switch](../repos/sandbox-quantum/switch.md) | ⭐ 3,933 | 2026-11-05 | Open-source AI teammates in Slack, Teams, Discord, Telegram and Mattermost. Self-host it, with an... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [apache/airflow](../repos/apache/airflow.md) | ⭐ 47,826 | 2026-11-06 | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows |
@@ -80,6 +74,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [bradautomates/claude-video](../repos/bradautomates/claude-video.md) | ⭐ 20,229 | 2026-11-08 | Give Claude the ability to watch any video. &#x2F;watch downloads, extracts frames, transcribes, hands... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [BigBodyCobain/Shadowbroker](../repos/BigBodyCobain/Shadowbroker.md) | ⭐ 11,523 | 2026-11-08 | Open-source intelligence for the global theater. Track everything from the corporate&#x2F;private jets... |
 
 
 ---
@@ -99,7 +96,7 @@
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 193,049 | 2026-08-11 | 13 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 158,723 | 2026-12-04 | 1 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,358 | 2026-12-04 | 2 |
 | [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 153,674 | 2026-08-14 | 27 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 149,584 | 2026-08-03 | 12 |
 | [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 146,881 | 2026-08-04 | 9 |
@@ -123,8 +120,8 @@
 | [p-e-w/heretic](../repos/p-e-w/heretic.md) | 24 | ⭐ 45,269 | 2026-08-29 | 2026-12-03 |
 | [superdesigndev/treg](../repos/superdesigndev/treg.md) | 22 | ⭐ 10,181 | 2026-09-22 | 2026-12-03 |
 | [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 21 | ⭐ 59,552 | 2026-09-01 | 2026-12-03 |
+| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 20 | ⭐ 77,158 | 2026-08-03 | 2026-12-05 |
 | [jingyaogong/minimind](../repos/jingyaogong/minimind.md) | 20 | ⭐ 75,251 | 2026-09-01 | 2026-12-03 |
-| [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | 19 | ⭐ 139,731 | 2026-08-01 | 2026-11-05 |
 
 ---
 
@@ -233,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.770Z*
+*Last updated: 2026-12-05T21:00:59.564Z*

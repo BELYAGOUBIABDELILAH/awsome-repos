@@ -13,12 +13,12 @@
 | **Language** | Solidity |
 | **License** | MIT |
 | **Stars** | ⭐ 27,376 |
-| **Forks** | 🍴 12,423 |
-| **Trending Days** | 105 |
+| **Forks** | 🍴 12,425 |
+| **Trending Days** | 106 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 4, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 105
+- **Trending Days**: 106
 - **Longest Streak**: 29 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:26.599Z*  
-*Data from 105 trending reports*
+*Last updated: 2026-12-05T21:01:02.370Z*  
+*Data from 106 trending reports*

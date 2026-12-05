@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 5
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-04
+- **Last Updated**: 2026-12-05
 
 ---
 
@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,323 | 2026-08-01 | 61 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,329 | 2026-08-01 | 62 |
 
 
 ---
@@ -34,7 +34,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,323 | 2026-08-01 | 61 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,329 | 2026-08-01 | 62 |
 | [amberframework/amber](../repos/amberframework/amber.md) | ⭐ 2,607 | 2026-10-19 | 1 |
 | [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,486 | 2026-08-06 | 13 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | ⭐ 1,030 | 2026-10-02 | 8 |
@@ -46,7 +46,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | 61 | ⭐ 26,323 | 2026-08-01 | 2026-12-04 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | 62 | ⭐ 26,329 | 2026-08-01 | 2026-12-05 |
 | [owasp-noir/noir](../repos/owasp-noir/noir.md) | 13 | ⭐ 1,486 | 2026-08-06 | 2026-11-09 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | 8 | ⭐ 1,030 | 2026-10-02 | 2026-10-13 |
 | [iyilang/iyi](../repos/iyilang/iyi.md) | 3 | ⭐ 131 | 2026-11-13 | 2026-11-18 |
@@ -64,4 +64,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.698Z*
+*Last updated: 2026-12-05T21:00:59.492Z*

@@ -1,6 +1,6 @@
 # andreknieriem&#x2F;open-headunit
 
-> Headunit App for displaying Android Auto
+> Headunit App for displaying Android Auto and Apple CarPlay
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;andreknieriem&#x2F;open-headunit) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Kotlin |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 3,366 |
-| **Forks** | 🍴 329 |
-| **Trending Days** | 22 |
+| **Stars** | ⭐ 3,636 |
+| **Forks** | 🍴 378 |
+| **Trending Days** | 23 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 15, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 22
+- **Trending Days**: 23
 - **Longest Streak**: 6 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:26.811Z*  
-*Data from 22 trending reports*
+*Last updated: 2026-12-05T21:01:02.575Z*  
+*Data from 23 trending reports*

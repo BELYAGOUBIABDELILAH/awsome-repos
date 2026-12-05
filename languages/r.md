@@ -16,16 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 697 | 2026-08-01 | 77 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,825 | 2026-08-01 | 66 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | ⭐ 454 | 2026-08-08 | 75 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [benjjneb/dada2](../repos/benjjneb/dada2.md) | ⭐ 563 | 2026-10-11 | 15 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 697 | 2026-08-01 | 78 |
 
 
 ---
@@ -88,7 +79,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 77 | ⭐ 697 | 2026-08-01 | 2026-12-04 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 78 | ⭐ 697 | 2026-08-01 | 2026-12-05 |
 | [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 75 | ⭐ 454 | 2026-08-08 | 2026-12-04 |
 | [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 71 | ⭐ 4,626 | 2026-08-01 | 2026-12-03 |
 | [satijalab/seurat](../repos/satijalab/seurat.md) | 66 | ⭐ 2,825 | 2026-08-01 | 2026-12-04 |
@@ -144,4 +135,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.775Z*
+*Last updated: 2026-12-05T21:00:59.569Z*

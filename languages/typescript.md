@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 341
+- **Total Repositories**: 344
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 21,629 | 2026-08-01 | 41 |
+| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 21,872 | 2026-08-01 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 60,564 | 2026-08-01 | 21 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 60,936 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CopilotKit/CopilotKit](../repos/CopilotKit/CopilotKit.md) | ⭐ 39,136 | 2026-08-07 | 4 |
+| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,447 | 2026-08-08 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [deepcoldy/botmux](../repos/deepcoldy/botmux.md) | ⭐ 2,310 | 2026-08-07 | 2 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 158,096 | 2026-08-11 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,022 | 2026-08-08 | 17 |
+| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | ⭐ 16,695 | 2026-08-22 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 156,329 | 2026-08-11 | 27 |
+| [ArnasDon/wacrm](../repos/ArnasDon/wacrm.md) | ⭐ 3,221 | 2026-08-28 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 17,077 | 2026-09-13 | 10 |
+| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 18,083 | 2026-09-13 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meta/astryx](../repos/meta/astryx.md) | ⭐ 34,912 | 2026-11-06 | 8 |
+| [Vincentwei1021/video-shotcraft](../repos/Vincentwei1021/video-shotcraft.md) | ⭐ 25,093 | 2026-10-08 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [WhiteTowerAI/ohmygame](../repos/WhiteTowerAI/ohmygame.md) | ⭐ 5,320 | 2026-11-10 | 3 |
+| [meta/astryx](../repos/meta/astryx.md) | ⭐ 35,044 | 2026-11-06 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [margelo/nitro-ui](../repos/margelo/nitro-ui.md) | ⭐ 1,601 | 2026-12-04 | 1 |
+| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 940 | 2026-12-04 | 2 |
 
 
 ---
@@ -52,19 +52,13 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [KenKaiii/gg-framework](../repos/KenKaiii/gg-framework.md) | ⭐ 201 | 2026-11-05 | The coding agent that gets more out of your AI subscription. Fastest and leanest of 20 agents tes... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [mihomo-party-org/clash-party](../repos/mihomo-party-org/clash-party.md) | ⭐ 27,143 | 2026-11-05 | :electron: Another Mihomo GUI.  |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [tldraw/tldraw](../repos/tldraw/tldraw.md) | ⭐ 51,342 | 2026-11-06 | Build infinite canvas apps in React with the tldraw SDK. World&#39;s best, top-most agent recommended... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [elder-plinius/T3MP3ST](../repos/elder-plinius/T3MP3ST.md) | ⭐ 6,972 | 2026-11-06 | autonomous red teaming platform; multi-agent offensive-security meta-harness |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [meta/astryx](../repos/meta/astryx.md) | ⭐ 34,912 | 2026-11-06 | An open source design system that&#39;s fully customizable and agent ready |
+| [meta/astryx](../repos/meta/astryx.md) | ⭐ 35,044 | 2026-11-06 | An open source design system that&#39;s fully customizable and agent ready |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [appsmithorg/appsmith](../repos/appsmithorg/appsmith.md) | ⭐ 41,176 | 2026-11-06 | Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and... |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Marker-Inc-Korea/AutoRAG](../repos/Marker-Inc-Korea/AutoRAG.md) | ⭐ 5,400 | 2026-11-07 | Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Albert-Weasker/niubigeo](../repos/Albert-Weasker/niubigeo.md) | ⭐ 10,135 | 2026-11-08 | Open-source AI brand visibility and competitor reports. Official website: https:&#x2F;&#x2F;niubigeo.ai&#x2F; | ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [kortix-ai/CompanyOS](../repos/kortix-ai/CompanyOS.md) | ⭐ 20,597 | 2026-11-08 | Kortix CompanyOS – the open-source operating system for your company. Multiplayer AI agents, your... |
 
 
 ---
@@ -94,12 +94,12 @@
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 158,228 | 2026-09-01 | 4 |
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 156,329 | 2026-08-11 | 27 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 158,096 | 2026-08-11 | 28 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 154,905 | 2026-08-07 | 21 |
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 140,636 | 2026-08-02 | 19 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
-| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,022 | 2026-08-08 | 17 |
+| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,447 | 2026-08-08 | 18 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 118,331 | 2026-08-17 | 5 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 110,330 | 2026-08-02 | 11 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [cursor/plugins](../repos/cursor/plugins.md) | 41 | ⭐ 21,629 | 2026-08-01 | 2026-12-04 |
+| [cursor/plugins](../repos/cursor/plugins.md) | 42 | ⭐ 21,872 | 2026-08-01 | 2026-12-05 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
-| [stablyai/orca](../repos/stablyai/orca.md) | 27 | ⭐ 156,329 | 2026-08-11 | 2026-12-04 |
+| [stablyai/orca](../repos/stablyai/orca.md) | 28 | ⭐ 158,096 | 2026-08-11 | 2026-12-05 |
+| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
-| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 26 | ⭐ 16,074 | 2026-08-22 | 2026-12-03 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 22 | ⭐ 60,936 | 2026-08-01 | 2026-12-05 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 22 | ⭐ 54,008 | 2026-08-07 | 2026-11-17 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | 22 | ⭐ 216,159 | 2026-08-07 | 2026-12-03 |
 | [twentyhq/twenty](../repos/twentyhq/twenty.md) | 22 | ⭐ 61,861 | 2026-08-12 | 2026-12-03 |
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 21 | ⭐ 60,564 | 2026-08-01 | 2026-12-04 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.797Z*
+*Last updated: 2026-12-05T21:00:59.591Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Other |
-| **Stars** | ⭐ 9,939 |
-| **Forks** | 🍴 3,009 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 10,206 |
+| **Forks** | 🍴 3,131 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 23, 2026 |
-| **Last Seen** | Aug 23, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -69,10 +69,10 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 9,939+ stars, strong contributor base |
-| **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Very Active | 10,206+ stars, strong contributor base |
+| **Maturity** | Stable | Mature with proven track record |
+| **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-04T21:01:28.953Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-05T21:01:04.666Z*  
+*Data from 2 trending reports*

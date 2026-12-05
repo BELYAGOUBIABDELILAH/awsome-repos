@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 355
+- **Total Repositories**: 359
 - **First Seen**: 2026-07-31
-- **Last Updated**: 2026-11-13
+- **Last Updated**: 2026-12-05
 
 ---
 
@@ -16,52 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,181 | 2026-08-01 | 44 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,239 | 2026-08-01 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 38,859 | 2026-08-01 | 30 |
+| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,251 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 35,696 | 2026-08-06 | 33 |
+| [argoproj/argo-cd](../repos/argoproj/argo-cd.md) | ⭐ 24,760 | 2026-08-04 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,017 | 2026-08-07 | 22 |
+| [k3s-io/k3s](../repos/k3s-io/k3s.md) | ⭐ 34,663 | 2026-08-05 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [project-zot/zot](../repos/project-zot/zot.md) | ⭐ 3,127 | 2026-09-04 | 2 |
+| [wailsapp/wails](../repos/wailsapp/wails.md) | ⭐ 37,279 | 2026-08-05 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [goreleaser/goreleaser](../repos/goreleaser/goreleaser.md) | ⭐ 16,184 | 2026-09-14 | 2 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 58,366 | 2026-08-20 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [weave-os/router](../repos/weave-os/router.md) | ⭐ 5,701 | 2026-09-19 | 6 |
+| [juanfont/headscale](../repos/juanfont/headscale.md) | ⭐ 46,486 | 2026-08-29 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [slavakurilyak/awesome-ai-agents](../repos/slavakurilyak/awesome-ai-agents.md) | ⭐ 3,061 | 2026-10-06 | 4 |
+| [goreleaser/goreleaser](../repos/goreleaser/goreleaser.md) | ⭐ 16,189 | 2026-09-14 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [helm/helm](../repos/helm/helm.md) | ⭐ 30,582 | 2026-10-06 | 5 |
+| [helm/helm](../repos/helm/helm.md) | ⭐ 30,596 | 2026-10-06 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kyverno/kyverno](../repos/kyverno/kyverno.md) | ⭐ 8,413 | 2026-10-08 | 2 |
+| [istio/istio](../repos/istio/istio.md) | ⭐ 38,563 | 2026-10-20 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [hashicorp/terraform-provider-azurerm](../repos/hashicorp/terraform-provider-azurerm.md) | ⭐ 4,982 | 2026-11-05 | Terraform provider for Azure Resource Manager |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [openchoreo/openchoreo](../repos/openchoreo/openchoreo.md) | ⭐ 1,808 | 2026-11-05 | OpenChoreo is an internal developer platform for Kubernetes |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [dsx-ai-factory/nvke](../repos/dsx-ai-factory/nvke.md) | ⭐ 1,110 | 2026-11-05 | NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [kubernetes-sigs/controller-runtime](../repos/kubernetes-sigs/controller-runtime.md) | ⭐ 2,986 | 2026-11-05 | Repo for the controller-runtime subproject of kubebuilder (sig-apimachinery) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [kubevirt/kubevirt](../repos/kubevirt/kubevirt.md) | ⭐ 7,169 | 2026-11-06 | Kubernetes Virtualization API and runtime in order to define and manage virtual machines. |
@@ -80,6 +68,18 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [dsx-ai-factory/run-ai](../repos/dsx-ai-factory/run-ai.md) | ⭐ 756 | 2026-11-10 | Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the contr... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Tencent/LoopForge](../repos/Tencent/LoopForge.md) | ⭐ 6,254 | 2026-11-11 | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code wit... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [everywall/ladder](../repos/everywall/ladder.md) | ⭐ 9,415 | 2026-11-11 | Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and modify HTML |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [devaccuracy/ledgerforge](../repos/devaccuracy/ledgerforge.md) | ⭐ 218 | 2026-11-11 | The ledger for AI-native money movement. An open-source double-entry ledger for wallets, payouts,... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [databricks/cli](../repos/databricks/cli.md) | ⭐ 430 | 2026-11-12 | Databricks CLI |
 
 
 ---
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 186,884 | 2026-08-01 | 28 |
+| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,251 | 2026-08-01 | 29 |
 | [golang/go](../repos/golang/go.md) | ⭐ 140,079 | 2026-07-31 | 21 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 129,259 | 2026-08-04 | 17 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
@@ -102,8 +102,8 @@
 | [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 67,560 | 2026-08-11 | 9 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,181 | 2026-08-01 | 44 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 54,160 | 2026-08-20 | 24 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,239 | 2026-08-01 | 45 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 58,366 | 2026-08-20 | 25 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,668 | 2026-08-22 | 7 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 52,173 | 2026-08-01 | 24 |
 | [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) | ⭐ 51,305 | 2026-08-04 | 3 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | 44 | ⭐ 59,181 | 2026-08-01 | 2026-12-04 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | 45 | ⭐ 59,239 | 2026-08-01 | 2026-12-05 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 41 | ⭐ 8,749 | 2026-08-02 | 2026-12-03 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 33 | ⭐ 35,696 | 2026-08-06 | 2026-12-04 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 31 | ⭐ 29,358 | 2026-08-04 | 2026-12-03 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
+| [ollama/ollama](../repos/ollama/ollama.md) | 29 | ⭐ 189,251 | 2026-08-01 | 2026-12-05 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
-| [ollama/ollama](../repos/ollama/ollama.md) | 28 | ⭐ 186,884 | 2026-08-01 | 2026-11-13 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 25 | ⭐ 58,366 | 2026-08-20 | 2026-12-05 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 24 | ⭐ 52,173 | 2026-08-01 | 2026-11-18 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 24 | ⭐ 54,160 | 2026-08-20 | 2026-11-18 |
 
 ---
 
@@ -140,7 +140,7 @@
 - [aquasecurity/trivy](../repos/aquasecurity/trivy.md) - Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositori...
 - [Tencent/WeKnora](../repos/Tencent/WeKnora.md) - Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reason...
 - [nianzhibai/91](../repos/nianzhibai/91.md) - nine one
-- [ollama/ollama](../repos/ollama/ollama.md) - Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+- [ollama/ollama](../repos/ollama/ollama.md) - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other mod...
 - [ccfos/nightingale](../repos/ccfos/nightingale.md) - Open-source, self-hosted alerting for metrics, logs, and databases. Includes a built-in AI agent ...
 - [cert-manager/cert-manager](../repos/cert-manager/cert-manager.md) - Automatically provision and manage TLS certificates in Kubernetes
 - [IceWhaleTech/CasaOS](../repos/IceWhaleTech/CasaOS.md) - CasaOS - A simple, easy-to-use, elegant open-source Personal Cloud system.
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.721Z*
+*Last updated: 2026-12-05T21:00:59.514Z*

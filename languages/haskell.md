@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 38
+- **Total Repositories**: 42
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-04
+- **Last Updated**: 2026-12-05
 
 ---
 
@@ -16,28 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | ⭐ 2,968 | 2026-08-01 | 26 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,426 | 2026-08-01 | 91 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,774 | 2026-08-01 | 75 |
+| [augustss/MicroHs](../repos/augustss/MicroHs.md) | ⭐ 811 | 2026-09-03 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,422 | 2026-08-01 | 90 |
+| [ghc/ghc](../repos/ghc/ghc.md) | ⭐ 3,289 | 2026-10-22 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | ⭐ 3,173 | 2026-08-01 | 49 |
+| [reanimate/reanimate](../repos/reanimate/reanimate.md) | ⭐ 1,476 | 2026-11-02 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,168 | 2026-08-01 | 62 |
+| [mattlianje/layoutz](../repos/mattlianje/layoutz.md) | ⭐ 399 | 2026-12-05 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nammayatri/nammayatri](../repos/nammayatri/nammayatri.md) | ⭐ 2,586 | 2026-08-03 | 16 |
+| [HigherOrderCO/Kind](../repos/HigherOrderCO/Kind.md) | ⭐ 3,768 | 2026-12-05 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | ⭐ 4,856 | 2026-09-29 | 25 |
+| [gwern/gwern.net](../repos/gwern/gwern.net.md) | ⭐ 851 | 2026-12-05 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [reanimate/reanimate](../repos/reanimate/reanimate.md) | ⭐ 1,471 | 2026-11-02 | 21 |
+| [snoyberg/conduit](../repos/snoyberg/conduit.md) | ⭐ 914 | 2026-12-05 | 1 |
 
 
 ---
@@ -47,6 +47,18 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [clash-lang/clash-compiler](../repos/clash-lang/clash-compiler.md) | ⭐ 1,626 | 2026-11-06 | Haskell to VHDL&#x2F;Verilog&#x2F;SystemVerilog compiler |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [mattlianje/layoutz](../repos/mattlianje/layoutz.md) | ⭐ 399 | 2026-12-05 | Simple, beautiful CLI output |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [HigherOrderCO/Kind](../repos/HigherOrderCO/Kind.md) | ⭐ 3,768 | 2026-12-05 | A modern proof language |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [gwern/gwern.net](../repos/gwern/gwern.net.md) | ⭐ 851 | 2026-12-05 | Site infrastructure for gwern.net. Custom Hakyll website with unique link archiving, popup UX, tr... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [snoyberg/conduit](../repos/snoyberg/conduit.md) | ⭐ 914 | 2026-12-05 | A streaming data library |
 
 
 ---
@@ -55,7 +67,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,422 | 2026-08-01 | 90 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,426 | 2026-08-01 | 91 |
 | [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,774 | 2026-08-01 | 75 |
 | [purescript/purescript](../repos/purescript/purescript.md) | ⭐ 8,914 | 2026-08-08 | 6 |
 | [elm/compiler](../repos/elm/compiler.md) | ⭐ 7,931 | 2026-08-09 | 6 |
@@ -64,7 +76,8 @@
 | [digitallyinduced/ihp](../repos/digitallyinduced/ihp.md) | ⭐ 5,330 | 2026-08-02 | 1 |
 | [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | ⭐ 4,856 | 2026-09-29 | 25 |
 | [commercialhaskell/stack](../repos/commercialhaskell/stack.md) | ⭐ 4,084 | 2026-08-05 | 24 |
-| [ghc/ghc](../repos/ghc/ghc.md) | ⭐ 3,274 | 2026-10-22 | 2 |
+| [HigherOrderCO/Kind](../repos/HigherOrderCO/Kind.md) | ⭐ 3,768 | 2026-12-05 | 1 |
+| [ghc/ghc](../repos/ghc/ghc.md) | ⭐ 3,289 | 2026-10-22 | 3 |
 | [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | ⭐ 3,173 | 2026-08-01 | 49 |
 | [agda/agda](../repos/agda/agda.md) | ⭐ 2,975 | 2026-08-03 | 37 |
 | [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | ⭐ 2,968 | 2026-08-01 | 26 |
@@ -74,7 +87,6 @@
 | [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,168 | 2026-08-01 | 62 |
 | [haskell-servant/servant](../repos/haskell-servant/servant.md) | ⭐ 1,967 | 2026-09-02 | 1 |
 | [haskell/cabal](../repos/haskell/cabal.md) | ⭐ 1,750 | 2026-08-01 | 35 |
-| [IntersectMBO/plutus](../repos/IntersectMBO/plutus.md) | ⭐ 1,635 | 2026-08-05 | 2 |
 
 ---
 
@@ -82,7 +94,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 90 | ⭐ 40,422 | 2026-08-01 | 2026-12-04 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 91 | ⭐ 40,426 | 2026-08-01 | 2026-12-05 |
 | [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | 75 | ⭐ 27,774 | 2026-08-01 | 2026-12-04 |
 | [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 62 | ⭐ 2,168 | 2026-08-01 | 2026-12-04 |
 | [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | 49 | ⭐ 3,173 | 2026-08-01 | 2026-12-04 |
@@ -135,7 +147,11 @@
 - [ghc/ghc](../repos/ghc/ghc.md) - Mirror of the Glasgow Haskell Compiler. Please submit issues and patches to GHC&#39;s Gitlab instance...
 - [reanimate/reanimate](../repos/reanimate/reanimate.md) - Haskell library for building declarative animations based on SVG graphics
 - [clash-lang/clash-compiler](../repos/clash-lang/clash-compiler.md) - Haskell to VHDL&#x2F;Verilog&#x2F;SystemVerilog compiler
+- [mattlianje/layoutz](../repos/mattlianje/layoutz.md) - Simple, beautiful CLI output
+- [HigherOrderCO/Kind](../repos/HigherOrderCO/Kind.md) - A modern proof language
+- [gwern/gwern.net](../repos/gwern/gwern.net.md) - Site infrastructure for gwern.net. Custom Hakyll website with unique link archiving, popup UX, tr...
+- [snoyberg/conduit](../repos/snoyberg/conduit.md) - A streaming data library
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.729Z*
+*Last updated: 2026-12-05T21:00:59.522Z*

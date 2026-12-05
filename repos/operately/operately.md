@@ -13,12 +13,12 @@
 | **Language** | Elixir |
 | **License** | Other |
 | **Stars** | ⭐ 631 |
-| **Forks** | 🍴 85 |
-| **Trending Days** | 14 |
+| **Forks** | 🍴 86 |
+| **Trending Days** | 15 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 4, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 14
+- **Trending Days**: 15
 - **Longest Streak**: 3 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:26.869Z*  
-*Data from 14 trending reports*
+*Last updated: 2026-12-05T21:01:02.630Z*  
+*Data from 15 trending reports*

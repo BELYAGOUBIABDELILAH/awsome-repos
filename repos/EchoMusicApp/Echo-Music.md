@@ -1,6 +1,6 @@
 # EchoMusicApp&#x2F;Echo-Music
 
-> An YouTube Music Client
+> A free, open-source YouTube Music client for Android.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;EchoMusicApp&#x2F;Echo-Music) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Kotlin |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 2,964 |
-| **Forks** | 🍴 306 |
-| **Trending Days** | 20 |
+| **Stars** | ⭐ 3,020 |
+| **Forks** | 🍴 320 |
+| **Trending Days** | 21 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 20
+- **Trending Days**: 21
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:28.019Z*  
-*Data from 20 trending reports*
+*Last updated: 2026-12-05T21:01:03.803Z*  
+*Data from 21 trending reports*

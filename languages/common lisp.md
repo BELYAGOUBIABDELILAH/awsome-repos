@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,092 | 2026-08-04 | 3 |
 
+*No Common Lisp repositories trending today*
 
 ---
 
@@ -68,4 +66,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.696Z*
+*Last updated: 2026-12-05T21:00:59.490Z*

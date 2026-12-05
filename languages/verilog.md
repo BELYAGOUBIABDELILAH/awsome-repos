@@ -16,22 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,307 | 2026-08-01 | 73 |
+| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,307 | 2026-08-01 | 74 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,351 | 2026-08-01 | 102 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,354 | 2026-08-01 | 103 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 836 | 2026-08-01 | 70 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | ⭐ 658 | 2026-08-03 | 22 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | ⭐ 2,465 | 2026-08-04 | 52 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,775 | 2026-12-04 | 1 |
+| [TinyTapeout/ttsky-verilog-template](../repos/TinyTapeout/ttsky-verilog-template.md) | ⭐ 73 | 2026-08-14 | 39 |
 
 
 ---
@@ -51,7 +42,7 @@
 |------------|-------|------------|---------------|
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | ⭐ 4,397 | 2026-08-01 | 80 |
 | [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,775 | 2026-12-04 | 1 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,351 | 2026-08-01 | 102 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,354 | 2026-08-01 | 103 |
 | [alexforencich/verilog-ethernet](../repos/alexforencich/verilog-ethernet.md) | ⭐ 3,133 | 2026-08-02 | 10 |
 | [corundum/corundum](../repos/corundum/corundum.md) | ⭐ 2,508 | 2026-08-07 | 8 |
 | [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | ⭐ 2,465 | 2026-08-04 | 52 |
@@ -61,7 +52,7 @@
 | [ufrisk/pcileech-fpga](../repos/ufrisk/pcileech-fpga.md) | ⭐ 1,858 | 2026-10-25 | 3 |
 | [XUANTIE-RV/openc910](../repos/XUANTIE-RV/openc910.md) | ⭐ 1,462 | 2026-08-06 | 2 |
 | [chili-chips-ba/wireguard-fpga](../repos/chili-chips-ba/wireguard-fpga.md) | ⭐ 1,352 | 2026-08-09 | 1 |
-| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,307 | 2026-08-01 | 73 |
+| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,307 | 2026-08-01 | 74 |
 | [Digital-EDA/Digital-IDE](../repos/Digital-EDA/Digital-IDE.md) | ⭐ 1,180 | 2026-09-19 | 1 |
 | [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 836 | 2026-08-01 | 70 |
 | [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | ⭐ 658 | 2026-08-03 | 22 |
@@ -76,12 +67,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 102 | ⭐ 3,351 | 2026-08-01 | 2026-12-04 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 103 | ⭐ 3,354 | 2026-08-01 | 2026-12-05 |
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | 80 | ⭐ 4,397 | 2026-08-01 | 2026-12-03 |
-| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | 73 | ⭐ 1,307 | 2026-08-01 | 2026-12-04 |
+| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | 74 | ⭐ 1,307 | 2026-08-01 | 2026-12-05 |
 | [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 70 | ⭐ 836 | 2026-08-01 | 2026-12-04 |
 | [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | 52 | ⭐ 2,465 | 2026-08-04 | 2026-12-04 |
-| [TinyTapeout/ttsky-verilog-template](../repos/TinyTapeout/ttsky-verilog-template.md) | 38 | ⭐ 71 | 2026-08-14 | 2026-12-03 |
+| [TinyTapeout/ttsky-verilog-template](../repos/TinyTapeout/ttsky-verilog-template.md) | 39 | ⭐ 73 | 2026-08-14 | 2026-12-05 |
 | [analogdevicesinc/hdl](../repos/analogdevicesinc/hdl.md) | 34 | ⭐ 2,014 | 2026-08-01 | 2026-09-12 |
 | [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | 22 | ⭐ 658 | 2026-08-03 | 2026-12-04 |
 | [OpenPOWERFoundation/a2o](../repos/OpenPOWERFoundation/a2o.md) | 16 | ⭐ 59 | 2026-08-12 | 2026-10-08 |
@@ -118,4 +109,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.803Z*
+*Last updated: 2026-12-05T21:00:59.596Z*

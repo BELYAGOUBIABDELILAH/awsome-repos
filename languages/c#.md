@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,772 | 2026-08-01 | 40 |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,789 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,808 | 2026-08-01 | 14 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,566 | 2026-08-01 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,563 | 2026-08-01 | 27 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 8,020 | 2026-08-02 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,123 | 2026-08-02 | 51 |
+| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,508 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,485 | 2026-08-02 | 12 |
+| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,457 | 2026-08-03 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,448 | 2026-08-03 | 45 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,488 | 2026-08-04 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/sdk](../repos/dotnet/sdk.md) | ⭐ 3,254 | 2026-08-11 | 6 |
+| [DataDog/dd-trace-dotnet](../repos/DataDog/dd-trace-dotnet.md) | ⭐ 573 | 2026-08-04 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Azure/azure-sdk-for-net](../repos/Azure/azure-sdk-for-net.md) | ⭐ 6,076 | 2026-08-12 | 10 |
+| [luolangaga/tubatools](../repos/luolangaga/tubatools.md) | ⭐ 6,766 | 2026-08-12 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [luolangaga/tubatools](../repos/luolangaga/tubatools.md) | ⭐ 6,731 | 2026-08-12 | 12 |
+| [NickvisionApps/Parabolic](../repos/NickvisionApps/Parabolic.md) | ⭐ 7,891 | 2026-08-14 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,359 | 2026-08-22 | 7 |
+| [Facepunch/sbox-public](../repos/Facepunch/sbox-public.md) | ⭐ 6,578 | 2026-08-23 | 6 |
 
 
 ---
@@ -94,7 +94,7 @@
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 46,663 | 2026-08-01 | 18 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 40,927 | 2026-08-14 | 10 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,237 | 2026-08-03 | 18 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,563 | 2026-08-01 | 27 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,566 | 2026-08-01 | 28 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,772 | 2026-08-01 | 40 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
 | [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,359 | 2026-08-22 | 7 |
@@ -102,12 +102,12 @@
 | [dnSpy/dnSpy](../repos/dnSpy/dnSpy.md) | ⭐ 29,693 | 2026-08-08 | 2 |
 | [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,786 | 2026-08-05 | 17 |
 | [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 27,572 | 2026-08-10 | 11 |
-| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,485 | 2026-08-02 | 12 |
+| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,508 | 2026-08-02 | 13 |
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,100 | 2026-08-01 | 14 |
-| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,072 | 2026-08-27 | 12 |
+| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,087 | 2026-08-27 | 13 |
 | [dotnet/maui](../repos/dotnet/maui.md) | ⭐ 23,316 | 2026-08-04 | 5 |
 | [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,808 | 2026-08-01 | 14 |
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,776 | 2026-08-01 | 28 |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,789 | 2026-08-01 | 29 |
 
 ---
 
@@ -116,14 +116,14 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | 51 | ⭐ 122,123 | 2026-08-02 | 2026-12-04 |
+| [dotnet/skills](../repos/dotnet/skills.md) | 46 | ⭐ 6,457 | 2026-08-03 | 2026-12-05 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
-| [dotnet/skills](../repos/dotnet/skills.md) | 45 | ⭐ 6,448 | 2026-08-03 | 2026-12-04 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 40 | ⭐ 33,772 | 2026-08-01 | 2026-12-04 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 31 | ⭐ 7,923 | 2026-08-02 | 2026-12-03 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 32 | ⭐ 8,020 | 2026-08-02 | 2026-12-05 |
 | [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 31 | ⭐ 13,874 | 2026-08-04 | 2026-12-03 |
-| [bitwarden/server](../repos/bitwarden/server.md) | 28 | ⭐ 20,776 | 2026-08-01 | 2026-12-03 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 27 | ⭐ 38,563 | 2026-08-01 | 2026-12-04 |
+| [bitwarden/server](../repos/bitwarden/server.md) | 29 | ⭐ 20,789 | 2026-08-01 | 2026-12-05 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 28 | ⭐ 38,566 | 2026-08-01 | 2026-12-05 |
 | [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 27 | ⭐ 17,894 | 2026-08-02 | 2026-11-10 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.683Z*
+*Last updated: 2026-12-05T21:00:59.478Z*

@@ -16,10 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 66,853 | 2026-08-02 | 62 |
+| [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | ⭐ 1,440 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,803 | 2026-08-10 | 46 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,503 | 2026-08-01 | 66 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 67,311 | 2026-08-02 | 63 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Terminus2049/Terminus2049.github.io](../repos/Terminus2049/Terminus2049.github.io.md) | ⭐ 2,504 | 2026-08-20 | 5 |
 
 
 ---
@@ -38,7 +44,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,098 | 2026-08-06 | 48 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 66,853 | 2026-08-02 | 62 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 67,311 | 2026-08-02 | 63 |
 | [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,480 | 2026-08-01 | 15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,470 | 2026-08-04 | 35 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
@@ -64,14 +70,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 65 | ⭐ 1,494 | 2026-08-01 | 2026-11-18 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 62 | ⭐ 66,853 | 2026-08-02 | 2026-12-04 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 66 | ⭐ 1,503 | 2026-08-01 | 2026-12-05 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 63 | ⭐ 67,311 | 2026-08-02 | 2026-12-05 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 46 | ⭐ 8,803 | 2026-08-10 | 2026-12-04 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 40 | ⭐ 923 | 2026-08-01 | 2026-11-15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 35 | ⭐ 45,470 | 2026-08-04 | 2026-11-14 |
+| [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 30 | ⭐ 1,440 | 2026-08-01 | 2026-12-05 |
 | [IBM/plex](../repos/IBM/plex.md) | 30 | ⭐ 11,821 | 2026-08-06 | 2026-12-03 |
-| [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 29 | ⭐ 1,431 | 2026-08-01 | 2026-10-22 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | 23 | ⭐ 12,511 | 2026-08-01 | 2026-10-09 |
 | [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | 20 | ⭐ 9,575 | 2026-09-02 | 2026-12-03 |
 
@@ -162,4 +168,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.690Z*
+*Last updated: 2026-12-05T21:00:59.484Z*

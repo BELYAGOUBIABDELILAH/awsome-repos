@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 2,135 |
-| **Forks** | 🍴 5,571 |
-| **Trending Days** | 1 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 3,221 |
+| **Forks** | 🍴 7,342 |
+| **Trending Days** | 2 |
+| **Peak Rank** | #14 |
 
 | **First Seen** | Aug 28, 2026 |
-| **Last Seen** | Aug 28, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 5, 2026** — Rank #14 (+156 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Peak Rank**: #14
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +56,10 @@
 ## Categories
 
 ### Topics
-[`crm`](../../topics/crm.md) [`nextjs`](../../topics/nextjs.md) [`no-code`](../../topics/no-code.md) [`sales-pipeline`](../../topics/sales-pipeline.md) [`self-hosted`](../../topics/self-hosted.md) [`shared-inbox`](../../topics/shared-inbox.md) [`supabase`](../../topics/supabase.md) [`typescript`](../../topics/typescript.md) [`whatsapp`](../../topics/whatsapp.md) [`whatsapp-business-api`](../../topics/whatsapp-business-api.md) 
+[`crm`](../../topics/crm.md) [`crm-template`](../../topics/crm-template.md) [`mcp-server`](../../topics/mcp-server.md) [`nextjs`](../../topics/nextjs.md) [`no-code`](../../topics/no-code.md) [`open-source-crm`](../../topics/open-source-crm.md) [`sales-pipeline`](../../topics/sales-pipeline.md) [`self-hosted`](../../topics/self-hosted.md) [`shared-inbox`](../../topics/shared-inbox.md) [`supabase`](../../topics/supabase.md) [`team-inbox`](../../topics/team-inbox.md) [`typescript`](../../topics/typescript.md) [`whatsapp`](../../topics/whatsapp.md) [`whatsapp-business-api`](../../topics/whatsapp-business-api.md) [`whatsapp-cloud-api`](../../topics/whatsapp-cloud-api.md) [`whatsapp-crm`](../../topics/whatsapp-crm.md) 
 
 ### Curated Categories
-`Web Development` `Backend Development` `Systems Programming` 
+`Web Development` `Backend Development` `Cloud &amp; Infrastructure` `Systems Programming` 
 
 ---
 
@@ -70,9 +71,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 2,135+ stars, strong contributor base |
+| **Community** | Very Active | 3,221+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
-- **Historical Rank**: No ranking data
+- **Trending Score**: 35&#x2F;100
+- **Historical Rank**: Peak: #14
 
 
 ---
 
-*Last updated: 2026-12-04T21:01:29.183Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-05T21:01:04.882Z*  
+*Data from 2 trending reports*

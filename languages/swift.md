@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 160
+- **Total Repositories**: 161
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-04
+- **Last Updated**: 2026-12-05
 
 ---
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apple/container](../repos/apple/container.md) | ⭐ 52,237 | 2026-08-01 | 26 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,132 | 2026-08-01 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | ⭐ 9,556 | 2026-08-02 | 20 |
+| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | ⭐ 9,573 | 2026-08-02 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ranchero-Software/NetNewsWire](../repos/Ranchero-Software/NetNewsWire.md) | ⭐ 10,598 | 2026-08-03 | 8 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,676 | 2026-08-05 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | ⭐ 15,048 | 2026-08-04 | 23 |
+| [RevenueCat/purchases-ios](../repos/RevenueCat/purchases-ios.md) | ⭐ 3,102 | 2026-08-07 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apple/swift-nio](../repos/apple/swift-nio.md) | ⭐ 8,561 | 2026-08-04 | 17 |
+| [getsentry/sentry-cocoa](../repos/getsentry/sentry-cocoa.md) | ⭐ 1,144 | 2026-08-07 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,667 | 2026-08-05 | 19 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,261 | 2026-08-12 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [youshen2/MeloX](../repos/youshen2/MeloX.md) | ⭐ 643 | 2026-12-04 | 1 |
+| [stripe/stripe-ios](../repos/stripe/stripe-ios.md) | ⭐ 2,581 | 2026-08-15 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jo32/tvbox-silicon](../repos/jo32/tvbox-silicon.md) | ⭐ 725 | 2026-12-04 | 1 |
+| [swiftlang/swift-package-manager](../repos/swiftlang/swift-package-manager.md) | ⭐ 10,262 | 2026-08-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [crest-browser/Crest](../repos/crest-browser/Crest.md) | ⭐ 1,535 | 2026-12-04 | 1 |
+| [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 54,214 | 2026-09-04 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Clipy/Clipy](../repos/Clipy/Clipy.md) | ⭐ 9,003 | 2026-12-04 | 1 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,403 | 2026-09-21 | 17 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [lynnswap/NeoSimulator](../repos/lynnswap/NeoSimulator.md) | ⭐ 180 | 2026-11-05 | A lightweight simulator app for iPhone, iPad, Apple Watch, Apple TV, and Apple Vision Pro. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [omacom/try-omarchy](../repos/omacom/try-omarchy.md) | ⭐ 2,925 | 2026-11-08 | Run Omarchy on MacOS without any setup. |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,719 | 2026-11-17 | An ultra-light MacOS utility that helps hide menu bar icons |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [gauthierpiarrette/highball](../repos/gauthierpiarrette/highball.md) | ⭐ 2,420 | 2026-11-19 | Run Windows games on Apple Silicon — free, open source, with an open compatibility database that ... |
 
 
 ---
@@ -88,10 +88,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,667 | 2026-08-05 | 19 |
-| [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 53,673 | 2026-09-04 | 5 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,676 | 2026-08-05 | 20 |
+| [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 54,214 | 2026-09-04 | 6 |
 | [apple/container](../repos/apple/container.md) | ⭐ 52,237 | 2026-08-01 | 26 |
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 36,920 | 2026-08-12 | 15 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,261 | 2026-08-12 | 16 |
 | [MonitorControl/MonitorControl](../repos/MonitorControl/MonitorControl.md) | ⭐ 34,763 | 2026-09-01 | 6 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 28,794 | 2026-08-01 | 28 |
 | [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,997 | 2026-08-04 | 4 |
@@ -102,12 +102,12 @@
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,685 | 2026-08-01 | 4 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,403 | 2026-09-21 | 17 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,719 | 2026-11-17 | 16 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 15,451 | 2026-09-21 | 16 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,311 | 2026-08-24 | 13 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,132 | 2026-08-01 | 34 |
 | [Whisky-App/Whisky](../repos/Whisky-App/Whisky.md) | ⭐ 15,107 | 2026-09-06 | 2 |
-| [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | ⭐ 15,048 | 2026-08-04 | 23 |
 
 ---
 
@@ -115,14 +115,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 33 | ⭐ 14,103 | 2026-08-01 | 2026-11-11 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 34 | ⭐ 15,132 | 2026-08-01 | 2026-12-05 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 28 | ⭐ 28,794 | 2026-08-01 | 2026-11-14 |
 | [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 27 | ⭐ 2,544 | 2026-09-13 | 2026-12-03 |
 | [apple/container](../repos/apple/container.md) | 26 | ⭐ 52,237 | 2026-08-01 | 2026-12-04 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 23 | ⭐ 15,048 | 2026-08-04 | 2026-12-04 |
-| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 20 | ⭐ 9,556 | 2026-08-02 | 2026-12-04 |
-| [swiftlang/swift](../repos/swiftlang/swift.md) | 19 | ⭐ 70,667 | 2026-08-05 | 2026-12-04 |
+| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 21 | ⭐ 9,573 | 2026-08-02 | 2026-12-05 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | 20 | ⭐ 70,676 | 2026-08-05 | 2026-12-05 |
 | [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 19 | ⭐ 14,316 | 2026-08-17 | 2026-12-03 |
 | [apple/swift-nio](../repos/apple/swift-nio.md) | 17 | ⭐ 8,561 | 2026-08-04 | 2026-12-04 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.793Z*
+*Last updated: 2026-12-05T21:00:59.586Z*

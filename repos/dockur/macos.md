@@ -1,6 +1,6 @@
 # dockur&#x2F;macos
 
-> MacOS inside a Docker container.
+> macOS inside a Docker container.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;dockur&#x2F;macos) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | MIT |
-| **Stars** | ⭐ 21,260 |
-| **Forks** | 🍴 1,094 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 21,798 |
+| **Forks** | 🍴 1,154 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Aug 2, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-04T21:01:26.825Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-05T21:01:02.587Z*  
+*Data from 2 trending reports*

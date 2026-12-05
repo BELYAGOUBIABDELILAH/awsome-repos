@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,372 | 2026-08-01 | 72 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,798 | 2026-08-02 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [marcusquinn/aidevops](../repos/marcusquinn/aidevops.md) | ⭐ 481 | 2026-08-04 | 4 |
+| [kodekloudhub/certified-kubernetes-administrator-course](../repos/kodekloudhub/certified-kubernetes-administrator-course.md) | ⭐ 11,075 | 2026-08-07 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,824 | 2026-08-04 | 17 |
+| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 3,001 | 2026-08-14 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
+| [Security-Onion-Solutions/securityonion](../repos/Security-Onion-Solutions/securityonion.md) | ⭐ 5,042 | 2026-08-15 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 2,919 | 2026-08-14 | 7 |
+| [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,408 | 2026-08-20 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PrismML-Eng/Bonsai-demo](../repos/PrismML-Eng/Bonsai-demo.md) | ⭐ 3,728 | 2026-08-15 | 7 |
+| [bioconda/bioconda-recipes](../repos/bioconda/bioconda-recipes.md) | ⭐ 1,888 | 2026-08-25 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bioconda/bioconda-recipes](../repos/bioconda/bioconda-recipes.md) | ⭐ 1,888 | 2026-08-25 | 3 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,149 | 2026-08-29 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CachyOS/linux-cachyos](../repos/CachyOS/linux-cachyos.md) | ⭐ 4,961 | 2026-09-14 | 6 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,961 | 2026-09-02 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,077 | 2026-10-11 | 9 |
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,094 | 2026-10-11 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sailor-sh/CK-X](../repos/sailor-sh/CK-X.md) | ⭐ 1,368 | 2026-10-12 | 2 |
+| [hotyue/IP-Sentinel](../repos/hotyue/IP-Sentinel.md) | ⭐ 2,579 | 2026-12-04 | 2 |
 
 
 ---
@@ -94,18 +94,18 @@
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,756 | 2026-08-04 | 10 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
 | [dockur/windows](../repos/dockur/windows.md) | ⭐ 53,702 | 2026-08-06 | 15 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,149 | 2026-08-29 | 18 |
 | [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 47,950 | 2026-08-04 | 15 |
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 46,666 | 2026-08-29 | 17 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
-| [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,152 | 2026-08-20 | 15 |
+| [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,408 | 2026-08-20 | 16 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | ⭐ 33,123 | 2026-08-02 | 22 |
-| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,947 | 2026-09-02 | 21 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,961 | 2026-09-02 | 22 |
 | [mbadolato/iTerm2-Color-Schemes](../repos/mbadolato/iTerm2-Color-Schemes.md) | ⭐ 27,102 | 2026-08-02 | 1 |
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,824 | 2026-08-04 | 17 |
 | [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,434 | 2026-08-07 | 12 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,798 | 2026-08-02 | 2 |
 | [lewagon/dotfiles](../repos/lewagon/dotfiles.md) | ⭐ 21,783 | 2026-08-25 | 1 |
-| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,260 | 2026-08-02 | 1 |
 | [agarrharr/awesome-cli-apps](../repos/agarrharr/awesome-cli-apps.md) | ⭐ 20,681 | 2026-11-04 | 2 |
 | [jnMetaCode/agency-agents-zh](../repos/jnMetaCode/agency-agents-zh.md) | ⭐ 20,046 | 2026-08-12 | 6 |
 
@@ -121,10 +121,10 @@
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 27 | ⭐ 8,876 | 2026-08-12 | 2026-11-14 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 25 | ⭐ 12,999 | 2026-08-04 | 2026-12-03 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | 22 | ⭐ 29,961 | 2026-09-02 | 2026-12-05 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
-| [233boy/v2ray](../repos/233boy/v2ray.md) | 21 | ⭐ 29,947 | 2026-09-02 | 2026-12-03 |
 | [itsnotkubrick/3X-UI_KIT](../repos/itsnotkubrick/3X-UI_KIT.md) | 19 | ⭐ 775 | 2026-10-15 | 2026-12-03 |
-| [a2aproject/A2A](../repos/a2aproject/A2A.md) | 17 | ⭐ 26,824 | 2026-08-04 | 2026-12-04 |
+| [kodekloudhub/certified-kubernetes-administrator-course](../repos/kodekloudhub/certified-kubernetes-administrator-course.md) | 18 | ⭐ 11,075 | 2026-08-07 | 2026-12-05 |
 
 ---
 
@@ -140,7 +140,7 @@
 - [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) - Универсальный менеджер для обхода блокировок на OpenWrt
 - [basecamp/omarchy](../repos/basecamp/omarchy.md) - Beautiful, Modern &amp; Opinionated Linux
 - [eugr/spark-vllm-docker](../repos/eugr/spark-vllm-docker.md) - Docker configuration for running VLLM on dual DGX Sparks
-- [dockur/macos](../repos/dockur/macos.md) - MacOS inside a Docker container.
+- [dockur/macos](../repos/dockur/macos.md) - macOS inside a Docker container.
 - [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) - An open-source Android app to let you browse YouTube and other services freely. 
 - [jqssun/android-titanium-browser](../repos/jqssun/android-titanium-browser.md) - Secure open-source Android browser with support for extensions
 - [HyDE-Project/HyDE](../repos/HyDE-Project/HyDE.md) - HyDE, your Development Environment 🖥️💻
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.788Z*
+*Last updated: 2026-12-05T21:00:59.582Z*

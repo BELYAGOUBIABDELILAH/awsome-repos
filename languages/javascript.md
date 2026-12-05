@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 201
+- **Total Repositories**: 202
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-12
 
@@ -16,31 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 103,355 | 2026-08-04 | 23 |
+| [algorithm-visualizer/algorithm-visualizer](../repos/algorithm-visualizer/algorithm-visualizer.md) | ⭐ 49,696 | 2026-10-27 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 122,627 | 2026-08-05 | 40 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [remoteintech/remote-jobs](../repos/remoteintech/remote-jobs.md) | ⭐ 41,360 | 2026-08-19 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [poteto/hiring-without-whiteboards](../repos/poteto/hiring-without-whiteboards.md) | ⭐ 53,875 | 2026-08-26 | 6 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [michael-denyer/pstack-claude](../repos/michael-denyer/pstack-claude.md) | ⭐ 5,237 | 2026-10-16 | 20 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Parcha-ai/agentrun](../repos/Parcha-ai/agentrun.md) | ⭐ 1,359 | 2026-12-04 | 1 |
+| [CesiumGS/cesium](../repos/CesiumGS/cesium.md) | ⭐ 16,017 | 2026-12-05 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [HunYiSage/dsh-purge](../repos/HunYiSage/dsh-purge.md) | ⭐ 19,085 | 2026-11-05 | DeepSeek Harness 破甲：让所有模型都能破甲，不同模型可换不同提示词；默认提示词面向国模「小码酱」。Jailbreak for every model — swap prompts... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [babygoton/WorkDaddy](../repos/babygoton/WorkDaddy.md) | ⭐ 3,660 | 2026-11-07 | WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存&#x2F;快捷提示... |
@@ -68,6 +53,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [aliyun/ai-agent-handbook](../repos/aliyun/ai-agent-handbook.md) | ⭐ 3,440 | 2026-11-17 | A practical guide to building enterprise AI agents across their full lifecycle. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [qwdwqfwq/topconf-paper-figure-gallery](../repos/qwdwqfwq/topconf-paper-figure-gallery.md) | ⭐ 1,890 | 2026-11-18 | 3,516 curated Figure 1 &#x2F; teasers from ICLR, ICML, NeurIPS, CVPR, ACL, AAAI (2023-2026), with tier... |
 
 
 ---
@@ -221,4 +209,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.735Z*
+*Last updated: 2026-12-05T21:00:59.528Z*

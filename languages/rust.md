@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 252
+- **Total Repositories**: 254
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-05
 
@@ -16,31 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ankitects/anki](../repos/ankitects/anki.md) | ⭐ 33,248 | 2026-08-02 | 5 |
+| [xai-org/x-algorithm](../repos/xai-org/x-algorithm.md) | ⭐ 34,575 | 2026-09-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | ⭐ 55,508 | 2026-08-02 | 24 |
+| [hydra-db/hydradb](../repos/hydra-db/hydradb.md) | ⭐ 13,157 | 2026-09-22 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Automattic/harper](../repos/Automattic/harper.md) | ⭐ 18,187 | 2026-08-10 | 14 |
+| [rustls/rustls](../repos/rustls/rustls.md) | ⭐ 7,929 | 2026-12-04 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 9,721 | 2026-08-20 | 13 |
+| [google/comprehensive-rust](../repos/google/comprehensive-rust.md) | ⭐ 33,632 | 2026-12-05 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [trymirai/uzu](../repos/trymirai/uzu.md) | ⭐ 3,482 | 2026-10-21 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rustls/rustls](../repos/rustls/rustls.md) | ⭐ 7,906 | 2026-12-04 | 1 |
+| [donutbrowser/donutbrowser](../repos/donutbrowser/donutbrowser.md) | ⭐ 4,622 | 2026-12-05 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [tembo/voxl](../repos/tembo/voxl.md) | ⭐ 1,158 | 2026-11-05 | extremely fast web remote desktop streaming |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [serde-rs/serde](../repos/serde-rs/serde.md) | ⭐ 11,056 | 2026-11-07 | Serialization framework for Rust |
@@ -68,6 +62,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [verus-lang/verus](../repos/verus-lang/verus.md) | ⭐ 3,780 | 2026-11-14 | Verified Rust for low-level systems code |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [antithesishq/bombadil](../repos/antithesishq/bombadil.md) | ⭐ 2,696 | 2026-11-15 | Property-based testing for web and terminal UIs |
 
 
 ---
@@ -221,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.782Z*
+*Last updated: 2026-12-05T21:00:59.575Z*

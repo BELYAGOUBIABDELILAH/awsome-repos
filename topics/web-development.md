@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 553
+- **Total Repositories**: 556
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 21659
+- **Average Stars**: 21552
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,175 | Ruby |  |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,084 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,985 | Ruby |  |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,716 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,690 | Scala |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,898 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,721 | Scala |  |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,015 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,372 | Shell |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,693 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | ⭐ 2,968 | Haskell |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,729 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,531 | Vue |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [frappe/crm](../repos/frappe/crm.md) | ⭐ 4,076 | Vue |  |
+| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,529 | Vue |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,611 | Objective-C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,402 | Vim Script |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,410 | Vim Script |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [vlang/v](../repos/vlang/v.md) | ⭐ 38,183 | V |  |
 
 
 ---
@@ -61,7 +61,7 @@
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | TypeScript | 2026-08-07 | 22 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | TypeScript | 2026-08-04 | 2 |
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,291 | Dart | 2026-08-01 | 57 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 158,723 | Python | 2026-12-04 | 1 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,358 | Python | 2026-12-04 | 2 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 158,228 | TypeScript | 2026-09-01 | 4 |
 
 ---
@@ -76,25 +76,25 @@
 | [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 32,335 | Rust | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,088 | PHP | 2 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,084 | PHP | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,686 | Ruby | 2 |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,716 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,175 | Ruby | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,891 | Ruby | 2 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,898 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 17,985 | Ruby | 3 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,015 | Ruby | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,690 | Scala | 3 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,693 | Scala | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,721 | Scala | 3 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,729 | Scala | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,372 | Shell | 3 |
@@ -103,9 +103,6 @@
 
 ## 🆕 New This Month
 
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [tembo/voxl](../repos/tembo/voxl.md) | ⭐ 1,158 | Rust | 2026-11-05 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [tldraw/tldraw](../repos/tldraw/tldraw.md) | ⭐ 51,342 | TypeScript | 2026-11-06 |
@@ -133,10 +130,17 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [tidyverse/tidyr](../repos/tidyverse/tidyr.md) | ⭐ 1,446 | R | 2026-11-06 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | R | 2026-11-06 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-05](../archive/2026/12/2026-12-05.md)
+- 37 repositories trending
+- Top: nextlevelbuilder&#x2F;ui-ux-pro-max-skill
 
 ### [2026-12-04](../archive/2026/12/2026-12-04.md)
 - 39 repositories trending
@@ -158,10 +162,6 @@
 - 51 repositories trending
 - Top: firecrawl&#x2F;firecrawl
 
-### [2026-11-28](../archive/2026/11/2026-11-28.md)
-- 51 repositories trending
-- Top: firecrawl&#x2F;firecrawl
-
 
 ---
 
@@ -171,16 +171,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 105 days | 2026-08-01 | 2026-12-04 |
-| [vlang/v](../repos/vlang/v.md) | 98 days | 2026-08-01 | 2026-12-04 |
-| [joernio/joern](../repos/joernio/joern.md) | 81 days | 2026-08-01 | 2026-12-04 |
-| [vim/vim](../repos/vim/vim.md) | 77 days | 2026-08-01 | 2026-12-04 |
+| [apache/spark](../repos/apache/spark.md) | 106 days | 2026-08-01 | 2026-12-05 |
+| [vlang/v](../repos/vlang/v.md) | 99 days | 2026-08-01 | 2026-12-05 |
+| [joernio/joern](../repos/joernio/joern.md) | 82 days | 2026-08-01 | 2026-12-05 |
+| [vim/vim](../repos/vim/vim.md) | 78 days | 2026-08-01 | 2026-12-05 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 73 days | 2026-08-03 | 2026-12-05 |
+| [opf/openproject](../repos/opf/openproject.md) | 72 days | 2026-08-01 | 2026-12-05 |
 | [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 72 days | 2026-08-01 | 2026-12-04 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 72 days | 2026-08-03 | 2026-12-04 |
-| [opf/openproject](../repos/opf/openproject.md) | 71 days | 2026-08-01 | 2026-12-04 |
 | [frappe/crm](../repos/frappe/crm.md) | 66 days | 2026-08-01 | 2026-12-04 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 63 days | 2026-08-01 | 2026-12-03 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 62 days | 2026-08-01 | 2026-12-04 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 64 days | 2026-08-01 | 2026-12-05 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 63 days | 2026-08-01 | 2026-12-05 |
 
 ---
 
@@ -188,14 +188,14 @@
 
 ### Language Breakdown
 - **TypeScript**: 93 repositories (17%)
-- **Vue**: 54 repositories (10%)
-- **JavaScript**: 52 repositories (9%)
-- **C**: 41 repositories (7%)
+- **JavaScript**: 53 repositories (10%)
+- **Vue**: 53 repositories (10%)
+- **C**: 42 repositories (8%)
 - **Go**: 40 repositories (7%)
 
 ### Trending Frequency
-- **Daily Average**: 43.9 repositories
-- **Peak Day**: 2026-11-06 (80 repositories)
+- **Daily Average**: 43.5 repositories
+- **Peak Day**: 2026-11-06 (79 repositories)
 - **Growth Rate**: 8% this month
 
 ---
@@ -251,7 +251,6 @@
 - [frappe/helpdesk](../repos/frappe/helpdesk.md) - Modern, Streamlined, Free and Open Source Customer Service Software
 - [frappe/crm](../repos/frappe/crm.md) - Fully featured, open source CRM
 - [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) - :tada: A magical vue admin                                                                https:&#x2F;...
-- [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) - 高颜值的第三方网易云播放器，支持 Windows &#x2F; macOS &#x2F; Linux :electron: 
 - [yuqing2026/ruoyi-office-vben](../repos/yuqing2026/ruoyi-office-vben.md) - 🔥🔥🔥RuoYi Office 基于 SpringCloud+Vue3+Vben 的中小企业办公一体化平台，涵盖 │🏢 OA协同办公 │💼 HRM人力资源 │🤝 CRM客户管理 │�...
 - [crmeb/crmeb_java](../repos/crmeb/crmeb_java.md) - Java商城 免费 开源 CRMEB商城JAVA版，SpringBoot + Maven + Swagger + Mybatis Plus + Redis + Uniapp +Vue+eleme...
 - [ElemeFE/element](../repos/ElemeFE/element.md) - A Vue.js 2.0 UI Toolkit for Web
@@ -307,7 +306,8 @@
 - [authelia/authelia](../repos/authelia/authelia.md) - The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptogra...
 - [chaitin/SafeLine](../repos/chaitin/SafeLine.md) - SafeLine is a self-hosted WAF(Web Application Firewall) &#x2F; reverse proxy to protect your web apps ...
 - [caddyserver/caddy](../repos/caddyserver/caddy.md) - Fast and extensible multi-platform HTTP&#x2F;1-2-3 web server with automatic HTTPS
+- [AlistGo/alist](../repos/AlistGo/alist.md) - 🗂️A file list&#x2F;WebDAV program that supports multiple storages, powered by Gin and Solidjs. &#x2F; 一个支持...
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.361Z*
+*Last updated: 2026-12-05T21:00:59.169Z*

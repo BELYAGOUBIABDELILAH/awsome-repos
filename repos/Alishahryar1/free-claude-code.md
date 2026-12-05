@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Other |
-| **Stars** | ⭐ 70,192 |
-| **Forks** | 🍴 10,892 |
-| **Trending Days** | 19 |
+| **Stars** | ⭐ 77,158 |
+| **Forks** | 🍴 12,071 |
+| **Trending Days** | 20 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Nov 14, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -47,11 +47,12 @@
 **Aug 24, 2026** — Rank #1 (+889 ⭐)  
 **Aug 26, 2026** — Rank #4 (+566 ⭐)  
 **Nov 12, 2026** — Rank #12 (+461 ⭐)  
+**Dec 5, 2026** — Rank #10 (+388 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 19
+- **Trending Days**: 20
 - **Longest Streak**: 4 days
 
 ---
@@ -76,7 +77,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -95,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:26.968Z*  
-*Data from 19 trending reports*
+*Last updated: 2026-12-05T21:01:02.730Z*  
+*Data from 20 trending reports*

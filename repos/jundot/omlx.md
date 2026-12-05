@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 21,659 |
-| **Forks** | 🍴 1,863 |
-| **Trending Days** | 6 |
-| **Peak Rank** | #8 |
+| **Stars** | ⭐ 24,428 |
+| **Forks** | 🍴 2,346 |
+| **Trending Days** | 7 |
+| **Peak Rank** | #2 |
 
 | **First Seen** | Aug 16, 2026 |
-| **Last Seen** | Sep 12, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -45,11 +45,12 @@
 
 **Aug 17, 2026** — Rank #8 (+96 ⭐)  
 **Aug 19, 2026** — Rank #10 (+370 ⭐)  
+**Dec 5, 2026** — Rank #2 (+75 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #8
-- **Trending Days**: 6
+- **Peak Rank**: #2
+- **Trending Days**: 7
 - **Longest Streak**: 3 days
 
 ---
@@ -74,7 +75,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -87,11 +88,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 95&#x2F;100
-- **Historical Rank**: Top 10 (Peak: #8)
+- **Trending Score**: 100&#x2F;100
+- **Historical Rank**: Top 5 (Peak: #2)
 
 
 ---
 
-*Last updated: 2026-12-04T21:01:28.529Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-05T21:01:04.276Z*  
+*Data from 7 trending reports*

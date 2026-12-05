@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 319
+- **Total Repositories**: 320
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-18
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,214 | 2026-08-01 | 23 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,577 | 2026-08-01 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 90,988 | 2026-08-02 | 13 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 91,271 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/googletest](../repos/google/googletest.md) | ⭐ 39,824 | 2026-08-04 | 30 |
+| [google/googletest](../repos/google/googletest.md) | ⭐ 39,828 | 2026-08-04 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cloudflare/workerd](../repos/cloudflare/workerd.md) | ⭐ 9,536 | 2026-08-06 | 7 |
+| [cloudflare/workerd](../repos/cloudflare/workerd.md) | ⭐ 9,596 | 2026-08-06 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,740 | 2026-08-19 | 15 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,696 | 2026-08-09 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mg-chao/snow-shot](../repos/mg-chao/snow-shot.md) | ⭐ 8,210 | 2026-11-11 | 2 |
+| [ValveSoftware/source-sdk-2013](../repos/ValveSoftware/source-sdk-2013.md) | ⭐ 10,206 | 2026-08-23 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Helldez/BigMoeOnEdge](../repos/Helldez/BigMoeOnEdge.md) | ⭐ 1,402 | 2026-11-14 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [yuan278501381/Tools3000](../repos/yuan278501381/Tools3000.md) | ⭐ 566 | 2026-12-05 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [luanti-org/luanti](../repos/luanti-org/luanti.md) | ⭐ 13,818 | 2026-11-05 | Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and g... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [dolphin-emu/dolphin](../repos/dolphin-emu/dolphin.md) | ⭐ 15,773 | 2026-11-05 | Dolphin is a GameCube &#x2F; Wii emulator, allowing you to play games for these two platforms on PC wi... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [synfig/synfig](../repos/synfig/synfig.md) | ⭐ 2,364 | 2026-11-06 | This is the Official source code repository of Synfig Studio animation software |
@@ -68,6 +68,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [mg-chao/snow-shot](../repos/mg-chao/snow-shot.md) | ⭐ 8,210 | 2026-11-11 | Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and ma... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [love2d/love](../repos/love2d/love.md) | ⭐ 8,957 | 2026-11-12 | LÖVE is an awesome 2D game framework for Lua. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Likely7/Veyra-NRVideo](../repos/Likely7/Veyra-NRVideo.md) | ⭐ 3,043 | 2026-11-13 | Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement to... |
 
 
 ---
@@ -77,12 +83,12 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 201,616 | 2026-07-30 | 34 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 135,648 | 2026-08-01 | 40 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,577 | 2026-08-01 | 41 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 126,803 | 2026-08-04 | 7 |
 | [electron/electron](../repos/electron/electron.md) | ⭐ 123,622 | 2026-08-01 | 7 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | 2026-08-01 | 14 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 90,988 | 2026-08-02 | 13 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 91,271 | 2026-08-02 | 14 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,136 | 2026-08-08 | 19 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,214 | 2026-08-01 | 23 |
@@ -94,7 +100,7 @@
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,740 | 2026-08-19 | 15 |
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 43,449 | 2026-11-15 | 1 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,600 | 2026-08-09 | 30 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,696 | 2026-08-09 | 31 |
 | [facebookresearch/faiss](../repos/facebookresearch/faiss.md) | ⭐ 41,612 | 2026-08-06 | 7 |
 
 ---
@@ -105,12 +111,12 @@
 |------------|---------------|-------|------------|-----------|
 | [espressif/esp-dl](../repos/espressif/esp-dl.md) | 56 | ⭐ 1,250 | 2026-08-01 | 2026-12-03 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 40 | ⭐ 135,648 | 2026-08-01 | 2026-11-18 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 41 | ⭐ 137,577 | 2026-08-01 | 2026-12-05 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
+| [google/googletest](../repos/google/googletest.md) | 31 | ⭐ 39,828 | 2026-08-04 | 2026-12-05 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 30 | ⭐ 29,901 | 2026-08-01 | 2026-12-03 |
-| [google/googletest](../repos/google/googletest.md) | 30 | ⭐ 39,824 | 2026-08-04 | 2026-12-04 |
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | 30 | ⭐ 42,600 | 2026-08-09 | 2026-12-03 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 23 | ⭐ 72,214 | 2026-08-01 | 2026-12-04 |
 | [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | 23 | ⭐ 13,729 | 2026-08-07 | 2026-12-03 |
 
@@ -221,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.687Z*
+*Last updated: 2026-12-05T21:00:59.482Z*

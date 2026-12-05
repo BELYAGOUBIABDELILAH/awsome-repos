@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | MIT |
-| **Stars** | ⭐ 135,648 |
-| **Forks** | 🍴 25,739 |
-| **Trending Days** | 40 |
-| **Peak Rank** | #13 |
+| **Stars** | ⭐ 137,577 |
+| **Forks** | 🍴 26,654 |
+| **Trending Days** | 41 |
+| **Peak Rank** | #7 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 18, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -44,11 +44,12 @@
 ## Trending Timeline
 
 **Nov 12, 2026** — Rank #13 (+287 ⭐)  
+**Dec 5, 2026** — Rank #7 (+169 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #13
-- **Trending Days**: 40
+- **Peak Rank**: #7
+- **Trending Days**: 41
 - **Longest Streak**: 5 days
 
 ---
@@ -71,9 +72,9 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 135,648+ stars, strong contributor base |
+| **Community** | Very Active | 137,577+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -87,10 +88,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: Peak: #13
+- **Historical Rank**: Top 10 (Peak: #7)
 
 
 ---
 
-*Last updated: 2026-12-04T21:01:26.219Z*  
-*Data from 40 trending reports*
+*Last updated: 2026-12-05T21:01:01.996Z*  
+*Data from 41 trending reports*

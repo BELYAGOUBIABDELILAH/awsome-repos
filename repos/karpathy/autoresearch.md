@@ -1,0 +1,95 @@
+# karpathy&#x2F;autoresearch
+
+> AI agents running research on single-GPU nanochat training automatically
+
+[View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;karpathy&#x2F;autoresearch) 
+
+---
+
+## Quick Facts
+
+| | |
+|---|---|
+| **Language** | Python |
+| **License** | Not specified |
+| **Stars** | ⭐ 101,399 |
+| **Forks** | 🍴 13,883 |
+| **Trending Days** | 1 |
+| **Peak Rank** | #N&#x2F;A |
+
+| **First Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 5, 2026 |
+
+
+---
+
+## Best For
+
+
+
+---
+
+## Works Great With
+
+*Ecosystem data coming soon*
+
+---
+
+## Alternatives
+
+*Similar: Check repositories in Python or similar-topics*
+
+---
+
+## Trending Timeline
+
+
+### Highlights
+
+- **Peak Rank**: #N&#x2F;A
+- **Trending Days**: 1
+- **Longest Streak**: 1 days
+
+---
+
+## Categories
+
+### Topics
+
+
+### Curated Categories
+`General` 
+
+---
+
+## Developer Card
+
+### Developer Card
+
+| Aspect | Rating | Details |
+|--------|--------|---------|
+| **Difficulty** | Intermediate | Well-documented but extensive API |
+| **Documentation** | Excellent | Comprehensive guides and examples |
+| **Community** | Very Active | 101,399+ stars, strong contributor base |
+| **Maturity** | Experimental | New project, evolving rapidly |
+| **Maintenance** | Inactive | No recent updates |
+| **Learning Curve** | Easy | Beginner-friendly with tutorials |
+
+#### Use Cases
+- General purpose
+
+#### Works Great With
+
+#### Alternatives
+- Check similar projects in Python
+
+#### Metrics
+- **Hidden Gem**: ✗ No
+- **Trending Score**: 20&#x2F;100
+- **Historical Rank**: No ranking data
+
+
+---
+
+*Last updated: 2026-12-05T21:01:06.965Z*  
+*Data from 1 trending reports*

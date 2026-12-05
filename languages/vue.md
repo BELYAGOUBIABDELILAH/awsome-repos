@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 101
+- **Total Repositories**: 100
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-10
 
@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,531 | 2026-08-01 | 49 |
+| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,529 | 2026-08-01 | 50 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frappe/crm](../repos/frappe/crm.md) | ⭐ 4,076 | 2026-08-01 | 66 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,636 | 2026-08-01 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,631 | 2026-08-01 | 46 |
+| [inovector/mixpost](../repos/inovector/mixpost.md) | ⭐ 3,985 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 485 | 2026-08-02 | 52 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 485 | 2026-08-02 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,741 | 2026-08-02 | 21 |
+| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,742 | 2026-08-02 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hslr-s/sun-panel](../repos/hslr-s/sun-panel.md) | ⭐ 5,430 | 2026-08-04 | 5 |
+| [Virtual-Browser/VirtualBrowser](../repos/Virtual-Browser/VirtualBrowser.md) | ⭐ 3,320 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | ⭐ 6,046 | 2026-08-07 | 39 |
+| [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | ⭐ 6,047 | 2026-08-07 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jelosus2/BD2-L2D-Viewer](../repos/Jelosus2/BD2-L2D-Viewer.md) | ⭐ 651 | 2026-08-29 | 11 |
+| [hefengxian/my-ielts](../repos/hefengxian/my-ielts.md) | ⭐ 4,507 | 2026-08-19 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,332 | 2026-10-06 | 39 |
+| [pipipi-pikachu/PPTist](../repos/pipipi-pikachu/PPTist.md) | ⭐ 9,534 | 2026-08-23 | 34 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Hunlongyu/ZY-Player](../repos/Hunlongyu/ZY-Player.md) | ⭐ 14,516 | 2026-10-12 | 3 |
 
 
 ---
@@ -66,24 +69,24 @@
 |------------|-------|------------|---------------|
 | [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,110 | 2026-08-01 | 24 |
 | [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,972 | 2026-08-01 | 18 |
-| [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | ⭐ 33,644 | 2026-08-01 | 40 |
 | [vbenjs/vue-vben-admin](../repos/vbenjs/vue-vben-admin.md) | ⭐ 33,587 | 2026-08-01 | 35 |
 | [requarks/wiki](../repos/requarks/wiki.md) | ⭐ 29,058 | 2026-08-01 | 36 |
 | [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,332 | 2026-10-06 | 39 |
 | [iview/iview](../repos/iview/iview.md) | ⭐ 23,775 | 2026-08-22 | 2 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,631 | 2026-08-01 | 46 |
-| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,741 | 2026-08-02 | 21 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,636 | 2026-08-01 | 47 |
+| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,742 | 2026-08-02 | 22 |
 | [zxwk1998/vue-admin-better](../repos/zxwk1998/vue-admin-better.md) | ⭐ 18,922 | 2026-08-07 | 3 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | ⭐ 17,561 | 2026-08-02 | 48 |
-| [Hunlongyu/ZY-Player](../repos/Hunlongyu/ZY-Player.md) | ⭐ 14,511 | 2026-10-12 | 2 |
+| [Hunlongyu/ZY-Player](../repos/Hunlongyu/ZY-Player.md) | ⭐ 14,516 | 2026-10-12 | 3 |
 | [primefaces/primevue](../repos/primefaces/primevue.md) | ⭐ 14,450 | 2026-08-05 | 16 |
 | [tiny-craft/tiny-rdm](../repos/tiny-craft/tiny-rdm.md) | ⭐ 13,171 | 2026-08-20 | 6 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | ⭐ 12,475 | 2026-08-04 | 49 |
 | [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,800 | 2026-08-12 | 20 |
 | [zyronon/douyin](../repos/zyronon/douyin.md) | ⭐ 11,550 | 2026-08-17 | 5 |
 | [dicebear/dicebear](../repos/dicebear/dicebear.md) | ⭐ 10,038 | 2026-10-16 | 5 |
-| [pipipi-pikachu/PPTist](../repos/pipipi-pikachu/PPTist.md) | ⭐ 9,529 | 2026-08-23 | 33 |
+| [pipipi-pikachu/PPTist](../repos/pipipi-pikachu/PPTist.md) | ⭐ 9,534 | 2026-08-23 | 34 |
 | [crmeb/CRMEB](../repos/crmeb/CRMEB.md) | ⭐ 9,479 | 2026-08-03 | 26 |
+| [BewlyBewly/BewlyBewly](../repos/BewlyBewly/BewlyBewly.md) | ⭐ 8,812 | 2026-08-03 | 7 |
 
 ---
 
@@ -92,15 +95,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [frappe/crm](../repos/frappe/crm.md) | 66 | ⭐ 4,076 | 2026-08-01 | 2026-12-04 |
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 52 | ⭐ 485 | 2026-08-02 | 2026-12-04 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 53 | ⭐ 485 | 2026-08-02 | 2026-12-05 |
 | [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 51 | ⭐ 2,218 | 2026-08-02 | 2026-12-03 |
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | 49 | ⭐ 3,531 | 2026-08-01 | 2026-12-04 |
+| [frappe/helpdesk](../repos/frappe/helpdesk.md) | 50 | ⭐ 3,529 | 2026-08-01 | 2026-12-05 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | 49 | ⭐ 12,475 | 2026-08-04 | 2026-12-03 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | 48 | ⭐ 17,561 | 2026-08-02 | 2026-11-12 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 46 | ⭐ 22,631 | 2026-08-01 | 2026-12-04 |
-| [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | 40 | ⭐ 33,644 | 2026-08-01 | 2026-11-18 |
-| [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | 39 | ⭐ 6,046 | 2026-08-07 | 2026-12-04 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 47 | ⭐ 22,636 | 2026-08-01 | 2026-12-05 |
+| [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | 40 | ⭐ 6,047 | 2026-08-07 | 2026-12-05 |
 | [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 39 | ⭐ 25,332 | 2026-10-06 | 2026-12-04 |
+| [wux1an/wxapkg](../repos/wux1an/wxapkg.md) | 38 | ⭐ 4,450 | 2026-08-01 | 2026-12-03 |
 
 ---
 
@@ -112,7 +115,6 @@
 - [wux1an/wxapkg](../repos/wux1an/wxapkg.md) - 跨平台微信小程序反编译 GUI 工具，.wxapkg 文件扫描 + 解密 + 解包工具
 - [frappe/crm](../repos/frappe/crm.md) - Fully featured, open source CRM
 - [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) - :tada: A magical vue admin                                                                https:&#x2F;...
-- [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) - 高颜值的第三方网易云播放器，支持 Windows &#x2F; macOS &#x2F; Linux :electron: 
 - [imsyy/home](../repos/imsyy/home.md) - 个人主页，我的个人主页，个人主页源码，主页模板，homepage
 - [yuqing2026/ruoyi-office-vben](../repos/yuqing2026/ruoyi-office-vben.md) - 🔥🔥🔥RuoYi Office 基于 SpringCloud+Vue3+Vben 的中小企业办公一体化平台，涵盖 │🏢 OA协同办公 │💼 HRM人力资源 │🤝 CRM客户管理 │�...
 - [crmeb/crmeb_java](../repos/crmeb/crmeb_java.md) - Java商城 免费 开源 CRMEB商城JAVA版，SpringBoot + Maven + Swagger + Mybatis Plus + Redis + Uniapp +Vue+eleme...
@@ -206,7 +208,8 @@
 - [Stapxs/Stapxs-QQ-Lite-2.0](../repos/Stapxs/Stapxs-QQ-Lite-2.0.md) - 一个兼容 OneBot 协议的第三方 QQ 客户端。 Web、全平台实现！
 - [YuehaiTeam/cocogoat](../repos/YuehaiTeam/cocogoat.md) - A toolbox for Genshin Impact 100% running in browser. 纯网页端的原神工具箱，保证每一行代码都是熬夜加班打造。
 - [hack-gpon/hack-gpon.github.io](../repos/hack-gpon/hack-gpon.github.io.md) - Worldwide wiki on how to access, change and edit ONTs
+- [JannisX11/snowstorm](../repos/JannisX11/snowstorm.md) - Minecraft Bedrock Particle Generator
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.811Z*
+*Last updated: 2026-12-05T21:00:59.605Z*

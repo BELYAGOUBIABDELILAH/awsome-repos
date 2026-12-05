@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 191
+- **Total Repositories**: 193
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-16
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,908 | 2026-08-01 | 20 |
+| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | ⭐ 3,636 | 2026-08-02 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,522 | 2026-08-06 | 35 |
+| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 5,571 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [celzero/rethink-app](../repos/celzero/rethink-app.md) | ⭐ 6,043 | 2026-08-10 | 5 |
+| [android/skills](../repos/android/skills.md) | ⭐ 10,884 | 2026-08-07 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
+| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | ⭐ 3,020 | 2026-08-09 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [keiyoushi/extensions-source](../repos/keiyoushi/extensions-source.md) | ⭐ 4,959 | 2026-08-16 | 9 |
+| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,285 | 2026-08-11 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IacobIonut01/ReFra](../repos/IacobIonut01/ReFra.md) | ⭐ 3,093 | 2026-09-08 | 4 |
+| [osfans/trime](../repos/osfans/trime.md) | ⭐ 4,861 | 2026-08-15 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [compose-miuix-ui/miuix](../repos/compose-miuix-ui/miuix.md) | ⭐ 1,837 | 2026-09-14 | 4 |
+| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,590 | 2026-09-12 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mahmud0808/TeleDrive](../repos/Mahmud0808/TeleDrive.md) | ⭐ 639 | 2026-10-25 | 3 |
+| [home-assistant/android](../repos/home-assistant/android.md) | ⭐ 4,111 | 2026-10-02 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ravindu644/Droidspaces-OSS](../repos/ravindu644/Droidspaces-OSS.md) | ⭐ 3,030 | 2026-11-18 | 2 |
+| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 4,090 | 2026-10-28 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 841 | 2026-11-18 | 16 |
+| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 888 | 2026-11-18 | 17 |
 
 
 ---
@@ -96,7 +96,7 @@
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 44,223 | 2026-08-03 | 18 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 33,864 | 2026-08-08 | 24 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,537 | 2026-08-05 | 8 |
-| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,220 | 2026-08-11 | 19 |
+| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,285 | 2026-08-11 | 20 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,908 | 2026-08-01 | 20 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
 | [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,479 | 2026-08-05 | 6 |
@@ -106,7 +106,7 @@
 | [JetBrains/compose-multiplatform](../repos/JetBrains/compose-multiplatform.md) | ⭐ 19,354 | 2026-08-12 | 4 |
 | [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 19,263 | 2026-08-17 | 10 |
 | [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,248 | 2026-08-02 | 12 |
-| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,525 | 2026-09-12 | 1 |
+| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,590 | 2026-09-12 | 2 |
 | [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,471 | 2026-12-04 | 1 |
 
 ---
@@ -120,11 +120,11 @@
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 26 | ⭐ 66,022 | 2026-08-02 | 2026-11-16 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 24 | ⭐ 33,864 | 2026-08-08 | 2026-11-16 |
-| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 22 | ⭐ 3,366 | 2026-08-02 | 2026-11-15 |
+| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 23 | ⭐ 3,636 | 2026-08-02 | 2026-12-05 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
+| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 21 | ⭐ 3,020 | 2026-08-09 | 2026-12-05 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 20 | ⭐ 25,908 | 2026-08-01 | 2026-12-04 |
-| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 20 | ⭐ 2,964 | 2026-08-09 | 2026-12-03 |
-| [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | 19 | ⭐ 64,065 | 2026-08-03 | 2026-11-16 |
+| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 20 | ⭐ 29,285 | 2026-08-11 | 2026-12-05 |
 
 ---
 
@@ -151,7 +151,7 @@
 - [vivizzz007/vivi-music](../repos/vivizzz007/vivi-music.md) - Vivi-Music is an expressive Material 3–based YouTube Music client for Android.
 - [tailscale/tailscale-android](../repos/tailscale/tailscale-android.md) - Tailscale Android Client
 - [sfsakhawat999/mpvRex](../repos/sfsakhawat999/mpvRex.md) - A modern Android video player powered by libmpv, built with Jetpack Compose.
-- [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) - Headunit App for displaying Android Auto
+- [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) - Headunit App for displaying Android Auto and Apple CarPlay
 - [GrapheneOS/Camera](../repos/GrapheneOS/Camera.md) - Modern camera app focused on privacy and security with QR &amp; barcode scanning.
 - [HapeLee/legado-with-MD3](../repos/HapeLee/legado-with-MD3.md) - 使用 Material Design 3 全新设计的阅读 3.0
 - [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) - Painless E2E Automation for Mobile and Web
@@ -198,7 +198,7 @@
 - [WinNative-Emu/WinNative](../repos/WinNative-Emu/WinNative.md) - An Android app for playing Windows games from Steam, Epic Games, GOG, and more on your device.
 - [Kyant0/AndroidLiquidGlass](../repos/Kyant0/AndroidLiquidGlass.md) - Compose Multiplatform Liquid Glass effect
 - [newo-ether/Agora](../repos/newo-ether/Agora.md) - Android BYOK LLM client with multi-provider access, agentic workflows, and remote device control.
-- [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) - An YouTube Music Client
+- [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) - A free, open-source YouTube Music client for Android.
 - [google/private-compute-services](../repos/google/private-compute-services.md) - 
 - [SukiSU-Ultra/SukiSU-Ultra](../repos/SukiSU-Ultra/SukiSU-Ultra.md) - Kernel-based Android Root Solution &amp; KPM
 - [celzero/rethink-app](../repos/celzero/rethink-app.md) - DNS over HTTPS &#x2F; DNS over Tor &#x2F; DNSCrypt client, WireGuard proxifier, firewall, and connection tr...
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.742Z*
+*Last updated: 2026-12-05T21:00:59.535Z*

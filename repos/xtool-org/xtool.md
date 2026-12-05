@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | MIT |
-| **Stars** | ⭐ 15,451 |
-| **Forks** | 🍴 923 |
-| **Trending Days** | 16 |
+| **Stars** | ⭐ 16,403 |
+| **Forks** | 🍴 1,019 |
+| **Trending Days** | 17 |
 | **Peak Rank** | #9 |
 
 | **First Seen** | Sep 21, 2026 |
-| **Last Seen** | Nov 13, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #9
-- **Trending Days**: 16
+- **Trending Days**: 17
 - **Longest Streak**: 6 days
 
 ---
@@ -74,7 +74,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:30.015Z*  
-*Data from 16 trending reports*
+*Last updated: 2026-12-05T21:01:05.659Z*  
+*Data from 17 trending reports*

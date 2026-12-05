@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 41
+- **Total Repositories**: 42
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-04
+- **Last Updated**: 2026-12-05
 
 ---
 
@@ -16,25 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,863 | 2026-08-01 | 81 |
+| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,862 | 2026-08-01 | 82 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 527 | 2026-08-01 | 76 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 527 | 2026-08-01 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [znuny/Znuny](../repos/znuny/Znuny.md) | ⭐ 618 | 2026-08-01 | 33 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,562 | 2026-08-01 | 65 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,354 | 2026-08-01 | 85 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,357 | 2026-08-01 | 86 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,059 | 2026-08-02 | 38 |
+| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | ⭐ 276 | 2026-08-02 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,367 | 2026-08-03 | 55 |
+| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,063 | 2026-08-02 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nginx/nginx-tests](../repos/nginx/nginx-tests.md) | ⭐ 139 | 2026-09-01 | 5 |
+| [nginx/nginx-tests](../repos/nginx/nginx-tests.md) | ⭐ 139 | 2026-09-01 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [truenas/truenas-proxmox-plugin](../repos/truenas/truenas-proxmox-plugin.md) | ⭐ 471 | 2026-09-19 | 2 |
 
 
 ---
@@ -55,11 +58,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,863 | 2026-08-01 | 81 |
+| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,862 | 2026-08-01 | 82 |
 | [so-fancy/diff-so-fancy](../repos/so-fancy/diff-so-fancy.md) | ⭐ 18,090 | 2026-09-07 | 1 |
 | [major/MySQLTuner-perl](../repos/major/MySQLTuner-perl.md) | ⭐ 9,477 | 2026-09-04 | 5 |
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,354 | 2026-08-01 | 85 |
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,059 | 2026-08-02 | 38 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,357 | 2026-08-01 | 86 |
+| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,063 | 2026-08-02 | 39 |
 | [rsnapshot/rsnapshot](../repos/rsnapshot/rsnapshot.md) | ⭐ 3,683 | 2026-09-21 | 1 |
 | [ddclient/ddclient](../repos/ddclient/ddclient.md) | ⭐ 3,517 | 2026-08-10 | 5 |
 | [mojolicious/mojo](../repos/mojolicious/mojo.md) | ⭐ 2,758 | 2026-10-09 | 8 |
@@ -67,7 +70,7 @@
 | [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,367 | 2026-08-03 | 55 |
 | [LMS-Community/slimserver](../repos/LMS-Community/slimserver.md) | ⭐ 1,816 | 2026-08-09 | 16 |
 | [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,719 | 2026-08-01 | 56 |
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,560 | 2026-08-01 | 64 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,562 | 2026-08-01 | 65 |
 | [mrash/fwknop](../repos/mrash/fwknop.md) | ⭐ 1,441 | 2026-08-22 | 3 |
 | [brucemiller/LaTeXML](../repos/brucemiller/LaTeXML.md) | ⭐ 1,325 | 2026-11-06 | 2 |
 | [asbru-cm/asbru-cm](../repos/asbru-cm/asbru-cm.md) | ⭐ 1,294 | 2026-08-03 | 3 |
@@ -82,14 +85,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 85 | ⭐ 5,354 | 2026-08-01 | 2026-12-04 |
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | 81 | ⭐ 19,863 | 2026-08-01 | 2026-12-04 |
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 76 | ⭐ 527 | 2026-08-01 | 2026-12-04 |
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | 64 | ⭐ 1,560 | 2026-08-01 | 2026-12-03 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 86 | ⭐ 5,357 | 2026-08-01 | 2026-12-05 |
+| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | 82 | ⭐ 19,862 | 2026-08-01 | 2026-12-05 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 77 | ⭐ 527 | 2026-08-01 | 2026-12-05 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | 65 | ⭐ 1,562 | 2026-08-01 | 2026-12-05 |
 | [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | 56 | ⭐ 1,719 | 2026-08-01 | 2026-12-03 |
 | [Perl/perl5](../repos/Perl/perl5.md) | 55 | ⭐ 2,367 | 2026-08-03 | 2026-12-04 |
-| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | 50 | ⭐ 276 | 2026-08-02 | 2026-12-03 |
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | 38 | ⭐ 4,059 | 2026-08-02 | 2026-12-04 |
+| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | 51 | ⭐ 276 | 2026-08-02 | 2026-12-05 |
+| [holzschu/a-shell](../repos/holzschu/a-shell.md) | 39 | ⭐ 4,063 | 2026-08-02 | 2026-12-05 |
 | [znuny/Znuny](../repos/znuny/Znuny.md) | 33 | ⭐ 618 | 2026-08-01 | 2026-12-04 |
 | [szTheory/exifcleaner](../repos/szTheory/exifcleaner.md) | 32 | ⭐ 2,680 | 2026-08-01 | 2026-09-14 |
 
@@ -130,6 +133,7 @@
 - [mysociety/fixmystreet](../repos/mysociety/fixmystreet.md) - This is mySociety&#39;s popular map-based reporting platform: easy to install in new countries and re...
 - [UniversalDependencies/tools](../repos/UniversalDependencies/tools.md) - Various utilities for processing the data.
 - [docker-library/repo-info](../repos/docker-library/repo-info.md) - Extended information (especially license and layer details) about the published Official Images
+- [truenas/truenas-proxmox-plugin](../repos/truenas/truenas-proxmox-plugin.md) - For providing seamless block storage to PVE
 - [rsnapshot/rsnapshot](../repos/rsnapshot/rsnapshot.md) - a tool for backing up your data using rsync (if you want to get help, use https:&#x2F;&#x2F;lists.sourcefor...
 - [RotherOSS/otobo](../repos/RotherOSS/otobo.md) - OTOBO is one of the most flexible web-based ticketing systems used for Customer Service, Help Des...
 - [xcat2/xcat-core](../repos/xcat2/xcat-core.md) - Code repo for xCAT core packages
@@ -141,4 +145,4 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:23.764Z*
+*Last updated: 2026-12-05T21:00:59.558Z*

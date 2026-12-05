@@ -1,6 +1,6 @@
 # qier222&#x2F;YesPlayMusic
 
-> 高颜值的第三方网易云播放器，支持 Windows &#x2F; macOS &#x2F; Linux :electron: 
+> All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;qier222&#x2F;YesPlayMusic) 
 
@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Vue |
-| **License** | MIT |
-| **Stars** | ⭐ 33,644 |
-| **Forks** | 🍴 4,676 |
-| **Trending Days** | 40 |
+| **Language** | Dart |
+| **License** | GPL-3.0 |
+| **Stars** | ⭐ 33,897 |
+| **Forks** | 🍴 4,692 |
+| **Trending Days** | 41 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Nov 18, 2026 |
+| **Last Seen** | Dec 5, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Vue or electron*
+*Similar: Check repositories in Dart or desktop-app*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 40
+- **Trending Days**: 41
 - **Longest Streak**: 6 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`electron`](../../topics/electron.md) [`javascript`](../../topics/javascript.md) [`linux`](../../topics/linux.md) [`mac`](../../topics/mac.md) [`macos`](../../topics/macos.md) [`music`](../../topics/music.md) [`music-player`](../../topics/music-player.md) [`netease-music`](../../topics/netease-music.md) [`player`](../../topics/player.md) [`progressive-web-app`](../../topics/progressive-web-app.md) [`pwa`](../../topics/pwa.md) [`pwa-apps`](../../topics/pwa-apps.md) [`vue`](../../topics/vue.md) [`vue-cli`](../../topics/vue-cli.md) [`vue-router`](../../topics/vue-router.md) [`vuex`](../../topics/vuex.md) [`web-music-player`](../../topics/web-music-player.md) [`windows`](../../topics/windows.md) 
+[`desktop-app`](../../topics/desktop-app.md) [`emby`](../../topics/emby.md) [`flutter`](../../topics/flutter.md) [`javascript`](../../topics/javascript.md) [`jellyfin`](../../topics/jellyfin.md) [`linux`](../../topics/linux.md) [`lyrics`](../../topics/lyrics.md) [`mac`](../../topics/mac.md) [`macos`](../../topics/macos.md) [`mcp`](../../topics/mcp.md) [`music`](../../topics/music.md) [`music-player`](../../topics/music-player.md) [`navidrome`](../../topics/navidrome.md) [`player`](../../topics/player.md) [`plex`](../../topics/plex.md) [`self-hosted`](../../topics/self-hosted.md) [`streaming`](../../topics/streaming.md) [`subsonic`](../../topics/subsonic.md) [`windows`](../../topics/windows.md) [`yesplaymusic-plugin`](../../topics/yesplaymusic-plugin.md) 
 
 ### Curated Categories
-`Web Development` `Systems Programming` `Developer Tools` 
+`Data Engineering` `Mobile Development` `Systems Programming` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Vue
+- Check similar projects in Dart
 
 #### Metrics
 - **Hidden Gem**: ✗ No
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-04T21:01:26.499Z*  
-*Data from 40 trending reports*
+*Last updated: 2026-12-05T21:01:02.266Z*  
+*Data from 41 trending reports*
