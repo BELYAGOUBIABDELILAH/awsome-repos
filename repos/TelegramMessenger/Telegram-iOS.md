@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | Not specified |
-| **Stars** | ⭐ 9,573 |
-| **Forks** | 🍴 3,482 |
-| **Trending Days** | 21 |
+| **Stars** | ⭐ 9,590 |
+| **Forks** | 🍴 3,489 |
+| **Trending Days** | 22 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 21
+- **Trending Days**: 22
 - **Longest Streak**: 3 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 9,573+ stars, strong contributor base |
+| **Community** | Very Active | 9,590+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-05T21:01:02.561Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-12-06T21:01:02.075Z*  
+*Data from 22 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PHP |
 | **License** | MIT |
-| **Stars** | ⭐ 31,536 |
-| **Forks** | 🍴 9,981 |
-| **Trending Days** | 44 |
+| **Stars** | ⭐ 31,534 |
+| **Forks** | 🍴 9,996 |
+| **Trending Days** | 45 |
 | **Peak Rank** | #8 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #8
-- **Trending Days**: 44
+- **Trending Days**: 45
 - **Longest Streak**: 7 days
 
 ---
@@ -71,7 +71,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 31,536+ stars, strong contributor base |
+| **Community** | Very Active | 31,534+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-05T21:01:02.534Z*  
-*Data from 44 trending reports*
+*Last updated: 2026-12-06T21:01:02.062Z*  
+*Data from 45 trending reports*

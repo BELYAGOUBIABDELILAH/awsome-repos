@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 193
+- **Total Repositories**: 194
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-11-16
+- **Last Updated**: 2026-12-06
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | ⭐ 3,636 | 2026-08-02 | 23 |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,966 | 2026-08-01 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 5,571 | 2026-08-03 | 7 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 67,242 | 2026-08-02 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [android/skills](../repos/android/skills.md) | ⭐ 10,884 | 2026-08-07 | 9 |
+| [ZalithLauncher/ZalithLauncher2](../repos/ZalithLauncher/ZalithLauncher2.md) | ⭐ 2,380 | 2026-08-04 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | ⭐ 3,020 | 2026-08-09 | 21 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 35,696 | 2026-08-08 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,285 | 2026-08-11 | 20 |
+| [SuperMonster003/AutoJs6](../repos/SuperMonster003/AutoJs6.md) | ⭐ 6,750 | 2026-08-22 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [osfans/trime](../repos/osfans/trime.md) | ⭐ 4,861 | 2026-08-15 | 3 |
+| [throneproj/ThroneForAndroid](../repos/throneproj/ThroneForAndroid.md) | ⭐ 1,253 | 2026-10-11 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,590 | 2026-09-12 | 2 |
+| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 4,345 | 2026-10-28 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [home-assistant/android](../repos/home-assistant/android.md) | ⭐ 4,111 | 2026-10-02 | 3 |
+| [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 7,703 | 2026-11-16 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 4,090 | 2026-10-28 | 10 |
+| [ravindu644/Droidspaces-OSS](../repos/ravindu644/Droidspaces-OSS.md) | ⭐ 3,472 | 2026-11-18 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 888 | 2026-11-18 | 17 |
+| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 1,394 | 2026-12-04 | 3 |
 
 
 ---
@@ -73,13 +73,13 @@
 | [sk2andy/candy-browser](../repos/sk2andy/candy-browser.md) | ⭐ 664 | 2026-11-14 | Gesture-first Android browser with Material 3 Expressive design and local privacy tools |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 7,638 | 2026-11-16 | Kernel-based Android Root Solution &amp; KPM |
+| [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 7,703 | 2026-11-16 | Kernel-based Android Root Solution &amp; KPM |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [madkongo/CallVault](../repos/madkongo/CallVault.md) | ⭐ 328 | 2026-11-17 | FOSS call recorder for Android, no root or PC — records both sides of a call on its own over buil... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [ravindu644/Droidspaces-OSS](../repos/ravindu644/Droidspaces-OSS.md) | ⭐ 3,030 | 2026-11-18 | A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions nat... |
+| [ravindu644/Droidspaces-OSS](../repos/ravindu644/Droidspaces-OSS.md) | ⭐ 3,472 | 2026-11-18 | A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions nat... |
 
 
 ---
@@ -88,16 +88,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 66,022 | 2026-08-02 | 26 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 67,242 | 2026-08-02 | 27 |
 | [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,065 | 2026-08-03 | 19 |
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,522 | 2026-08-06 | 35 |
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,561 | 2026-08-04 | 15 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 44,223 | 2026-08-03 | 18 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 33,864 | 2026-08-08 | 24 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 35,696 | 2026-08-08 | 25 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,537 | 2026-08-05 | 8 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,285 | 2026-08-11 | 20 |
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,908 | 2026-08-01 | 20 |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,966 | 2026-08-01 | 21 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
 | [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,479 | 2026-08-05 | 6 |
 | [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,173 | 2026-08-02 | 6 |
@@ -117,13 +117,13 @@
 |------------|---------------|-------|------------|-----------|
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 35 | ⭐ 58,522 | 2026-08-06 | 2026-12-04 |
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 26 | ⭐ 66,022 | 2026-08-02 | 2026-11-16 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 27 | ⭐ 67,242 | 2026-08-02 | 2026-12-06 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 25 | ⭐ 35,696 | 2026-08-08 | 2026-12-06 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 24 | ⭐ 33,864 | 2026-08-08 | 2026-11-16 |
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 23 | ⭐ 3,636 | 2026-08-02 | 2026-12-05 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | 21 | ⭐ 25,966 | 2026-08-01 | 2026-12-06 |
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 21 | ⭐ 3,020 | 2026-08-09 | 2026-12-05 |
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | 20 | ⭐ 25,908 | 2026-08-01 | 2026-12-04 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 20 | ⭐ 29,285 | 2026-08-11 | 2026-12-05 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.535Z*
+*Last updated: 2026-12-06T21:01:00.227Z*

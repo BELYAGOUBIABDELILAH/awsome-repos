@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Perl |
 | **License** | Not specified |
-| **Stars** | ⭐ 19,862 |
-| **Forks** | 🍴 2,107 |
-| **Trending Days** | 82 |
+| **Stars** | ⭐ 19,863 |
+| **Forks** | 🍴 2,106 |
+| **Trending Days** | 83 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 82
+- **Trending Days**: 83
 - **Longest Streak**: 14 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-05T21:01:02.224Z*  
-*Data from 82 trending reports*
+*Last updated: 2026-12-06T21:01:01.868Z*  
+*Data from 83 trending reports*

@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 359
+- **Total Repositories**: 364
 - **First Seen**: 2026-07-31
-- **Last Updated**: 2026-12-05
+- **Last Updated**: 2026-12-06
 
 ---
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,239 | 2026-08-01 | 45 |
+| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,376 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,251 | 2026-08-01 | 29 |
+| [restic/restic](../repos/restic/restic.md) | ⭐ 37,750 | 2026-08-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [argoproj/argo-cd](../repos/argoproj/argo-cd.md) | ⭐ 24,760 | 2026-08-04 | 13 |
+| [google/osv.dev](../repos/google/osv.dev.md) | ⭐ 3,117 | 2026-08-05 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [k3s-io/k3s](../repos/k3s-io/k3s.md) | ⭐ 34,663 | 2026-08-05 | 4 |
+| [coder/coder](../repos/coder/coder.md) | ⭐ 17,575 | 2026-08-06 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wailsapp/wails](../repos/wailsapp/wails.md) | ⭐ 37,279 | 2026-08-05 | 10 |
+| [henrygd/beszel](../repos/henrygd/beszel.md) | ⭐ 27,914 | 2026-08-10 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 58,366 | 2026-08-20 | 25 |
+| [open-telemetry/opentelemetry-collector](../repos/open-telemetry/opentelemetry-collector.md) | ⭐ 7,837 | 2026-08-22 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juanfont/headscale](../repos/juanfont/headscale.md) | ⭐ 46,486 | 2026-08-29 | 3 |
+| [Armur-Ai/Pentest-Swarm-AI](../repos/Armur-Ai/Pentest-Swarm-AI.md) | ⭐ 3,438 | 2026-08-25 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [goreleaser/goreleaser](../repos/goreleaser/goreleaser.md) | ⭐ 16,189 | 2026-09-14 | 3 |
+| [jaegertracing/jaeger](../repos/jaegertracing/jaeger.md) | ⭐ 23,489 | 2026-09-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [helm/helm](../repos/helm/helm.md) | ⭐ 30,596 | 2026-10-06 | 6 |
+| [GopeedLab/gopeed](../repos/GopeedLab/gopeed.md) | ⭐ 29,019 | 2026-09-06 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [istio/istio](../repos/istio/istio.md) | ⭐ 38,563 | 2026-10-20 | 3 |
+| [guohuiyuan/go-music-dl](../repos/guohuiyuan/go-music-dl.md) | ⭐ 7,161 | 2026-09-20 | 9 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [kubevirt/kubevirt](../repos/kubevirt/kubevirt.md) | ⭐ 7,169 | 2026-11-06 | Kubernetes Virtualization API and runtime in order to define and manage virtual machines. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [grafana/mimir](../repos/grafana/mimir.md) | ⭐ 5,277 | 2026-11-06 | Grafana Mimir provides horizontally scalable, highly available, multi-tenant, long-term storage f... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [google-gemini/gemini-api-cli](../repos/google-gemini/gemini-api-cli.md) | ⭐ 469 | 2026-11-07 | An (experimental) CLI for the Gemini API |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [databricks/cli](../repos/databricks/cli.md) | ⭐ 430 | 2026-11-12 | Databricks CLI |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [modelcontextprotocol/go-sdk](../repos/modelcontextprotocol/go-sdk.md) | ⭐ 5,343 | 2026-11-13 | The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration w... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [vernette/warpscout](../repos/vernette/warpscout.md) | ⭐ 645 | 2026-11-13 | 🛰️ Cloudflare WARP endpoint scanner - find working endpoints over wg&#x2F;awg&#x2F;masque and see the exit... |
 
 
 ---
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,251 | 2026-08-01 | 29 |
+| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,376 | 2026-08-01 | 30 |
 | [golang/go](../repos/golang/go.md) | ⭐ 140,079 | 2026-07-31 | 21 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 129,259 | 2026-08-04 | 17 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
@@ -120,7 +120,7 @@
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 33 | ⭐ 35,696 | 2026-08-06 | 2026-12-04 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 31 | ⭐ 29,358 | 2026-08-04 | 2026-12-03 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
-| [ollama/ollama](../repos/ollama/ollama.md) | 29 | ⭐ 189,251 | 2026-08-01 | 2026-12-05 |
+| [ollama/ollama](../repos/ollama/ollama.md) | 30 | ⭐ 189,376 | 2026-08-01 | 2026-12-06 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 25 | ⭐ 58,366 | 2026-08-20 | 2026-12-05 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.514Z*
+*Last updated: 2026-12-06T21:01:00.212Z*

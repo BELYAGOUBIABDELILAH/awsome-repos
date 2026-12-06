@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 3,221 |
-| **Forks** | 🍴 7,342 |
-| **Trending Days** | 2 |
-| **Peak Rank** | #14 |
+| **Stars** | ⭐ 3,543 |
+| **Forks** | 🍴 7,448 |
+| **Trending Days** | 3 |
+| **Peak Rank** | #11 |
 
 | **First Seen** | Aug 28, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -44,12 +44,13 @@
 ## Trending Timeline
 
 **Dec 5, 2026** — Rank #14 (+156 ⭐)  
+**Dec 6, 2026** — Rank #11 (+357 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #14
-- **Trending Days**: 2
-- **Longest Streak**: 1 days
+- **Peak Rank**: #11
+- **Trending Days**: 3
+- **Longest Streak**: 2 days
 
 ---
 
@@ -71,7 +72,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 3,221+ stars, strong contributor base |
+| **Community** | Very Active | 3,543+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -86,11 +87,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
-- **Historical Rank**: Peak: #14
+- **Trending Score**: 55&#x2F;100
+- **Historical Rank**: Peak: #11
 
 
 ---
 
-*Last updated: 2026-12-05T21:01:04.882Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-06T21:01:03.605Z*  
+*Data from 3 trending reports*

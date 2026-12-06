@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 367
+- **Total Repositories**: 371
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,55 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [figma/mcp-server-guide](../repos/figma/mcp-server-guide.md) | ⭐ 2,364 | 2026-08-01 | 5 |
+| [figma/mcp-server-guide](../repos/figma/mcp-server-guide.md) | ⭐ 2,480 | 2026-08-01 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | ⭐ 77,158 | 2026-08-03 | 20 |
+| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | ⭐ 77,771 | 2026-08-03 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AgriciDaniel/claude-obsidian](../repos/AgriciDaniel/claude-obsidian.md) | ⭐ 16,973 | 2026-08-11 | 6 |
+| [ashishpatel26/500-AI-Agents-Projects](../repos/ashishpatel26/500-AI-Agents-Projects.md) | ⭐ 41,123 | 2026-08-15 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jundot/omlx](../repos/jundot/omlx.md) | ⭐ 24,428 | 2026-08-16 | 7 |
+| [jundot/omlx](../repos/jundot/omlx.md) | ⭐ 24,713 | 2026-08-16 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [datawhalechina/hello-agents](../repos/datawhalechina/hello-agents.md) | ⭐ 88,776 | 2026-09-02 | 7 |
+| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 21,295 | 2026-11-14 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 20,730 | 2026-11-14 | 4 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,358 | 2026-12-04 | 2 |
+| [karpathy/autoresearch](../repos/karpathy/autoresearch.md) | ⭐ 101,501 | 2026-12-05 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [karpathy/autoresearch](../repos/karpathy/autoresearch.md) | ⭐ 101,399 | 2026-12-05 | 1 |
+| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 7,135 | 2026-12-06 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jakeschincariol/instagram-agent-skill](../repos/Jakeschincariol/instagram-agent-skill.md) | ⭐ 12,209 | 2026-12-05 | 1 |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 7,699 | 2026-12-06 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ml-explore/mlx-lm](../repos/ml-explore/mlx-lm.md) | ⭐ 7,864 | 2026-12-06 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [apache/airflow](../repos/apache/airflow.md) | ⭐ 47,826 | 2026-11-06 | Apache Airflow - A platform to programmatically author, schedule, and monitor workflows |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [python-poetry/poetry](../repos/python-poetry/poetry.md) | ⭐ 34,391 | 2026-11-06 | Python packaging and dependency management made easy |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [airbytehq/airbyte](../repos/airbytehq/airbyte.md) | ⭐ 22,479 | 2026-11-06 | Open-source data movement for ELT pipelines and AI agents — from APIs, databases &amp; files to wareh... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [onnx/onnx](../repos/onnx/onnx.md) | ⭐ 21,657 | 2026-11-06 | Open standard for machine learning interoperability |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [antoniaci/blackbird](../repos/antoniaci/blackbird.md) | ⭐ 9,856 | 2026-11-06 | An OSINT tool to search for accounts by username and email in social networks. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [mlflow/mlflow](../repos/mlflow/mlflow.md) | ⭐ 28,700 | 2026-11-06 | The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [spotDL/spotify-downloader](../repos/spotDL/spotify-downloader.md) | ⭐ 26,729 | 2026-11-07 | Download your Spotify playlists and songs along with album art and metadata (from YouTube if a ma... |
@@ -77,6 +62,24 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [BigBodyCobain/Shadowbroker](../repos/BigBodyCobain/Shadowbroker.md) | ⭐ 11,523 | 2026-11-08 | Open-source intelligence for the global theater. Track everything from the corporate&#x2F;private jets... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [SWE-agent/mini-swe-agent](../repos/SWE-agent/mini-swe-agent.md) | ⭐ 10,288 | 2026-11-08 | The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simp... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [dmunozv04/iSponsorBlockTV](../repos/dmunozv04/iSponsorBlockTV.md) | ⭐ 7,105 | 2026-11-11 | SponsorBlock client for all YouTube for TV clients. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [googleads/google-ads-mcp](../repos/googleads/google-ads-mcp.md) | ⭐ 1,157 | 2026-11-11 |  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [saleor/saleor](../repos/saleor/saleor.md) | ⭐ 23,548 | 2026-11-11 | Saleor Core: the high performance, composable, headless commerce API. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [oaustegard/claude-skills](../repos/oaustegard/claude-skills.md) | ⭐ 366 | 2026-11-12 | My collection of Claude skills |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | All Algorithms implemented in Python |
 
 
 ---
@@ -96,7 +99,7 @@
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 193,049 | 2026-08-11 | 13 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,358 | 2026-12-04 | 2 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | 3 |
 | [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 153,674 | 2026-08-14 | 27 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 149,584 | 2026-08-03 | 12 |
 | [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 146,881 | 2026-08-04 | 9 |
@@ -119,8 +122,8 @@
 | [github/copilot-cli](../repos/github/copilot-cli.md) | 25 | ⭐ 11,351 | 2026-08-04 | 2026-11-04 |
 | [p-e-w/heretic](../repos/p-e-w/heretic.md) | 24 | ⭐ 45,269 | 2026-08-29 | 2026-12-03 |
 | [superdesigndev/treg](../repos/superdesigndev/treg.md) | 22 | ⭐ 10,181 | 2026-09-22 | 2026-12-03 |
+| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 21 | ⭐ 77,771 | 2026-08-03 | 2026-12-06 |
 | [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 21 | ⭐ 59,552 | 2026-09-01 | 2026-12-03 |
-| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 20 | ⭐ 77,158 | 2026-08-03 | 2026-12-05 |
 | [jingyaogong/minimind](../repos/jingyaogong/minimind.md) | 20 | ⭐ 75,251 | 2026-09-01 | 2026-12-03 |
 
 ---
@@ -230,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.564Z*
+*Last updated: 2026-12-06T21:01:00.249Z*

@@ -16,10 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [algorithm-visualizer/algorithm-visualizer](../repos/algorithm-visualizer/algorithm-visualizer.md) | ⭐ 49,696 | 2026-10-27 | 2 |
+| [node-red/node-red](../repos/node-red/node-red.md) | ⭐ 23,955 | 2026-08-01 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CesiumGS/cesium](../repos/CesiumGS/cesium.md) | ⭐ 16,017 | 2026-12-05 | 1 |
+| [4ian/GDevelop](../repos/4ian/GDevelop.md) | ⭐ 29,705 | 2026-08-03 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [WorldFlowAI/everything-claude-code](../repos/WorldFlowAI/everything-claude-code.md) | ⭐ 7,174 | 2026-08-07 | 15 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [dataease/SQLBot](../repos/dataease/SQLBot.md) | ⭐ 7,290 | 2026-08-14 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [laoma528/awesome-zhuiju-free](../repos/laoma528/awesome-zhuiju-free.md) | ⭐ 17,673 | 2026-10-15 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [guoyue2010/lxmusic-](../repos/guoyue2010/lxmusic-.md) | ⭐ 7,426 | 2026-10-18 | 2 |
 
 
 ---
@@ -209,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.528Z*
+*Last updated: 2026-12-06T21:01:00.222Z*

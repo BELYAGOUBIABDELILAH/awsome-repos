@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Other |
-| **Stars** | ⭐ 77,158 |
-| **Forks** | 🍴 12,071 |
-| **Trending Days** | 20 |
+| **Stars** | ⭐ 77,771 |
+| **Forks** | 🍴 12,145 |
+| **Trending Days** | 21 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -52,7 +52,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 20
+- **Trending Days**: 21
 - **Longest Streak**: 4 days
 
 ---
@@ -96,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-05T21:01:02.730Z*  
-*Data from 20 trending reports*
+*Last updated: 2026-12-06T21:01:02.178Z*  
+*Data from 21 trending reports*

@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 200
+**Gems Found**: 192
 
 ---
 
@@ -211,27 +211,7 @@
 
 ---
 
-### 11. [aipoch&#x2F;open-science](../../repos/aipoch/open-science.md)
-
-**The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python&#x2F;R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,884 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 75/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 6, 2026 |
-
-**Why it's a gem**: High growth velocity (+158 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/aipoch/open-science.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aipoch&#x2F;open-science)
-
----
-
-### 12. [huggingface&#x2F;funes](../../repos/huggingface/funes.md)
+### 11. [huggingface&#x2F;funes](../../repos/huggingface/funes.md)
 
 **Durable, searchable memory of your past agent sessions.**
 
@@ -251,7 +231,7 @@
 
 ---
 
-### 13. [Sumanth077&#x2F;Hands-On-AI-Engineering](../../repos/Sumanth077/Hands-On-AI-Engineering.md)
+### 12. [Sumanth077&#x2F;Hands-On-AI-Engineering](../../repos/Sumanth077/Hands-On-AI-Engineering.md)
 
 **A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.**
 
@@ -268,6 +248,26 @@
 **Best for**: 
 
 [View Passport](../../repos/Sumanth077/Hands-On-AI-Engineering.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Sumanth077&#x2F;Hands-On-AI-Engineering)
+
+---
+
+### 13. [aipoch&#x2F;open-science](../../repos/aipoch/open-science.md)
+
+**The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python&#x2F;R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,884 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 74/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 6, 2026 |
+
+**Why it's a gem**: High growth velocity (+158 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/aipoch/open-science.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aipoch&#x2F;open-science)
 
 ---
 
@@ -291,27 +291,7 @@
 
 ---
 
-### 15. [raine&#x2F;workmux](../../repos/raine/workmux.md)
-
-**git worktrees + tmux windows for zero-friction parallel dev**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,581 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 73/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Sep 1, 2026 |
-
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 4 times • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/raine/workmux.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;raine&#x2F;workmux)
-
----
-
-### 16. [nab138&#x2F;iloader](../../repos/nab138/iloader.md)
+### 15. [nab138&#x2F;iloader](../../repos/nab138/iloader.md)
 
 **User friendly sideloader**
 
@@ -331,7 +311,7 @@
 
 ---
 
-### 17. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 16. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
 
 **Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [FB208&#x2F;OpenBidKit_Yibiao](../../repos/FB208/OpenBidKit_Yibiao.md)
+### 17. [FB208&#x2F;OpenBidKit_Yibiao](../../repos/FB208/OpenBidKit_Yibiao.md)
 
 **开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用**
 
@@ -371,43 +351,63 @@
 
 ---
 
-### 19. [nklmilojevic&#x2F;sofka](../../repos/nklmilojevic/sofka.md)
+### 18. [raine&#x2F;workmux](../../repos/raine/workmux.md)
 
-**A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up.**
+**git worktrees + tmux windows for zero-friction parallel dev**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 793 |
+| ⭐ **Stars** | 2,581 |
 | 💻 **Language** | Rust |
 | 🏆 **Gem Score** | 72/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 6, 2026 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Sep 1, 2026 |
 
-**Why it's a gem**: High growth velocity (+197 stars&#x2F;day) • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 4 times • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/nklmilojevic/sofka.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;nklmilojevic&#x2F;sofka)
+[View Passport](../../repos/raine/workmux.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;raine&#x2F;workmux)
 
 ---
 
-### 20. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
+### 19. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
 
-**Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK.**
+**Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 275 |
-| 💻 **Language** | Python |
+| ⭐ **Stars** | 8,403 |
+| 💻 **Language** | TypeScript |
 | 🏆 **Gem Score** | 72/100 |
-| 📈 **Trending Days** | 1 |
-| 📅 **First Seen** | Sep 24, 2026 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 27, 2026 |
 
-**Why it's a gem**: High growth velocity (+79 stars&#x2F;day) • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+408 stars&#x2F;day) • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/aayushch/laya.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aayushch&#x2F;laya)
+[View Passport](../../repos/mobile-next/mobile-mcp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;mobile-next&#x2F;mobile-mcp)
+
+---
+
+### 20. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
+
+**洛雪音乐源**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 9,160 |
+| 💻 **Language** | JavaScript |
+| 🏆 **Gem Score** | 71/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Aug 2, 2026 |
+
+**Why it's a gem**: High growth velocity (+41 stars&#x2F;day) • Trending 5 times • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/pdone/lx-music-source.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;pdone&#x2F;lx-music-source)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-05T21:01:07.300Z*  
+*Generated: 2026-12-06T21:01:05.213Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

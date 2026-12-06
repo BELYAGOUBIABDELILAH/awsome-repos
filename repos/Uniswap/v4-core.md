@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Solidity |
 | **License** | Not specified |
-| **Stars** | ⭐ 2,560 |
-| **Forks** | 🍴 1,346 |
-| **Trending Days** | 44 |
+| **Stars** | ⭐ 2,559 |
+| **Forks** | 🍴 1,347 |
+| **Trending Days** | 45 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 44
+- **Trending Days**: 45
 - **Longest Streak**: 8 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 2,560+ stars, strong contributor base |
+| **Community** | Very Active | 2,559+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Slow | Occasional updates |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-05T21:01:02.373Z*  
-*Data from 44 trending reports*
+*Last updated: 2026-12-06T21:01:01.970Z*  
+*Data from 45 trending reports*

@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 3045
+- **Total Repositories**: 3058
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-08-02
-- **Average Stars**: 15721
+- **Average Stars**: 15691
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 60,936 | TypeScript |  |
+| [node-red/node-red](../repos/node-red/node-red.md) | ⭐ 23,955 | JavaScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [alibaba/fastjson2](../repos/alibaba/fastjson2.md) | ⭐ 4,435 | Java |  |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 61,298 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,789 | C# |  |
+| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,336 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,566 | C# |  |
+| [MISP/MISP](../repos/MISP/MISP.md) | ⭐ 6,750 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,331 | PHP |  |
+| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,470 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [glpi-project/glpi](../repos/glpi-project/glpi.md) | ⭐ 6,710 | PHP |  |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,725 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,084 | PHP |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,899 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [MISP/MISP](../repos/MISP/MISP.md) | ⭐ 6,747 | PHP |  |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,038 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,162 | Ruby |  |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,879 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,716 | Ruby |  |
+| [DataDog/dd-trace-rb](../repos/DataDog/dd-trace-rb.md) | ⭐ 420 | Ruby |  |
 
 
 ---
@@ -73,7 +73,10 @@
 | [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 80,166 | Python | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 60,936 | TypeScript | 2 |
+| [node-red/node-red](../repos/node-red/node-red.md) | ⭐ 23,955 | JavaScript | 1 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 61,298 | TypeScript | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [appwrite/appwrite](../repos/appwrite/appwrite.md) | ⭐ 58,813 | TypeScript | 2 |
@@ -95,9 +98,6 @@
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [apache/maven](../repos/apache/maven.md) | ⭐ 5,393 | Java | 1 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,214 | C++ | 1 |
 
 ---
 
@@ -105,38 +105,42 @@
 
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [apache/airflow](../repos/apache/airflow.md) | ⭐ 47,826 | Python | 2026-11-06 |
+| [spotDL/spotify-downloader](../repos/spotDL/spotify-downloader.md) | ⭐ 26,729 | Python | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [python-poetry/poetry](../repos/python-poetry/poetry.md) | ⭐ 34,391 | Python | 2026-11-06 |
+| [babygoton/WorkDaddy](../repos/babygoton/WorkDaddy.md) | ⭐ 3,660 | JavaScript | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [airbytehq/airbyte](../repos/airbytehq/airbyte.md) | ⭐ 22,479 | Python | 2026-11-06 |
+| [chaitin/MonkeyCode](../repos/chaitin/MonkeyCode.md) | ⭐ 5,090 | TypeScript | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [onnx/onnx](../repos/onnx/onnx.md) | ⭐ 21,657 | Python | 2026-11-06 |
+| [Unleash/unleash](../repos/Unleash/unleash.md) | ⭐ 14,168 | TypeScript | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [antoniaci/blackbird](../repos/antoniaci/blackbird.md) | ⭐ 9,856 | Python | 2026-11-06 |
+| [Marker-Inc-Korea/AutoRAG](../repos/Marker-Inc-Korea/AutoRAG.md) | ⭐ 5,400 | TypeScript | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [mlflow/mlflow](../repos/mlflow/mlflow.md) | ⭐ 28,700 | Python | 2026-11-06 |
+| [serde-rs/serde](../repos/serde-rs/serde.md) | ⭐ 11,056 | Rust | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [tldraw/tldraw](../repos/tldraw/tldraw.md) | ⭐ 51,342 | TypeScript | 2026-11-06 |
+| [komaruworld/mocktail](../repos/komaruworld/mocktail.md) | ⭐ 425 | C++ | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [elder-plinius/T3MP3ST](../repos/elder-plinius/T3MP3ST.md) | ⭐ 6,972 | TypeScript | 2026-11-06 |
+| [superiorlu/AITreasureBox](../repos/superiorlu/AITreasureBox.md) | ⭐ 918 | Ruby | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [appsmithorg/appsmith](../repos/appsmithorg/appsmith.md) | ⭐ 41,176 | TypeScript | 2026-11-06 |
+| [melodic-software/claude-code-plugins](../repos/melodic-software/claude-code-plugins.md) | ⭐ 30 | Shell | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [novuhq/novu](../repos/novuhq/novu.md) | ⭐ 40,294 | TypeScript | 2026-11-06 |
+| [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | Shell | 2026-11-07 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-06](../archive/2026/12/2026-12-06.md)
+- 215 repositories trending
+- Top: nextlevelbuilder&#x2F;ui-ux-pro-max-skill
 
 ### [2026-12-05](../archive/2026/12/2026-12-05.md)
 - 204 repositories trending
@@ -158,10 +162,6 @@
 - 228 repositories trending
 - Top: firecrawl&#x2F;firecrawl
 
-### [2026-11-29](../archive/2026/11/2026-11-29.md)
-- 230 repositories trending
-- Top: firecrawl&#x2F;firecrawl
-
 
 ---
 
@@ -171,32 +171,32 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 106 days | 2026-08-01 | 2026-12-05 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 106 days | 2026-08-01 | 2026-12-05 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 103 days | 2026-08-01 | 2026-12-05 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 103 days | 2026-08-01 | 2026-12-05 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 102 days | 2026-08-01 | 2026-12-05 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 100 days | 2026-08-01 | 2026-12-05 |
-| [vlang/v](../repos/vlang/v.md) | 99 days | 2026-08-01 | 2026-12-05 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 95 days | 2026-08-01 | 2026-12-05 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 93 days | 2026-08-01 | 2026-12-05 |
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 92 days | 2026-08-01 | 2026-12-05 |
+| [apache/spark](../repos/apache/spark.md) | 107 days | 2026-08-01 | 2026-12-06 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 107 days | 2026-08-01 | 2026-12-06 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 104 days | 2026-08-01 | 2026-12-06 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 104 days | 2026-08-01 | 2026-12-06 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 103 days | 2026-08-01 | 2026-12-06 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 101 days | 2026-08-01 | 2026-12-06 |
+| [vlang/v](../repos/vlang/v.md) | 100 days | 2026-08-01 | 2026-12-06 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 96 days | 2026-08-01 | 2026-12-06 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 94 days | 2026-08-01 | 2026-12-06 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 93 days | 2026-08-01 | 2026-12-06 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Go**: 288 repositories (9%)
-- **Python**: 244 repositories (8%)
+- **Go**: 292 repositories (10%)
+- **Python**: 246 repositories (8%)
 - **TypeScript**: 241 repositories (8%)
 - **C++**: 209 repositories (7%)
 - **Rust**: 195 repositories (6%)
 
 ### Trending Frequency
-- **Daily Average**: 229 repositories
+- **Daily Average**: 228.9 repositories
 - **Peak Day**: 2026-08-19 (384 repositories)
-- **Growth Rate**: 8% this month
+- **Growth Rate**: 7% this month
 
 ---
 
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.292Z*
+*Last updated: 2026-12-06T21:01:00.051Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 128
+- **Total Repositories**: 129
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-04
 
@@ -16,22 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | ⭐ 6,337 | 2026-08-05 | 20 |
+| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | ⭐ 6,340 | 2026-08-05 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,511 | 2026-08-19 | 13 |
+| [techchipnet/CamPhish](../repos/techchipnet/CamPhish.md) | ⭐ 5,336 | 2026-08-06 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yvoronoy/awesome-english](../repos/yvoronoy/awesome-english.md) | ⭐ 5,046 | 2026-10-14 | 4 |
+| [Sjj1024/PakePlus](../repos/Sjj1024/PakePlus.md) | ⭐ 16,533 | 2026-08-07 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sdli1995/dlssg_for_sm86](../repos/sdli1995/dlssg_for_sm86.md) | ⭐ 5,830 | 2026-11-08 | 6 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 9,418 | 2026-08-19 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fanhao375/microduck-replica](../repos/fanhao375/microduck-replica.md) | ⭐ 1,888 | 2026-11-11 | 2 |
+| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,526 | 2026-08-19 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 38 | 2026-12-04 | 2 |
+| [baojie/shiji-kb](../repos/baojie/shiji-kb.md) | ⭐ 3,920 | 2026-09-19 | 9 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [github/opensource.guide](../repos/github/opensource.guide.md) | ⭐ 15,847 | 2026-09-19 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [yvoronoy/awesome-english](../repos/yvoronoy/awesome-english.md) | ⭐ 5,051 | 2026-10-14 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [sdli1995/dlssg_for_sm86](../repos/sdli1995/dlssg_for_sm86.md) | ⭐ 5,979 | 2026-11-08 | 7 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,065 | 2026-12-06 | 1 |
 
 
 ---
@@ -40,19 +52,10 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [plannotator/effective-html](../repos/plannotator/effective-html.md) | ⭐ 4,376 | 2026-11-06 | Agent skills for useful HTML artifacts, wireframes, interactive prototypes, plans, and diagrams. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [naveedharri/baalda](../repos/naveedharri/baalda.md) | ⭐ 287 | 2026-11-06 | The team second brain. Plain Markdown files on your disk, edited together in real time, and read ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [givanz/Vvveb](../repos/givanz/Vvveb.md) | ⭐ 1,278 | 2026-11-06 | Powerful and easy to use cms to build websites, blogs or ecommerce stores. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [geekan/HowToLiveLonger](../repos/geekan/HowToLiveLonger.md) | ⭐ 36,035 | 2026-11-07 | A Programmer’s Guide to Longevity | Helping everyone live a longer, healthier, happier life. Avai... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [sdli1995/dlssg_for_sm86](../repos/sdli1995/dlssg_for_sm86.md) | ⭐ 5,830 | 2026-11-08 | Here is a dlssg for RTX30 Series GPU  |
+| [sdli1995/dlssg_for_sm86](../repos/sdli1995/dlssg_for_sm86.md) | ⭐ 5,979 | 2026-11-08 | Here is a dlssg for RTX30 Series GPU  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Weiss-UltimateSavior/Tyranor-Next](../repos/Weiss-UltimateSavior/Tyranor-Next.md) | ⭐ 826 | 2026-11-09 | 多引擎视觉小说（Galgame）模拟器，面向 Android 平台。内置 Kirikiri &#x2F; ONScripter &#x2F; Tyrano &#x2F; Artemis &#x2F; Siglus &#x2F; FVP 六套引擎... |
@@ -68,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [jephersonRD/PC-Free](../repos/jephersonRD/PC-Free.md) | ⭐ 291 | 2026-11-14 | ☁️ Free Windows 10 Cloud Desktop - Run Windows in your browser without installation | Self-hosted... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [wdcpclover/ai4paper](../repos/wdcpclover/ai4paper.md) | ⭐ 5,095 | 2026-11-14 | PDF 全文翻译，保留排版双语对照 · 2.4 亿文献检索一键入库 · 文库知识库问答 · AI 精读论文、综述与思维导图 · 列表直显期刊分区 &#x2F; 中科院 &#x2F; JCR &#x2F; 影响因子 · 免插件... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [microsoft/zerotrustassessment](../repos/microsoft/zerotrustassessment.md) | ⭐ 499 | 2026-11-15 | Repository for the Zero Trust Assessment project |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [projectcontour/contour](../repos/projectcontour/contour.md) | ⭐ 3,975 | 2026-11-19 | Contour is a Kubernetes ingress controller using Envoy proxy. |
 
 
 ---
@@ -89,7 +101,7 @@
 | [geekan/HowToLiveLonger](../repos/geekan/HowToLiveLonger.md) | ⭐ 36,035 | 2026-11-07 | 1 |
 | [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 31,980 | 2026-08-12 | 2 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | ⭐ 30,881 | 2026-08-04 | 20 |
-| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,511 | 2026-08-19 | 13 |
+| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,526 | 2026-08-19 | 14 |
 | [wilsonfreitas/awesome-quant](../repos/wilsonfreitas/awesome-quant.md) | ⭐ 30,478 | 2026-08-09 | 17 |
 | [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) | ⭐ 27,955 | 2026-10-09 | 7 |
 | [Tencent/weui](../repos/Tencent/weui.md) | ⭐ 27,434 | 2026-09-25 | 1 |
@@ -108,8 +120,8 @@
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
+| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 21 | ⭐ 6,340 | 2026-08-05 | 2026-12-06 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | 20 | ⭐ 30,881 | 2026-08-04 | 2026-12-04 |
-| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 20 | ⭐ 6,337 | 2026-08-05 | 2026-12-05 |
 | [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 18 | ⭐ 10,131 | 2026-08-01 | 2026-11-07 |
 | [averygan/reclip](../repos/averygan/reclip.md) | 18 | ⭐ 11,040 | 2026-08-03 | 2026-10-28 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 18 | ⭐ 141,705 | 2026-08-08 | 2026-11-03 |
@@ -221,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.520Z*
+*Last updated: 2026-12-06T21:01:00.216Z*

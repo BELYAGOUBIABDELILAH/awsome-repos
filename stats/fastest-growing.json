@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-05T21:01:07.562Z",
+  "generated_at": "2026-12-06T21:01:05.396Z",
   "total_count": 100,
   "repositories": [
     {
       "rank": 1,
-      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "owner": "nextlevelbuilder",
-      "name": "ui-ux-pro-max-skill",
-      "stars": 159358,
-      "estimated_initial_stars": 159258,
+      "full_name": "karpathy/autoresearch",
+      "owner": "karpathy",
+      "name": "autoresearch",
+      "stars": 101501,
+      "estimated_initial_stars": 101401,
       "growth": 100,
       "growth_rate": 100,
       "language": "Python",
-      "first_seen": "2026-12-04",
+      "first_seen": "2026-12-05",
       "trending_days": 2
     },
     {
@@ -589,6 +589,19 @@
     },
     {
       "rank": 46,
+      "full_name": "MorpheApp/morphe-manager",
+      "owner": "MorpheApp",
+      "name": "morphe-manager",
+      "stars": 11269,
+      "estimated_initial_stars": 11169,
+      "growth": 100,
+      "growth_rate": 100,
+      "language": "Kotlin",
+      "first_seen": "2026-12-05",
+      "trending_days": 2
+    },
+    {
+      "rank": 47,
       "full_name": "apify/apify-mcp-server",
       "owner": "apify",
       "name": "apify-mcp-server",
@@ -601,7 +614,7 @@
       "trending_days": 2
     },
     {
-      "rank": 47,
+      "rank": 48,
       "full_name": "gcc-mirror/gcc",
       "owner": "gcc-mirror",
       "name": "gcc",
@@ -614,7 +627,7 @@
       "trending_days": 2
     },
     {
-      "rank": 48,
+      "rank": 49,
       "full_name": "chiphuyen/machine-learning-systems-design",
       "owner": "chiphuyen",
       "name": "machine-learning-systems-design",
@@ -627,7 +640,7 @@
       "trending_days": 2
     },
     {
-      "rank": 49,
+      "rank": 50,
       "full_name": "genspark-ai/genoffice",
       "owner": "genspark-ai",
       "name": "genoffice",
@@ -640,7 +653,7 @@
       "trending_days": 2
     },
     {
-      "rank": 50,
+      "rank": 51,
       "full_name": "velero-io/velero",
       "owner": "velero-io",
       "name": "velero",
@@ -653,7 +666,7 @@
       "trending_days": 2
     },
     {
-      "rank": 51,
+      "rank": 52,
       "full_name": "diasurgical/DevilutionX",
       "owner": "diasurgical",
       "name": "DevilutionX",
@@ -666,7 +679,7 @@
       "trending_days": 2
     },
     {
-      "rank": 52,
+      "rank": 53,
       "full_name": "troxler/awesome-css-frameworks",
       "owner": "troxler",
       "name": "awesome-css-frameworks",
@@ -679,7 +692,7 @@
       "trending_days": 2
     },
     {
-      "rank": 53,
+      "rank": 54,
       "full_name": "facebookarchive/Shimmer",
       "owner": "facebookarchive",
       "name": "Shimmer",
@@ -689,19 +702,6 @@
       "growth_rate": 100,
       "language": "Objective-C",
       "first_seen": "2026-08-02",
-      "trending_days": 2
-    },
-    {
-      "rank": 54,
-      "full_name": "testssl/testssl.sh",
-      "owner": "testssl",
-      "name": "testssl.sh",
-      "stars": 9324,
-      "estimated_initial_stars": 9224,
-      "growth": 100,
-      "growth_rate": 100,
-      "language": "Shell",
-      "first_seen": "2026-12-04",
       "trending_days": 2
     },
     {
@@ -1109,6 +1109,19 @@
     },
     {
       "rank": 86,
+      "full_name": "donutbrowser/donutbrowser",
+      "owner": "donutbrowser",
+      "name": "donutbrowser",
+      "stars": 4790,
+      "estimated_initial_stars": 4690,
+      "growth": 100,
+      "growth_rate": 100,
+      "language": "Rust",
+      "first_seen": "2026-12-05",
+      "trending_days": 2
+    },
+    {
+      "rank": 87,
       "full_name": "Minglink/dsh-infinite-gen-5",
       "owner": "Minglink",
       "name": "dsh-infinite-gen-5",
@@ -1121,7 +1134,7 @@
       "trending_days": 2
     },
     {
-      "rank": 87,
+      "rank": 88,
       "full_name": "blackcandy-org/blackcandy",
       "owner": "blackcandy-org",
       "name": "blackcandy",
@@ -1134,7 +1147,7 @@
       "trending_days": 2
     },
     {
-      "rank": 88,
+      "rank": 89,
       "full_name": "Xanerix/guoapp",
       "owner": "Xanerix",
       "name": "guoapp",
@@ -1147,7 +1160,7 @@
       "trending_days": 2
     },
     {
-      "rank": 89,
+      "rank": 90,
       "full_name": "cloudflare/mcp-server-cloudflare",
       "owner": "cloudflare",
       "name": "mcp-server-cloudflare",
@@ -1160,7 +1173,20 @@
       "trending_days": 2
     },
     {
-      "rank": 90,
+      "rank": 91,
+      "full_name": "facebookarchive/WebDriverAgent",
+      "owner": "facebookarchive",
+      "name": "WebDriverAgent",
+      "stars": 4262,
+      "estimated_initial_stars": 4162,
+      "growth": 100,
+      "growth_rate": 100,
+      "language": "Objective-C",
+      "first_seen": "2026-12-05",
+      "trending_days": 2
+    },
+    {
+      "rank": 92,
       "full_name": "folke/flash.nvim",
       "owner": "folke",
       "name": "flash.nvim",
@@ -1173,7 +1199,7 @@
       "trending_days": 2
     },
     {
-      "rank": 91,
+      "rank": 93,
       "full_name": "rhysd/actionlint",
       "owner": "rhysd",
       "name": "actionlint",
@@ -1186,7 +1212,7 @@
       "trending_days": 2
     },
     {
-      "rank": 92,
+      "rank": 94,
       "full_name": "surge-synthesizer/surge",
       "owner": "surge-synthesizer",
       "name": "surge",
@@ -1199,7 +1225,7 @@
       "trending_days": 2
     },
     {
-      "rank": 93,
+      "rank": 95,
       "full_name": "microsoft/AI-Engineering-Coach",
       "owner": "microsoft",
       "name": "AI-Engineering-Coach",
@@ -1212,20 +1238,7 @@
       "trending_days": 2
     },
     {
-      "rank": 94,
-      "full_name": "openssh/openssh-portable",
-      "owner": "openssh",
-      "name": "openssh-portable",
-      "stars": 4098,
-      "estimated_initial_stars": 3998,
-      "growth": 100,
-      "growth_rate": 100,
-      "language": "C",
-      "first_seen": "2026-11-06",
-      "trending_days": 2
-    },
-    {
-      "rank": 95,
+      "rank": 96,
       "full_name": "f4exb/sdrangel",
       "owner": "f4exb",
       "name": "sdrangel",
@@ -1238,7 +1251,7 @@
       "trending_days": 2
     },
     {
-      "rank": 96,
+      "rank": 97,
       "full_name": "redlib-org/redlib",
       "owner": "redlib-org",
       "name": "redlib",
@@ -1251,7 +1264,7 @@
       "trending_days": 2
     },
     {
-      "rank": 97,
+      "rank": 98,
       "full_name": "ZiggyCreatures/FusionCache",
       "owner": "ZiggyCreatures",
       "name": "FusionCache",
@@ -1264,7 +1277,7 @@
       "trending_days": 2
     },
     {
-      "rank": 98,
+      "rank": 99,
       "full_name": "jwt/ruby-jwt",
       "owner": "jwt",
       "name": "ruby-jwt",
@@ -1277,7 +1290,7 @@
       "trending_days": 2
     },
     {
-      "rank": 99,
+      "rank": 100,
       "full_name": "CopilotC-Nvim/CopilotChat.nvim",
       "owner": "CopilotC-Nvim",
       "name": "CopilotChat.nvim",
@@ -1287,19 +1300,6 @@
       "growth_rate": 100,
       "language": "Lua",
       "first_seen": "2026-08-04",
-      "trending_days": 2
-    },
-    {
-      "rank": 100,
-      "full_name": "erigontech/erigon",
-      "owner": "erigontech",
-      "name": "erigon",
-      "stars": 3637,
-      "estimated_initial_stars": 3537,
-      "growth": 100,
-      "growth_rate": 100,
-      "language": "Go",
-      "first_seen": "2026-11-15",
       "trending_days": 2
     }
   ]

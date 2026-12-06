@@ -16,22 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,634 | 2026-08-01 | 79 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,637 | 2026-08-01 | 80 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/python-versions](../repos/actions/python-versions.md) | ⭐ 243 | 2026-08-03 | 16 |
+| [MicrosoftDocs/PowerShell-Docs](../repos/MicrosoftDocs/PowerShell-Docs.md) | ⭐ 2,590 | 2026-08-04 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 23 |
+| [secretGeek/AwesomeCSV](../repos/secretGeek/AwesomeCSV.md) | ⭐ 962 | 2026-09-24 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,839 | 2026-08-11 | 40 |
+| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,391 | 2026-10-29 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,453 | 2026-11-05 | 11 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,468 | 2026-11-05 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 512 | 2026-11-06 | 5 |
+| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 517 | 2026-11-06 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) | ⭐ 51 | 2026-11-22 | 12 |
 
 
 ---
@@ -40,16 +43,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 512 | 2026-11-06 | Complete reverse-skill (88 SKILL.md) as a DeepSeek Harness (dsh) Cordis plugin — reverse engineer... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [auto-yui-patch/fiddler-everywhere-patch-automated](../repos/auto-yui-patch/fiddler-everywhere-patch-automated.md) | ⭐ 814 | 2026-11-06 | Want Fiddler Everywhere Enterprise for Free? Then Patch it! Patch any version Automatically! |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Azure/Azure-Landing-Zones](../repos/Azure/Azure-Landing-Zones.md) | ⭐ 104 | 2026-11-06 | Azure Landing Zones documentation |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) | ⭐ 50 | 2026-11-22 | Windows-friendly Zapret 2 bundle with familiar batch launchers |
+| [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) | ⭐ 51 | 2026-11-22 | Windows-friendly Zapret 2 bundle with familiar batch launchers |
 
 
 ---
@@ -59,10 +53,10 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,453 | 2026-11-05 | 11 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,468 | 2026-11-05 | 12 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,077 | 2026-08-02 | 20 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,634 | 2026-08-01 | 79 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,637 | 2026-08-01 | 80 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,323 | 2026-09-02 | 34 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
@@ -75,7 +69,7 @@
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,178 | 2026-08-01 | 29 |
 | [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,590 | 2026-09-06 | 3 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | ⭐ 3,576 | 2026-08-01 | 29 |
-| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,369 | 2026-10-29 | 1 |
+| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,391 | 2026-10-29 | 2 |
 | [dataplat/dbatools](../repos/dataplat/dbatools.md) | ⭐ 2,857 | 2026-08-04 | 4 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,839 | 2026-08-11 | 40 |
 
@@ -85,7 +79,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 79 | ⭐ 13,634 | 2026-08-01 | 2026-12-05 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 80 | ⭐ 13,637 | 2026-08-01 | 2026-12-06 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 65 | ⭐ 959 | 2026-08-01 | 2026-12-03 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 49 | ⭐ 8,707 | 2026-08-01 | 2026-12-04 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 40 | ⭐ 2,839 | 2026-08-11 | 2026-12-05 |
@@ -171,4 +165,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.560Z*
+*Last updated: 2026-12-06T21:01:00.246Z*

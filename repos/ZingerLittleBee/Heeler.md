@@ -1,6 +1,6 @@
 # ZingerLittleBee&#x2F;Heeler
 
-> Native iPhone and iPad console for herdr: watch and drive coding agents on your machines over SSH, in Herdr TUI or the Herdr desktop app (herdr-core), with a real libghostty terminal, native Chat, QR pairing, and push notifications when an agent needs you
+> iPhone &amp; iPad agent console for Claude Code, Codex and other coding agents on your own machines, over SSH. Works with Herdr TUI, Herdr desktop (Herdr Core), Tmux and Rex. Free and open source.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;ZingerLittleBee&#x2F;Heeler) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 847 |
-| **Forks** | 🍴 92 |
-| **Trending Days** | 8 |
+| **Stars** | ⭐ 984 |
+| **Forks** | 🍴 117 |
+| **Trending Days** | 9 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 21, 2026 |
-| **Last Seen** | Nov 9, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Swift or ai-agents*
+*Similar: Check repositories in Swift or claude-code*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 8
+- **Trending Days**: 9
 - **Longest Streak**: 3 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`ai-agents`](../../topics/ai-agents.md) [`apns`](../../topics/apns.md) [`coding-agents`](../../topics/coding-agents.md) [`herdr`](../../topics/herdr.md) [`herdr-core`](../../topics/herdr-core.md) [`herdr-desktop`](../../topics/herdr-desktop.md) [`herdr-plugin`](../../topics/herdr-plugin.md) [`ios`](../../topics/ios.md) [`libghostty`](../../topics/libghostty.md) [`push-notifications`](../../topics/push-notifications.md) [`ssh`](../../topics/ssh.md) [`swift`](../../topics/swift.md) [`terminal`](../../topics/terminal.md) 
+[`claude-code`](../../topics/claude-code.md) [`codex`](../../topics/codex.md) [`coding-agents`](../../topics/coding-agents.md) [`herdr`](../../topics/herdr.md) [`herdr-core`](../../topics/herdr-core.md) [`herdr-desktop`](../../topics/herdr-desktop.md) [`herdr-plugin`](../../topics/herdr-plugin.md) [`ios`](../../topics/ios.md) [`ipad`](../../topics/ipad.md) [`iphone`](../../topics/iphone.md) [`libghostty`](../../topics/libghostty.md) [`live-activities`](../../topics/live-activities.md) [`opencode`](../../topics/opencode.md) [`push-notifications`](../../topics/push-notifications.md) [`rex`](../../topics/rex.md) [`ssh`](../../topics/ssh.md) [`ssh-client`](../../topics/ssh-client.md) [`swift`](../../topics/swift.md) [`terminal`](../../topics/terminal.md) [`tmux`](../../topics/tmux.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Mobile Development` `Systems Programming` 
+`Large Language Models` `Mobile Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-05T21:01:05.658Z*  
-*Data from 8 trending reports*
+*Last updated: 2026-12-06T21:01:04.124Z*  
+*Data from 9 trending reports*

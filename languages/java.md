@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 242
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-05
+- **Last Updated**: 2026-12-06
 
 ---
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alibaba/fastjson2](../repos/alibaba/fastjson2.md) | ⭐ 4,435 | 2026-08-01 | 2 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 102,317 | 2026-08-03 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,159 | 2026-08-02 | 16 |
+| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 36,989 | 2026-08-04 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ashishps1/awesome-low-level-design](../repos/ashishps1/awesome-low-level-design.md) | ⭐ 28,397 | 2026-08-02 | 27 |
+| [apache/doris](../repos/apache/doris.md) | ⭐ 16,286 | 2026-08-05 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 102,228 | 2026-08-03 | 33 |
+| [apache/camel](../repos/apache/camel.md) | ⭐ 6,436 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,448 | 2026-08-04 | 16 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,329 | 2026-08-05 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 36,954 | 2026-08-04 | 26 |
+| [PojavLauncherTeam/PojavLauncher](../repos/PojavLauncherTeam/PojavLauncher.md) | ⭐ 9,566 | 2026-08-16 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/cassandra](../repos/apache/cassandra.md) | ⭐ 10,183 | 2026-08-04 | 8 |
+| [Card-Forge/forge](../repos/Card-Forge/forge.md) | ⭐ 2,954 | 2026-08-16 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,631 | 2026-08-04 | 30 |
+| [FCL-Team/FoldCraftLauncher](../repos/FCL-Team/FoldCraftLauncher.md) | ⭐ 5,334 | 2026-08-17 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/camel](../repos/apache/camel.md) | ⭐ 6,433 | 2026-08-05 | 5 |
+| [jenkinsci/jenkins](../repos/jenkinsci/jenkins.md) | ⭐ 26,852 | 2026-09-01 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,323 | 2026-08-05 | 32 |
+| [SysAdminDoc/HushGram](../repos/SysAdminDoc/HushGram.md) | ⭐ 566 | 2026-12-05 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [jetty/jetty.project](../repos/jetty/jetty.project.md) | ⭐ 4,096 | 2026-11-06 | Eclipse Jetty® - Web Container &amp; Clients - supports HTTP&#x2F;3, HTTP&#x2F;2, HTTP&#x2F;1, websocket, servlets, ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [pgjdbc/pgjdbc](../repos/pgjdbc/pgjdbc.md) | ⭐ 1,747 | 2026-11-06 | Postgresql JDBC Driver |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ddd-by-examples/library](../repos/ddd-by-examples/library.md) | ⭐ 5,994 | 2026-11-08 | A comprehensive Domain-Driven Design example with problem space strategic analysis and various ta... |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [TelegramMessenger/Telegram-Android](../repos/TelegramMessenger/Telegram-Android.md) | ⭐ 30,529 | 2026-11-16 | Telegram for Android source |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Aizistral-Studios/No-Chat-Reports](../repos/Aizistral-Studios/No-Chat-Reports.md) | ⭐ 1,294 | 2026-11-18 | Disable Player Chat Reporting and make user messages untrackable. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Aizistral-Studios/No-Chat-Restrictions](../repos/Aizistral-Studios/No-Chat-Restrictions.md) | ⭐ 210 | 2026-11-18 | A Minecraft mod dedicated to removing restrictions around the use of multiplayer features, includ... |
 
 
 ---
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 102,228 | 2026-08-03 | 33 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 102,317 | 2026-08-03 | 34 |
 | [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,881 | 2026-08-04 | 25 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 78,658 | 2026-08-02 | 28 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
@@ -106,7 +106,7 @@
 | [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,150 | 2026-08-22 | 5 |
 | [PhilJay/MPAndroidChart](../repos/PhilJay/MPAndroidChart.md) | ⭐ 38,169 | 2026-09-21 | 1 |
 | [alibaba/arthas](../repos/alibaba/arthas.md) | ⭐ 37,526 | 2026-08-28 | 2 |
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 36,954 | 2026-08-04 | 26 |
+| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 36,989 | 2026-08-04 | 27 |
 | [doocs/leetcode](../repos/doocs/leetcode.md) | ⭐ 36,511 | 2026-08-08 | 5 |
 
 ---
@@ -117,9 +117,9 @@
 |------------|---------------|-------|------------|-----------|
 | [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 46 | ⭐ 9,694 | 2026-08-05 | 2026-12-03 |
 | [kestra-io/kestra](../repos/kestra-io/kestra.md) | 41 | ⭐ 30,455 | 2026-08-04 | 2026-12-04 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 34 | ⭐ 102,317 | 2026-08-03 | 2026-12-06 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 33 | ⭐ 102,228 | 2026-08-03 | 2026-12-05 |
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 32 | ⭐ 12,323 | 2026-08-05 | 2026-12-05 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 33 | ⭐ 12,329 | 2026-08-05 | 2026-12-06 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 31 | ⭐ 14,111 | 2026-08-01 | 2026-12-03 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 30 | ⭐ 4,574 | 2026-08-01 | 2026-12-03 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 30 | ⭐ 52,631 | 2026-08-04 | 2026-12-05 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.525Z*
+*Last updated: 2026-12-06T21:01:00.220Z*

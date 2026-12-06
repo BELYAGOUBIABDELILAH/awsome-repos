@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 160
+- **Total Repositories**: 161
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-17
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,798 | 2026-08-02 | 2 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,416 | 2026-08-01 | 73 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kodekloudhub/certified-kubernetes-administrator-course](../repos/kodekloudhub/certified-kubernetes-administrator-course.md) | ⭐ 11,075 | 2026-08-07 | 18 |
+| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,390 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 3,001 | 2026-08-14 | 8 |
+| [google/oss-fuzz](../repos/google/oss-fuzz.md) | ⭐ 13,004 | 2026-08-04 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Security-Onion-Solutions/securityonion](../repos/Security-Onion-Solutions/securityonion.md) | ⭐ 5,042 | 2026-08-15 | 2 |
+| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 3,073 | 2026-08-14 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,408 | 2026-08-20 | 16 |
+| [bioconda/bioconda-recipes](../repos/bioconda/bioconda-recipes.md) | ⭐ 1,888 | 2026-08-25 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bioconda/bioconda-recipes](../repos/bioconda/bioconda-recipes.md) | ⭐ 1,888 | 2026-08-25 | 4 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,207 | 2026-08-29 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,149 | 2026-08-29 | 18 |
+| [omacom/omarchy-pkgs](../repos/omacom/omarchy-pkgs.md) | ⭐ 171 | 2026-09-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,961 | 2026-09-02 | 22 |
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,106 | 2026-10-11 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,094 | 2026-10-11 | 10 |
+| [htr-tech/nexphisher](../repos/htr-tech/nexphisher.md) | ⭐ 4,001 | 2026-11-10 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hotyue/IP-Sentinel](../repos/hotyue/IP-Sentinel.md) | ⭐ 2,579 | 2026-12-04 | 2 |
+| [testssl/testssl.sh](../repos/testssl/testssl.sh.md) | ⭐ 9,326 | 2026-12-04 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [kiddin9/Kwrt](../repos/kiddin9/Kwrt.md) | ⭐ 9,079 | 2026-11-06 | openwrt 软路由固件 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [melodic-software/claude-code-plugins](../repos/melodic-software/claude-code-plugins.md) | ⭐ 30 | 2026-11-07 | Claude Code plugin marketplace: repo-agnostic skills, hooks, agents, and MCP servers. |
@@ -64,7 +61,7 @@
 | [orwa-mahmoud/nightshift](../repos/orwa-mahmoud/nightshift.md) | ⭐ 673 | 2026-11-09 | Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an au... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [htr-tech/nexphisher](../repos/htr-tech/nexphisher.md) | ⭐ 3,939 | 2026-11-10 | Advanced Phishing tool |
+| [htr-tech/nexphisher](../repos/htr-tech/nexphisher.md) | ⭐ 4,001 | 2026-11-10 | Advanced Phishing tool |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ublue-os/bazzite](../repos/ublue-os/bazzite.md) | ⭐ 9,352 | 2026-11-11 | Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [VIKINGYFY/OpenWRT-CI](../repos/VIKINGYFY/OpenWRT-CI.md) | ⭐ 1,197 | 2026-11-17 | 云编译OpenWRT开源固件 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,094 | 2026-11-19 |  |
 
 
 ---
@@ -90,11 +90,11 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 113,950 | 2026-08-07 | 6 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 110,960 | 2026-10-27 | 1 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,372 | 2026-08-01 | 72 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,416 | 2026-08-01 | 73 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,756 | 2026-08-04 | 10 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
 | [dockur/windows](../repos/dockur/windows.md) | ⭐ 53,702 | 2026-08-06 | 15 |
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,149 | 2026-08-29 | 18 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,207 | 2026-08-29 | 19 |
 | [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 47,950 | 2026-08-04 | 15 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,408 | 2026-08-20 | 16 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 72 | ⭐ 96,372 | 2026-08-01 | 2026-12-04 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 73 | ⭐ 96,416 | 2026-08-01 | 2026-12-06 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 30 | ⭐ 3,591 | 2026-08-05 | 2026-12-03 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 29 | ⭐ 2,360 | 2026-08-01 | 2026-12-03 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 27 | ⭐ 8,876 | 2026-08-12 | 2026-11-14 |
-| [google/oss-fuzz](../repos/google/oss-fuzz.md) | 25 | ⭐ 12,999 | 2026-08-04 | 2026-12-03 |
+| [google/oss-fuzz](../repos/google/oss-fuzz.md) | 26 | ⭐ 13,004 | 2026-08-04 | 2026-12-06 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | 22 | ⭐ 29,961 | 2026-09-02 | 2026-12-05 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | 19 | ⭐ 48,207 | 2026-08-29 | 2026-12-06 |
 | [itsnotkubrick/3X-UI_KIT](../repos/itsnotkubrick/3X-UI_KIT.md) | 19 | ⭐ 775 | 2026-10-15 | 2026-12-03 |
-| [kodekloudhub/certified-kubernetes-administrator-course](../repos/kodekloudhub/certified-kubernetes-administrator-course.md) | 18 | ⭐ 11,075 | 2026-08-07 | 2026-12-05 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.582Z*
+*Last updated: 2026-12-06T21:01:00.262Z*

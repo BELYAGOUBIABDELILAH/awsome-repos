@@ -16,55 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 21,872 | 2026-08-01 | 42 |
+| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 22,085 | 2026-08-01 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 60,936 | 2026-08-01 | 22 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 61,298 | 2026-08-01 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,447 | 2026-08-08 | 18 |
+| [elizaOS/eliza](../repos/elizaOS/eliza.md) | ⭐ 19,957 | 2026-08-02 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 158,096 | 2026-08-11 | 28 |
+| [CodebuffAI/freebuff](../repos/CodebuffAI/freebuff.md) | ⭐ 14,515 | 2026-08-07 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | ⭐ 16,695 | 2026-08-22 | 27 |
+| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,603 | 2026-08-08 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ArnasDon/wacrm](../repos/ArnasDon/wacrm.md) | ⭐ 3,221 | 2026-08-28 | 2 |
+| [every-app/open-seo](../repos/every-app/open-seo.md) | ⭐ 29,882 | 2026-08-14 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 18,083 | 2026-09-13 | 11 |
+| [ArnasDon/wacrm](../repos/ArnasDon/wacrm.md) | ⭐ 3,543 | 2026-08-28 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Vincentwei1021/video-shotcraft](../repos/Vincentwei1021/video-shotcraft.md) | ⭐ 25,093 | 2026-10-08 | 5 |
+| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 19,141 | 2026-09-13 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meta/astryx](../repos/meta/astryx.md) | ⭐ 35,044 | 2026-11-06 | 9 |
+| [krillinai/OpenCreator](../repos/krillinai/OpenCreator.md) | ⭐ 14,894 | 2026-09-20 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 940 | 2026-12-04 | 2 |
+| [cheaper-inference/OmniRoute](../repos/cheaper-inference/OmniRoute.md) | ⭐ 92,607 | 2026-11-02 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [tldraw/tldraw](../repos/tldraw/tldraw.md) | ⭐ 51,342 | 2026-11-06 | Build infinite canvas apps in React with the tldraw SDK. World&#39;s best, top-most agent recommended... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [elder-plinius/T3MP3ST](../repos/elder-plinius/T3MP3ST.md) | ⭐ 6,972 | 2026-11-06 | autonomous red teaming platform; multi-agent offensive-security meta-harness |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [meta/astryx](../repos/meta/astryx.md) | ⭐ 35,044 | 2026-11-06 | An open source design system that&#39;s fully customizable and agent ready |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [appsmithorg/appsmith](../repos/appsmithorg/appsmith.md) | ⭐ 41,176 | 2026-11-06 | Platform to build admin panels, internal tools, and dashboards. Integrates with 25+ databases and... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [novuhq/novu](../repos/novuhq/novu.md) | ⭐ 40,294 | 2026-11-06 | The open-source communication infrastructure for agents and products |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [chaitin/MonkeyCode](../repos/chaitin/MonkeyCode.md) | ⭐ 5,090 | 2026-11-07 | 企业级 AI 办公工作台 |
@@ -80,6 +65,21 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [kortix-ai/CompanyOS](../repos/kortix-ai/CompanyOS.md) | ⭐ 20,597 | 2026-11-08 | Kortix CompanyOS – the open-source operating system for your company. Multiplayer AI agents, your... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [snarktank/ralph](../repos/snarktank/ralph.md) | ⭐ 22,191 | 2026-11-08 | Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete.  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [poco-ai/Agentero](../repos/poco-ai/Agentero.md) | ⭐ 1,997 | 2026-11-08 | Unified research workspace for humans &amp; agents — PDF Q&amp;A with citations, Vault, writing. 为人与 Agen... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [arcsin1/oh-my-ppt](../repos/arcsin1/oh-my-ppt.md) | ⭐ 2,458 | 2026-11-08 | Describe what you need — a presentation, lesson, or story — and let the AI build clean, beautiful... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [humanlayer/12-factor-agents](../repos/humanlayer/12-factor-agents.md) | ⭐ 27,048 | 2026-11-08 | What are the principles we can use to build LLM-powered software that is actually good enough to ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [virattt/dexter](../repos/virattt/dexter.md) | ⭐ 27,804 | 2026-11-09 | An autonomous agent for deep financial research |
 
 
 ---
@@ -98,8 +98,8 @@
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 154,905 | 2026-08-07 | 21 |
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 140,636 | 2026-08-02 | 19 |
+| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,603 | 2026-08-08 | 19 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
-| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,447 | 2026-08-08 | 18 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 118,331 | 2026-08-17 | 5 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 110,330 | 2026-08-02 | 11 |
@@ -115,13 +115,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [cursor/plugins](../repos/cursor/plugins.md) | 42 | ⭐ 21,872 | 2026-08-01 | 2026-12-05 |
+| [cursor/plugins](../repos/cursor/plugins.md) | 43 | ⭐ 22,085 | 2026-08-01 | 2026-12-06 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 28 | ⭐ 158,096 | 2026-08-11 | 2026-12-05 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 23 | ⭐ 61,298 | 2026-08-01 | 2026-12-06 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 22 | ⭐ 60,936 | 2026-08-01 | 2026-12-05 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 22 | ⭐ 54,008 | 2026-08-07 | 2026-11-17 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | 22 | ⭐ 216,159 | 2026-08-07 | 2026-12-03 |
 | [twentyhq/twenty](../repos/twentyhq/twenty.md) | 22 | ⭐ 61,861 | 2026-08-12 | 2026-12-03 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.591Z*
+*Last updated: 2026-12-06T21:01:00.268Z*

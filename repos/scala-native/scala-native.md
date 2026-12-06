@@ -13,12 +13,12 @@
 | **Language** | Scala |
 | **License** | Other |
 | **Stars** | ⭐ 4,713 |
-| **Forks** | 🍴 411 |
-| **Trending Days** | 5 |
+| **Forks** | 🍴 412 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 2, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
-- **Longest Streak**: 2 days
+- **Trending Days**: 6
+- **Longest Streak**: 3 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 85&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-05T21:01:06.527Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-06T21:01:04.682Z*  
+*Data from 6 trending reports*

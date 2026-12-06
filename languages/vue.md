@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 100
+- **Total Repositories**: 102
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-10
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,529 | 2026-08-01 | 50 |
+| [frappe/crm](../repos/frappe/crm.md) | ⭐ 4,087 | 2026-08-01 | 67 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,636 | 2026-08-01 | 47 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,643 | 2026-08-01 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [inovector/mixpost](../repos/inovector/mixpost.md) | ⭐ 3,985 | 2026-08-01 | 22 |
+| [aniyomiorg/aniyomi-website](../repos/aniyomiorg/aniyomi-website.md) | ⭐ 243 | 2026-08-01 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 485 | 2026-08-02 | 53 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 485 | 2026-08-02 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,742 | 2026-08-02 | 22 |
+| [vuejs/docs](../repos/vuejs/docs.md) | ⭐ 3,246 | 2026-08-02 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Virtual-Browser/VirtualBrowser](../repos/Virtual-Browser/VirtualBrowser.md) | ⭐ 3,320 | 2026-08-02 | 9 |
+| [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | ⭐ 6,046 | 2026-08-07 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | ⭐ 6,047 | 2026-08-07 | 40 |
+| [HuLaSpark/HuLa](../repos/HuLaSpark/HuLa.md) | ⭐ 7,895 | 2026-08-08 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hefengxian/my-ielts](../repos/hefengxian/my-ielts.md) | ⭐ 4,507 | 2026-08-19 | 33 |
+| [OpenListTeam/OpenList-Desktop](../repos/OpenListTeam/OpenList-Desktop.md) | ⭐ 1,614 | 2026-08-14 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pipipi-pikachu/PPTist](../repos/pipipi-pikachu/PPTist.md) | ⭐ 9,534 | 2026-08-23 | 34 |
+| [wrapper-offline/wrapper-offline](../repos/wrapper-offline/wrapper-offline.md) | ⭐ 317 | 2026-09-06 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Hunlongyu/ZY-Player](../repos/Hunlongyu/ZY-Player.md) | ⭐ 14,516 | 2026-10-12 | 3 |
+| [MoeKoeMusic/MoeKoeMusic](../repos/MoeKoeMusic/MoeKoeMusic.md) | ⭐ 7,378 | 2026-09-19 | 36 |
 
 
 ---
@@ -59,6 +59,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [JannisX11/snowstorm](../repos/JannisX11/snowstorm.md) | ⭐ 248 | 2026-11-16 | Minecraft Bedrock Particle Generator |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [melissawm/open-source-ai-contribution-policies](../repos/melissawm/open-source-ai-contribution-policies.md) | ⭐ 334 | 2026-12-06 | A list of policies by different open source projects about how to engage with AI-generated contri... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [bluerobotics/BlueOS](../repos/bluerobotics/BlueOS.md) | ⭐ 477 | 2026-12-06 | The open source platform for ROV, USV, robotic system operation, development, and expansion. |
 
 
 ---
@@ -71,9 +77,9 @@
 | [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,972 | 2026-08-01 | 18 |
 | [vbenjs/vue-vben-admin](../repos/vbenjs/vue-vben-admin.md) | ⭐ 33,587 | 2026-08-01 | 35 |
 | [requarks/wiki](../repos/requarks/wiki.md) | ⭐ 29,058 | 2026-08-01 | 36 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,332 | 2026-10-06 | 39 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,362 | 2026-10-06 | 40 |
 | [iview/iview](../repos/iview/iview.md) | ⭐ 23,775 | 2026-08-22 | 2 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,636 | 2026-08-01 | 47 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,643 | 2026-08-01 | 48 |
 | [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,742 | 2026-08-02 | 22 |
 | [zxwk1998/vue-admin-better](../repos/zxwk1998/vue-admin-better.md) | ⭐ 18,922 | 2026-08-07 | 3 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | ⭐ 17,561 | 2026-08-02 | 48 |
@@ -94,15 +100,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [frappe/crm](../repos/frappe/crm.md) | 66 | ⭐ 4,076 | 2026-08-01 | 2026-12-04 |
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 53 | ⭐ 485 | 2026-08-02 | 2026-12-05 |
+| [frappe/crm](../repos/frappe/crm.md) | 67 | ⭐ 4,087 | 2026-08-01 | 2026-12-06 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 54 | ⭐ 485 | 2026-08-02 | 2026-12-06 |
 | [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 51 | ⭐ 2,218 | 2026-08-02 | 2026-12-03 |
 | [frappe/helpdesk](../repos/frappe/helpdesk.md) | 50 | ⭐ 3,529 | 2026-08-01 | 2026-12-05 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | 49 | ⭐ 12,475 | 2026-08-04 | 2026-12-03 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 48 | ⭐ 22,643 | 2026-08-01 | 2026-12-06 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | 48 | ⭐ 17,561 | 2026-08-02 | 2026-11-12 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 47 | ⭐ 22,636 | 2026-08-01 | 2026-12-05 |
-| [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | 40 | ⭐ 6,047 | 2026-08-07 | 2026-12-05 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 39 | ⭐ 25,332 | 2026-10-06 | 2026-12-04 |
+| [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | 41 | ⭐ 6,046 | 2026-08-07 | 2026-12-06 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 40 | ⭐ 25,362 | 2026-10-06 | 2026-12-06 |
 | [wux1an/wxapkg](../repos/wux1an/wxapkg.md) | 38 | ⭐ 4,450 | 2026-08-01 | 2026-12-03 |
 
 ---
@@ -212,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.605Z*
+*Last updated: 2026-12-06T21:01:00.279Z*

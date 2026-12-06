@@ -7,7 +7,7 @@
 ## December 2026
 
 **Period**: 2026-12-01 to 2026-12-28  
-**Gems Found**: 199
+**Gems Found**: 237
 
 ---
 
@@ -51,27 +51,7 @@
 
 ---
 
-### 3. [PrismML-Eng&#x2F;Bonsai-demo](../../repos/PrismML-Eng/Bonsai-demo.md)
-
-**Bonsai Demo**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,728 |
-| 💻 **Language** | Shell |
-| 🏆 **Gem Score** | 96/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Aug 15, 2026 |
-
-**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/PrismML-Eng/Bonsai-demo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;PrismML-Eng&#x2F;Bonsai-demo)
-
----
-
-### 4. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
+### 3. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
 
 **An an app that installs Sidestore on iOS 27, fully on-device **
 
@@ -91,7 +71,7 @@
 
 ---
 
-### 5. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
+### 4. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
 
 **A high-performance inference engine for AI models**
 
@@ -111,19 +91,19 @@
 
 ---
 
-### 6. [realidkroo&#x2F;Mochy-Music](../../repos/realidkroo/Mochy-Music.md)
+### 5. [realidkroo&#x2F;Mochy-Music](../../repos/realidkroo/Mochy-Music.md)
 
 **A modern, cool, sleek music player. made with &lt;3**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4,090 |
+| ⭐ **Stars** | 4,345 |
 | 💻 **Language** | Kotlin |
 | 🏆 **Gem Score** | 96/100 |
-| 📈 **Trending Days** | 10 |
+| 📈 **Trending Days** | 11 |
 | 📅 **First Seen** | Oct 28, 2026 |
 
-**Why it's a gem**: High growth velocity (+99 stars&#x2F;day) • Trending 10 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+115 stars&#x2F;day) • Trending 11 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -131,19 +111,19 @@
 
 ---
 
-### 7. [incoai&#x2F;splash](../../repos/incoai/splash.md)
+### 6. [incoai&#x2F;splash](../../repos/incoai/splash.md)
 
 **A local inference engine for Apple silicon, built around the model.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 3,170 |
+| ⭐ **Stars** | 3,420 |
 | 💻 **Language** | C++ |
 | 🏆 **Gem Score** | 96/100 |
-| 📈 **Trending Days** | 15 |
+| 📈 **Trending Days** | 16 |
 | 📅 **First Seen** | Nov 18, 2026 |
 
-**Why it's a gem**: High growth velocity (+54 stars&#x2F;day) • Trending 15 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+56 stars&#x2F;day) • Trending 16 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -151,23 +131,43 @@
 
 ---
 
-### 8. [michael-denyer&#x2F;pstack-claude](../../repos/michael-denyer/pstack-claude.md)
+### 7. [PrismML-Eng&#x2F;Bonsai-demo](../../repos/PrismML-Eng/Bonsai-demo.md)
 
-**Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto&#39;s pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.**
+**Bonsai Demo**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 5,237 |
-| 💻 **Language** | JavaScript |
+| ⭐ **Stars** | 3,728 |
+| 💻 **Language** | Shell |
 | 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 20 |
-| 📅 **First Seen** | Oct 16, 2026 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Aug 15, 2026 |
 
-**Why it's a gem**: High growth velocity (+82 stars&#x2F;day) • Trending 20 times • Very active development • Strong community engagement
+**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/michael-denyer/pstack-claude.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;michael-denyer&#x2F;pstack-claude)
+[View Passport](../../repos/PrismML-Eng/Bonsai-demo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;PrismML-Eng&#x2F;Bonsai-demo)
+
+---
+
+### 8. [Helldez&#x2F;BigMoeOnEdge](../../repos/Helldez/BigMoeOnEdge.md)
+
+**Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,429 |
+| 💻 **Language** | C++ |
+| 🏆 **Gem Score** | 95/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Nov 14, 2026 |
+
+**Why it's a gem**: High growth velocity (+43 stars&#x2F;day) • Trending 5 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/Helldez/BigMoeOnEdge.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Helldez&#x2F;BigMoeOnEdge)
 
 ---
 
@@ -191,23 +191,23 @@
 
 ---
 
-### 10. [Helldez&#x2F;BigMoeOnEdge](../../repos/Helldez/BigMoeOnEdge.md)
+### 10. [michael-denyer&#x2F;pstack-claude](../../repos/michael-denyer/pstack-claude.md)
 
-**Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.**
+**Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto&#39;s pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1,402 |
-| 💻 **Language** | C++ |
+| ⭐ **Stars** | 5,237 |
+| 💻 **Language** | JavaScript |
 | 🏆 **Gem Score** | 94/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Nov 14, 2026 |
+| 📈 **Trending Days** | 20 |
+| 📅 **First Seen** | Oct 16, 2026 |
 
-**Why it's a gem**: High growth velocity (+48 stars&#x2F;day) • Trending 4 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+82 stars&#x2F;day) • Trending 20 times • Very active development • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/Helldez/BigMoeOnEdge.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Helldez&#x2F;BigMoeOnEdge)
+[View Passport](../../repos/michael-denyer/pstack-claude.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;michael-denyer&#x2F;pstack-claude)
 
 ---
 
@@ -237,13 +237,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1,596 |
+| ⭐ **Stars** | 1,657 |
 | 💻 **Language** | PHP |
 | 🏆 **Gem Score** | 93/100 |
-| 📈 **Trending Days** | 21 |
+| 📈 **Trending Days** | 22 |
 | 📅 **First Seen** | Sep 9, 2026 |
 
-**Why it's a gem**: High growth velocity (+39 stars&#x2F;day) • Trending 21 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+39 stars&#x2F;day) • Trending 22 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -251,7 +251,27 @@
 
 ---
 
-### 13. [Tencent&#x2F;LoopForge](../../repos/Tencent/LoopForge.md)
+### 13. [guohuiyuan&#x2F;go-music-dl](../../repos/guohuiyuan/go-music-dl.md)
+
+**一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 7,161 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 93/100 |
+| 📈 **Trending Days** | 9 |
+| 📅 **First Seen** | Sep 20, 2026 |
+
+**Why it's a gem**: High growth velocity (+75 stars&#x2F;day) • Trending 9 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/guohuiyuan/go-music-dl.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;guohuiyuan&#x2F;go-music-dl)
+
+---
+
+### 14. [Tencent&#x2F;LoopForge](../../repos/Tencent/LoopForge.md)
 
 **Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.**
 
@@ -271,7 +291,7 @@
 
 ---
 
-### 14. [FlashML-org&#x2F;FreeVideo](../../repos/FlashML-org/FreeVideo.md)
+### 15. [FlashML-org&#x2F;FreeVideo](../../repos/FlashML-org/FreeVideo.md)
 
 **Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.**
 
@@ -291,7 +311,7 @@
 
 ---
 
-### 15. [phone-harness&#x2F;phone-harness](../../repos/phone-harness/phone-harness.md)
+### 16. [phone-harness&#x2F;phone-harness](../../repos/phone-harness/phone-harness.md)
 
 **let your agent control your phone**
 
@@ -311,27 +331,67 @@
 
 ---
 
-### 16. [superdesigndev&#x2F;treg](../../repos/superdesigndev/treg.md)
+### 17. [Armur-Ai&#x2F;Pentest-Swarm-AI](../../repos/Armur-Ai/Pentest-Swarm-AI.md)
 
-**OpenRouter for agent tools. Join community here: https:&#x2F;&#x2F;discord.gg&#x2F;6mQYYfFMAn**
+**Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST&#x2F;GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10,181 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 22 |
-| 📅 **First Seen** | Sep 22, 2026 |
+| ⭐ **Stars** | 3,438 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 91/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Aug 25, 2026 |
 
-**Why it's a gem**: High growth velocity (+201 stars&#x2F;day) • Trending 22 times • Very active development • Strong community engagement
+**Why it's a gem**: High growth velocity (+40 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/superdesigndev/treg.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;superdesigndev&#x2F;treg)
+[View Passport](../../repos/Armur-Ai/Pentest-Swarm-AI.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Armur-Ai&#x2F;Pentest-Swarm-AI)
 
 ---
 
-### 17. [orwa-mahmoud&#x2F;nightshift](../../repos/orwa-mahmoud/nightshift.md)
+### 18. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
+
+**Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,394 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 91/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Dec 4, 2026 |
+
+**Why it's a gem**: High growth velocity (+192 stars&#x2F;day) • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/sudiptacmd/homedroid.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;sudiptacmd&#x2F;homedroid)
+
+---
+
+### 19. [figma&#x2F;mcp-server-guide](../../repos/figma/mcp-server-guide.md)
+
+**A guide on how to use the Figma MCP server**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,480 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 90/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Aug 1, 2026 |
+
+**Why it's a gem**: High growth velocity (+50 stars&#x2F;day) • Trending 6 times • Very active development • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/figma/mcp-server-guide.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;figma&#x2F;mcp-server-guide)
+
+---
+
+### 20. [orwa-mahmoud&#x2F;nightshift](../../repos/orwa-mahmoud/nightshift.md)
 
 **Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an autonomous shift with automatic recovery. Get reviewable results with a receipt for each item showing what changed, which checks ran, and what needs your attention. Available for Claude Code, Codex, and Cursor.**
 
@@ -351,66 +411,6 @@
 
 ---
 
-### 18. [dlsandy&#x2F;Transub-Player](../../repos/dlsandy/Transub-Player.md)
-
-**Open a video. Subtitles follow. Windows player with live dual-language subtitles.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,652 |
-| 💻 **Language** | C# |
-| 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Nov 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+49 stars&#x2F;day) • Trending 6 times • Very active development • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/dlsandy/Transub-Player.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;dlsandy&#x2F;Transub-Player)
-
----
-
-### 19. [z7786&#x2F;wenxi](../../repos/z7786/wenxi.md)
-
-**文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,597 |
-| 💻 **Language** | Dart |
-| 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 15 |
-| 📅 **First Seen** | Nov 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+49 stars&#x2F;day) • Trending 15 times • Very active development • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/z7786/wenxi.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;z7786&#x2F;wenxi)
-
----
-
-### 20. [N3urda&#x2F;hongguoTV](../../repos/N3urda/hongguoTV.md)
-
-**安卓 TV 红果短剧客户端**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,177 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 12 |
-| 📅 **First Seen** | Nov 21, 2026 |
-
-**Why it's a gem**: High growth velocity (+62 stars&#x2F;day) • Trending 12 times • Very active development • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/N3urda/hongguoTV.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;N3urda&#x2F;hongguoTV)
-
----
-
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-05T21:01:07.290Z*  
+*Generated: 2026-12-06T21:01:05.205Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

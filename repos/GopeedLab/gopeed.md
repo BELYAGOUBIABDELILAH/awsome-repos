@@ -1,6 +1,6 @@
 # GopeedLab&#x2F;gopeed
 
->   A fast, modern download manager for HTTP, BitTorrent, Magnet, and ed2k. Cross-platform, built with Golang and Flutter.
+>   A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;GopeedLab&#x2F;gopeed) 
 
@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Dart |
+| **Language** | Go |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 27,719 |
-| **Forks** | 🍴 1,807 |
-| **Trending Days** | 22 |
+| **Stars** | ⭐ 29,019 |
+| **Forks** | 🍴 1,902 |
+| **Trending Days** | 23 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 6, 2026 |
-| **Last Seen** | Nov 15, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Dart or android*
+*Similar: Check repositories in Go or android*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 22
+- **Trending Days**: 23
 - **Longest Streak**: 4 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Dart
+- Check similar projects in Go
 
 #### Metrics
 - **Hidden Gem**: ✗ No
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-05T21:01:05.231Z*  
-*Data from 22 trending reports*
+*Last updated: 2026-12-06T21:01:03.837Z*  
+*Data from 23 trending reports*

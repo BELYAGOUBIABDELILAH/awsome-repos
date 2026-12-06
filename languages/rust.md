@@ -16,19 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xai-org/x-algorithm](../repos/xai-org/x-algorithm.md) | ⭐ 34,575 | 2026-09-03 | 7 |
+| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 70,748 | 2026-08-05 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hydra-db/hydradb](../repos/hydra-db/hydradb.md) | ⭐ 13,157 | 2026-09-22 | 8 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rustls/rustls](../repos/rustls/rustls.md) | ⭐ 7,929 | 2026-12-04 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [google/comprehensive-rust](../repos/google/comprehensive-rust.md) | ⭐ 33,632 | 2026-12-05 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [donutbrowser/donutbrowser](../repos/donutbrowser/donutbrowser.md) | ⭐ 4,622 | 2026-12-05 | 1 |
+| [donutbrowser/donutbrowser](../repos/donutbrowser/donutbrowser.md) | ⭐ 4,790 | 2026-12-05 | 2 |
 
 
 ---
@@ -82,7 +73,7 @@
 | [astral-sh/uv](../repos/astral-sh/uv.md) | ⭐ 92,198 | 2026-07-31 | 11 |
 | [tauri-apps/tauri](../repos/tauri-apps/tauri.md) | ⭐ 76,500 | 2026-07-30 | 3 |
 | [unionlabs/union](../repos/unionlabs/union.md) | ⭐ 73,859 | 2026-08-15 | 1 |
-| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 67,032 | 2026-08-05 | 13 |
+| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 70,748 | 2026-08-05 | 14 |
 | [warpdotdev/warp](../repos/warpdotdev/warp.md) | ⭐ 65,345 | 2026-08-20 | 5 |
 | [alacritty/alacritty](../repos/alacritty/alacritty.md) | ⭐ 65,327 | 2026-08-11 | 1 |
 | [rust-lang/rustlings](../repos/rust-lang/rustlings.md) | ⭐ 64,099 | 2026-08-03 | 2 |
@@ -218,4 +209,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.575Z*
+*Last updated: 2026-12-06T21:01:00.257Z*

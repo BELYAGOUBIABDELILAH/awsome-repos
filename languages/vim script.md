@@ -14,8 +14,10 @@
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [vim-syntastic/syntastic](../repos/vim-syntastic/syntastic.md) | ⭐ 11,201 | 2026-08-02 | 5 |
 
-*No Vim script repositories trending today*
 
 ---
 
@@ -32,7 +34,7 @@
 |------------|-------|------------|---------------|
 | [mhinz/vim-galore](../repos/mhinz/vim-galore.md) | ⭐ 18,058 | 2026-08-01 | 28 |
 | [altercation/solarized](../repos/altercation/solarized.md) | ⭐ 16,013 | 2026-09-07 | 1 |
-| [vim-syntastic/syntastic](../repos/vim-syntastic/syntastic.md) | ⭐ 11,201 | 2026-08-02 | 4 |
+| [vim-syntastic/syntastic](../repos/vim-syntastic/syntastic.md) | ⭐ 11,201 | 2026-08-02 | 5 |
 | [easymotion/vim-easymotion](../repos/easymotion/vim-easymotion.md) | ⭐ 7,737 | 2026-08-01 | 2 |
 | [jiangmiao/auto-pairs](../repos/jiangmiao/auto-pairs.md) | ⭐ 4,201 | 2026-08-01 | 1 |
 
@@ -43,7 +45,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [mhinz/vim-galore](../repos/mhinz/vim-galore.md) | 28 | ⭐ 18,058 | 2026-08-01 | 2026-11-16 |
-| [vim-syntastic/syntastic](../repos/vim-syntastic/syntastic.md) | 4 | ⭐ 11,201 | 2026-08-02 | 2026-12-04 |
+| [vim-syntastic/syntastic](../repos/vim-syntastic/syntastic.md) | 5 | ⭐ 11,201 | 2026-08-02 | 2026-12-06 |
 | [easymotion/vim-easymotion](../repos/easymotion/vim-easymotion.md) | 2 | ⭐ 7,737 | 2026-08-01 | 2026-08-04 |
 | [jiangmiao/auto-pairs](../repos/jiangmiao/auto-pairs.md) | 1 | ⭐ 4,201 | 2026-08-01 | 2026-08-01 |
 | [altercation/solarized](../repos/altercation/solarized.md) | 1 | ⭐ 16,013 | 2026-09-07 | 2026-09-07 |
@@ -60,4 +62,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.600Z*
+*Last updated: 2026-12-06T21:01:00.275Z*

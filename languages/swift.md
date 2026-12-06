@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,132 | 2026-08-01 | 34 |
+| [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 29,093 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | ⭐ 9,573 | 2026-08-02 | 21 |
+| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | ⭐ 9,590 | 2026-08-02 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,676 | 2026-08-05 | 20 |
+| [github/CopilotForXcode](../repos/github/CopilotForXcode.md) | ⭐ 6,426 | 2026-08-11 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RevenueCat/purchases-ios](../repos/RevenueCat/purchases-ios.md) | ⭐ 3,102 | 2026-08-07 | 4 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,271 | 2026-08-12 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [getsentry/sentry-cocoa](../repos/getsentry/sentry-cocoa.md) | ⭐ 1,144 | 2026-08-07 | 9 |
+| [jellyfin/Swiftfin](../repos/jellyfin/Swiftfin.md) | ⭐ 4,323 | 2026-08-14 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,261 | 2026-08-12 | 16 |
+| [PlayCover/PlayCover](../repos/PlayCover/PlayCover.md) | ⭐ 12,251 | 2026-09-07 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stripe/stripe-ios](../repos/stripe/stripe-ios.md) | ⭐ 2,581 | 2026-08-15 | 8 |
+| [ZingerLittleBee/Heeler](../repos/ZingerLittleBee/Heeler.md) | ⭐ 984 | 2026-09-21 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift-package-manager](../repos/swiftlang/swift-package-manager.md) | ⭐ 10,262 | 2026-08-19 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 54,214 | 2026-09-04 | 6 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,403 | 2026-09-21 | 17 |
+| [ChrisMack32/Locus](../repos/ChrisMack32/Locus.md) | ⭐ 733 | 2026-09-27 | 5 |
 
 
 ---
@@ -91,9 +85,9 @@
 | [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,676 | 2026-08-05 | 20 |
 | [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 54,214 | 2026-09-04 | 6 |
 | [apple/container](../repos/apple/container.md) | ⭐ 52,237 | 2026-08-01 | 26 |
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,261 | 2026-08-12 | 16 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,271 | 2026-08-12 | 17 |
 | [MonitorControl/MonitorControl](../repos/MonitorControl/MonitorControl.md) | ⭐ 34,763 | 2026-09-01 | 6 |
-| [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 28,794 | 2026-08-01 | 28 |
+| [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 29,093 | 2026-08-01 | 29 |
 | [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,997 | 2026-08-04 | 4 |
 | [airbnb/lottie-ios](../repos/airbnb/lottie-ios.md) | ⭐ 26,944 | 2026-08-04 | 17 |
 | [ReactiveX/RxSwift](../repos/ReactiveX/RxSwift.md) | ⭐ 24,646 | 2026-08-15 | 1 |
@@ -117,11 +111,11 @@
 |------------|---------------|-------|------------|-----------|
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 34 | ⭐ 15,132 | 2026-08-01 | 2026-12-05 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
-| [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 28 | ⭐ 28,794 | 2026-08-01 | 2026-11-14 |
+| [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 29 | ⭐ 29,093 | 2026-08-01 | 2026-12-06 |
 | [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 27 | ⭐ 2,544 | 2026-09-13 | 2026-12-03 |
 | [apple/container](../repos/apple/container.md) | 26 | ⭐ 52,237 | 2026-08-01 | 2026-12-04 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 23 | ⭐ 15,048 | 2026-08-04 | 2026-12-04 |
-| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 21 | ⭐ 9,573 | 2026-08-02 | 2026-12-05 |
+| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 22 | ⭐ 9,590 | 2026-08-02 | 2026-12-06 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 20 | ⭐ 70,676 | 2026-08-05 | 2026-12-05 |
 | [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 19 | ⭐ 14,316 | 2026-08-17 | 2026-12-03 |
 | [apple/swift-nio](../repos/apple/swift-nio.md) | 17 | ⭐ 8,561 | 2026-08-04 | 2026-12-04 |
@@ -233,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.586Z*
+*Last updated: 2026-12-06T21:01:00.265Z*

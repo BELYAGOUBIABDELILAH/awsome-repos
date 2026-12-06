@@ -16,31 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 697 | 2026-08-01 | 78 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,825 | 2026-08-01 | 67 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | 2026-08-02 | 51 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,931 | 2026-08-04 | 37 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 37 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [benjjneb/dada2](../repos/benjjneb/dada2.md) | ⭐ 563 | 2026-10-11 | 16 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [rstudio/gt](../repos/rstudio/gt.md) | ⭐ 2,161 | 2026-11-06 | Easily generate information-rich, publication-quality tables from R |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [r-lib/devtools](../repos/r-lib/devtools.md) | ⭐ 2,525 | 2026-11-06 | Tools to make an R developer&#39;s life easier |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [tidyverse/tidyr](../repos/tidyverse/tidyr.md) | ⭐ 1,446 | 2026-11-06 | Tidy Messy Data |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [rstudio/reticulate](../repos/rstudio/reticulate.md) | ⭐ 1,766 | 2026-11-06 | R Interface to Python |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | 2026-11-06 | Read flat files (csv, tsv, fwf) into R |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [luisDVA/unheadr](../repos/luisDVA/unheadr.md) | ⭐ 64 | 2026-11-06 | Handle Data With Embedded Subheaders |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [tidyverse/dbplyr](../repos/tidyverse/dbplyr.md) | ⭐ 518 | 2026-11-12 | Database (DBI) backend for dplyr |
@@ -53,19 +47,19 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,028 | 2026-08-04 | 37 |
-| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | 2026-08-02 | 50 |
+| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | 2026-08-02 | 51 |
 | [hadley/r4ds](../repos/hadley/r4ds.md) | ⭐ 5,187 | 2026-08-04 | 23 |
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,090 | 2026-08-04 | 50 |
 | [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,626 | 2026-08-01 | 71 |
 | [briatte/awesome-network-analysis](../repos/briatte/awesome-network-analysis.md) | ⭐ 4,134 | 2026-10-18 | 2 |
-| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,929 | 2026-08-04 | 36 |
+| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,931 | 2026-08-04 | 37 |
 | [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,072 | 2026-08-08 | 28 |
-| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,825 | 2026-08-01 | 66 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,825 | 2026-08-01 | 67 |
 | [r-lib/devtools](../repos/r-lib/devtools.md) | ⭐ 2,525 | 2026-11-06 | 1 |
 | [rstudio/gt](../repos/rstudio/gt.md) | ⭐ 2,161 | 2026-11-06 | 1 |
 | [rstudio/reticulate](../repos/rstudio/reticulate.md) | ⭐ 1,766 | 2026-11-06 | 1 |
 | [jokergoo/ComplexHeatmap](../repos/jokergoo/ComplexHeatmap.md) | ⭐ 1,554 | 2026-09-01 | 1 |
-| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 36 |
+| [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 37 |
 | [tidyverse/tidyr](../repos/tidyverse/tidyr.md) | ⭐ 1,446 | 2026-11-06 | 2 |
 | [rstudio/renv](../repos/rstudio/renv.md) | ⭐ 1,166 | 2026-08-06 | 2 |
 | [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | 2026-11-06 | 1 |
@@ -82,13 +76,13 @@
 | [jinworks/CellChat](../repos/jinworks/CellChat.md) | 78 | ⭐ 697 | 2026-08-01 | 2026-12-05 |
 | [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 75 | ⭐ 454 | 2026-08-08 | 2026-12-04 |
 | [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 71 | ⭐ 4,626 | 2026-08-01 | 2026-12-03 |
-| [satijalab/seurat](../repos/satijalab/seurat.md) | 66 | ⭐ 2,825 | 2026-08-01 | 2026-12-04 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | 67 | ⭐ 2,825 | 2026-08-01 | 2026-12-06 |
 | [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 53 | ⭐ 896 | 2026-08-01 | 2026-11-17 |
-| [rstudio/shiny](../repos/rstudio/shiny.md) | 50 | ⭐ 5,709 | 2026-08-02 | 2026-12-03 |
+| [rstudio/shiny](../repos/rstudio/shiny.md) | 51 | ⭐ 5,709 | 2026-08-02 | 2026-12-06 |
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 50 | ⭐ 5,090 | 2026-08-04 | 2026-12-03 |
+| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 37 | ⭐ 3,931 | 2026-08-04 | 2026-12-06 |
 | [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 37 | ⭐ 7,028 | 2026-08-04 | 2026-11-17 |
-| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 36 | ⭐ 3,929 | 2026-08-04 | 2026-11-18 |
-| [r-spatial/sf](../repos/r-spatial/sf.md) | 36 | ⭐ 1,461 | 2026-08-04 | 2026-12-03 |
+| [r-spatial/sf](../repos/r-spatial/sf.md) | 37 | ⭐ 1,461 | 2026-08-04 | 2026-12-06 |
 
 ---
 
@@ -135,4 +129,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.569Z*
+*Last updated: 2026-12-06T21:01:00.252Z*

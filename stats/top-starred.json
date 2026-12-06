@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:01:07.533Z",
+  "generated_at": "2026-12-06T21:01:05.376Z",
   "total_count": 100,
   "repositories": [
     {
@@ -207,10 +207,10 @@
       "full_name": "ollama/ollama",
       "owner": "ollama",
       "name": "ollama",
-      "stars": 189251,
+      "stars": 189376,
       "language": "Go",
       "first_seen": "2026-08-01",
-      "trending_days": 29
+      "trending_days": 30
     },
     {
       "rank": 22,
@@ -247,10 +247,10 @@
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
       "name": "ui-ux-pro-max-skill",
-      "stars": 159358,
+      "stars": 159871,
       "language": "Python",
       "first_seen": "2026-12-04",
-      "trending_days": 2
+      "trending_days": 3
     },
     {
       "rank": 26,
@@ -427,10 +427,10 @@
       "full_name": "ggml-org/llama.cpp",
       "owner": "ggml-org",
       "name": "llama.cpp",
-      "stars": 137577,
+      "stars": 137921,
       "language": "C++",
       "first_seen": "2026-08-01",
-      "trending_days": 41
+      "trending_days": 42
     },
     {
       "rank": 44,
@@ -474,6 +474,16 @@
     },
     {
       "rank": 48,
+      "full_name": "TauricResearch/TradingAgents",
+      "owner": "TauricResearch",
+      "name": "TradingAgents",
+      "stars": 125603,
+      "language": "TypeScript",
+      "first_seen": "2026-08-08",
+      "trending_days": 19
+    },
+    {
+      "rank": 49,
       "full_name": "earendil-works/pi",
       "owner": "earendil-works",
       "name": "pi",
@@ -481,16 +491,6 @@
       "language": "TypeScript",
       "first_seen": "2026-08-07",
       "trending_days": 26
-    },
-    {
-      "rank": 49,
-      "full_name": "TauricResearch/TradingAgents",
-      "owner": "TauricResearch",
-      "name": "TradingAgents",
-      "stars": 125447,
-      "language": "TypeScript",
-      "first_seen": "2026-08-08",
-      "trending_days": 18
     },
     {
       "rank": 50,
@@ -757,10 +757,10 @@
       "full_name": "NationalSecurityAgency/ghidra",
       "owner": "NationalSecurityAgency",
       "name": "ghidra",
-      "stars": 102228,
+      "stars": 102317,
       "language": "Java",
       "first_seen": "2026-08-03",
-      "trending_days": 33
+      "trending_days": 34
     },
     {
       "rank": 77,
@@ -774,6 +774,16 @@
     },
     {
       "rank": 78,
+      "full_name": "karpathy/autoresearch",
+      "owner": "karpathy",
+      "name": "autoresearch",
+      "stars": 101501,
+      "language": "Python",
+      "first_seen": "2026-12-05",
+      "trending_days": 2
+    },
+    {
+      "rank": 79,
       "full_name": "angular/angular",
       "owner": "angular",
       "name": "angular",
@@ -781,16 +791,6 @@
       "language": "TypeScript",
       "first_seen": "2026-08-04",
       "trending_days": 9
-    },
-    {
-      "rank": 79,
-      "full_name": "karpathy/autoresearch",
-      "owner": "karpathy",
-      "name": "autoresearch",
-      "stars": 101399,
-      "language": "Python",
-      "first_seen": "2026-12-05",
-      "trending_days": 1
     },
     {
       "rank": 80,
@@ -847,10 +847,10 @@
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96372,
+      "stars": 96416,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 72
+      "trending_days": 73
     },
     {
       "rank": 86,
@@ -904,6 +904,16 @@
     },
     {
       "rank": 91,
+      "full_name": "cheaper-inference/OmniRoute",
+      "owner": "cheaper-inference",
+      "name": "OmniRoute",
+      "stars": 92607,
+      "language": "TypeScript",
+      "first_seen": "2026-11-02",
+      "trending_days": 3
+    },
+    {
+      "rank": 92,
       "full_name": "home-assistant/core",
       "owner": "home-assistant",
       "name": "core",
@@ -913,7 +923,7 @@
       "trending_days": 6
     },
     {
-      "rank": 92,
+      "rank": 93,
       "full_name": "astral-sh/uv",
       "owner": "astral-sh",
       "name": "uv",
@@ -923,7 +933,7 @@
       "trending_days": 11
     },
     {
-      "rank": 93,
+      "rank": 94,
       "full_name": "OpenHands/OpenHands",
       "owner": "OpenHands",
       "name": "OpenHands",
@@ -933,7 +943,7 @@
       "trending_days": 4
     },
     {
-      "rank": 94,
+      "rank": 95,
       "full_name": "storybookjs/storybook",
       "owner": "storybookjs",
       "name": "storybook",
@@ -943,17 +953,17 @@
       "trending_days": 2
     },
     {
-      "rank": 95,
+      "rank": 96,
       "full_name": "bitcoin/bitcoin",
       "owner": "bitcoin",
       "name": "bitcoin",
-      "stars": 91271,
+      "stars": 91628,
       "language": "C++",
       "first_seen": "2026-08-02",
-      "trending_days": 14
+      "trending_days": 15
     },
     {
-      "rank": 96,
+      "rank": 97,
       "full_name": "modelcontextprotocol/servers",
       "owner": "modelcontextprotocol",
       "name": "servers",
@@ -963,7 +973,7 @@
       "trending_days": 3
     },
     {
-      "rank": 97,
+      "rank": 98,
       "full_name": "koala73/worldmonitor",
       "owner": "koala73",
       "name": "worldmonitor",
@@ -973,7 +983,7 @@
       "trending_days": 8
     },
     {
-      "rank": 98,
+      "rank": 99,
       "full_name": "gohugoio/hugo",
       "owner": "gohugoio",
       "name": "hugo",
@@ -983,7 +993,7 @@
       "trending_days": 6
     },
     {
-      "rank": 99,
+      "rank": 100,
       "full_name": "PanJiaChen/vue-element-admin",
       "owner": "PanJiaChen",
       "name": "vue-element-admin",
@@ -991,16 +1001,6 @@
       "language": "Vue",
       "first_seen": "2026-08-01",
       "trending_days": 24
-    },
-    {
-      "rank": 100,
-      "full_name": "gin-gonic/gin",
-      "owner": "gin-gonic",
-      "name": "gin",
-      "stars": 89599,
-      "language": "Go",
-      "first_seen": "2026-08-05",
-      "trending_days": 6
     }
   ]
 }

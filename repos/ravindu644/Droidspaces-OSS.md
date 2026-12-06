@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Kotlin |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 3,030 |
-| **Forks** | 🍴 338 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 3,472 |
+| **Forks** | 🍴 436 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #6 |
 
 | **First Seen** | Nov 18, 2026 |
-| **Last Seen** | Dec 4, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #6
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -86,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: Top 10 (Peak: #6)
 
 
 ---
 
-*Last updated: 2026-12-05T21:01:06.883Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-06T21:01:04.914Z*  
+*Data from 3 trending reports*

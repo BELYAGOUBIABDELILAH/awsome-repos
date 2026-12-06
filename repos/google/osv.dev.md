@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 2,867 |
-| **Forks** | 🍴 348 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 3,117 |
+| **Forks** | 🍴 404 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Aug 5, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Go or security*
+*Similar: Check repositories in Go or osv*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`security`](../../topics/security.md) [`security-tools`](../../topics/security-tools.md) [`vulnerability`](../../topics/vulnerability.md) [`vulnerability-databases`](../../topics/vulnerability-databases.md) [`vulnerability-management`](../../topics/vulnerability-management.md) [`vulnerability-scanners`](../../topics/vulnerability-scanners.md) 
+[`osv`](../../topics/osv.md) [`osv-schema`](../../topics/osv-schema.md) [`security`](../../topics/security.md) [`security-tools`](../../topics/security-tools.md) [`vulnerability`](../../topics/vulnerability.md) [`vulnerability-databases`](../../topics/vulnerability-databases.md) [`vulnerability-management`](../../topics/vulnerability-management.md) [`vulnerability-scanners`](../../topics/vulnerability-scanners.md) 
 
 ### Curated Categories
 `Databases` `Cybersecurity` `Systems Programming` `Developer Tools` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-05T21:01:03.225Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-06T21:01:02.486Z*  
+*Data from 2 trending reports*

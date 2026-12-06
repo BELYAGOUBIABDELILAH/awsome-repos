@@ -1,6 +1,6 @@
 # SuperMonster003&#x2F;AutoJs6
 
-> 安卓平台 JavaScript 自动化工具 (Auto.js 二次开发项目)
+> 安卓平台 JavaScript 自动化工具 (Auto.js 二次开发项目), 已停止维护, 最终版本 6.8.1 (no longer maintained, final version 6.8.1)
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;SuperMonster003&#x2F;AutoJs6) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Kotlin |
 | **License** | MPL-2.0 |
-| **Stars** | ⭐ 6,592 |
-| **Forks** | 🍴 1,804 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 6,750 |
+| **Forks** | 🍴 1,838 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 22, 2026 |
-| **Last Seen** | Nov 5, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 55&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-05T21:01:04.613Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-06T21:01:03.428Z*  
+*Data from 4 trending reports*

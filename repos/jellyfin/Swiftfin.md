@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | MPL-2.0 |
-| **Stars** | ⭐ 4,274 |
-| **Forks** | 🍴 655 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 4,323 |
+| **Forks** | 🍴 684 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 14, 2026 |
-| **Last Seen** | Nov 12, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-05T21:01:04.171Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-06T21:01:03.120Z*  
+*Data from 8 trending reports*

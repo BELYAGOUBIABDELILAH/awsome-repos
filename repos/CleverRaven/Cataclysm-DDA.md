@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Other |
-| **Stars** | ⭐ 13,541 |
-| **Forks** | 🍴 4,742 |
-| **Trending Days** | 6 |
+| **Stars** | ⭐ 13,623 |
+| **Forks** | 🍴 4,766 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Nov 17, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 6
+- **Trending Days**: 7
 - **Longest Streak**: 2 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`c-plus-plus`](../../topics/c-plus-plus.md) [`cataclysm`](../../topics/cataclysm.md) [`game`](../../topics/game.md) [`hacktoberfest`](../../topics/hacktoberfest.md) [`zombies`](../../topics/zombies.md) 
+[`c-plus-plus`](../../topics/c-plus-plus.md) [`cataclysm`](../../topics/cataclysm.md) [`game`](../../topics/game.md) [`zombies`](../../topics/zombies.md) 
 
 ### Curated Categories
 `Game Development` `Systems Programming` 
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 13,541+ stars, strong contributor base |
+| **Community** | Very Active | 13,623+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 95&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-05T21:01:02.793Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-06T21:01:02.217Z*  
+*Data from 7 trending reports*

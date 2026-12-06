@@ -16,40 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,577 | 2026-08-01 | 41 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,921 | 2026-08-01 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 91,271 | 2026-08-02 | 14 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 91,628 | 2026-08-02 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/googletest](../repos/google/googletest.md) | ⭐ 39,828 | 2026-08-04 | 31 |
+| [CleverRaven/Cataclysm-DDA](../repos/CleverRaven/Cataclysm-DDA.md) | ⭐ 13,623 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cloudflare/workerd](../repos/cloudflare/workerd.md) | ⭐ 9,596 | 2026-08-06 | 8 |
+| [FEX-Emu/FEX](../repos/FEX-Emu/FEX.md) | ⭐ 8,491 | 2026-08-05 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,696 | 2026-08-09 | 31 |
+| [DamRsn/NeuralNote](../repos/DamRsn/NeuralNote.md) | ⭐ 3,643 | 2026-10-09 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ValveSoftware/source-sdk-2013](../repos/ValveSoftware/source-sdk-2013.md) | ⭐ 10,206 | 2026-08-23 | 2 |
+| [socquique/TamaPoke](../repos/socquique/TamaPoke.md) | ⭐ 382 | 2026-10-25 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Helldez/BigMoeOnEdge](../repos/Helldez/BigMoeOnEdge.md) | ⭐ 1,402 | 2026-11-14 | 4 |
+| [Helldez/BigMoeOnEdge](../repos/Helldez/BigMoeOnEdge.md) | ⭐ 1,429 | 2026-11-14 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yuan278501381/Tools3000](../repos/yuan278501381/Tools3000.md) | ⭐ 566 | 2026-12-05 | 1 |
+| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,420 | 2026-11-18 | 16 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [synfig/synfig](../repos/synfig/synfig.md) | ⭐ 2,364 | 2026-11-06 | This is the Official source code repository of Synfig Studio animation software |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [baldurk/renderdoc](../repos/baldurk/renderdoc.md) | ⭐ 11,279 | 2026-11-06 | RenderDoc is a stand-alone graphics debugging tool. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [dashdogy/MFG-Unlocker](../repos/dashdogy/MFG-Unlocker.md) | ⭐ 2,415 | 2026-11-07 |  DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs |
@@ -74,6 +68,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Likely7/Veyra-NRVideo](../repos/Likely7/Veyra-NRVideo.md) | ⭐ 3,043 | 2026-11-13 | Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement to... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [wszqkzqk/PvZ-Portable](../repos/wszqkzqk/PvZ-Portable.md) | ⭐ 903 | 2026-11-13 | A cross-platform reimplementation of Plants vs. Zombies by the community. Aiming to bring 100% au... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [redpanda-data/redpanda](../repos/redpanda-data/redpanda.md) | ⭐ 12,680 | 2026-11-13 | Redpanda is a streaming data platform for developers. Kafka API compatible. 10x faster. No ZooKee... |
 
 
 ---
@@ -83,12 +83,12 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 201,616 | 2026-07-30 | 34 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,577 | 2026-08-01 | 41 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,921 | 2026-08-01 | 42 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 126,803 | 2026-08-04 | 7 |
 | [electron/electron](../repos/electron/electron.md) | ⭐ 123,622 | 2026-08-01 | 7 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | 2026-08-01 | 14 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 91,271 | 2026-08-02 | 14 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 91,628 | 2026-08-02 | 15 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,136 | 2026-08-08 | 19 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,214 | 2026-08-01 | 23 |
@@ -111,7 +111,7 @@
 |------------|---------------|-------|------------|-----------|
 | [espressif/esp-dl](../repos/espressif/esp-dl.md) | 56 | ⭐ 1,250 | 2026-08-01 | 2026-12-03 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 41 | ⭐ 137,577 | 2026-08-01 | 2026-12-05 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 42 | ⭐ 137,921 | 2026-08-01 | 2026-12-06 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
 | [google/googletest](../repos/google/googletest.md) | 31 | ⭐ 39,828 | 2026-08-04 | 2026-12-05 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
@@ -227,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-05T21:00:59.482Z*
+*Last updated: 2026-12-06T21:01:00.186Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PHP |
 | **License** | Unlicense |
-| **Stars** | ⭐ 9,370 |
-| **Forks** | 🍴 1,261 |
-| **Trending Days** | 11 |
+| **Stars** | ⭐ 9,398 |
+| **Forks** | 🍴 1,275 |
+| **Trending Days** | 12 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Nov 18, 2026 |
+| **Last Seen** | Dec 6, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 11
+- **Trending Days**: 12
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-05T21:01:02.827Z*  
-*Data from 11 trending reports*
+*Last updated: 2026-12-06T21:01:02.240Z*  
+*Data from 12 trending reports*
