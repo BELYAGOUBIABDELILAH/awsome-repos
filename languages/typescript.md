@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 344
+- **Total Repositories**: 346
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,49 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 22,085 | 2026-08-01 | 43 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 61,722 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 61,298 | 2026-08-01 | 23 |
+| [google-labs-code/design.md](../repos/google-labs-code/design.md.md) | ⭐ 29,695 | 2026-08-01 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elizaOS/eliza](../repos/elizaOS/eliza.md) | ⭐ 19,957 | 2026-08-02 | 3 |
+| [CodebuffAI/freebuff](../repos/CodebuffAI/freebuff.md) | ⭐ 14,537 | 2026-08-07 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CodebuffAI/freebuff](../repos/CodebuffAI/freebuff.md) | ⭐ 14,515 | 2026-08-07 | 7 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 83,094 | 2026-08-10 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,603 | 2026-08-08 | 19 |
+| [TanStack/router](../repos/TanStack/router.md) | ⭐ 15,492 | 2026-08-11 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [every-app/open-seo](../repos/every-app/open-seo.md) | ⭐ 29,882 | 2026-08-14 | 13 |
+| [upscayl/upscayl](../repos/upscayl/upscayl.md) | ⭐ 53,972 | 2026-08-14 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ArnasDon/wacrm](../repos/ArnasDon/wacrm.md) | ⭐ 3,543 | 2026-08-28 | 3 |
+| [bookorbit/bookorbit](../repos/bookorbit/bookorbit.md) | ⭐ 7,066 | 2026-08-20 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 19,141 | 2026-09-13 | 12 |
+| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 91,596 | 2026-08-28 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [krillinai/OpenCreator](../repos/krillinai/OpenCreator.md) | ⭐ 14,894 | 2026-09-20 | 8 |
+| [ArnasDon/wacrm](../repos/ArnasDon/wacrm.md) | ⭐ 3,830 | 2026-08-28 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cheaper-inference/OmniRoute](../repos/cheaper-inference/OmniRoute.md) | ⭐ 92,607 | 2026-11-02 | 3 |
+| [Stremio/stremio-web](../repos/Stremio/stremio-web.md) | ⭐ 15,887 | 2026-08-29 | 6 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [chaitin/MonkeyCode](../repos/chaitin/MonkeyCode.md) | ⭐ 5,090 | 2026-11-07 | 企业级 AI 办公工作台 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Unleash/unleash](../repos/Unleash/unleash.md) | ⭐ 14,168 | 2026-11-07 | Open-source feature management platform |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Marker-Inc-Korea/AutoRAG](../repos/Marker-Inc-Korea/AutoRAG.md) | ⭐ 5,400 | 2026-11-07 | Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Albert-Weasker/niubigeo](../repos/Albert-Weasker/niubigeo.md) | ⭐ 10,135 | 2026-11-08 | Open-source AI brand visibility and competitor reports. Official website: https:&#x2F;&#x2F;niubigeo.ai&#x2F; | ... |
@@ -80,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [virattt/dexter](../repos/virattt/dexter.md) | ⭐ 27,804 | 2026-11-09 | An autonomous agent for deep financial research |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [WhiteTowerAI/ohmygame](../repos/WhiteTowerAI/ohmygame.md) | ⭐ 5,320 | 2026-11-10 | The open-source studio for making games with AI. Your own one-person game studio. Everything you ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [GoogleChrome/modern-web-guidance-src](../repos/GoogleChrome/modern-web-guidance-src.md) | ⭐ 7,924 | 2026-11-11 | Keep your coding agent up to date with the latest web best practices |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [block/buzz-app](../repos/block/buzz-app.md) | ⭐ 222 | 2026-11-12 | A new desktop&#x2F;web app experience for buzz |
 
 
 ---
@@ -120,7 +120,7 @@
 | [stablyai/orca](../repos/stablyai/orca.md) | 28 | ⭐ 158,096 | 2026-08-11 | 2026-12-05 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 23 | ⭐ 61,298 | 2026-08-01 | 2026-12-06 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 24 | ⭐ 61,722 | 2026-08-01 | 2026-12-07 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 22 | ⭐ 54,008 | 2026-08-07 | 2026-11-17 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | 22 | ⭐ 216,159 | 2026-08-07 | 2026-12-03 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.268Z*
+*Last updated: 2026-12-07T21:01:15.967Z*

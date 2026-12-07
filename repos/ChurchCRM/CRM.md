@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PHP |
 | **License** | MIT |
-| **Stars** | ⭐ 1,011 |
-| **Forks** | 🍴 634 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 1,013 |
+| **Forks** | 🍴 638 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Dec 6, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in PHP or attendance-system*
+*Similar: Check repositories in PHP or calendar*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 3 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`attendance-system`](../../topics/attendance-system.md) [`calendar`](../../topics/calendar.md) [`church`](../../topics/church.md) [`church-crm`](../../topics/church-crm.md) [`church-management`](../../topics/church-management.md) [`churchcrm`](../../topics/churchcrm.md) [`crm`](../../topics/crm.md) [`membership-management`](../../topics/membership-management.md) [`open-source`](../../topics/open-source.md) [`volunteer-management`](../../topics/volunteer-management.md) 
+[`calendar`](../../topics/calendar.md) [`church`](../../topics/church.md) [`church-crm`](../../topics/church-crm.md) [`church-management`](../../topics/church-management.md) [`churchcrm`](../../topics/churchcrm.md) [`crm`](../../topics/crm.md) [`docker`](../../topics/docker.md) [`hacktoberfest`](../../topics/hacktoberfest.md) [`javascript`](../../topics/javascript.md) [`membership-management`](../../topics/membership-management.md) [`mysql`](../../topics/mysql.md) [`open-source`](../../topics/open-source.md) [`php`](../../topics/php.md) [`self-hosted`](../../topics/self-hosted.md) [`volunteer-management`](../../topics/volunteer-management.md) 
 
 ### Curated Categories
-`Systems Programming` 
+`Containers &amp; Orchestration` `Databases` `Systems Programming` 
 
 ---
 
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 1,011+ stars, strong contributor base |
+| **Community** | Very Active | 1,013+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:02.239Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-07T21:01:19.220Z*  
+*Data from 10 trending reports*

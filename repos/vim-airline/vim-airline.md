@@ -13,12 +13,12 @@
 | **Language** | Vim Script |
 | **License** | MIT |
 | **Stars** | ⭐ 17,961 |
-| **Forks** | 🍴 1,099 |
-| **Trending Days** | 32 |
+| **Forks** | 🍴 1,098 |
+| **Trending Days** | 33 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 32
+- **Trending Days**: 33
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:02.299Z*  
-*Data from 32 trending reports*
+*Last updated: 2026-12-07T21:01:19.323Z*  
+*Data from 33 trending reports*

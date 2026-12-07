@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 320
+- **Total Repositories**: 321
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-18
 
@@ -16,28 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,921 | 2026-08-01 | 42 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,053 | 2026-08-01 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 91,628 | 2026-08-02 | 15 |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 12,844 | 2026-08-01 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CleverRaven/Cataclysm-DDA](../repos/CleverRaven/Cataclysm-DDA.md) | ⭐ 13,623 | 2026-08-03 | 7 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,030 | 2026-08-02 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FEX-Emu/FEX](../repos/FEX-Emu/FEX.md) | ⭐ 8,491 | 2026-08-05 | 5 |
+| [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | ⭐ 2,472 | 2026-08-04 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DamRsn/NeuralNote](../repos/DamRsn/NeuralNote.md) | ⭐ 3,643 | 2026-10-09 | 4 |
+| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,731 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [socquique/TamaPoke](../repos/socquique/TamaPoke.md) | ⭐ 382 | 2026-10-25 | 3 |
+| [lemonade-sdk/lemonade](../repos/lemonade-sdk/lemonade.md) | ⭐ 6,374 | 2026-08-07 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Helldez/BigMoeOnEdge](../repos/Helldez/BigMoeOnEdge.md) | ⭐ 1,429 | 2026-11-14 | 5 |
+| [leejet/stable-diffusion.cpp](../repos/leejet/stable-diffusion.cpp.md) | ⭐ 8,239 | 2026-08-10 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,420 | 2026-11-18 | 16 |
+| [hrydgard/ppsspp](../repos/hrydgard/ppsspp.md) | ⭐ 15,078 | 2026-08-17 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [microsoft/winget-cli](../repos/microsoft/winget-cli.md) | ⭐ 26,682 | 2026-08-19 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [simdjson/simdjson](../repos/simdjson/simdjson.md) | ⭐ 24,759 | 2026-08-20 | 5 |
 
 
 ---
@@ -46,13 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [dashdogy/MFG-Unlocker](../repos/dashdogy/MFG-Unlocker.md) | ⭐ 2,415 | 2026-11-07 |  DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [komaruworld/mocktail](../repos/komaruworld/mocktail.md) | ⭐ 425 | 2026-11-07 | Experimental Roblox compatibility runtime for Linux and FreeBSD |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [JakeATX/llamAmpere](../repos/JakeATX/llamAmpere.md) | ⭐ 375 | 2026-11-09 | llama.cpp fork for significantly improved performance on Ampere generation Nvidia cards (especial... |
+| [JakeATX/llamAmpere](../repos/JakeATX/llamAmpere.md) | ⭐ 514 | 2026-11-09 | llama.cpp fork for significantly improved performance on Ampere generation cards : 3090 example (... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [melonDS-emu/melonDS](../repos/melonDS-emu/melonDS.md) | ⭐ 5,194 | 2026-11-09 | DS emulator, sorta |
@@ -74,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [redpanda-data/redpanda](../repos/redpanda-data/redpanda.md) | ⭐ 12,680 | 2026-11-13 | Redpanda is a streaming data platform for developers. Kafka API compatible. 10x faster. No ZooKee... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Helldez/BigMoeOnEdge](../repos/Helldez/BigMoeOnEdge.md) | ⭐ 1,429 | 2026-11-14 | Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on sto... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [canonical/multipass](../repos/canonical/multipass.md) | ⭐ 9,389 | 2026-11-14 | Multipass orchestrates virtual Ubuntu instances |
 
 
 ---
@@ -83,12 +89,12 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 201,616 | 2026-07-30 | 34 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,921 | 2026-08-01 | 42 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,053 | 2026-08-01 | 43 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 126,803 | 2026-08-04 | 7 |
 | [electron/electron](../repos/electron/electron.md) | ⭐ 123,622 | 2026-08-01 | 7 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | 2026-08-01 | 14 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 91,628 | 2026-08-02 | 15 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,030 | 2026-08-02 | 16 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,136 | 2026-08-08 | 19 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,214 | 2026-08-01 | 23 |
@@ -110,15 +116,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [espressif/esp-dl](../repos/espressif/esp-dl.md) | 56 | ⭐ 1,250 | 2026-08-01 | 2026-12-03 |
+| [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | 54 | ⭐ 2,472 | 2026-08-04 | 2026-12-07 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 42 | ⭐ 137,921 | 2026-08-01 | 2026-12-06 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 43 | ⭐ 138,053 | 2026-08-01 | 2026-12-07 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
 | [google/googletest](../repos/google/googletest.md) | 31 | ⭐ 39,828 | 2026-08-04 | 2026-12-05 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 30 | ⭐ 29,901 | 2026-08-01 | 2026-12-03 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 23 | ⭐ 72,214 | 2026-08-01 | 2026-12-04 |
-| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | 23 | ⭐ 13,729 | 2026-08-07 | 2026-12-03 |
 
 ---
 
@@ -182,6 +188,7 @@
 - [argotorg/solidity](../repos/argotorg/solidity.md) - Solidity, the Smart Contract Programming Language
 - [dmlc/xgboost](../repos/dmlc/xgboost.md) - Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R,...
 - [dogecoin/dogecoin](../repos/dogecoin/dogecoin.md) - very currency
+- [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) - 
 - [SwagSoftware/KisakCOD](../repos/SwagSoftware/KisakCOD.md) - COD4 Open Source Reimplementation
 - [mltframework/shotcut](../repos/mltframework/shotcut.md) - cross-platform (Qt), open-source (GPLv3) video editor
 - [FEX-Emu/FEX](../repos/FEX-Emu/FEX.md) - A fast usermode x86 and x86-64 emulator for Arm64 Linux
@@ -223,8 +230,7 @@
 - [juce-framework/JUCE](../repos/juce-framework/JUCE.md) - JUCE is an open-source cross-platform C++ application framework for desktop and mobile applicatio...
 - [RPCS3/rpcs3](../repos/RPCS3/rpcs3.md) - PlayStation 3 emulator and debugger
 - [Tencent/ncnn](../repos/Tencent/ncnn.md) - ncnn is a high-performance neural network inference framework optimized for the mobile platform
-- [mozilla-ai/llamafile](../repos/mozilla-ai/llamafile.md) - Distribute and run LLMs with a single file.
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.186Z*
+*Last updated: 2026-12-07T21:01:15.852Z*

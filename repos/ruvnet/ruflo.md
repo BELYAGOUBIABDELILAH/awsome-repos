@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 78,178 |
-| **Forks** | 🍴 9,192 |
-| **Trending Days** | 20 |
+| **Stars** | ⭐ 83,094 |
+| **Forks** | 🍴 9,796 |
+| **Trending Days** | 21 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 10, 2026 |
-| **Last Seen** | Oct 21, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or agentic-ai*
+*Similar: Check repositories in TypeScript or agent-memory*
 
 ---
 
@@ -57,7 +57,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 20
+- **Trending Days**: 21
 - **Longest Streak**: 8 days
 
 ---
@@ -65,10 +65,10 @@
 ## Categories
 
 ### Topics
-[`agentic-ai`](../../topics/agentic-ai.md) [`agentic-framework`](../../topics/agentic-framework.md) [`agentic-workflow`](../../topics/agentic-workflow.md) [`agents`](../../topics/agents.md) [`ai-agents`](../../topics/ai-agents.md) [`ai-assistant`](../../topics/ai-assistant.md) [`ai-skills`](../../topics/ai-skills.md) [`autonomous-agents`](../../topics/autonomous-agents.md) [`claude`](../../topics/claude.md) [`codex`](../../topics/codex.md) [`dsh-plugin`](../../topics/dsh-plugin.md) [`harness`](../../topics/harness.md) [`mcp-server`](../../topics/mcp-server.md) [`multi-agent`](../../topics/multi-agent.md) [`multi-agent-systems`](../../topics/multi-agent-systems.md) [`npm`](../../topics/npm.md) [`skills`](../../topics/skills.md) [`swarm`](../../topics/swarm.md) [`swarm-intelligence`](../../topics/swarm-intelligence.md) [`typescript`](../../topics/typescript.md) 
+[`agent-memory`](../../topics/agent-memory.md) [`agent-orchestration`](../../topics/agent-orchestration.md) [`agentic-ai`](../../topics/agentic-ai.md) [`agentic-workflow`](../../topics/agentic-workflow.md) [`ai-agents`](../../topics/ai-agents.md) [`autonomous-agents`](../../topics/autonomous-agents.md) [`claude`](../../topics/claude.md) [`claude-code`](../../topics/claude-code.md) [`codex`](../../topics/codex.md) [`hnsw`](../../topics/hnsw.md) [`mcp`](../../topics/mcp.md) [`mcp-server`](../../topics/mcp-server.md) [`multi-agent`](../../topics/multi-agent.md) [`multi-agent-systems`](../../topics/multi-agent-systems.md) [`plugins`](../../topics/plugins.md) [`rvf`](../../topics/rvf.md) [`swarm`](../../topics/swarm.md) [`swarm-intelligence`](../../topics/swarm-intelligence.md) [`typescript`](../../topics/typescript.md) [`vector-search`](../../topics/vector-search.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Backend Development` `Systems Programming` `Automation` `Robotics` 
+`Artificial Intelligence` `Large Language Models` `Backend Development` `Containers &amp; Orchestration` `Systems Programming` `Automation` `Robotics` 
 
 ---
 
@@ -82,7 +82,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:02.894Z*  
-*Data from 20 trending reports*
+*Last updated: 2026-12-07T21:01:20.242Z*  
+*Data from 21 trending reports*

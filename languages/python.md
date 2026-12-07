@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 371
+- **Total Repositories**: 374
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [figma/mcp-server-guide](../repos/figma/mcp-server-guide.md) | ⭐ 2,480 | 2026-08-01 | 6 |
+| [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 213,661 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | ⭐ 77,771 | 2026-08-03 | 21 |
+| [3b1b/manim](../repos/3b1b/manim.md) | ⭐ 97,448 | 2026-08-10 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ashishpatel26/500-AI-Agents-Projects](../repos/ashishpatel26/500-AI-Agents-Projects.md) | ⭐ 41,123 | 2026-08-15 | 3 |
+| [jundot/omlx](../repos/jundot/omlx.md) | ⭐ 24,992 | 2026-08-16 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jundot/omlx](../repos/jundot/omlx.md) | ⭐ 24,713 | 2026-08-16 | 8 |
+| [datawhalechina/hello-agents](../repos/datawhalechina/hello-agents.md) | ⭐ 89,195 | 2026-09-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 21,295 | 2026-11-14 | 5 |
+| [homeassistant-ai/ha-mcp](../repos/homeassistant-ai/ha-mcp.md) | ⭐ 8,339 | 2026-10-26 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | 3 |
+| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 21,892 | 2026-11-14 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [karpathy/autoresearch](../repos/karpathy/autoresearch.md) | ⭐ 101,501 | 2026-12-05 | 2 |
+| [ManimCommunity/manim](../repos/ManimCommunity/manim.md) | ⭐ 43,685 | 2026-11-15 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 7,135 | 2026-12-06 | 1 |
+| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 8,579 | 2026-12-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 7,699 | 2026-12-06 | 1 |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 8,440 | 2026-12-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ml-explore/mlx-lm](../repos/ml-explore/mlx-lm.md) | ⭐ 7,864 | 2026-12-06 | 1 |
+| [microsoft/graphrag](../repos/microsoft/graphrag.md) | ⭐ 36,952 | 2026-12-07 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [spotDL/spotify-downloader](../repos/spotDL/spotify-downloader.md) | ⭐ 26,729 | 2026-11-07 | Download your Spotify playlists and songs along with album art and metadata (from YouTube if a ma... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [googlecolab/google-colab-cli](../repos/googlecolab/google-colab-cli.md) | ⭐ 2,073 | 2026-11-08 | A CLI for interacting with Google Colab runtimes |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | All Algorithms implemented in Python |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Qiskit/qiskit](../repos/Qiskit/qiskit.md) | ⭐ 7,968 | 2026-11-12 | Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum ... |
 
 
 ---
@@ -94,8 +94,8 @@
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | 2026-08-08 | 4 |
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 243,012 | 2026-08-01 | 17 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | 1 |
+| [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 213,661 | 2026-08-02 | 9 |
 | [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 199,662 | 2026-09-07 | 17 |
-| [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 198,857 | 2026-08-02 | 8 |
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 193,049 | 2026-08-11 | 13 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.249Z*
+*Last updated: 2026-12-07T21:01:15.941Z*

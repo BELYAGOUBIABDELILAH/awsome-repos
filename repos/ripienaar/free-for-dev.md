@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | Not specified |
-| **Stars** | ⭐ 141,705 |
-| **Forks** | 🍴 15,210 |
-| **Trending Days** | 18 |
+| **Stars** | ⭐ 145,041 |
+| **Forks** | 🍴 15,723 |
+| **Trending Days** | 19 |
 | **Peak Rank** | #13 |
 
 | **First Seen** | Aug 8, 2026 |
-| **Last Seen** | Nov 3, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #13
-- **Trending Days**: 18
+- **Trending Days**: 19
 - **Longest Streak**: 4 days
 
 ---
@@ -72,9 +72,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 141,705+ stars, strong contributor base |
+| **Community** | Very Active | 145,041+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:02.805Z*  
-*Data from 18 trending reports*
+*Last updated: 2026-12-07T21:01:20.098Z*  
+*Data from 19 trending reports*

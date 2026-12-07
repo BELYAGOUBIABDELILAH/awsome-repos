@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 1150
+- **Total Repositories**: 1156
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 18226
+- **Average Stars**: 18243
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,921 | C++ |  |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,053 | C++ |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [MISP/MISP](../repos/MISP/MISP.md) | ⭐ 6,750 | PHP |  |
+| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,487 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,470 | PHP |  |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,168 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,899 | Ruby |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,902 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,879 | Ruby |  |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,880 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,694 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,741 | Scala |  |
+| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,264 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,405 | Lua |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,455 | Lua |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,747 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,129 | OCaml |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,946 | OCaml |  |
 
 
 ---
@@ -79,7 +79,7 @@
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 38,859 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 137,921 | C++ | 2 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,053 | C++ | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,772 | C# | 3 |
@@ -88,36 +88,21 @@
 | [MISP/MISP](../repos/MISP/MISP.md) | ⭐ 6,750 | PHP | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,470 | PHP | 1 |
+| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,487 | PHP | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,162 | Ruby | 1 |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,168 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,175 | Ruby | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,899 | Ruby | 2 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,902 | Ruby | 3 |
 
 ---
 
 ## 🆕 New This Month
 
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [babygoton/WorkDaddy](../repos/babygoton/WorkDaddy.md) | ⭐ 3,660 | JavaScript | 2026-11-07 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [cobusgreyling/grok-bot-templates](../repos/cobusgreyling/grok-bot-templates.md) | ⭐ 105 | JavaScript | 2026-11-07 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [chaitin/MonkeyCode](../repos/chaitin/MonkeyCode.md) | ⭐ 5,090 | TypeScript | 2026-11-07 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [superiorlu/AITreasureBox](../repos/superiorlu/AITreasureBox.md) | ⭐ 918 | Ruby | 2026-11-07 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [melodic-software/claude-code-plugins](../repos/melodic-software/claude-code-plugins.md) | ⭐ 30 | Shell | 2026-11-07 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [BigBodyCobain/Shadowbroker](../repos/BigBodyCobain/Shadowbroker.md) | ⭐ 11,523 | Python | 2026-11-08 |
@@ -133,10 +118,29 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [arcsin1/oh-my-ppt](../repos/arcsin1/oh-my-ppt.md) | ⭐ 2,458 | TypeScript | 2026-11-08 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [humanlayer/12-factor-agents](../repos/humanlayer/12-factor-agents.md) | ⭐ 27,048 | TypeScript | 2026-11-08 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [ddd-by-examples/library](../repos/ddd-by-examples/library.md) | ⭐ 5,994 | Java | 2026-11-08 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,138 | Go | 2026-11-09 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [JakeATX/llamAmpere](../repos/JakeATX/llamAmpere.md) | ⭐ 514 | C++ | 2026-11-09 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [skizzophrenic/SquachWatch-CYD](../repos/skizzophrenic/SquachWatch-CYD.md) | ⭐ 494 | C++ | 2026-11-09 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-07](../archive/2026/12/2026-12-07.md)
+- 69 repositories trending
+- Top: ggml-org&#x2F;llama.cpp
 
 ### [2026-12-06](../archive/2026/12/2026-12-06.md)
 - 63 repositories trending
@@ -158,10 +162,6 @@
 - 84 repositories trending
 - Top: firecrawl&#x2F;firecrawl
 
-### [2026-11-30](../archive/2026/11/2026-11-30.md)
-- 84 repositories trending
-- Top: firecrawl&#x2F;firecrawl
-
 
 ---
 
@@ -171,30 +171,30 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 107 days | 2026-08-01 | 2026-12-06 |
+| [apache/spark](../repos/apache/spark.md) | 108 days | 2026-08-01 | 2026-12-07 |
 | [emqx/emqx](../repos/emqx/emqx.md) | 94 days | 2026-08-01 | 2026-12-06 |
-| [joernio/joern](../repos/joernio/joern.md) | 83 days | 2026-08-01 | 2026-12-06 |
+| [joernio/joern](../repos/joernio/joern.md) | 84 days | 2026-08-01 | 2026-12-07 |
 | [ocaml/ocaml](../repos/ocaml/ocaml.md) | 83 days | 2026-08-01 | 2026-12-06 |
-| [vim/vim](../repos/vim/vim.md) | 79 days | 2026-08-01 | 2026-12-06 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 65 days | 2026-08-01 | 2026-12-06 |
+| [vim/vim](../repos/vim/vim.md) | 80 days | 2026-08-01 | 2026-12-07 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 66 days | 2026-08-01 | 2026-12-07 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 66 days | 2026-08-02 | 2026-12-07 |
 | [OpenKore/openkore](../repos/OpenKore/openkore.md) | 65 days | 2026-08-01 | 2026-12-05 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 65 days | 2026-08-02 | 2026-12-05 |
-| [discourse/discourse](../repos/discourse/discourse.md) | 58 days | 2026-08-01 | 2026-12-05 |
-| [rails/rails](../repos/rails/rails.md) | 58 days | 2026-08-02 | 2026-11-18 |
+| [discourse/discourse](../repos/discourse/discourse.md) | 59 days | 2026-08-01 | 2026-12-07 |
+| [rails/rails](../repos/rails/rails.md) | 59 days | 2026-08-02 | 2026-12-07 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Python**: 177 repositories (15%)
-- **Go**: 140 repositories (12%)
+- **Python**: 178 repositories (15%)
+- **Go**: 141 repositories (12%)
 - **TypeScript**: 135 repositories (12%)
-- **Rust**: 75 repositories (7%)
+- **Rust**: 76 repositories (7%)
 - **JavaScript**: 67 repositories (6%)
 
 ### Trending Frequency
-- **Daily Average**: 78.1 repositories
+- **Daily Average**: 78 repositories
 - **Peak Day**: 2026-08-19 (147 repositories)
 - **Growth Rate**: 8% this month
 
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:00:59.903Z*
+*Last updated: 2026-12-07T21:01:15.437Z*

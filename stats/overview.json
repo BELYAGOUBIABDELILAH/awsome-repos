@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T21:01:05.368Z",
-  "total_repositories": 4784,
-  "trending_today": 340,
-  "new_this_month": 362,
+  "generated_at": "2026-12-07T21:01:24.063Z",
+  "total_repositories": 4808,
+  "trending_today": 348,
+  "new_this_month": 364,
   "first_collection": "2026-07-30",
-  "last_collection": "2026-12-06",
+  "last_collection": "2026-12-07",
   "most_starred": {
     "full_name": "codecrafters-io/build-your-own-x",
     "stars": 534798,
@@ -12,13 +12,13 @@
   },
   "most_frequent": {
     "full_name": "apache/spark",
-    "trending_days": 107,
+    "trending_days": 108,
     "first_seen": "2026-08-01"
   },
   "newest_discovery": {
-    "full_name": "RinDig/icm-architect",
-    "stars": 7135,
-    "first_seen": "2026-12-06"
+    "full_name": "lukasz-madon/awesome-remote-job",
+    "stars": 54095,
+    "first_seen": "2026-12-07"
   },
   "fastest_growing": {
     "full_name": "different-ai/openwork",
@@ -26,11 +26,11 @@
     "growth_rate": 100,
     "first_seen": "2026-08-01"
   },
-  "total_stars": 63272394,
-  "avg_stars": 13226,
+  "total_stars": 63641578,
+  "avg_stars": 13237,
   "avg_trending_days": 8.4,
   "language_count": 60,
-  "topic_count": 11651,
+  "topic_count": 11683,
   "collection_success_rate": 100,
   "data_quality_score": 99
 }

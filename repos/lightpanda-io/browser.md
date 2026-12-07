@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Zig |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 42,928 |
-| **Forks** | 🍴 2,177 |
-| **Trending Days** | 73 |
+| **Stars** | ⭐ 42,939 |
+| **Forks** | 🍴 2,178 |
+| **Trending Days** | 74 |
 | **Peak Rank** | #12 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 6, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #12
-- **Trending Days**: 73
+- **Trending Days**: 74
 - **Longest Streak**: 6 days
 
 ---
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:02.158Z*  
-*Data from 73 trending reports*
+*Last updated: 2026-12-07T21:01:19.087Z*  
+*Data from 74 trending reports*

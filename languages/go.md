@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 364
+- **Total Repositories**: 366
 - **First Seen**: 2026-07-31
-- **Last Updated**: 2026-12-06
+- **Last Updated**: 2026-12-07
 
 ---
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,376 | 2026-08-01 | 30 |
+| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,502 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [restic/restic](../repos/restic/restic.md) | ⭐ 37,750 | 2026-08-03 | 5 |
+| [XTLS/Xray-core](../repos/XTLS/Xray-core.md) | ⭐ 43,374 | 2026-08-02 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/osv.dev](../repos/google/osv.dev.md) | ⭐ 3,117 | 2026-08-05 | 2 |
+| [bettercap/bettercap](../repos/bettercap/bettercap.md) | ⭐ 20,426 | 2026-08-03 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [coder/coder](../repos/coder/coder.md) | ⭐ 17,575 | 2026-08-06 | 9 |
+| [SagerNet/sing-box](../repos/SagerNet/sing-box.md) | ⭐ 40,679 | 2026-08-03 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [henrygd/beszel](../repos/henrygd/beszel.md) | ⭐ 27,914 | 2026-08-10 | 8 |
+| [k3s-io/k3s](../repos/k3s-io/k3s.md) | ⭐ 34,710 | 2026-08-05 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-telemetry/opentelemetry-collector](../repos/open-telemetry/opentelemetry-collector.md) | ⭐ 7,837 | 2026-08-22 | 5 |
+| [google/osv.dev](../repos/google/osv.dev.md) | ⭐ 3,122 | 2026-08-05 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Armur-Ai/Pentest-Swarm-AI](../repos/Armur-Ai/Pentest-Swarm-AI.md) | ⭐ 3,438 | 2026-08-25 | 7 |
+| [TecharoHQ/anubis](../repos/TecharoHQ/anubis.md) | ⭐ 24,674 | 2026-08-10 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jaegertracing/jaeger](../repos/jaegertracing/jaeger.md) | ⭐ 23,489 | 2026-09-03 | 4 |
+| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,119 | 2026-08-11 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GopeedLab/gopeed](../repos/GopeedLab/gopeed.md) | ⭐ 29,019 | 2026-09-06 | 23 |
+| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 29,916 | 2026-08-12 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [guohuiyuan/go-music-dl](../repos/guohuiyuan/go-music-dl.md) | ⭐ 7,161 | 2026-09-20 | 9 |
+| [fluxcd/flux2](../repos/fluxcd/flux2.md) | ⭐ 8,588 | 2026-08-19 | 4 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [google-gemini/gemini-api-cli](../repos/google-gemini/gemini-api-cli.md) | ⭐ 469 | 2026-11-07 | An (experimental) CLI for the Gemini API |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,138 | 2026-11-09 | Secure, Fast, and Extensible Sandbox runtime for AI agents. |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [vernette/warpscout](../repos/vernette/warpscout.md) | ⭐ 645 | 2026-11-13 | 🛰️ Cloudflare WARP endpoint scanner - find working endpoints over wg&#x2F;awg&#x2F;masque and see the exit... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [trustwallet/assets](../repos/trustwallet/assets.md) | ⭐ 5,416 | 2026-11-15 | A comprehensive, up-to-date collection of information about several thousands (!) of crypto tokens. |
 
 
 ---
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,376 | 2026-08-01 | 30 |
+| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,502 | 2026-08-01 | 31 |
 | [golang/go](../repos/golang/go.md) | ⭐ 140,079 | 2026-07-31 | 21 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 129,259 | 2026-08-04 | 17 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
@@ -118,9 +118,9 @@
 | [multica-ai/multica](../repos/multica-ai/multica.md) | 45 | ⭐ 59,239 | 2026-08-01 | 2026-12-05 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 41 | ⭐ 8,749 | 2026-08-02 | 2026-12-03 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 33 | ⭐ 35,696 | 2026-08-06 | 2026-12-04 |
+| [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 31 | ⭐ 29,358 | 2026-08-04 | 2026-12-03 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
-| [ollama/ollama](../repos/ollama/ollama.md) | 30 | ⭐ 189,376 | 2026-08-01 | 2026-12-06 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 25 | ⭐ 58,366 | 2026-08-20 | 2026-12-05 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.212Z*
+*Last updated: 2026-12-07T21:01:15.888Z*

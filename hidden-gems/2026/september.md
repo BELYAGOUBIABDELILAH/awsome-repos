@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 192
+**Gems Found**: 174
 
 ---
 
@@ -91,27 +91,7 @@
 
 ---
 
-### 5. [feigeCode&#x2F;navop](../../repos/feigeCode/navop.md)
-
-**A native, all-in-one workspace for databases, SSH, SFTP, terminals, remote desktop, monitoring, and AI.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,709 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 79/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 10, 2026 |
-
-**Why it's a gem**: High growth velocity (+54 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/feigeCode/navop.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;feigeCode&#x2F;navop)
-
----
-
-### 6. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
+### 5. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
 
 **The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0&#x2F;query. Public beta.**
 
@@ -131,27 +111,27 @@
 
 ---
 
-### 7. [yyjeqhc&#x2F;webcodex](../../repos/yyjeqhc/webcodex.md)
+### 6. [feigeCode&#x2F;navop](../../repos/feigeCode/navop.md)
 
-**Give cloud AI agents a real development environment on your own machines.**
+**A native, all-in-one workspace for databases, SSH, SFTP, terminals, remote desktop, monitoring, and AI.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1,627 |
+| ⭐ **Stars** | 1,709 |
 | 💻 **Language** | Rust |
 | 🏆 **Gem Score** | 78/100 |
 | 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 19, 2026 |
+| 📅 **First Seen** | Sep 10, 2026 |
 
-**Why it's a gem**: High growth velocity (+137 stars&#x2F;day) • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+54 stars&#x2F;day) • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/yyjeqhc/webcodex.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;yyjeqhc&#x2F;webcodex)
+[View Passport](../../repos/feigeCode/navop.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;feigeCode&#x2F;navop)
 
 ---
 
-### 8. [TNT-Likely&#x2F;PanWatch](../../repos/TNT-Likely/PanWatch.md)
+### 7. [TNT-Likely&#x2F;PanWatch](../../repos/TNT-Likely/PanWatch.md)
 
 **盯盘侠 PanWatch · 自托管 AI 盯盘助手，集成 TradingAgents 多 Agent 投资决策 | A股&#x2F;港股&#x2F;美股实时监控、持仓管理、智能分析、全渠道推送**
 
@@ -168,6 +148,26 @@
 **Best for**: 
 
 [View Passport](../../repos/TNT-Likely/PanWatch.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;TNT-Likely&#x2F;PanWatch)
+
+---
+
+### 8. [yyjeqhc&#x2F;webcodex](../../repos/yyjeqhc/webcodex.md)
+
+**Give cloud AI agents a real development environment on your own machines.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,627 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 77/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+137 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/yyjeqhc/webcodex.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;yyjeqhc&#x2F;webcodex)
 
 ---
 
@@ -231,27 +231,7 @@
 
 ---
 
-### 12. [Sumanth077&#x2F;Hands-On-AI-Engineering](../../repos/Sumanth077/Hands-On-AI-Engineering.md)
-
-**A curated collection of practical AI projects implementing OCR systems, RAG, AI agents, and other AI use cases.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,360 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 74/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 4, 2026 |
-
-**Why it's a gem**: High growth velocity (+60 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/Sumanth077/Hands-On-AI-Engineering.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Sumanth077&#x2F;Hands-On-AI-Engineering)
-
----
-
-### 13. [aipoch&#x2F;open-science](../../repos/aipoch/open-science.md)
+### 12. [aipoch&#x2F;open-science](../../repos/aipoch/open-science.md)
 
 **The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python&#x2F;R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.**
 
@@ -271,7 +251,7 @@
 
 ---
 
-### 14. [crivion&#x2F;laranode](../../repos/crivion/laranode.md)
+### 13. [crivion&#x2F;laranode](../../repos/crivion/laranode.md)
 
 **Free Hosting Panel - Easily manage your VPS&#x2F;dedicated machine with Laranode (a cPanel&#x2F;Plesk alternative) **
 
@@ -291,7 +271,7 @@
 
 ---
 
-### 15. [nab138&#x2F;iloader](../../repos/nab138/iloader.md)
+### 14. [nab138&#x2F;iloader](../../repos/nab138/iloader.md)
 
 **User friendly sideloader**
 
@@ -311,7 +291,7 @@
 
 ---
 
-### 16. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 15. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
 
 **Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
 
@@ -331,27 +311,7 @@
 
 ---
 
-### 17. [FB208&#x2F;OpenBidKit_Yibiao](../../repos/FB208/OpenBidKit_Yibiao.md)
-
-**开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,854 |
-| 💻 **Language** | JavaScript |
-| 🏆 **Gem Score** | 72/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Aug 25, 2026 |
-
-**Why it's a gem**: High growth velocity (+46 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/FB208/OpenBidKit_Yibiao.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;FB208&#x2F;OpenBidKit_Yibiao)
-
----
-
-### 18. [raine&#x2F;workmux](../../repos/raine/workmux.md)
+### 16. [raine&#x2F;workmux](../../repos/raine/workmux.md)
 
 **git worktrees + tmux windows for zero-friction parallel dev**
 
@@ -371,7 +331,7 @@
 
 ---
 
-### 19. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
+### 17. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
 
 **Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
 
@@ -391,7 +351,7 @@
 
 ---
 
-### 20. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
+### 18. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
 
 **洛雪音乐源**
 
@@ -411,6 +371,46 @@
 
 ---
 
+### 19. [jihe520&#x2F;MathModelAgent](../../repos/jihe520/MathModelAgent.md)
+
+**🤖📐专为数学建模设计的 Agent &amp; skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 5,328 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 71/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 4, 2026 |
+
+**Why it's a gem**: High growth velocity (+370 stars&#x2F;day) • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/jihe520/MathModelAgent.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;jihe520&#x2F;MathModelAgent)
+
+---
+
+### 20. [getopenscreen&#x2F;openscreen](../../repos/getopenscreen/openscreen.md)
+
+**Record your screen, ship a demo. Free and open-source, GPU-accelerated, no watermarks, no subscriptions. Windows, macOS, Linux. Actively maintained.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,645 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 71/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 7, 2026 |
+
+**Why it's a gem**: High growth velocity (+82 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/getopenscreen/openscreen.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;getopenscreen&#x2F;openscreen)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-06T21:01:05.213Z*  
+*Generated: 2026-12-07T21:01:23.837Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

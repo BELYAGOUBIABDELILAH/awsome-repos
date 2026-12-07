@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 7,935 |
-| **Forks** | 🍴 1,533 |
-| **Trending Days** | 24 |
+| **Stars** | ⭐ 7,938 |
+| **Forks** | 🍴 1,532 |
+| **Trending Days** | 25 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 24
+- **Trending Days**: 25
 - **Longest Streak**: 17 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:02.382Z*  
-*Data from 24 trending reports*
+*Last updated: 2026-12-07T21:01:19.452Z*  
+*Data from 25 trending reports*

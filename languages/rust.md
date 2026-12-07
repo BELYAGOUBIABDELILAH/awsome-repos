@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 254
+- **Total Repositories**: 256
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-05
 
@@ -16,19 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 70,748 | 2026-08-05 | 14 |
+| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 11,615 | 2026-08-20 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [donutbrowser/donutbrowser](../repos/donutbrowser/donutbrowser.md) | ⭐ 4,790 | 2026-12-05 | 2 |
+| [trymirai/uzu](../repos/trymirai/uzu.md) | ⭐ 3,572 | 2026-10-21 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [donutbrowser/donutbrowser](../repos/donutbrowser/donutbrowser.md) | ⭐ 4,873 | 2026-12-05 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 638 | 2026-12-07 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [storytold/photocraft](../repos/storytold/photocraft.md) | ⭐ 83,532 | 2026-12-07 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [serde-rs/serde](../repos/serde-rs/serde.md) | ⭐ 11,056 | 2026-11-07 | Serialization framework for Rust |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Universal-Debloater-Alliance/universal-android-debloater-next-generation](../repos/Universal-Debloater-Alliance/universal-android-debloater-next-generation.md) | ⭐ 10,027 | 2026-11-09 | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your ... |
@@ -56,6 +62,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [antithesishq/bombadil](../repos/antithesishq/bombadil.md) | ⭐ 2,696 | 2026-11-15 | Property-based testing for web and terminal UIs |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [lapce/lapce](../repos/lapce/lapce.md) | ⭐ 39,068 | 2026-11-16 | Lightning-fast and Powerful Code Editor written in Rust |
 
 
 ---
@@ -71,6 +80,7 @@
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 104,032 | 2026-08-09 | 25 |
 | [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 96,635 | 2026-08-11 | 10 |
 | [astral-sh/uv](../repos/astral-sh/uv.md) | ⭐ 92,198 | 2026-07-31 | 11 |
+| [storytold/photocraft](../repos/storytold/photocraft.md) | ⭐ 83,532 | 2026-12-07 | 1 |
 | [tauri-apps/tauri](../repos/tauri-apps/tauri.md) | ⭐ 76,500 | 2026-07-30 | 3 |
 | [unionlabs/union](../repos/unionlabs/union.md) | ⭐ 73,859 | 2026-08-15 | 1 |
 | [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 70,748 | 2026-08-05 | 14 |
@@ -83,7 +93,6 @@
 | [astral-sh/ruff](../repos/astral-sh/ruff.md) | ⭐ 51,270 | 2026-08-12 | 8 |
 | [herdrdev/herdr](../repos/herdrdev/herdr.md) | ⭐ 49,394 | 2026-11-03 | 2 |
 | [bevyengine/bevy](../repos/bevyengine/bevy.md) | ⭐ 48,449 | 2026-08-28 | 3 |
-| [helix-editor/helix](../repos/helix-editor/helix.md) | ⭐ 46,418 | 2026-08-28 | 2 |
 
 ---
 
@@ -209,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.257Z*
+*Last updated: 2026-12-07T21:01:15.952Z*

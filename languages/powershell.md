@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 68
+- **Total Repositories**: 69
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-21
 
@@ -16,25 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,637 | 2026-08-01 | 80 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,640 | 2026-08-01 | 81 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MicrosoftDocs/PowerShell-Docs](../repos/MicrosoftDocs/PowerShell-Docs.md) | ⭐ 2,590 | 2026-08-04 | 14 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,664 | 2026-08-01 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [secretGeek/AwesomeCSV](../repos/secretGeek/AwesomeCSV.md) | ⭐ 962 | 2026-09-24 | 5 |
+| [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | ⭐ 1,762 | 2026-08-03 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,391 | 2026-10-29 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,468 | 2026-11-05 | 12 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 517 | 2026-11-06 | 6 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) | ⭐ 51 | 2026-11-22 | 12 |
+| [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,094 | 2026-12-07 | 1 |
 
 
 ---
@@ -44,6 +35,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) | ⭐ 51 | 2026-11-22 | Windows-friendly Zapret 2 bundle with familiar batch launchers |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,094 | 2026-12-07 | EhTagTranslation 项目的翻译数据。 |
 
 
 ---
@@ -56,7 +50,7 @@
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,468 | 2026-11-05 | 12 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,077 | 2026-08-02 | 20 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,637 | 2026-08-01 | 80 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,640 | 2026-08-01 | 81 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,323 | 2026-09-02 | 34 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
@@ -79,13 +73,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 80 | ⭐ 13,637 | 2026-08-01 | 2026-12-06 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 81 | ⭐ 13,640 | 2026-08-01 | 2026-12-07 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 65 | ⭐ 959 | 2026-08-01 | 2026-12-03 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 49 | ⭐ 8,707 | 2026-08-01 | 2026-12-04 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 40 | ⭐ 2,839 | 2026-08-11 | 2026-12-05 |
-| [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 37 | ⭐ 1,727 | 2026-08-03 | 2026-11-14 |
+| [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 34 | ⭐ 11,323 | 2026-09-02 | 2026-12-03 |
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 32 | ⭐ 1,660 | 2026-08-01 | 2026-12-03 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 33 | ⭐ 1,664 | 2026-08-01 | 2026-12-07 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | 29 | ⭐ 3,576 | 2026-08-01 | 2026-11-12 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | 29 | ⭐ 6,178 | 2026-08-01 | 2026-11-11 |
 | [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 28 | ⭐ 1,586 | 2026-08-01 | 2026-11-18 |
@@ -162,7 +156,8 @@
 - [auto-yui-patch/fiddler-everywhere-patch-automated](../repos/auto-yui-patch/fiddler-everywhere-patch-automated.md) - Want Fiddler Everywhere Enterprise for Free? Then Patch it! Patch any version Automatically!
 - [Azure/Azure-Landing-Zones](../repos/Azure/Azure-Landing-Zones.md) - Azure Landing Zones documentation
 - [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) - Windows-friendly Zapret 2 bundle with familiar batch launchers
+- [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) - EhTagTranslation 项目的翻译数据。
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.246Z*
+*Last updated: 2026-12-07T21:01:15.937Z*

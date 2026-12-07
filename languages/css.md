@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 80
+- **Total Repositories**: 81
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-03
 
@@ -16,13 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,493 | 2026-08-01 | 20 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,502 | 2026-08-01 | 67 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | ⭐ 927 | 2026-08-01 | 41 |
+| [missing-semester/missing-semester](../repos/missing-semester/missing-semester.md) | ⭐ 6,257 | 2026-08-02 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 67,753 | 2026-08-02 | 64 |
+| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,706 | 2026-08-04 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) | ⭐ 2,085 | 2026-12-07 | 1 |
 
 
 ---
@@ -31,7 +34,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [zhuozhiyongde/Advanced-Mathematics-B-2022-PKU](../repos/zhuozhiyongde/Advanced-Mathematics-B-2022-PKU.md) | ⭐ 297 | 2026-11-07 | 北京大学 2022 年高等数学 B 课程资料、笔记、经验 |
+| [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) | ⭐ 2,085 | 2026-12-07 |  |
 
 
 ---
@@ -45,7 +48,7 @@
 | [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,480 | 2026-08-01 | 15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,470 | 2026-08-04 | 35 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
-| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,612 | 2026-08-04 | 5 |
+| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,706 | 2026-08-04 | 6 |
 | [picocss/pico](../repos/picocss/pico.md) | ⭐ 16,847 | 2026-08-08 | 2 |
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
@@ -67,7 +70,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 66 | ⭐ 1,503 | 2026-08-01 | 2026-12-05 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 67 | ⭐ 1,502 | 2026-08-01 | 2026-12-07 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 64 | ⭐ 67,753 | 2026-08-02 | 2026-12-06 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 46 | ⭐ 8,803 | 2026-08-10 | 2026-12-04 |
@@ -162,7 +165,8 @@
 - [OpsiMate/documentation](../repos/OpsiMate/documentation.md) - OpsiMate
 - [NsCDE/NsCDE](../repos/NsCDE/NsCDE.md) - Modern and functional CDE desktop based on FVWM
 - [zhuozhiyongde/Advanced-Mathematics-B-2022-PKU](../repos/zhuozhiyongde/Advanced-Mathematics-B-2022-PKU.md) - 北京大学 2022 年高等数学 B 课程资料、笔记、经验
+- [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) - 
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.188Z*
+*Last updated: 2026-12-07T21:01:15.855Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 194
+- **Total Repositories**: 195
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-06
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,966 | 2026-08-01 | 21 |
+| [ZalithLauncher/ZalithLauncher2](../repos/ZalithLauncher/ZalithLauncher2.md) | ⭐ 2,389 | 2026-08-04 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 67,242 | 2026-08-02 | 27 |
+| [libre-tube/LibreTube](../repos/libre-tube/LibreTube.md) | ⭐ 13,136 | 2026-08-06 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ZalithLauncher/ZalithLauncher2](../repos/ZalithLauncher/ZalithLauncher2.md) | ⭐ 2,380 | 2026-08-04 | 17 |
+| [yairm210/Unciv](../repos/yairm210/Unciv.md) | ⭐ 11,712 | 2026-08-10 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 35,696 | 2026-08-08 | 25 |
+| [PimpinPumpkin/Vela](../repos/PimpinPumpkin/Vela.md) | ⭐ 2,953 | 2026-10-06 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SuperMonster003/AutoJs6](../repos/SuperMonster003/AutoJs6.md) | ⭐ 6,750 | 2026-08-22 | 4 |
+| [ahXN00/OwnTV](../repos/ahXN00/OwnTV.md) | ⭐ 940 | 2026-10-06 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [throneproj/ThroneForAndroid](../repos/throneproj/ThroneForAndroid.md) | ⭐ 1,253 | 2026-10-11 | 7 |
+| [kushagrasinghx/BitChord](../repos/kushagrasinghx/BitChord.md) | ⭐ 8,163 | 2026-10-12 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 4,345 | 2026-10-28 | 11 |
+| [Mahmud0808/TeleDrive](../repos/Mahmud0808/TeleDrive.md) | ⭐ 685 | 2026-10-25 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 7,703 | 2026-11-16 | 17 |
+| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 4,558 | 2026-10-28 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ravindu644/Droidspaces-OSS](../repos/ravindu644/Droidspaces-OSS.md) | ⭐ 3,472 | 2026-11-18 | 3 |
+| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 1,630 | 2026-12-04 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 1,394 | 2026-12-04 | 3 |
+| [romanvht/ByeByeDPI](../repos/romanvht/ByeByeDPI.md) | ⭐ 7,485 | 2026-12-06 | 2 |
 
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.227Z*
+*Last updated: 2026-12-07T21:01:15.911Z*

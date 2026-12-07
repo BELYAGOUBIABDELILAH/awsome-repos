@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | Other |
-| **Stars** | ⭐ 34,786 |
-| **Forks** | 🍴 3,306 |
-| **Trending Days** | 54 |
+| **Stars** | ⭐ 34,868 |
+| **Forks** | 🍴 3,322 |
+| **Trending Days** | 55 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 4, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 54
+- **Trending Days**: 55
 - **Longest Streak**: 10 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:02.097Z*  
-*Data from 54 trending reports*
+*Last updated: 2026-12-07T21:01:18.991Z*  
+*Data from 55 trending reports*

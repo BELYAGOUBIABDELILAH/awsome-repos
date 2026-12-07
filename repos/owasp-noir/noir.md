@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Crystal |
 | **License** | MIT |
-| **Stars** | ⭐ 1,486 |
-| **Forks** | 🍴 164 |
-| **Trending Days** | 13 |
+| **Stars** | ⭐ 1,528 |
+| **Forks** | 🍴 205 |
+| **Trending Days** | 14 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Nov 9, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 13
+- **Trending Days**: 14
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:02.657Z*  
-*Data from 13 trending reports*
+*Last updated: 2026-12-07T21:01:19.873Z*  
+*Data from 14 trending reports*

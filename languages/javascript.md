@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 202
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-11-12
+- **Last Updated**: 2026-12-07
 
 ---
 
@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [node-red/node-red](../repos/node-red/node-red.md) | ⭐ 23,955 | 2026-08-01 | 3 |
+| [OpenAEC-Foundation/open-pdf-studio](../repos/OpenAEC-Foundation/open-pdf-studio.md) | ⭐ 1,476 | 2026-08-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [4ian/GDevelop](../repos/4ian/GDevelop.md) | ⭐ 29,705 | 2026-08-03 | 5 |
+| [react/react](../repos/react/react.md) | ⭐ 252,502 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [WorldFlowAI/everything-claude-code](../repos/WorldFlowAI/everything-claude-code.md) | ⭐ 7,174 | 2026-08-07 | 15 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 105,295 | 2026-08-04 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dataease/SQLBot](../repos/dataease/SQLBot.md) | ⭐ 7,290 | 2026-08-14 | 3 |
+| [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | ⭐ 38,103 | 2026-08-08 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [laoma528/awesome-zhuiju-free](../repos/laoma528/awesome-zhuiju-free.md) | ⭐ 17,673 | 2026-10-15 | 5 |
+| [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,362 | 2026-08-11 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [guoyue2010/lxmusic-](../repos/guoyue2010/lxmusic-.md) | ⭐ 7,426 | 2026-10-18 | 2 |
+| [qist/tvbox](../repos/qist/tvbox.md) | ⭐ 13,704 | 2026-09-14 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [laoma528/awesome-zhuiju-free](../repos/laoma528/awesome-zhuiju-free.md) | ⭐ 17,768 | 2026-10-15 | 6 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [babygoton/WorkDaddy](../repos/babygoton/WorkDaddy.md) | ⭐ 3,660 | 2026-11-07 | WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存&#x2F;快捷提示... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [cobusgreyling/grok-bot-templates](../repos/cobusgreyling/grok-bot-templates.md) | ⭐ 105 | 2026-11-07 | The engineering kit for Grok Bot templates. Spec, Bot Ready score, teams, skills, routines, and a... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,296 | 2026-11-10 | The most comprehensive database of Chinese poetry 🧶最全中华古诗词数据库,  唐宋两朝近一万四千古诗人,  接近5.5万首唐诗加26万宋诗. ... |
@@ -68,6 +65,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [qwdwqfwq/topconf-paper-figure-gallery](../repos/qwdwqfwq/topconf-paper-figure-gallery.md) | ⭐ 1,890 | 2026-11-18 | 3,516 curated Figure 1 &#x2F; teasers from ICLR, ICML, NeurIPS, CVPR, ACL, AAAI (2023-2026), with tier... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [pugarte7/spanish-top-tech-companies](../repos/pugarte7/spanish-top-tech-companies.md) | ⭐ 601 | 2026-11-18 | MCP con las mejores ofertas tech de España, para que tus agentes puedan aplicar por ti de forma a... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [micromatch/picomatch](../repos/micromatch/picomatch.md) | ⭐ 1,353 | 2026-11-19 | Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support ... |
 
 
 ---
@@ -76,13 +79,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [react/react](../repos/react/react.md) | ⭐ 252,553 | 2026-08-04 | 8 |
+| [react/react](../repos/react/react.md) | ⭐ 252,502 | 2026-08-04 | 9 |
 | [facebook/react](../repos/facebook/react.md) | ⭐ 219,500 | 2026-07-30 | 3 |
 | [Snailclimb/JavaGuide](../repos/Snailclimb/JavaGuide.md) | ⭐ 158,907 | 2026-08-06 | 4 |
 | [airbnb/javascript](../repos/airbnb/javascript.md) | ⭐ 148,139 | 2026-08-12 | 2 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 143,756 | 2026-07-30 | 15 |
 | [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 122,627 | 2026-08-05 | 40 |
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 103,355 | 2026-08-04 | 23 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 105,295 | 2026-08-04 | 24 |
 | [react/create-react-app](../repos/react/create-react-app.md) | ⭐ 103,296 | 2026-08-06 | 1 |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft/Web-Dev-For-Beginners.md) | ⭐ 96,607 | 2026-08-06 | 3 |
 | [ryanmcdermott/clean-code-javascript](../repos/ryanmcdermott/clean-code-javascript.md) | ⭐ 94,755 | 2026-08-04 | 1 |
@@ -93,7 +96,7 @@
 | [webpack/webpack](../repos/webpack/webpack.md) | ⭐ 65,980 | 2026-08-04 | 4 |
 | [bilawalsidhu/gods-eye-view](../repos/bilawalsidhu/gods-eye-view.md) | ⭐ 65,279 | 2026-08-27 | 16 |
 | [jgraph/drawio-desktop](../repos/jgraph/drawio-desktop.md) | ⭐ 63,817 | 2026-11-04 | 1 |
-| [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,485 | 2026-08-11 | 5 |
+| [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,362 | 2026-08-11 | 6 |
 | [jquery/jquery](../repos/jquery/jquery.md) | ⭐ 60,157 | 2026-10-14 | 16 |
 | [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,296 | 2026-11-10 | 2 |
 
@@ -107,11 +110,11 @@
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
 | [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | 25 | ⭐ 35,669 | 2026-08-02 | 2026-12-03 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | 24 | ⭐ 105,295 | 2026-08-04 | 2026-12-07 |
 | [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | 24 | ⭐ 35,413 | 2026-08-19 | 2026-12-03 |
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | 23 | ⭐ 103,355 | 2026-08-04 | 2026-12-04 |
 | [byoungd/up](../repos/byoungd/up.md) | 22 | ⭐ 70,623 | 2026-08-01 | 2026-11-16 |
+| [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | 20 | ⭐ 38,103 | 2026-08-08 | 2026-12-07 |
 | [michael-denyer/pstack-claude](../repos/michael-denyer/pstack-claude.md) | 20 | ⭐ 5,237 | 2026-10-16 | 2026-12-04 |
-| [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | 19 | ⭐ 34,116 | 2026-08-08 | 2026-11-11 |
 | [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | 19 | ⭐ 69,110 | 2026-08-28 | 2026-11-10 |
 
 ---
@@ -142,6 +145,7 @@
 - [is-a-dev/register](../repos/is-a-dev/register.md) - Grab your own sweet-looking &#39;.is-a.dev&#39; subdomain.
 - [validatorjs/validator.js](../repos/validatorjs/validator.js.md) - String validation
 - [Axorax/awesome-free-apps](../repos/Axorax/awesome-free-apps.md) - Curated list of the best free apps for PC and mobile
+- [OpenAEC-Foundation/open-pdf-studio](../repos/OpenAEC-Foundation/open-pdf-studio.md) - A free, open-source PDF editor for drawings: markup, measuring to scale, quantities, floor plans,...
 - [vernesong/OpenClash](../repos/vernesong/OpenClash.md) - A Clash Client For OpenWrt
 - [webpack/webpack](../repos/webpack/webpack.md) - A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splittin...
 - [greensock/GSAP](../repos/greensock/GSAP.md) - GSAP (GreenSock Animation Platform), a JavaScript animation library for the modern web
@@ -168,7 +172,7 @@
 - [usebruno/bruno](../repos/usebruno/bruno.md) - Opensource IDE For Exploring and Testing API&#39;s (lightweight alternative to Postman&#x2F;Insomnia)
 - [microsoft/monaco-editor](../repos/microsoft/monaco-editor.md) - A browser based code editor
 - [wwebjs/whatsapp-web.js](../repos/wwebjs/whatsapp-web.js.md) - A WhatsApp client library for NodeJS that connects through the WhatsApp Web browser app
-- [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) - Uncensored Open-source alternative to AI video platforms — Free AI image &amp; video generation studi...
+- [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) - Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 800+ models ...
 - [OpenSenseNova/SenseNova-Skills](../repos/OpenSenseNova/SenseNova-Skills.md) - Modular SenseNova skills for building AI-powered office assistants and productivity workflows
 - [jo-inc/camofox-browser](../repos/jo-inc/camofox-browser.md) - Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Dro...
 - [FortAwesome/Font-Awesome](../repos/FortAwesome/Font-Awesome.md) - The iconic SVG, font, and CSS toolkit
@@ -217,8 +221,7 @@
 - [webbrain-one/webbrain](../repos/webbrain-one/webbrain.md) - Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 
 - [openwrt/luci](../repos/openwrt/luci.md) - LuCI - OpenWrt Configuration Interface
 - [FB208/OpenBidKit_Yibiao](../repos/FB208/OpenBidKit_Yibiao.md) - 开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用
-- [fmhy/edit](../repos/fmhy/edit.md) - Make changes to FMHY
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.222Z*
+*Last updated: 2026-12-07T21:01:15.903Z*

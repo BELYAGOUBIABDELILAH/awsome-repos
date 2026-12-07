@@ -78,7 +78,7 @@
 | **Documentation** | Excellent | Comprehensive guides and examples |
 | **Community** | Very Active | 195,138+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Slow | Occasional updates |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -103,5 +103,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:01.626Z*  
+*Last updated: 2026-12-07T21:01:18.237Z*  
 *Data from 9 trending reports*

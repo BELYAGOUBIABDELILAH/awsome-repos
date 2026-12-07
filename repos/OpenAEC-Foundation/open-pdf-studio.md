@@ -1,6 +1,6 @@
 # OpenAEC-Foundation&#x2F;open-pdf-studio
 
-> An open source PDF viewer&#x2F;editor with it&#39;s own blazing fast rust engine
+> A free, open-source PDF editor for drawings: markup, measuring to scale, quantities, floor plans, review and CAD import, on Windows, macOS, Linux, Android and the web.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;OpenAEC-Foundation&#x2F;open-pdf-studio) 
 
@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | HTML |
+| **Language** | JavaScript |
 | **License** | LGPL-3.0 |
-| **Stars** | ⭐ 1,213 |
-| **Forks** | 🍴 116 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 1,476 |
+| **Forks** | 🍴 151 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Nov 12, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in HTML or aec*
+*Similar: Check repositories in JavaScript or aec*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in HTML
+- Check similar projects in JavaScript
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:02.285Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-07T21:01:19.296Z*  
+*Data from 8 trending reports*

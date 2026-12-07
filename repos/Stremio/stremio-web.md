@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | JavaScript |
+| **Language** | TypeScript |
 | **License** | GPL-2.0 |
-| **Stars** | ⭐ 14,426 |
-| **Forks** | 🍴 1,644 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 15,887 |
+| **Forks** | 🍴 1,896 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #18 |
 
 | **First Seen** | Aug 29, 2026 |
-| **Last Seen** | Oct 7, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in JavaScript or hacktoberfest*
+*Similar: Check repositories in TypeScript or hacktoberfest*
 
 ---
 
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #18
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 2 days
 
 ---
@@ -73,7 +73,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -82,15 +82,15 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in JavaScript
+- Check similar projects in TypeScript
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 85&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: Peak: #18
 
 
 ---
 
-*Last updated: 2026-12-06T21:01:03.635Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-07T21:01:21.343Z*  
+*Data from 6 trending reports*

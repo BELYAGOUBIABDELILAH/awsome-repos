@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 54
+- **Total Repositories**: 55
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-09
 
@@ -16,19 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,857 | 2026-08-01 | 93 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,855 | 2026-08-01 | 94 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [operately/operately](../repos/operately/operately.md) | ⭐ 631 | 2026-08-02 | 16 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,492 | 2026-08-01 | 65 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,362 | 2026-08-02 | 93 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,365 | 2026-08-02 | 94 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,315 | 2026-08-03 | 74 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,219 | 2026-08-02 | 66 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [harmont-dev/hyper](../repos/harmont-dev/hyper.md) | ⭐ 284 | 2026-12-06 | 1 |
+| [hexlet-codebattle/codebattle](../repos/hexlet-codebattle/codebattle.md) | ⭐ 909 | 2026-12-05 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [harmont-dev/hyper](../repos/harmont-dev/hyper.md) | ⭐ 287 | 2026-12-06 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [wanderer-industries/wanderer](../repos/wanderer-industries/wanderer.md) | ⭐ 81 | 2026-12-07 | 1 |
 
 
 ---
@@ -46,10 +52,13 @@
 | [AFK-surf/Comma](../repos/AFK-surf/Comma.md) | ⭐ 814 | 2026-11-30 | Best free &amp; open source super agent. Always-on, proactive, sessionless. Browser, computer use, fi... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [hexlet-codebattle/codebattle](../repos/hexlet-codebattle/codebattle.md) | ⭐ 908 | 2026-12-05 | Codebattle - Game for programmers, where you solved algorithmic problems with other players in re... |
+| [hexlet-codebattle/codebattle](../repos/hexlet-codebattle/codebattle.md) | ⭐ 909 | 2026-12-05 | Codebattle - Game for programmers, where you solved algorithmic problems with other players in re... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [harmont-dev/hyper](../repos/harmont-dev/hyper.md) | ⭐ 284 | 2026-12-06 | Distributed Firecracker VM Orchestrator written in Elixir |
+| [harmont-dev/hyper](../repos/harmont-dev/hyper.md) | ⭐ 287 | 2026-12-06 | Distributed Firecracker VM Orchestrator written in Elixir |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [wanderer-industries/wanderer](../repos/wanderer-industries/wanderer.md) | ⭐ 81 | 2026-12-07 | #1 EVE Online Mapper |
 
 
 ---
@@ -60,16 +69,16 @@
 |------------|-------|------------|---------------|
 | [anoma/anoma](../repos/anoma/anoma.md) | ⭐ 33,620 | 2026-09-04 | 4 |
 | [openai/symphony](../repos/openai/symphony.md) | ⭐ 27,756 | 2026-08-01 | 57 |
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,857 | 2026-08-01 | 93 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,855 | 2026-08-01 | 94 |
 | [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,315 | 2026-08-03 | 74 |
 | [h4cc/awesome-elixir](../repos/h4cc/awesome-elixir.md) | ⭐ 13,166 | 2026-09-08 | 1 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,362 | 2026-08-02 | 93 |
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,216 | 2026-08-02 | 65 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,365 | 2026-08-02 | 94 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,219 | 2026-08-02 | 66 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | ⭐ 6,839 | 2026-08-01 | 27 |
 | [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,500 | 2026-08-06 | 8 |
 | [papercups-io/papercups](../repos/papercups-io/papercups.md) | ⭐ 6,113 | 2026-09-21 | 2 |
 | [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 5,985 | 2026-08-05 | 24 |
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,467 | 2026-08-01 | 64 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,492 | 2026-08-01 | 65 |
 | [ash-project/ash](../repos/ash-project/ash.md) | ⭐ 2,559 | 2026-09-01 | 23 |
 | [expert-lsp/expert](../repos/expert-lsp/expert.md) | ⭐ 2,048 | 2026-08-01 | 6 |
 | [agentjido/jido](../repos/agentjido/jido.md) | ⭐ 1,932 | 2026-11-19 | 2 |
@@ -85,11 +94,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 93 | ⭐ 26,857 | 2026-08-01 | 2026-12-06 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 93 | ⭐ 9,362 | 2026-08-02 | 2026-12-06 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 94 | ⭐ 26,855 | 2026-08-01 | 2026-12-07 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 94 | ⭐ 9,365 | 2026-08-02 | 2026-12-07 |
 | [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 74 | ⭐ 23,315 | 2026-08-03 | 2026-12-06 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 65 | ⭐ 9,216 | 2026-08-02 | 2026-12-05 |
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 64 | ⭐ 5,467 | 2026-08-01 | 2026-11-16 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 66 | ⭐ 9,219 | 2026-08-02 | 2026-12-07 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 65 | ⭐ 5,492 | 2026-08-01 | 2026-12-07 |
 | [openai/symphony](../repos/openai/symphony.md) | 57 | ⭐ 27,756 | 2026-08-01 | 2026-10-20 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | 27 | ⭐ 6,839 | 2026-08-01 | 2026-11-17 |
 | [open-telemetry/opentelemetry-erlang-contrib](../repos/open-telemetry/opentelemetry-erlang-contrib.md) | 26 | ⭐ 220 | 2026-08-01 | 2026-11-14 |
@@ -154,7 +163,8 @@
 - [AFK-surf/Comma](../repos/AFK-surf/Comma.md) - Best free &amp; open source super agent. Always-on, proactive, sessionless. Browser, computer use, fi...
 - [hexlet-codebattle/codebattle](../repos/hexlet-codebattle/codebattle.md) - Codebattle - Game for programmers, where you solved algorithmic problems with other players in re...
 - [harmont-dev/hyper](../repos/harmont-dev/hyper.md) - Distributed Firecracker VM Orchestrator written in Elixir
+- [wanderer-industries/wanderer](../repos/wanderer-industries/wanderer.md) - #1 EVE Online Mapper
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.205Z*
+*Last updated: 2026-12-07T21:01:15.879Z*

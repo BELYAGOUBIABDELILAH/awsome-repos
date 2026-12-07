@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 116
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-11-18
+- **Last Updated**: 2026-12-07
 
 ---
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,725 | 2026-08-01 | 52 |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,168 | 2026-08-01 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,899 | 2026-08-01 | 65 |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,733 | 2026-08-01 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,038 | 2026-08-01 | 73 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,902 | 2026-08-01 | 66 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,879 | 2026-08-01 | 45 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,070 | 2026-08-01 | 74 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DataDog/dd-trace-rb](../repos/DataDog/dd-trace-rb.md) | ⭐ 420 | 2026-08-01 | 30 |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,880 | 2026-08-01 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [antiwork/gumroad](../repos/antiwork/gumroad.md) | ⭐ 10,270 | 2026-08-01 | 47 |
+| [DataDog/dd-trace-rb](../repos/DataDog/dd-trace-rb.md) | ⭐ 420 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,252 | 2026-08-02 | 54 |
+| [antiwork/gumroad](../repos/antiwork/gumroad.md) | ⭐ 10,273 | 2026-08-01 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,817 | 2026-08-03 | 32 |
+| [rapid7/metasploit-framework](../repos/rapid7/metasploit-framework.md) | ⭐ 39,764 | 2026-08-01 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,594 | 2026-08-04 | 50 |
+| [rails/rails](../repos/rails/rails.md) | ⭐ 59,219 | 2026-08-02 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [forem/forem](../repos/forem/forem.md) | ⭐ 22,837 | 2026-08-04 | 37 |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,275 | 2026-08-02 | 55 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [superiorlu/AITreasureBox](../repos/superiorlu/AITreasureBox.md) | ⭐ 918 | 2026-11-07 | 🤖 Automatically collected AI repos, tools, websites, papers &amp; tutorials. 实用AI百宝箱 💎 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [engineyard/rails_metrics](../repos/engineyard/rails_metrics.md) | ⭐ 250 | 2026-11-09 | Engine for tracking various metrics related to a Rails 3 application |
@@ -79,23 +76,23 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rails/rails](../repos/rails/rails.md) | ⭐ 59,048 | 2026-08-02 | 58 |
+| [rails/rails](../repos/rails/rails.md) | ⭐ 59,219 | 2026-08-02 | 59 |
 | [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,817 | 2026-08-03 | 32 |
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,725 | 2026-08-01 | 52 |
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,162 | 2026-08-01 | 58 |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,733 | 2026-08-01 | 53 |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,168 | 2026-08-01 | 59 |
 | [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,594 | 2026-08-04 | 50 |
-| [rapid7/metasploit-framework](../repos/rapid7/metasploit-framework.md) | ⭐ 39,562 | 2026-08-01 | 42 |
+| [rapid7/metasploit-framework](../repos/rapid7/metasploit-framework.md) | ⭐ 39,764 | 2026-08-01 | 43 |
 | [hashicorp/vagrant](../repos/hashicorp/vagrant.md) | ⭐ 27,231 | 2026-08-05 | 17 |
-| [matteocrippa/awesome-swift](../repos/matteocrippa/awesome-swift.md) | ⭐ 26,364 | 2026-09-27 | 9 |
+| [matteocrippa/awesome-swift](../repos/matteocrippa/awesome-swift.md) | ⭐ 26,412 | 2026-09-27 | 10 |
 | [gitlabhq/gitlabhq](../repos/gitlabhq/gitlabhq.md) | ⭐ 24,565 | 2026-08-01 | 19 |
 | [heartcombo/devise](../repos/heartcombo/devise.md) | ⭐ 24,355 | 2026-09-08 | 5 |
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,899 | 2026-08-01 | 65 |
-| [forem/forem](../repos/forem/forem.md) | ⭐ 22,837 | 2026-08-04 | 37 |
-| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,252 | 2026-08-02 | 54 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,902 | 2026-08-01 | 66 |
+| [forem/forem](../repos/forem/forem.md) | ⭐ 22,837 | 2026-08-04 | 38 |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,275 | 2026-08-02 | 55 |
 | [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 19,167 | 2026-08-02 | 49 |
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,038 | 2026-08-01 | 73 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,070 | 2026-08-01 | 74 |
 | [postalserver/postal](../repos/postalserver/postal.md) | ⭐ 17,009 | 2026-08-04 | 24 |
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,879 | 2026-08-01 | 45 |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,880 | 2026-08-01 | 46 |
 | [CocoaPods/CocoaPods](../repos/CocoaPods/CocoaPods.md) | ⭐ 14,833 | 2026-09-02 | 5 |
 | [neutraltone/awesome-stock-resources](../repos/neutraltone/awesome-stock-resources.md) | ⭐ 14,815 | 2026-09-04 | 11 |
 | [basecamp/kamal](../repos/basecamp/kamal.md) | ⭐ 14,727 | 2026-08-12 | 18 |
@@ -106,14 +103,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [opf/openproject](../repos/opf/openproject.md) | 73 | ⭐ 18,038 | 2026-08-01 | 2026-12-06 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 65 | ⭐ 23,899 | 2026-08-01 | 2026-12-06 |
-| [discourse/discourse](../repos/discourse/discourse.md) | 58 | ⭐ 48,162 | 2026-08-01 | 2026-12-05 |
-| [rails/rails](../repos/rails/rails.md) | 58 | ⭐ 59,048 | 2026-08-02 | 2026-11-18 |
+| [opf/openproject](../repos/opf/openproject.md) | 74 | ⭐ 18,070 | 2026-08-01 | 2026-12-07 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 66 | ⭐ 23,902 | 2026-08-01 | 2026-12-07 |
+| [discourse/discourse](../repos/discourse/discourse.md) | 59 | ⭐ 48,168 | 2026-08-01 | 2026-12-07 |
+| [rails/rails](../repos/rails/rails.md) | 59 | ⭐ 59,219 | 2026-08-02 | 2026-12-07 |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | 55 | ⭐ 19,275 | 2026-08-02 | 2026-12-07 |
 | [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | 54 | ⭐ 5,890 | 2026-08-01 | 2026-12-04 |
 | [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | 54 | ⭐ 1,082 | 2026-08-01 | 2026-12-02 |
-| [docusealco/docuseal](../repos/docusealco/docuseal.md) | 54 | ⭐ 19,252 | 2026-08-02 | 2026-12-06 |
-| [huginn/huginn](../repos/huginn/huginn.md) | 52 | ⭐ 50,725 | 2026-08-01 | 2026-12-06 |
+| [huginn/huginn](../repos/huginn/huginn.md) | 53 | ⭐ 50,733 | 2026-08-01 | 2026-12-07 |
 | [github/explore](../repos/github/explore.md) | 51 | ⭐ 4,978 | 2026-08-09 | 2026-12-06 |
 | [fastlane/fastlane](../repos/fastlane/fastlane.md) | 50 | ⭐ 42,594 | 2026-08-04 | 2026-12-06 |
 
@@ -224,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.255Z*
+*Last updated: 2026-12-07T21:01:15.949Z*

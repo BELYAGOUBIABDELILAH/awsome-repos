@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 161
+- **Total Repositories**: 162
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-17
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,416 | 2026-08-01 | 73 |
+| [HQarroum/docker-android](../repos/HQarroum/docker-android.md) | ⭐ 7,938 | 2026-08-01 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,390 | 2026-08-02 | 14 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,401 | 2026-08-01 | 74 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/oss-fuzz](../repos/google/oss-fuzz.md) | ⭐ 13,004 | 2026-08-04 | 26 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,396 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 3,073 | 2026-08-14 | 9 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,935 | 2026-08-02 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bioconda/bioconda-recipes](../repos/bioconda/bioconda-recipes.md) | ⭐ 1,888 | 2026-08-25 | 5 |
+| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | ⭐ 10,421 | 2026-08-03 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,207 | 2026-08-29 | 19 |
+| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 3,116 | 2026-08-14 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [omacom/omarchy-pkgs](../repos/omacom/omarchy-pkgs.md) | ⭐ 171 | 2026-09-02 | 8 |
+| [google/adk-docs](../repos/google/adk-docs.md) | ⭐ 1,554 | 2026-08-14 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,106 | 2026-10-11 | 11 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,259 | 2026-08-29 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [htr-tech/nexphisher](../repos/htr-tech/nexphisher.md) | ⭐ 4,001 | 2026-11-10 | 3 |
+| [omacom/omarchy-pkgs](../repos/omacom/omarchy-pkgs.md) | ⭐ 172 | 2026-09-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [testssl/testssl.sh](../repos/testssl/testssl.sh.md) | ⭐ 9,326 | 2026-12-04 | 3 |
+| [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [melodic-software/claude-code-plugins](../repos/melodic-software/claude-code-plugins.md) | ⭐ 30 | 2026-11-07 | Claude Code plugin marketplace: repo-agnostic skills, hooks, agents, and MCP servers. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | An open-source Chinese font derived from Fontworks&#39; Klee One. 一款开源中文字体，基于 FONTWORKS 出品字体 Klee One... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [orwa-mahmoud/nightshift](../repos/orwa-mahmoud/nightshift.md) | ⭐ 673 | 2026-11-09 | Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an au... |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,094 | 2026-11-19 |  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [home-assistant/apps](../repos/home-assistant/apps.md) | ⭐ 2,281 | 2026-11-19 | :toolbox: The official Apps repository for Home Assistant |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [hotyue/IP-Sentinel](../repos/hotyue/IP-Sentinel.md) | ⭐ 2,579 | 2026-12-04 | IP-Sentinel 是一款轻量化、模块化的分布式 VPS 资产养护系统，通过地理位置信号锚定与高拟真本土流量注入，精准解决 IP 定位偏移（IP送中）及风控分过高的痛点，并配合 Telegr... |
 
 
 ---
@@ -90,11 +90,12 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 113,950 | 2026-08-07 | 6 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 110,960 | 2026-10-27 | 1 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,416 | 2026-08-01 | 73 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,401 | 2026-08-01 | 74 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,756 | 2026-08-04 | 10 |
+| [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
 | [dockur/windows](../repos/dockur/windows.md) | ⭐ 53,702 | 2026-08-06 | 15 |
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,207 | 2026-08-29 | 19 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,259 | 2026-08-29 | 20 |
 | [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 47,950 | 2026-08-04 | 15 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,408 | 2026-08-20 | 16 |
@@ -104,10 +105,9 @@
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,824 | 2026-08-04 | 17 |
 | [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,434 | 2026-08-07 | 12 |
-| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,798 | 2026-08-02 | 2 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,935 | 2026-08-02 | 3 |
 | [lewagon/dotfiles](../repos/lewagon/dotfiles.md) | ⭐ 21,783 | 2026-08-25 | 1 |
 | [agarrharr/awesome-cli-apps](../repos/agarrharr/awesome-cli-apps.md) | ⭐ 20,681 | 2026-11-04 | 2 |
-| [jnMetaCode/agency-agents-zh](../repos/jnMetaCode/agency-agents-zh.md) | ⭐ 20,046 | 2026-08-12 | 6 |
 
 ---
 
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 73 | ⭐ 96,416 | 2026-08-01 | 2026-12-06 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 74 | ⭐ 96,401 | 2026-08-01 | 2026-12-07 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 30 | ⭐ 2,396 | 2026-08-01 | 2026-12-07 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 30 | ⭐ 3,591 | 2026-08-05 | 2026-12-03 |
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 29 | ⭐ 2,360 | 2026-08-01 | 2026-12-03 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 27 | ⭐ 8,876 | 2026-08-12 | 2026-11-14 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 26 | ⭐ 13,004 | 2026-08-04 | 2026-12-06 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | 22 | ⭐ 29,961 | 2026-09-02 | 2026-12-05 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
-| [omacom/omarchy](../repos/omacom/omarchy.md) | 19 | ⭐ 48,207 | 2026-08-29 | 2026-12-06 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | 20 | ⭐ 48,259 | 2026-08-29 | 2026-12-07 |
 | [itsnotkubrick/3X-UI_KIT](../repos/itsnotkubrick/3X-UI_KIT.md) | 19 | ⭐ 775 | 2026-10-15 | 2026-12-03 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.262Z*
+*Last updated: 2026-12-07T21:01:15.958Z*

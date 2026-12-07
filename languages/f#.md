@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 6
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-06
+- **Last Updated**: 2026-12-07
 
 ---
 
@@ -16,10 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,360 | 2026-08-01 | 54 |
+| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,360 | 2026-08-01 | 55 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fsprojects/Paket](../repos/fsprojects/Paket.md) | ⭐ 2,095 | 2026-08-09 | 21 |
+| [fsprojects/Paket](../repos/fsprojects/Paket.md) | ⭐ 2,095 | 2026-08-09 | 22 |
 
 
 ---
@@ -35,9 +35,9 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,360 | 2026-08-01 | 54 |
+| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,360 | 2026-08-01 | 55 |
 | [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | ⭐ 3,161 | 2026-10-07 | 12 |
-| [fsprojects/Paket](../repos/fsprojects/Paket.md) | ⭐ 2,095 | 2026-08-09 | 21 |
+| [fsprojects/Paket](../repos/fsprojects/Paket.md) | ⭐ 2,095 | 2026-08-09 | 22 |
 | [fsprojects/FAKE](../repos/fsprojects/FAKE.md) | ⭐ 1,327 | 2026-10-26 | 2 |
 | [leafOfTree/WindowTabs](../repos/leafOfTree/WindowTabs.md) | ⭐ 1,034 | 2026-10-25 | 3 |
 | [dotnet/performance](../repos/dotnet/performance.md) | ⭐ 771 | 2026-08-07 | 1 |
@@ -48,8 +48,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | 54 | ⭐ 4,360 | 2026-08-01 | 2026-12-06 |
-| [fsprojects/Paket](../repos/fsprojects/Paket.md) | 21 | ⭐ 2,095 | 2026-08-09 | 2026-12-06 |
+| [dotnet/fsharp](../repos/dotnet/fsharp.md) | 55 | ⭐ 4,360 | 2026-08-01 | 2026-12-07 |
+| [fsprojects/Paket](../repos/fsprojects/Paket.md) | 22 | ⭐ 2,095 | 2026-08-09 | 2026-12-07 |
 | [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | 12 | ⭐ 3,161 | 2026-10-07 | 2026-11-06 |
 | [leafOfTree/WindowTabs](../repos/leafOfTree/WindowTabs.md) | 3 | ⭐ 1,034 | 2026-10-25 | 2026-11-09 |
 | [fsprojects/FAKE](../repos/fsprojects/FAKE.md) | 2 | ⭐ 1,327 | 2026-10-26 | 2026-11-16 |
@@ -68,4 +68,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.208Z*
+*Last updated: 2026-12-07T21:01:15.883Z*

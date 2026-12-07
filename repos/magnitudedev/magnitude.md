@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 9,721 |
-| **Forks** | 🍴 725 |
-| **Trending Days** | 13 |
-| **Peak Rank** | #9 |
+| **Stars** | ⭐ 11,615 |
+| **Forks** | 🍴 903 |
+| **Trending Days** | 14 |
+| **Peak Rank** | #7 |
 
 | **First Seen** | Aug 20, 2026 |
-| **Last Seen** | Dec 4, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -47,11 +47,12 @@
 **Sep 4, 2026** — Rank #9 (+395 ⭐)  
 **Sep 5, 2026** — Rank #14 (+686 ⭐)  
 **Sep 6, 2026** — Rank #11 (+604 ⭐)  
+**Dec 7, 2026** — Rank #7 (+1026 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #9
-- **Trending Days**: 13
+- **Peak Rank**: #7
+- **Trending Days**: 14
 - **Longest Streak**: 4 days
 
 ---
@@ -73,8 +74,8 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
@@ -90,10 +91,10 @@
 #### Metrics
 - **Hidden Gem**: ✓ Yes
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: Top 10 (Peak: #9)
+- **Historical Rank**: Top 10 (Peak: #7)
 
 
 ---
 
-*Last updated: 2026-12-06T21:01:03.364Z*  
-*Data from 13 trending reports*
+*Last updated: 2026-12-07T21:01:20.938Z*  
+*Data from 14 trending reports*

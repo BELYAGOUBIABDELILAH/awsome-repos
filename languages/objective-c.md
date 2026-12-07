@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,018 | 2026-08-01 | 38 |
+| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,842 | 2026-08-02 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aws-amplify/aws-sdk-ios](../repos/aws-amplify/aws-sdk-ios.md) | ⭐ 1,700 | 2026-08-01 | 17 |
+| [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) | ⭐ 797 | 2026-08-02 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,829 | 2026-08-02 | 47 |
+| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,379 | 2026-08-02 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) | ⭐ 796 | 2026-08-02 | 34 |
+| [PojavLauncherTeam/PojavLauncher_iOS](../repos/PojavLauncherTeam/PojavLauncher_iOS.md) | ⭐ 3,300 | 2026-08-02 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,365 | 2026-08-02 | 31 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,962 | 2026-08-03 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Instagram/IGListKit](../repos/Instagram/IGListKit.md) | ⭐ 13,093 | 2026-08-02 | 3 |
+| [CleverTap/clevertap-ios-sdk](../repos/CleverTap/clevertap-ios-sdk.md) | ⭐ 68 | 2026-08-04 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [newmarcel/KeepingYouAwake](../repos/newmarcel/KeepingYouAwake.md) | ⭐ 7,091 | 2026-08-02 | 13 |
+| [NeoFreeBird/app](../repos/NeoFreeBird/app.md) | ⭐ 2,196 | 2026-10-13 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,944 | 2026-08-03 | 35 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [nfzerox/VirtualMacOniPad](../repos/nfzerox/VirtualMacOniPad.md) | ⭐ 2,145 | 2026-10-03 | 16 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [facebookarchive/WebDriverAgent](../repos/facebookarchive/WebDriverAgent.md) | ⭐ 4,262 | 2026-12-05 | 2 |
+| [skopevoj/spoti.pw](../repos/skopevoj/spoti.pw.md) | ⭐ 1,023 | 2026-11-08 | 9 |
 
 
 ---
@@ -52,7 +46,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [skopevoj/spoti.pw](../repos/skopevoj/spoti.pw.md) | ⭐ 1,009 | 2026-11-08 | Liquid Glass UI for the Spotify iOS app, no jailbreak |
+| [skopevoj/spoti.pw](../repos/skopevoj/spoti.pw.md) | ⭐ 1,023 | 2026-11-08 | Liquid Glass UI for the Spotify iOS app, no jailbreak |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [nakst/gf](../repos/nakst/gf.md) | ⭐ 3,541 | 2026-11-09 | A GDB frontend for Lïnux. |
@@ -79,7 +73,7 @@
 | [dcloudio/uni-app](../repos/dcloudio/uni-app.md) | ⭐ 41,600 | 2026-08-12 | 1 |
 | [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) | ⭐ 33,371 | 2026-08-02 | 7 |
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,611 | 2026-08-01 | 63 |
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,829 | 2026-08-02 | 47 |
+| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,842 | 2026-08-02 | 48 |
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,608 | 2026-08-04 | 55 |
 | [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,526 | 2026-08-04 | 24 |
@@ -87,7 +81,7 @@
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
 | [FLEXTool/FLEX](../repos/FLEXTool/FLEX.md) | ⭐ 14,650 | 2026-08-04 | 6 |
 | [marcuswestin/WebViewJavascriptBridge](../repos/marcuswestin/WebViewJavascriptBridge.md) | ⭐ 14,308 | 2026-09-13 | 1 |
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,944 | 2026-08-03 | 35 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,962 | 2026-08-03 | 36 |
 | [ccgus/fmdb](../repos/ccgus/fmdb.md) | ⭐ 13,828 | 2026-08-28 | 2 |
 | [CoderMJLee/MJRefresh](../repos/CoderMJLee/MJRefresh.md) | ⭐ 13,810 | 2026-09-01 | 1 |
 | [eczarny/spectacle](../repos/eczarny/spectacle.md) | ⭐ 13,632 | 2026-09-19 | 1 |
@@ -110,7 +104,7 @@
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 63 | ⭐ 25,611 | 2026-08-01 | 2026-12-05 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | 55 | ⭐ 16,608 | 2026-08-04 | 2026-12-05 |
 | [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 50 | ⭐ 2,046 | 2026-08-08 | 2026-12-05 |
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | 47 | ⭐ 22,829 | 2026-08-02 | 2026-12-06 |
+| [opa334/TrollStore](../repos/opa334/TrollStore.md) | 48 | ⭐ 22,842 | 2026-08-02 | 2026-12-07 |
 | [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 45 | ⭐ 4,514 | 2026-08-05 | 2026-12-04 |
 | [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 41 | ⭐ 679 | 2026-08-04 | 2026-12-04 |
 
@@ -221,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.240Z*
+*Last updated: 2026-12-07T21:01:15.928Z*

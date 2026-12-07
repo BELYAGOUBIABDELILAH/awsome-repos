@@ -1,6 +1,6 @@
 # llm4s&#x2F;llm4s
 
-> Agentic  and LLM Programming in Scala
+> Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and MCP
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;llm4s&#x2F;llm4s) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Scala |
 | **License** | MIT |
-| **Stars** | ⭐ 279 |
-| **Forks** | 🍴 143 |
-| **Trending Days** | 10 |
+| **Stars** | ⭐ 286 |
+| **Forks** | 🍴 159 |
+| **Trending Days** | 11 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 12, 2026 |
-| **Last Seen** | Nov 16, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 10
+- **Trending Days**: 11
 - **Longest Streak**: 2 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 279+ stars, strong contributor base |
+| **Community** | Very Active | 286+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:04.440Z*  
-*Data from 10 trending reports*
+*Last updated: 2026-12-07T21:01:22.610Z*  
+*Data from 11 trending reports*

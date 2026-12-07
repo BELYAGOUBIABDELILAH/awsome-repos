@@ -1,6 +1,6 @@
 # JakeATX&#x2F;llamAmpere
 
-> llama.cpp fork for significantly improved performance on Ampere generation Nvidia cards (especially RTX 3090 &#x2F; 3090 Ti): example: 110+ tok&#x2F;s over a 100K-token generation at temperature 1 for qwen3.8, supporting full 262K ctx. Supports low memory (12gb) configs for 200k+ ctx. 120+ TPS, 3300+ prefill for QFN 3.8.
+> llama.cpp fork for significantly improved performance on Ampere generation cards : 3090 example (temp&#x3D;1):  330TPS (5K prefill) at 100k depth on qwen4 35a3b; 120+ tok&#x2F;s at 100k depth for qwen 27b; Supports low memory (12gb) configs for 200k+ ctx. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;JakeATX&#x2F;llamAmpere) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | MIT |
-| **Stars** | ⭐ 375 |
-| **Forks** | 🍴 43 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 514 |
+| **Forks** | 🍴 65 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 9, 2026 |
-| **Last Seen** | Nov 12, 2026 |
+| **Last Seen** | Dec 7, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-06T21:01:04.790Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-07T21:01:23.152Z*  
+*Data from 3 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 247
+- **Total Repositories**: 249
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-16
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,028 | 2026-08-02 | 16 |
+| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | 2026-08-02 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brunodev85/winlator](../repos/brunodev85/winlator.md) | ⭐ 20,383 | 2026-08-02 | 15 |
+| [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,488 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,469 | 2026-08-02 | 12 |
+| [betaflight/betaflight](../repos/betaflight/betaflight.md) | ⭐ 11,874 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [betaflight/betaflight](../repos/betaflight/betaflight.md) | ⭐ 11,870 | 2026-08-05 | 5 |
+| [radareorg/radare2](../repos/radareorg/radare2.md) | ⭐ 25,596 | 2026-08-05 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [radareorg/radare2](../repos/radareorg/radare2.md) | ⭐ 25,586 | 2026-08-05 | 9 |
+| [duixcom/Duix-Avatar](../repos/duixcom/Duix-Avatar.md) | ⭐ 16,676 | 2026-08-15 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,613 | 2026-08-08 | 6 |
+| [CTCaer/hekate](../repos/CTCaer/hekate.md) | ⭐ 9,095 | 2026-08-16 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [86Box/86Box](../repos/86Box/86Box.md) | ⭐ 5,064 | 2026-08-09 | 6 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 55,250 | 2026-09-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bol-van/zapret2](../repos/bol-van/zapret2.md) | ⭐ 6,636 | 2026-08-16 | 9 |
+| [openssh/openssh-portable](../repos/openssh/openssh-portable.md) | ⭐ 4,212 | 2026-11-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 55,098 | 2026-09-01 | 29 |
+| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 2,723 | 2026-11-19 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-quantum-safe/liboqs](../repos/open-quantum-safe/liboqs.md) | ⭐ 3,201 | 2026-09-04 | 3 |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 1,797 | 2026-12-04 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [meta/zstd](../repos/meta/zstd.md) | ⭐ 28,482 | 2026-11-07 | Zstandard - Fast real-time compression algorithm |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [zeldaret/oot](../repos/zeldaret/oot.md) | ⭐ 5,711 | 2026-11-07 | Decompilation of The Legend of Zelda: Ocarina of Time |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Cisco-Talos/clamav](../repos/Cisco-Talos/clamav.md) | ⭐ 7,667 | 2026-11-14 | ClamAV - Documentation is here: https:&#x2F;&#x2F;docs.clamav.net |
@@ -67,7 +61,7 @@
 | [aircrack-ng/aircrack-ng](../repos/aircrack-ng/aircrack-ng.md) | ⭐ 7,928 | 2026-11-17 | WiFi security auditing tools suite |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 2,571 | 2026-11-19 | A free Windows-compatible Operating System |
+| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 2,723 | 2026-11-19 | A free Windows-compatible Operating System |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ESPARGOS/esp-sdr](../repos/ESPARGOS/esp-sdr.md) | ⭐ 1,417 | 2026-11-28 | ESP-SDR uses the undocumented raw I&#x2F;Q capture functionality of ESP32 family chips to turn them in... |
@@ -76,10 +70,16 @@
 | [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,004 | 2026-12-04 | Open source SDK to build Muse gadgets |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 1,731 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 1,797 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [OISF/suricata](../repos/OISF/suricata.md) | ⭐ 6,987 | 2026-12-05 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Securit... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [tursodatabase/libsql](../repos/tursodatabase/libsql.md) | ⭐ 17,480 | 2026-12-05 | libSQL is a fork of SQLite that is both Open Source, and Open Contributions. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ROCm/hrx-system](../repos/ROCm/hrx-system.md) | ⭐ 189 | 2026-12-05 | HRX: Hip Runtime Extended, and Loom |
 
 
 ---
@@ -91,14 +91,14 @@
 | [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 154,980 | 2026-08-07 | 20 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | ⭐ 140,879 | 2026-08-01 | 26 |
 | [ventoy/Ventoy](../repos/ventoy/Ventoy.md) | ⭐ 80,953 | 2026-08-24 | 6 |
-| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 79,696 | 2026-08-02 | 21 |
+| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | 2026-08-02 | 22 |
 | [redis/redis](../repos/redis/redis.md) | ⭐ 77,519 | 2026-08-04 | 14 |
 | [git/git](../repos/git/git.md) | ⭐ 64,639 | 2026-08-05 | 11 |
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 55,098 | 2026-09-01 | 29 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 55,250 | 2026-09-01 | 30 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | ⭐ 48,774 | 2026-08-07 | 27 |
 | [php/php-src](../repos/php/php-src.md) | ⭐ 41,890 | 2026-08-01 | 28 |
 | [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,613 | 2026-08-08 | 6 |
-| [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,469 | 2026-08-02 | 12 |
+| [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,488 | 2026-08-02 | 13 |
 | [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 35,813 | 2026-08-04 | 10 |
 | [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,019 | 2026-08-03 | 9 |
 | [nginx/nginx](../repos/nginx/nginx.md) | ⭐ 34,343 | 2026-08-02 | 23 |
@@ -117,8 +117,8 @@
 |------------|---------------|-------|------------|-----------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 | ⭐ 18,174 | 2026-08-01 | 2026-12-03 |
 | [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 46 | ⭐ 17,257 | 2026-08-06 | 2026-12-04 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | 30 | ⭐ 55,250 | 2026-09-01 | 2026-12-07 |
 | [madler/zlib](../repos/madler/zlib.md) | 29 | ⭐ 7,326 | 2026-08-07 | 2026-12-03 |
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | 29 | ⭐ 55,098 | 2026-09-01 | 2026-12-06 |
 | [php/php-src](../repos/php/php-src.md) | 28 | ⭐ 41,890 | 2026-08-01 | 2026-12-03 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | 27 | ⭐ 48,774 | 2026-08-07 | 2026-11-17 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | 26 | ⭐ 140,879 | 2026-08-01 | 2026-11-11 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-06T21:01:00.180Z*
+*Last updated: 2026-12-07T21:01:15.841Z*
