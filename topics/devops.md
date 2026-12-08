@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 386
+- **Total Repositories**: 387
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-16
-- **Average Stars**: 14189
+- **Average Stars**: 14262
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,902 | Ruby |  |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,068 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,880 | Ruby |  |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,812 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,694 | Scala |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,903 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,432 | Scala |  |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,900 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,747 | Scala |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,700 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [HQarroum/docker-android](../repos/HQarroum/docker-android.md) | ⭐ 7,938 | Shell |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,820 | Clojure |  |
+| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,411 | Lua |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,427 | Vim Script |  |
+| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,470 | Lua |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vlang/v](../repos/vlang/v.md) | ⭐ 38,201 | V |  |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,834 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | C |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,429 | Vim Script |  |
 
 
 ---
@@ -58,7 +58,7 @@
 | [sherlock-project/sherlock](../repos/sherlock-project/sherlock.md) | ⭐ 110,002 | Python | 2026-08-02 | 10 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | Go | 2026-08-12 | 8 |
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | C | 2026-08-02 | 22 |
-| [moby/moby](../repos/moby/moby.md) | ⭐ 72,358 | Go | 2026-08-04 | 8 |
+| [moby/moby](../repos/moby/moby.md) | ⭐ 72,382 | Go | 2026-08-04 | 9 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | Go | 2026-08-07 | 2 |
 | [ansible/ansible](../repos/ansible/ansible.md) | ⭐ 71,494 | Python | 2026-10-29 | 2 |
 | [git/git](../repos/git/git.md) | ⭐ 64,639 | C | 2026-08-05 | 11 |
@@ -76,28 +76,28 @@
 | [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 32,335 | Rust | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,789 | C# | 1 |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,068 | C# | 1 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,812 | C# | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [MISP/MISP](../repos/MISP/MISP.md) | ⭐ 6,750 | PHP | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,902 | Ruby | 3 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,903 | Ruby | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [spree/spree](../repos/spree/spree.md) | ⭐ 15,880 | Ruby | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,890 | Ruby | 3 |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,900 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,694 | Scala | 6 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,700 | Scala | 7 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,432 | Scala | 1 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,747 | Scala | 6 |
 
 ---
 
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-08](../archive/2026/12/2026-12-08.md)
+- 31 repositories trending
+- Top: moby&#x2F;moby
+
 ### [2026-12-07](../archive/2026/12/2026-12-07.md)
 - 32 repositories trending
 - Top: obsproject&#x2F;obs-studio
@@ -171,15 +175,15 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 108 days | 2026-08-01 | 2026-12-07 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 102 days | 2026-08-01 | 2026-12-07 |
-| [vlang/v](../repos/vlang/v.md) | 101 days | 2026-08-01 | 2026-12-07 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 94 days | 2026-08-02 | 2026-12-07 |
-| [joernio/joern](../repos/joernio/joern.md) | 84 days | 2026-08-01 | 2026-12-07 |
-| [vim/vim](../repos/vim/vim.md) | 80 days | 2026-08-01 | 2026-12-07 |
+| [apache/spark](../repos/apache/spark.md) | 109 days | 2026-08-01 | 2026-12-08 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 103 days | 2026-08-01 | 2026-12-08 |
+| [vlang/v](../repos/vlang/v.md) | 102 days | 2026-08-01 | 2026-12-08 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 95 days | 2026-08-02 | 2026-12-08 |
+| [joernio/joern](../repos/joernio/joern.md) | 85 days | 2026-08-01 | 2026-12-08 |
+| [vim/vim](../repos/vim/vim.md) | 81 days | 2026-08-01 | 2026-12-08 |
 | [rundeck/rundeck](../repos/rundeck/rundeck.md) | 71 days | 2026-08-02 | 2026-12-05 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 66 days | 2026-08-01 | 2026-12-07 |
-| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | 58 days | 2026-08-02 | 2026-12-07 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 67 days | 2026-08-01 | 2026-12-08 |
+| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | 59 days | 2026-08-02 | 2026-12-08 |
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 days | 2026-08-01 | 2026-12-03 |
 
 ---
@@ -187,7 +191,7 @@
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Go**: 113 repositories (29%)
+- **Go**: 114 repositories (29%)
 - **C**: 43 repositories (11%)
 - **Shell**: 27 repositories (7%)
 - **TypeScript**: 22 repositories (6%)
@@ -310,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.535Z*
+*Last updated: 2026-12-08T21:01:02.625Z*

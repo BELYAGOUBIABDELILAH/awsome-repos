@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | Other |
-| **Stars** | ⭐ 23,902 |
-| **Forks** | 🍴 5,729 |
-| **Trending Days** | 66 |
+| **Stars** | ⭐ 23,903 |
+| **Forks** | 🍴 5,728 |
+| **Trending Days** | 67 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 7, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 66
+- **Trending Days**: 67
 - **Longest Streak**: 19 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:18.457Z*  
-*Data from 66 trending reports*
+*Last updated: 2026-12-08T21:01:04.496Z*  
+*Data from 67 trending reports*

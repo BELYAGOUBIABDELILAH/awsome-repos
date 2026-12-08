@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | Other |
-| **Stars** | ⭐ 78,996 |
-| **Forks** | 🍴 26,129 |
-| **Trending Days** | 29 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 79,068 |
+| **Forks** | 🍴 26,173 |
+| **Trending Days** | 30 |
+| **Peak Rank** | #9 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 7, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 8, 2026** — Rank #9 (+71 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 29
+- **Peak Rank**: #9
+- **Trending Days**: 30
 - **Longest Streak**: 3 days
 
 ---
@@ -70,7 +71,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Good | Well-maintained documentation |
-| **Community** | Very Active | 78,996+ stars, strong contributor base |
+| **Community** | Very Active | 79,068+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -86,10 +87,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: No ranking data
+- **Historical Rank**: Top 10 (Peak: #9)
 
 
 ---
 
-*Last updated: 2026-12-07T21:01:18.885Z*  
-*Data from 29 trending reports*
+*Last updated: 2026-12-08T21:01:04.784Z*  
+*Data from 30 trending reports*

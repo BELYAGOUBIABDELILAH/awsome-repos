@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 161
+- **Total Repositories**: 162
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-05
 
@@ -16,31 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,217 | 2026-08-01 | 35 |
+| [momenbasel/PureMac](../repos/momenbasel/PureMac.md) | ⭐ 8,376 | 2026-08-04 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [momenbasel/PureMac](../repos/momenbasel/PureMac.md) | ⭐ 8,303 | 2026-08-04 | 13 |
+| [ronitsingh10/FineTune](../repos/ronitsingh10/FineTune.md) | ⭐ 10,403 | 2026-08-22 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frankea/Whisky](../repos/frankea/Whisky.md) | ⭐ 1,216 | 2026-08-08 | 6 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,551 | 2026-09-21 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,279 | 2026-08-12 | 18 |
+| [ChrisMack32/Locus](../repos/ChrisMack32/Locus.md) | ⭐ 747 | 2026-09-27 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ZingerLittleBee/Heeler](../repos/ZingerLittleBee/Heeler.md) | ⭐ 990 | 2026-09-21 | 10 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [ChrisMack32/Locus](../repos/ChrisMack32/Locus.md) | ⭐ 741 | 2026-09-27 | 6 |
+| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 580 | 2026-12-08 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [omacom/try-omarchy](../repos/omacom/try-omarchy.md) | ⭐ 2,925 | 2026-11-08 | Run Omarchy on MacOS without any setup. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [frs0n/GestaltEdit](../repos/frs0n/GestaltEdit.md) | ⭐ 1,234 | 2026-11-11 | iOS 27 MobileGestalt editor |
@@ -68,6 +62,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [gauthierpiarrette/highball](../repos/gauthierpiarrette/highball.md) | ⭐ 2,420 | 2026-11-19 | Run Windows games on Apple Silicon — free, open source, with an open compatibility database that ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [driceroland/Search](../repos/driceroland/Search.md) | ⭐ 4,557 | 2026-11-20 | A small, fast WebKit browser for macOS, by Office Commun. |
 
 
 ---
@@ -90,7 +87,7 @@
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,685 | 2026-08-01 | 4 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,403 | 2026-09-21 | 17 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,551 | 2026-09-21 | 18 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,719 | 2026-11-17 | 16 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,311 | 2026-08-24 | 13 |
@@ -221,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.962Z*
+*Last updated: 2026-12-08T21:01:02.912Z*

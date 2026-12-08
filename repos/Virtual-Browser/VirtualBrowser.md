@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Vue |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 3,320 |
+| **Stars** | ⭐ 3,327 |
 | **Forks** | 🍴 529 |
-| **Trending Days** | 9 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 4 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:19.059Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-08T21:01:04.913Z*  
+*Data from 10 trending reports*

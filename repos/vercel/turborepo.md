@@ -1,6 +1,6 @@
 # vercel&#x2F;turborepo
 
-> Build system optimized for JavaScript and TypeScript, written in Rust
+> The build system for coding agents.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;vercel&#x2F;turborepo) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | MIT |
-| **Stars** | ⭐ 30,988 |
-| **Forks** | 🍴 2,422 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 31,451 |
+| **Forks** | 🍴 2,519 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Aug 23, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-07T21:01:18.857Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-08T21:01:04.764Z*  
+*Data from 4 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 374
+- **Total Repositories**: 377
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,52 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 213,661 | 2026-08-02 | 9 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 118,709 | 2026-08-01 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [3b1b/manim](../repos/3b1b/manim.md) | ⭐ 97,448 | 2026-08-10 | 7 |
+| [jamiepine/voicebox](../repos/jamiepine/voicebox.md) | ⭐ 62,071 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jundot/omlx](../repos/jundot/omlx.md) | ⭐ 24,992 | 2026-08-16 | 9 |
+| [DefectDojo/django-DefectDojo](../repos/DefectDojo/django-DefectDojo.md) | ⭐ 5,371 | 2026-08-04 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [datawhalechina/hello-agents](../repos/datawhalechina/hello-agents.md) | ⭐ 89,195 | 2026-09-02 | 8 |
+| [expo/skills](../repos/expo/skills.md) | ⭐ 4,355 | 2026-08-07 | 56 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [homeassistant-ai/ha-mcp](../repos/homeassistant-ai/ha-mcp.md) | ⭐ 8,339 | 2026-10-26 | 6 |
+| [vinta/awesome-python](../repos/vinta/awesome-python.md) | ⭐ 338,836 | 2026-09-07 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 21,892 | 2026-11-14 | 6 |
+| [virattt/ai-hedge-fund](../repos/virattt/ai-hedge-fund.md) | ⭐ 65,051 | 2026-09-19 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ManimCommunity/manim](../repos/ManimCommunity/manim.md) | ⭐ 43,685 | 2026-11-15 | 3 |
+| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 22,125 | 2026-11-14 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 8,579 | 2026-12-06 | 2 |
+| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 9,926 | 2026-12-06 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 8,440 | 2026-12-06 | 2 |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 9,126 | 2026-12-06 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/graphrag](../repos/microsoft/graphrag.md) | ⭐ 36,952 | 2026-12-07 | 1 |
+| [langbot-app/LangBot](../repos/langbot-app/LangBot.md) | ⭐ 20,067 | 2026-12-07 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [googlecolab/google-colab-cli](../repos/googlecolab/google-colab-cli.md) | ⭐ 2,073 | 2026-11-08 | A CLI for interacting with Google Colab runtimes |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [bradautomates/claude-video](../repos/bradautomates/claude-video.md) | ⭐ 20,229 | 2026-11-08 | Give Claude the ability to watch any video. &#x2F;watch downloads, extracts frames, transcribes, hands... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [BigBodyCobain/Shadowbroker](../repos/BigBodyCobain/Shadowbroker.md) | ⭐ 11,523 | 2026-11-08 | Open-source intelligence for the global theater. Track everything from the corporate&#x2F;private jets... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [SWE-agent/mini-swe-agent](../repos/SWE-agent/mini-swe-agent.md) | ⭐ 10,288 | 2026-11-08 | The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simp... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [dmunozv04/iSponsorBlockTV](../repos/dmunozv04/iSponsorBlockTV.md) | ⭐ 7,105 | 2026-11-11 | SponsorBlock client for all YouTube for TV clients. |
@@ -80,6 +68,18 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Qiskit/qiskit](../repos/Qiskit/qiskit.md) | ⭐ 7,968 | 2026-11-12 | Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [NVIDIA/SkillEvaluator](../repos/NVIDIA/SkillEvaluator.md) | ⭐ 3,655 | 2026-11-12 | Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic over... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [tradermonty/claude-trading-skills](../repos/tradermonty/claude-trading-skills.md) | ⭐ 6,830 | 2026-11-13 | Claude Code skills for equity investors and traders — market analysis, technical charting, econom... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [avenoxai/avenoxbeyin](../repos/avenoxai/avenoxbeyin.md) | ⭐ 453 | 2026-11-13 | Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent c... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [langchain-ai/langgraph](../repos/langchain-ai/langgraph.md) | ⭐ 44,913 | 2026-11-13 | Build resilient agents. |
 
 
 ---
@@ -90,7 +90,7 @@
 |------------|-------|------------|---------------|
 | [public-apis/public-apis](../repos/public-apis/public-apis.md) | ⭐ 495,697 | 2026-08-01 | 11 |
 | [donnemartin/system-design-primer](../repos/donnemartin/system-design-primer.md) | ⭐ 377,251 | 2026-08-03 | 7 |
-| [vinta/awesome-python](../repos/vinta/awesome-python.md) | ⭐ 319,105 | 2026-09-07 | 1 |
+| [vinta/awesome-python](../repos/vinta/awesome-python.md) | ⭐ 338,836 | 2026-09-07 | 2 |
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | 2026-08-08 | 4 |
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 243,012 | 2026-08-01 | 17 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | 1 |
@@ -107,7 +107,7 @@
 | [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | ⭐ 139,731 | 2026-08-01 | 19 |
 | [krahets/hello-algo](../repos/krahets/hello-algo.md) | ⭐ 132,217 | 2026-08-04 | 17 |
 | [browser-use/browser-use](../repos/browser-use/browser-use.md) | ⭐ 120,731 | 2026-08-20 | 10 |
-| [openai/whisper](../repos/openai/whisper.md) | ⭐ 113,019 | 2026-07-31 | 9 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 118,709 | 2026-08-01 | 15 |
 
 ---
 
@@ -115,7 +115,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [expo/skills](../repos/expo/skills.md) | 55 | ⭐ 4,289 | 2026-08-07 | 2026-12-03 |
+| [expo/skills](../repos/expo/skills.md) | 56 | ⭐ 4,355 | 2026-08-07 | 2026-12-08 |
 | [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | 28 | ⭐ 70,466 | 2026-08-15 | 2026-12-03 |
 | [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | 27 | ⭐ 80,166 | 2026-08-01 | 2026-12-03 |
 | [github/spec-kit](../repos/github/spec-kit.md) | 27 | ⭐ 153,674 | 2026-08-14 | 2026-12-03 |
@@ -186,6 +186,7 @@
 - [spesmilo/electrum](../repos/spesmilo/electrum.md) - Electrum Bitcoin Wallet
 - [krahets/hello-algo](../repos/krahets/hello-algo.md) - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C#, JS, Go, Swift, Ru...
 - [github/copilot-cli](../repos/github/copilot-cli.md) - GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal. 
+- [DefectDojo/django-DefectDojo](../repos/DefectDojo/django-DefectDojo.md) - Open-Source Unified Vulnerability Management, DevSecOps &amp; ASPM
 - [roboflow/supervision](../repos/roboflow/supervision.md) - We write your reusable computer vision tools. 💜
 - [Comfy-Org/workflow_templates](../repos/Comfy-Org/workflow_templates.md) - ComfyUI template workflows
 - [mpfaffenberger/code_puppy](../repos/mpfaffenberger/code_puppy.md) - Agentic AI for writing code
@@ -229,8 +230,7 @@
 - [HKUDS/DeepTutor](../repos/HKUDS/DeepTutor.md) - DeepTutor: Lifelong Personalized Tutoring. https:&#x2F;&#x2F;deeptutor.info&#x2F;.
 - [LLMQuant/quant-mind](../repos/LLMQuant/quant-mind.md) - QuantMind is an agent-native knowledge extraction and retrieval framework for quantitative finance.
 - [AWeirdDev/flights](../repos/AWeirdDev/flights.md) - Fast, robust Google Flights scraper (API) for Python. (Probably)
-- [cactus-compute/needle](../repos/cactus-compute/needle.md) - Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, structured extraction a...
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.941Z*
+*Last updated: 2026-12-08T21:01:02.896Z*

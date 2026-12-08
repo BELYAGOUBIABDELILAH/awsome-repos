@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 242
+- **Total Repositories**: 243
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-06
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,271 | 2026-08-02 | 17 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,068 | 2026-08-02 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 78,996 | 2026-08-02 | 29 |
+| [bazelbuild/bazel](../repos/bazelbuild/bazel.md) | ⭐ 26,177 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/Shizuku-API](../repos/RikkaApps/Shizuku-API.md) | ⭐ 2,899 | 2026-08-02 | 11 |
+| [apache/cassandra](../repos/apache/cassandra.md) | ⭐ 10,189 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [adityatandon15/Low-Level-Design-Course](../repos/adityatandon15/Low-Level-Design-Course.md) | ⭐ 1,490 | 2026-08-03 | 10 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,005 | 2026-08-04 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,010 | 2026-08-04 | 28 |
+| [neo4j/neo4j](../repos/neo4j/neo4j.md) | ⭐ 17,544 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,003 | 2026-08-04 | 26 |
+| [quarkusio/quarkus](../repos/quarkusio/quarkus.md) | ⭐ 16,035 | 2026-08-07 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Card-Forge/forge](../repos/Card-Forge/forge.md) | ⭐ 2,958 | 2026-08-16 | 13 |
+| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,351 | 2026-08-08 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jenkinsci/jenkins](../repos/jenkinsci/jenkins.md) | ⭐ 26,857 | 2026-09-01 | 11 |
+| [apache/iceberg](../repos/apache/iceberg.md) | ⭐ 9,474 | 2026-08-12 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/hadoop](../repos/apache/hadoop.md) | ⭐ 15,730 | 2026-09-04 | 2 |
+| [apache/kafka](../repos/apache/kafka.md) | ⭐ 34,468 | 2026-08-12 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [runelite/runelite](../repos/runelite/runelite.md) | ⭐ 5,540 | 2026-09-08 | 2 |
+| [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,563 | 2026-08-22 | 6 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ddd-by-examples/library](../repos/ddd-by-examples/library.md) | ⭐ 5,994 | 2026-11-08 | A comprehensive Domain-Driven Design example with problem space strategic analysis and various ta... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [graphhopper/graphhopper](../repos/graphhopper/graphhopper.md) | ⭐ 6,806 | 2026-11-10 | Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server. |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Aizistral-Studios/No-Chat-Restrictions](../repos/Aizistral-Studios/No-Chat-Restrictions.md) | ⭐ 210 | 2026-11-18 | A Minecraft mod dedicated to removing restrictions around the use of multiplayer features, includ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [apache/polaris](../repos/apache/polaris.md) | ⭐ 2,130 | 2026-11-19 | Apache Polaris, the interoperable, open source catalog for Apache Iceberg |
 
 
 ---
@@ -89,12 +89,12 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 102,317 | 2026-08-03 | 34 |
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,003 | 2026-08-04 | 26 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 78,996 | 2026-08-02 | 29 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,005 | 2026-08-04 | 27 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,068 | 2026-08-02 | 30 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,448 | 2026-08-04 | 16 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
-| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,311 | 2026-08-08 | 12 |
+| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,351 | 2026-08-08 | 13 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,631 | 2026-08-04 | 30 |
 | [google/guava](../repos/google/guava.md) | ⭐ 51,912 | 2026-08-02 | 12 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
@@ -102,8 +102,8 @@
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
 | [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,739 | 2026-08-05 | 23 |
 | [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,271 | 2026-08-02 | 17 |
+| [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,563 | 2026-08-22 | 6 |
 | [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,516 | 2026-08-06 | 16 |
-| [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,150 | 2026-08-22 | 5 |
 | [PhilJay/MPAndroidChart](../repos/PhilJay/MPAndroidChart.md) | ⭐ 38,169 | 2026-09-21 | 1 |
 | [alibaba/arthas](../repos/alibaba/arthas.md) | ⭐ 37,526 | 2026-08-28 | 2 |
 | [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,010 | 2026-08-04 | 28 |
@@ -122,8 +122,8 @@
 | [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 33 | ⭐ 12,329 | 2026-08-05 | 2026-12-06 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 31 | ⭐ 14,111 | 2026-08-01 | 2026-12-03 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 30 | ⭐ 4,574 | 2026-08-01 | 2026-12-03 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 30 | ⭐ 79,068 | 2026-08-02 | 2026-12-08 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 30 | ⭐ 52,631 | 2026-08-04 | 2026-12-05 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 29 | ⭐ 78,996 | 2026-08-02 | 2026-12-07 |
 | [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | 28 | ⭐ 37,010 | 2026-08-04 | 2026-12-07 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.899Z*
+*Last updated: 2026-12-08T21:01:02.867Z*

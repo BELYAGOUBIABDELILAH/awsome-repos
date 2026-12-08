@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 202
+- **Total Repositories**: 203
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,25 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenAEC-Foundation/open-pdf-studio](../repos/OpenAEC-Foundation/open-pdf-studio.md) | ⭐ 1,476 | 2026-08-03 | 8 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 106,267 | 2026-08-04 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [react/react](../repos/react/react.md) | ⭐ 252,502 | 2026-08-04 | 9 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 105,295 | 2026-08-04 | 24 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | ⭐ 38,103 | 2026-08-08 | 20 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,362 | 2026-08-11 | 6 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [qist/tvbox](../repos/qist/tvbox.md) | ⭐ 13,704 | 2026-09-14 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [laoma528/awesome-zhuiju-free](../repos/laoma528/awesome-zhuiju-free.md) | ⭐ 17,768 | 2026-10-15 | 6 |
+| [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,871 | 2026-12-08 | 1 |
 
 
 ---
@@ -85,7 +70,7 @@
 | [airbnb/javascript](../repos/airbnb/javascript.md) | ⭐ 148,139 | 2026-08-12 | 2 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 143,756 | 2026-07-30 | 15 |
 | [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 122,627 | 2026-08-05 | 40 |
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 105,295 | 2026-08-04 | 24 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 106,267 | 2026-08-04 | 25 |
 | [react/create-react-app](../repos/react/create-react-app.md) | ⭐ 103,296 | 2026-08-06 | 1 |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft/Web-Dev-For-Beginners.md) | ⭐ 96,607 | 2026-08-06 | 3 |
 | [ryanmcdermott/clean-code-javascript](../repos/ryanmcdermott/clean-code-javascript.md) | ⭐ 94,755 | 2026-08-04 | 1 |
@@ -93,12 +78,12 @@
 | [byoungd/up](../repos/byoungd/up.md) | ⭐ 70,623 | 2026-08-01 | 22 |
 | [expressjs/express](../repos/expressjs/express.md) | ⭐ 69,675 | 2026-08-04 | 5 |
 | [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 69,110 | 2026-08-28 | 19 |
+| [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,871 | 2026-12-08 | 1 |
 | [webpack/webpack](../repos/webpack/webpack.md) | ⭐ 65,980 | 2026-08-04 | 4 |
 | [bilawalsidhu/gods-eye-view](../repos/bilawalsidhu/gods-eye-view.md) | ⭐ 65,279 | 2026-08-27 | 16 |
 | [jgraph/drawio-desktop](../repos/jgraph/drawio-desktop.md) | ⭐ 63,817 | 2026-11-04 | 1 |
 | [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,362 | 2026-08-11 | 6 |
 | [jquery/jquery](../repos/jquery/jquery.md) | ⭐ 60,157 | 2026-10-14 | 16 |
-| [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,296 | 2026-11-10 | 2 |
 
 ---
 
@@ -110,7 +95,7 @@
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
 | [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | 25 | ⭐ 35,669 | 2026-08-02 | 2026-12-03 |
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | 24 | ⭐ 105,295 | 2026-08-04 | 2026-12-07 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | 25 | ⭐ 106,267 | 2026-08-04 | 2026-12-08 |
 | [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | 24 | ⭐ 35,413 | 2026-08-19 | 2026-12-03 |
 | [byoungd/up](../repos/byoungd/up.md) | 22 | ⭐ 70,623 | 2026-08-01 | 2026-11-16 |
 | [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | 20 | ⭐ 38,103 | 2026-08-08 | 2026-12-07 |
@@ -224,4 +209,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.903Z*
+*Last updated: 2026-12-08T21:01:02.869Z*

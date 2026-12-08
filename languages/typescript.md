@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 346
+- **Total Repositories**: 347
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,58 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 61,722 | 2026-08-01 | 24 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | ⭐ 62,184 | 2026-08-01 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-labs-code/design.md](../repos/google-labs-code/design.md.md) | ⭐ 29,695 | 2026-08-01 | 2 |
+| [nrwl/nx](../repos/nrwl/nx.md) | ⭐ 29,520 | 2026-08-02 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CodebuffAI/freebuff](../repos/CodebuffAI/freebuff.md) | ⭐ 14,537 | 2026-08-07 | 8 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 83,347 | 2026-08-10 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 83,094 | 2026-08-10 | 21 |
+| [elastic/kibana](../repos/elastic/kibana.md) | ⭐ 21,419 | 2026-08-15 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TanStack/router](../repos/TanStack/router.md) | ⭐ 15,492 | 2026-08-11 | 2 |
+| [TanStack/query](../repos/TanStack/query.md) | ⭐ 50,893 | 2026-08-22 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [upscayl/upscayl](../repos/upscayl/upscayl.md) | ⭐ 53,972 | 2026-08-14 | 6 |
+| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 91,678 | 2026-08-28 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bookorbit/bookorbit](../repos/bookorbit/bookorbit.md) | ⭐ 7,066 | 2026-08-20 | 4 |
+| [ArnasDon/wacrm](../repos/ArnasDon/wacrm.md) | ⭐ 3,918 | 2026-08-28 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 91,596 | 2026-08-28 | 9 |
+| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 21,435 | 2026-09-13 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ArnasDon/wacrm](../repos/ArnasDon/wacrm.md) | ⭐ 3,830 | 2026-08-28 | 4 |
+| [mattermost/mattermost](../repos/mattermost/mattermost.md) | ⭐ 39,828 | 2026-10-03 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Stremio/stremio-web](../repos/Stremio/stremio-web.md) | ⭐ 15,887 | 2026-08-29 | 6 |
+| [vercel/ai](../repos/vercel/ai.md) | ⭐ 28,447 | 2026-12-08 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Albert-Weasker/niubigeo](../repos/Albert-Weasker/niubigeo.md) | ⭐ 10,135 | 2026-11-08 | Open-source AI brand visibility and competitor reports. Official website: https:&#x2F;&#x2F;niubigeo.ai&#x2F; | ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [kortix-ai/CompanyOS](../repos/kortix-ai/CompanyOS.md) | ⭐ 20,597 | 2026-11-08 | Kortix CompanyOS – the open-source operating system for your company. Multiplayer AI agents, your... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [snarktank/ralph](../repos/snarktank/ralph.md) | ⭐ 22,191 | 2026-11-08 | Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete.  |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [poco-ai/Agentero](../repos/poco-ai/Agentero.md) | ⭐ 1,997 | 2026-11-08 | Unified research workspace for humans &amp; agents — PDF Q&amp;A with citations, Vault, writing. 为人与 Agen... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [arcsin1/oh-my-ppt](../repos/arcsin1/oh-my-ppt.md) | ⭐ 2,458 | 2026-11-08 | Describe what you need — a presentation, lesson, or story — and let the AI build clean, beautiful... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [humanlayer/12-factor-agents](../repos/humanlayer/12-factor-agents.md) | ⭐ 27,048 | 2026-11-08 | What are the principles we can use to build LLM-powered software that is actually good enough to ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [virattt/dexter](../repos/virattt/dexter.md) | ⭐ 27,804 | 2026-11-09 | An autonomous agent for deep financial research |
@@ -80,6 +62,24 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [block/buzz-app](../repos/block/buzz-app.md) | ⭐ 222 | 2026-11-12 | A new desktop&#x2F;web app experience for buzz |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [adewaskar/jarvis](../repos/adewaskar/jarvis.md) | ⭐ 888 | 2026-11-12 | J.A.R.V.I.S for automating your daily tasks using Claude Code |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [shanliuling/dsh-image-gen](../repos/shanliuling/dsh-image-gen.md) | ⭐ 1,469 | 2026-11-12 |  可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generat... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) | ⭐ 18,534 | 2026-11-13 | Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, Deep... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [totec448-spec/chat-on-steroids](../repos/totec448-spec/chat-on-steroids.md) | ⭐ 5,184 | 2026-11-14 | Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact &amp; Resume... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [LodyAI/Lody](../repos/LodyAI/Lody.md) | ⭐ 1,762 | 2026-11-14 | Share coding agents with your team on phone and desktop |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [motiondivision/motion](../repos/motiondivision/motion.md) | ⭐ 35,232 | 2026-11-15 | A modern animation library for React and JavaScript |
 
 
 ---
@@ -120,11 +120,11 @@
 | [stablyai/orca](../repos/stablyai/orca.md) | 28 | ⭐ 158,096 | 2026-08-11 | 2026-12-05 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 24 | ⭐ 61,722 | 2026-08-01 | 2026-12-07 |
+| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 22 | ⭐ 54,008 | 2026-08-07 | 2026-11-17 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | 22 | ⭐ 216,159 | 2026-08-07 | 2026-12-03 |
-| [twentyhq/twenty](../repos/twentyhq/twenty.md) | 22 | ⭐ 61,861 | 2026-08-12 | 2026-12-03 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 22 | ⭐ 83,347 | 2026-08-10 | 2026-12-08 |
 
 ---
 
@@ -169,7 +169,6 @@
 - [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) - A utility-first CSS framework for rapid UI development.
 - [EveryInc/compound-engineering-plugin](../repos/EveryInc/compound-engineering-plugin.md) - Official Compound Engineering plugin for Claude Code, Codex, Cursor, and more
 - [prisma/prisma](../repos/prisma/prisma.md) - Next-generation ORM for Node.js &amp; TypeScript | PostgreSQL, MySQL, MariaDB, SQL Server, SQLite, Mo...
-- [grafana/grafana](../repos/grafana/grafana.md) - The open and composable observability and data visualization platform. Visualize metrics, logs, a...
 - [vuejs/vue](../repos/vuejs/vue.md) - This is the repo for Vue 2. For Vue 3, go to https:&#x2F;&#x2F;github.com&#x2F;vuejs&#x2F;core
 - [reduxjs/redux](../repos/reduxjs/redux.md) - A JS library for predictable global state management
 - [facebook/astryx](../repos/facebook/astryx.md) - An open source design system that&#39;s fully customizable and agent ready
@@ -230,7 +229,8 @@
 - [Jakubantalik/Libraries](../repos/Jakubantalik/Libraries.md) - Collection of effects for React: Border beam, Liquid Gooey
 - [every-app/open-seo](../repos/every-app/open-seo.md) - Open source alternative to Semrush and Ahrefs
 - [documenso/documenso](../repos/documenso/documenso.md) - The Open Source DocuSign Alternative.
+- [vercel-labs/deepsec](../repos/vercel-labs/deepsec.md) - Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.967Z*
+*Last updated: 2026-12-08T21:01:02.916Z*

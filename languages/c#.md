@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,568 | 2026-08-01 | 29 |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,068 | 2026-08-01 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,249 | 2026-08-02 | 28 |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,812 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 18,617 | 2026-08-02 | 29 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,570 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,490 | 2026-08-04 | 26 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,292 | 2026-08-02 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,851 | 2026-08-05 | 18 |
+| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,511 | 2026-08-03 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,433 | 2026-08-06 | 26 |
+| [actions/runner](../repos/actions/runner.md) | ⭐ 6,445 | 2026-08-04 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ggml-org/Llama-Windows](../repos/ggml-org/Llama-Windows.md) | ⭐ 615 | 2026-10-07 | 10 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,488 | 2026-08-04 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 11,567 | 2026-11-04 | 3 |
+| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,446 | 2026-08-06 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [teesofttech/SMSBridge](../repos/teesofttech/SMSBridge.md) | ⭐ 261 | 2026-12-06 | 2 |
+| [NickvisionApps/Parabolic](../repos/NickvisionApps/Parabolic.md) | ⭐ 7,922 | 2026-08-14 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [1848639272/AzurAssistant](../repos/1848639272/AzurAssistant.md) | ⭐ 216 | 2026-12-07 | 1 |
+| [Unity-Technologies/ml-agents](../repos/Unity-Technologies/ml-agents.md) | ⭐ 19,952 | 2026-08-19 | 5 |
 
 
 ---
@@ -89,12 +89,12 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,123 | 2026-08-02 | 51 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,249 | 2026-08-02 | 28 |
-| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,433 | 2026-08-06 | 26 |
-| [files-community/Files](../repos/files-community/Files.md) | ⭐ 46,663 | 2026-08-01 | 18 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,292 | 2026-08-02 | 29 |
+| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,446 | 2026-08-06 | 27 |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,068 | 2026-08-01 | 19 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 40,927 | 2026-08-14 | 10 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,237 | 2026-08-03 | 18 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,568 | 2026-08-01 | 29 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,570 | 2026-08-01 | 30 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,772 | 2026-08-01 | 40 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
 | [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,359 | 2026-08-22 | 7 |
@@ -106,8 +106,8 @@
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,100 | 2026-08-01 | 14 |
 | [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,087 | 2026-08-27 | 13 |
 | [dotnet/maui](../repos/dotnet/maui.md) | ⭐ 23,316 | 2026-08-04 | 5 |
+| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,812 | 2026-08-01 | 30 |
 | [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,808 | 2026-08-01 | 14 |
-| [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,789 | 2026-08-01 | 29 |
 
 ---
 
@@ -116,15 +116,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | 51 | ⭐ 122,123 | 2026-08-02 | 2026-12-04 |
-| [dotnet/skills](../repos/dotnet/skills.md) | 46 | ⭐ 6,457 | 2026-08-03 | 2026-12-05 |
+| [dotnet/skills](../repos/dotnet/skills.md) | 47 | ⭐ 6,511 | 2026-08-03 | 2026-12-08 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 40 | ⭐ 33,772 | 2026-08-01 | 2026-12-04 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 33 | ⭐ 8,057 | 2026-08-02 | 2026-12-06 |
 | [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 31 | ⭐ 13,874 | 2026-08-04 | 2026-12-03 |
-| [bitwarden/server](../repos/bitwarden/server.md) | 29 | ⭐ 20,789 | 2026-08-01 | 2026-12-05 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 29 | ⭐ 38,568 | 2026-08-01 | 2026-12-07 |
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 29 | ⭐ 18,617 | 2026-08-02 | 2026-12-07 |
+| [bitwarden/server](../repos/bitwarden/server.md) | 30 | ⭐ 20,812 | 2026-08-01 | 2026-12-08 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 30 | ⭐ 38,570 | 2026-08-01 | 2026-12-08 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 29 | ⭐ 60,292 | 2026-08-02 | 2026-12-08 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.848Z*
+*Last updated: 2026-12-08T21:01:02.834Z*

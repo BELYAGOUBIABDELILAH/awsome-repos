@@ -1,6 +1,6 @@
 # goharbor&#x2F;harbor
 
-> An open source trusted cloud native registry project that stores, signs, and scans content.
+> Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;goharbor&#x2F;harbor) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 29,577 |
-| **Forks** | 🍴 5,393 |
-| **Trending Days** | 1 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 29,996 |
+| **Forks** | 🍴 5,496 |
+| **Trending Days** | 2 |
+| **Peak Rank** | #15 |
 
 | **First Seen** | Oct 20, 2026 |
-| **Last Seen** | Oct 20, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 8, 2026** — Rank #15 (+22 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Peak Rank**: #15
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +73,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 20&#x2F;100
-- **Historical Rank**: No ranking data
+- **Trending Score**: 35&#x2F;100
+- **Historical Rank**: Peak: #15
 
 
 ---
 
-*Last updated: 2026-12-07T21:01:22.780Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-08T21:01:07.417Z*  
+*Data from 2 trending reports*

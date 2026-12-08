@@ -1,6 +1,6 @@
 # iodefog&#x2F;VipVideo
 
-> 这是一个Mac&#x2F;Windows聚合App，聚合常见电视&#x2F;视频&#x2F;音乐&#x2F;小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等
+> 这是一个Mac&#x2F;Windows聚合App，聚合常见电视&#x2F;视频&#x2F;音乐&#x2F;小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短剧，bilibili、美剧、韩剧、日剧、网易云音乐、腾讯音乐、酷狗音乐、喜马拉雅、起点、七猫、有声小说等
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;iodefog&#x2F;VipVideo) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Objective-C |
 | **License** | MIT |
-| **Stars** | ⭐ 6,379 |
+| **Stars** | ⭐ 6,390 |
 | **Forks** | 🍴 731 |
-| **Trending Days** | 32 |
+| **Trending Days** | 33 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 7, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 32
-- **Longest Streak**: 4 days
+- **Trending Days**: 33
+- **Longest Streak**: 5 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:19.069Z*  
-*Data from 32 trending reports*
+*Last updated: 2026-12-08T21:01:04.920Z*  
+*Data from 33 trending reports*

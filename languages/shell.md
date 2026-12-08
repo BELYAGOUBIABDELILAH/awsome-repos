@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 162
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-11-17
+- **Last Updated**: 2026-12-08
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HQarroum/docker-android](../repos/HQarroum/docker-android.md) | ⭐ 7,938 | 2026-08-01 | 3 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,403 | 2026-08-01 | 75 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,401 | 2026-08-01 | 74 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,402 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,396 | 2026-08-01 | 30 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,963 | 2026-08-02 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,935 | 2026-08-02 | 3 |
+| [openshift/release](../repos/openshift/release.md) | ⭐ 335 | 2026-08-04 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | ⭐ 10,421 | 2026-08-03 | 17 |
+| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,037 | 2026-08-04 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 3,116 | 2026-08-14 | 10 |
+| [google/oss-fuzz](../repos/google/oss-fuzz.md) | ⭐ 13,013 | 2026-08-04 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/adk-docs](../repos/google/adk-docs.md) | ⭐ 1,554 | 2026-08-14 | 4 |
+| [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,259 | 2026-08-29 | 20 |
+| [CachyOS/linux-cachyos](../repos/CachyOS/linux-cachyos.md) | ⭐ 4,994 | 2026-09-14 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [omacom/omarchy-pkgs](../repos/omacom/omarchy-pkgs.md) | ⭐ 172 | 2026-09-02 | 9 |
+| [liuzq2002/Adguard-Home-For-Magisk-Mod](../repos/liuzq2002/Adguard-Home-For-Magisk-Mod.md) | ⭐ 1,804 | 2026-10-01 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
+| [htr-tech/nexphisher](../repos/htr-tech/nexphisher.md) | ⭐ 4,010 | 2026-11-10 | 4 |
 
 
 ---
@@ -55,7 +55,7 @@
 | [orwa-mahmoud/nightshift](../repos/orwa-mahmoud/nightshift.md) | ⭐ 673 | 2026-11-09 | Brainstorm, compare approaches, and agree on a plan and what evidence to collect. Run it as an au... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [htr-tech/nexphisher](../repos/htr-tech/nexphisher.md) | ⭐ 4,001 | 2026-11-10 | Advanced Phishing tool |
+| [htr-tech/nexphisher](../repos/htr-tech/nexphisher.md) | ⭐ 4,010 | 2026-11-10 | Advanced Phishing tool |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ublue-os/bazzite](../repos/ublue-os/bazzite.md) | ⭐ 9,352 | 2026-11-11 | Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets... |
@@ -88,15 +88,15 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [d3/d3](../repos/d3/d3.md) | ⭐ 113,950 | 2026-08-07 | 6 |
+| [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 110,960 | 2026-10-27 | 1 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,401 | 2026-08-01 | 74 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,403 | 2026-08-01 | 75 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,756 | 2026-08-04 | 10 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
 | [dockur/windows](../repos/dockur/windows.md) | ⭐ 53,702 | 2026-08-06 | 15 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,259 | 2026-08-29 | 20 |
-| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 47,950 | 2026-08-04 | 15 |
+| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,037 | 2026-08-04 | 16 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,408 | 2026-08-20 | 16 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | ⭐ 33,123 | 2026-08-02 | 22 |
@@ -105,7 +105,7 @@
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,824 | 2026-08-04 | 17 |
 | [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,434 | 2026-08-07 | 12 |
-| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,935 | 2026-08-02 | 3 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,963 | 2026-08-02 | 4 |
 | [lewagon/dotfiles](../repos/lewagon/dotfiles.md) | ⭐ 21,783 | 2026-08-25 | 1 |
 | [agarrharr/awesome-cli-apps](../repos/agarrharr/awesome-cli-apps.md) | ⭐ 20,681 | 2026-11-04 | 2 |
 
@@ -115,11 +115,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 74 | ⭐ 96,401 | 2026-08-01 | 2026-12-07 |
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 30 | ⭐ 2,396 | 2026-08-01 | 2026-12-07 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 75 | ⭐ 96,403 | 2026-08-01 | 2026-12-08 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 31 | ⭐ 2,402 | 2026-08-01 | 2026-12-08 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 30 | ⭐ 3,591 | 2026-08-05 | 2026-12-03 |
+| [google/oss-fuzz](../repos/google/oss-fuzz.md) | 27 | ⭐ 13,013 | 2026-08-04 | 2026-12-08 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 27 | ⭐ 8,876 | 2026-08-12 | 2026-11-14 |
-| [google/oss-fuzz](../repos/google/oss-fuzz.md) | 26 | ⭐ 13,004 | 2026-08-04 | 2026-12-06 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | 22 | ⭐ 29,961 | 2026-09-02 | 2026-12-05 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.958Z*
+*Last updated: 2026-12-08T21:01:02.908Z*

@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [vim-syntastic/syntastic](../repos/vim-syntastic/syntastic.md) | ⭐ 11,201 | 2026-08-02 | 6 |
 
+*No Vim script repositories trending today*
 
 ---
 
@@ -62,4 +60,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.976Z*
+*Last updated: 2026-12-08T21:01:02.924Z*

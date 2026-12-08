@@ -16,16 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,640 | 2026-08-01 | 81 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,644 | 2026-08-01 | 82 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,664 | 2026-08-01 | 33 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,664 | 2026-08-01 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | ⭐ 1,762 | 2026-08-03 | 38 |
+| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | ⭐ 960 | 2026-08-01 | 66 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,094 | 2026-12-07 | 1 |
+| [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | ⭐ 1,596 | 2026-08-01 | 29 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,072 | 2026-08-02 | 21 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 570 | 2026-11-06 | 7 |
 
 
 ---
@@ -48,9 +54,9 @@
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,468 | 2026-11-05 | 12 |
-| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,077 | 2026-08-02 | 20 |
+| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,072 | 2026-08-02 | 21 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,640 | 2026-08-01 | 81 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,644 | 2026-08-01 | 82 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,323 | 2026-09-02 | 34 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
@@ -73,16 +79,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 81 | ⭐ 13,640 | 2026-08-01 | 2026-12-07 |
-| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 65 | ⭐ 959 | 2026-08-01 | 2026-12-03 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 82 | ⭐ 13,644 | 2026-08-01 | 2026-12-08 |
+| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 66 | ⭐ 960 | 2026-08-01 | 2026-12-08 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 49 | ⭐ 8,707 | 2026-08-01 | 2026-12-04 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 40 | ⭐ 2,839 | 2026-08-11 | 2026-12-05 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 34 | ⭐ 1,664 | 2026-08-01 | 2026-12-08 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 34 | ⭐ 11,323 | 2026-09-02 | 2026-12-03 |
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 33 | ⭐ 1,664 | 2026-08-01 | 2026-12-07 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | 29 | ⭐ 3,576 | 2026-08-01 | 2026-11-12 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | 29 | ⭐ 6,178 | 2026-08-01 | 2026-11-11 |
-| [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 28 | ⭐ 1,586 | 2026-08-01 | 2026-11-18 |
+| [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 29 | ⭐ 1,596 | 2026-08-01 | 2026-12-08 |
 
 ---
 
@@ -160,4 +166,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.937Z*
+*Last updated: 2026-12-08T21:01:02.893Z*

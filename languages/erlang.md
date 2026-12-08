@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 16
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-06
+- **Last Updated**: 2026-12-08
 
 ---
 
@@ -16,13 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,376 | 2026-08-01 | 70 |
+| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,378 | 2026-08-01 | 71 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/couchdb](../repos/apache/couchdb.md) | ⭐ 7,023 | 2026-08-03 | 50 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 16,991 | 2026-08-01 | 95 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [processone/ejabberd](../repos/processone/ejabberd.md) | ⭐ 6,757 | 2026-08-08 | 55 |
+| [WhatsApp/erlfmt](../repos/WhatsApp/erlfmt.md) | ⭐ 471 | 2026-08-01 | 25 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [erlang/rebar3](../repos/erlang/rebar3.md) | ⭐ 1,824 | 2026-08-03 | 9 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ninenines/cowboy](../repos/ninenines/cowboy.md) | ⭐ 7,526 | 2026-08-03 | 26 |
 
 
 ---
@@ -38,18 +44,18 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 16,982 | 2026-08-01 | 94 |
-| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,376 | 2026-08-01 | 70 |
-| [ninenines/cowboy](../repos/ninenines/cowboy.md) | ⭐ 7,522 | 2026-08-03 | 25 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 16,991 | 2026-08-01 | 95 |
+| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,378 | 2026-08-01 | 71 |
+| [ninenines/cowboy](../repos/ninenines/cowboy.md) | ⭐ 7,526 | 2026-08-03 | 26 |
 | [apache/couchdb](../repos/apache/couchdb.md) | ⭐ 7,023 | 2026-08-03 | 50 |
 | [processone/ejabberd](../repos/processone/ejabberd.md) | ⭐ 6,757 | 2026-08-08 | 55 |
-| [erlang/rebar3](../repos/erlang/rebar3.md) | ⭐ 1,826 | 2026-08-03 | 8 |
+| [erlang/rebar3](../repos/erlang/rebar3.md) | ⭐ 1,824 | 2026-08-03 | 9 |
 | [ninenines/ranch](../repos/ninenines/ranch.md) | ⭐ 1,244 | 2026-08-02 | 8 |
 | [ninenines/gun](../repos/ninenines/gun.md) | ⭐ 947 | 2026-08-06 | 2 |
 | [proper-testing/proper](../repos/proper-testing/proper.md) | ⭐ 918 | 2026-08-06 | 7 |
 | [talentdeficit/jsx](../repos/talentdeficit/jsx.md) | ⭐ 699 | 2026-08-02 | 2 |
 | [erlanglab/erlangpl](../repos/erlanglab/erlangpl.md) | ⭐ 547 | 2026-08-10 | 1 |
-| [WhatsApp/erlfmt](../repos/WhatsApp/erlfmt.md) | ⭐ 466 | 2026-08-01 | 24 |
+| [WhatsApp/erlfmt](../repos/WhatsApp/erlfmt.md) | ⭐ 471 | 2026-08-01 | 25 |
 | [ninenines/cowlib](../repos/ninenines/cowlib.md) | ⭐ 298 | 2026-08-02 | 15 |
 | [hexpm/hex_core](../repos/hexpm/hex_core.md) | ⭐ 105 | 2026-08-06 | 2 |
 | [blt/port_compiler](../repos/blt/port_compiler.md) | ⭐ 70 | 2026-08-01 | 28 |
@@ -61,16 +67,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [emqx/emqx](../repos/emqx/emqx.md) | 94 | ⭐ 16,982 | 2026-08-01 | 2026-12-06 |
-| [erlang/otp](../repos/erlang/otp.md) | 70 | ⭐ 12,376 | 2026-08-01 | 2026-12-07 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 95 | ⭐ 16,991 | 2026-08-01 | 2026-12-08 |
+| [erlang/otp](../repos/erlang/otp.md) | 71 | ⭐ 12,378 | 2026-08-01 | 2026-12-08 |
 | [processone/ejabberd](../repos/processone/ejabberd.md) | 55 | ⭐ 6,757 | 2026-08-08 | 2026-12-07 |
 | [apache/couchdb](../repos/apache/couchdb.md) | 50 | ⭐ 7,023 | 2026-08-03 | 2026-12-07 |
 | [blt/port_compiler](../repos/blt/port_compiler.md) | 28 | ⭐ 70 | 2026-08-01 | 2026-12-05 |
-| [ninenines/cowboy](../repos/ninenines/cowboy.md) | 25 | ⭐ 7,522 | 2026-08-03 | 2026-11-12 |
-| [WhatsApp/erlfmt](../repos/WhatsApp/erlfmt.md) | 24 | ⭐ 466 | 2026-08-01 | 2026-09-09 |
+| [ninenines/cowboy](../repos/ninenines/cowboy.md) | 26 | ⭐ 7,526 | 2026-08-03 | 2026-12-08 |
+| [WhatsApp/erlfmt](../repos/WhatsApp/erlfmt.md) | 25 | ⭐ 471 | 2026-08-01 | 2026-12-08 |
 | [ninenines/cowlib](../repos/ninenines/cowlib.md) | 15 | ⭐ 298 | 2026-08-02 | 2026-11-18 |
+| [erlang/rebar3](../repos/erlang/rebar3.md) | 9 | ⭐ 1,824 | 2026-08-03 | 2026-12-08 |
 | [ninenines/ranch](../repos/ninenines/ranch.md) | 8 | ⭐ 1,244 | 2026-08-02 | 2026-08-29 |
-| [erlang/rebar3](../repos/erlang/rebar3.md) | 8 | ⭐ 1,826 | 2026-08-03 | 2026-11-16 |
 
 ---
 
@@ -95,4 +101,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.881Z*
+*Last updated: 2026-12-08T21:01:02.854Z*

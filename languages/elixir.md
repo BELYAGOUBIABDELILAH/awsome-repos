@@ -16,25 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,855 | 2026-08-01 | 94 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,856 | 2026-08-01 | 95 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,492 | 2026-08-01 | 65 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,371 | 2026-08-02 | 95 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,365 | 2026-08-02 | 94 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,220 | 2026-08-02 | 67 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,219 | 2026-08-02 | 66 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,318 | 2026-08-03 | 75 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hexlet-codebattle/codebattle](../repos/hexlet-codebattle/codebattle.md) | ⭐ 909 | 2026-12-05 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [harmont-dev/hyper](../repos/harmont-dev/hyper.md) | ⭐ 287 | 2026-12-06 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [wanderer-industries/wanderer](../repos/wanderer-industries/wanderer.md) | ⭐ 81 | 2026-12-07 | 1 |
+| [OpenFn/lightning](../repos/OpenFn/lightning.md) | ⭐ 336 | 2026-08-23 | 7 |
 
 
 ---
@@ -69,11 +63,11 @@
 |------------|-------|------------|---------------|
 | [anoma/anoma](../repos/anoma/anoma.md) | ⭐ 33,620 | 2026-09-04 | 4 |
 | [openai/symphony](../repos/openai/symphony.md) | ⭐ 27,756 | 2026-08-01 | 57 |
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,855 | 2026-08-01 | 94 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,315 | 2026-08-03 | 74 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,856 | 2026-08-01 | 95 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,318 | 2026-08-03 | 75 |
 | [h4cc/awesome-elixir](../repos/h4cc/awesome-elixir.md) | ⭐ 13,166 | 2026-09-08 | 1 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,365 | 2026-08-02 | 94 |
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,219 | 2026-08-02 | 66 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,371 | 2026-08-02 | 95 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,220 | 2026-08-02 | 67 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | ⭐ 6,839 | 2026-08-01 | 27 |
 | [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,500 | 2026-08-06 | 8 |
 | [papercups-io/papercups](../repos/papercups-io/papercups.md) | ⭐ 6,113 | 2026-09-21 | 2 |
@@ -94,10 +88,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 94 | ⭐ 26,855 | 2026-08-01 | 2026-12-07 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 94 | ⭐ 9,365 | 2026-08-02 | 2026-12-07 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 74 | ⭐ 23,315 | 2026-08-03 | 2026-12-06 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 66 | ⭐ 9,219 | 2026-08-02 | 2026-12-07 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 95 | ⭐ 26,856 | 2026-08-01 | 2026-12-08 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 95 | ⭐ 9,371 | 2026-08-02 | 2026-12-08 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 75 | ⭐ 23,318 | 2026-08-03 | 2026-12-08 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 67 | ⭐ 9,220 | 2026-08-02 | 2026-12-08 |
 | [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 65 | ⭐ 5,492 | 2026-08-01 | 2026-12-07 |
 | [openai/symphony](../repos/openai/symphony.md) | 57 | ⭐ 27,756 | 2026-08-01 | 2026-10-20 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | 27 | ⭐ 6,839 | 2026-08-01 | 2026-11-17 |
@@ -167,4 +161,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.879Z*
+*Last updated: 2026-12-08T21:01:02.853Z*

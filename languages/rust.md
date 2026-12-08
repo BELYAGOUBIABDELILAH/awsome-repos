@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 256
+- **Total Repositories**: 257
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-05
 
@@ -16,19 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 11,615 | 2026-08-20 | 14 |
+| [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 122,566 | 2026-07-30 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [trymirai/uzu](../repos/trymirai/uzu.md) | ⭐ 3,572 | 2026-10-21 | 6 |
+| [vercel/turborepo](../repos/vercel/turborepo.md) | ⭐ 31,451 | 2026-08-02 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [donutbrowser/donutbrowser](../repos/donutbrowser/donutbrowser.md) | ⭐ 4,873 | 2026-12-05 | 3 |
+| [rust-lang/cargo](../repos/rust-lang/cargo.md) | ⭐ 15,899 | 2026-08-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 638 | 2026-12-07 | 1 |
+| [hyperium/hyper](../repos/hyperium/hyper.md) | ⭐ 16,613 | 2026-08-05 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [storytold/photocraft](../repos/storytold/photocraft.md) | ⭐ 83,532 | 2026-12-07 | 1 |
+| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 12,923 | 2026-08-20 | 15 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [matthart1983/netwatch](../repos/matthart1983/netwatch.md) | ⭐ 4,127 | 2026-12-08 | 1 |
 
 
 ---
@@ -74,7 +77,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [openai/codex](../repos/openai/codex.md) | ⭐ 133,337 | 2026-08-01 | 19 |
-| [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 122,230 | 2026-07-30 | 16 |
+| [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 122,566 | 2026-07-30 | 17 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 112,097 | 2026-08-05 | 30 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 104,032 | 2026-08-09 | 25 |
@@ -145,7 +148,7 @@
 - [emilk/egui](../repos/emilk/egui.md) - egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native
 - [n0-computer/iroh](../repos/n0-computer/iroh.md) - IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.
 - [nushell/nushell](../repos/nushell/nushell.md) - A new type of shell
-- [vercel/turborepo](../repos/vercel/turborepo.md) - Build system optimized for JavaScript and TypeScript, written in Rust
+- [vercel/turborepo](../repos/vercel/turborepo.md) - The build system for coding agents.
 - [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) - Browser automation CLI for AI agents
 - [wezterm/wezterm](../repos/wezterm/wezterm.md) - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemente...
 - [facebook/pyrefly](../repos/facebook/pyrefly.md) - A fast type checker and language server for Python
@@ -218,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.952Z*
+*Last updated: 2026-12-08T21:01:02.904Z*

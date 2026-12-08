@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 321
+- **Total Repositories**: 323
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-18
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,053 | 2026-08-01 | 43 |
+| [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,497 | 2026-08-02 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 12,844 | 2026-08-01 | 7 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,030 | 2026-08-02 | 16 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,467 | 2026-08-03 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | ⭐ 2,472 | 2026-08-04 | 54 |
+| [dmlc/xgboost](../repos/dmlc/xgboost.md) | ⭐ 29,073 | 2026-08-04 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,731 | 2026-08-05 | 6 |
+| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,736 | 2026-08-05 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lemonade-sdk/lemonade](../repos/lemonade-sdk/lemonade.md) | ⭐ 6,374 | 2026-08-07 | 6 |
+| [envoyproxy/envoy](../repos/envoyproxy/envoy.md) | ⭐ 29,363 | 2026-08-05 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [leejet/stable-diffusion.cpp](../repos/leejet/stable-diffusion.cpp.md) | ⭐ 8,239 | 2026-08-10 | 10 |
+| [microsoft/WSL](../repos/microsoft/WSL.md) | ⭐ 34,587 | 2026-08-08 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hrydgard/ppsspp](../repos/hrydgard/ppsspp.md) | ⭐ 15,078 | 2026-08-17 | 5 |
+| [dragonflydb/dragonfly](../repos/dragonflydb/dragonfly.md) | ⭐ 32,072 | 2026-08-27 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/winget-cli](../repos/microsoft/winget-cli.md) | ⭐ 26,682 | 2026-08-19 | 4 |
+| [zeux/meshoptimizer](../repos/zeux/meshoptimizer.md) | ⭐ 9,283 | 2026-10-23 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [simdjson/simdjson](../repos/simdjson/simdjson.md) | ⭐ 24,759 | 2026-08-20 | 5 |
+| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,640 | 2026-11-18 | 18 |
 
 
 ---
@@ -94,15 +94,15 @@
 | [electron/electron](../repos/electron/electron.md) | ⭐ 123,622 | 2026-08-01 | 7 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | 2026-08-01 | 14 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,030 | 2026-08-02 | 16 |
+| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,136 | 2026-08-08 | 19 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,214 | 2026-08-01 | 23 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 50,787 | 2026-08-03 | 13 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,467 | 2026-08-03 | 14 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
-| [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,405 | 2026-08-02 | 10 |
+| [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,497 | 2026-08-02 | 11 |
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,740 | 2026-08-19 | 15 |
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 43,449 | 2026-11-15 | 1 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.852Z*
+*Last updated: 2026-12-08T21:01:02.836Z*

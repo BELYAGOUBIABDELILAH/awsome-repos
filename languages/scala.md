@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 82
+- **Total Repositories**: 83
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-06
+- **Last Updated**: 2026-12-08
 
 ---
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,694 | 2026-08-01 | 84 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,700 | 2026-08-01 | 85 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,098 | 2026-08-01 | 91 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,098 | 2026-08-01 | 92 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | ⭐ 1,024 | 2026-08-01 | 56 |
+| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | ⭐ 1,024 | 2026-08-01 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,453 | 2026-08-01 | 87 |
+| [apache/gluten](../repos/apache/gluten.md) | ⭐ 1,636 | 2026-08-01 | 83 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [canton-network/splice](../repos/canton-network/splice.md) | ⭐ 126 | 2026-08-01 | 48 |
+| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,295 | 2026-08-01 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,264 | 2026-08-01 | 15 |
+| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,129 | 2026-08-01 | 71 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,349 | 2026-08-01 | 61 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,458 | 2026-08-01 | 88 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ucb-bar/berkeley-hardfloat](../repos/ucb-bar/berkeley-hardfloat.md) | ⭐ 400 | 2026-08-01 | 17 |
+| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,349 | 2026-08-01 | 62 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,432 | 2026-08-01 | 41 |
+| [ucb-bar/berkeley-hardfloat](../repos/ucb-bar/berkeley-hardfloat.md) | ⭐ 401 | 2026-08-01 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,747 | 2026-08-01 | 108 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | 2026-08-01 | 109 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ie3-institute/simona](../repos/ie3-institute/simona.md) | ⭐ 37 | 2026-11-08 | simona is an agent-based discrete-event power system simulation model developed @ie3-institute  |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [zio/zio-http](../repos/zio/zio-http.md) | ⭐ 877 | 2026-11-08 | A next-generation Scala framework for building scalable, correct, and efficient HTTP clients and ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [zio/zio-schema](../repos/zio/zio-schema.md) | ⭐ 167 | 2026-11-11 | Compositional, type-safe schema definitions, which enable auto-derivation of codecs and migrations. |
@@ -74,6 +68,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [wvlet/wvlet](../repos/wvlet/wvlet.md) | ⭐ 164 | 2026-12-06 | Wvlet: a flow-style query language that compiles to SQL for DuckDB, Trino, Snowflake, and Hive. E... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [twosigma/flint](../repos/twosigma/flint.md) | ⭐ 1,219 | 2026-12-08 | A Time Series Library for Apache Spark |
 
 
 ---
@@ -82,25 +79,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,136 | 2026-08-01 | 70 |
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,747 | 2026-08-01 | 108 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,100 | 2026-08-02 | 92 |
-| [scala/scala](../repos/scala/scala.md) | ⭐ 14,547 | 2026-08-01 | 61 |
-| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,284 | 2026-08-01 | 34 |
+| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,129 | 2026-08-01 | 71 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | 2026-08-01 | 109 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,105 | 2026-08-02 | 93 |
+| [scala/scala](../repos/scala/scala.md) | ⭐ 14,549 | 2026-08-01 | 62 |
+| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,295 | 2026-08-01 | 35 |
 | [apache/predictionio](../repos/apache/predictionio.md) | ⭐ 12,518 | 2026-09-02 | 13 |
 | [yahoo/CMAK](../repos/yahoo/CMAK.md) | ⭐ 11,918 | 2026-09-07 | 2 |
 | [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,432 | 2026-08-01 | 41 |
-| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,098 | 2026-08-01 | 91 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,098 | 2026-08-01 | 92 |
 | [twitter/finagle](../repos/twitter/finagle.md) | ⭐ 8,869 | 2026-08-20 | 9 |
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,453 | 2026-08-01 | 87 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,458 | 2026-08-01 | 88 |
 | [snowplow/snowplow](../repos/snowplow/snowplow.md) | ⭐ 7,053 | 2026-08-11 | 13 |
 | [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,964 | 2026-08-01 | 46 |
 | [apache/openwhisk](../repos/apache/openwhisk.md) | ⭐ 6,805 | 2026-08-05 | 9 |
-| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,349 | 2026-08-01 | 61 |
+| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,349 | 2026-08-01 | 62 |
 | [guardian/frontend](../repos/guardian/frontend.md) | ⭐ 5,899 | 2026-08-03 | 31 |
 | [fpinscala/fpinscala](../repos/fpinscala/fpinscala.md) | ⭐ 5,860 | 2026-09-03 | 3 |
 | [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,264 | 2026-08-01 | 15 |
-| [sbt/sbt](../repos/sbt/sbt.md) | ⭐ 4,957 | 2026-08-04 | 35 |
+| [sbt/sbt](../repos/sbt/sbt.md) | ⭐ 4,960 | 2026-08-04 | 36 |
 | [chipsalliance/chisel](../repos/chipsalliance/chisel.md) | ⭐ 4,829 | 2026-08-05 | 15 |
 
 ---
@@ -109,16 +106,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [apache/spark](../repos/apache/spark.md) | 108 | ⭐ 44,747 | 2026-08-01 | 2026-12-07 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | 92 | ⭐ 19,100 | 2026-08-02 | 2026-12-07 |
-| [delta-io/delta](../repos/delta-io/delta.md) | 91 | ⭐ 9,098 | 2026-08-01 | 2026-12-07 |
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | 87 | ⭐ 7,453 | 2026-08-01 | 2026-12-07 |
-| [joernio/joern](../repos/joernio/joern.md) | 84 | ⭐ 3,694 | 2026-08-01 | 2026-12-07 |
-| [apache/gluten](../repos/apache/gluten.md) | 82 | ⭐ 1,633 | 2026-08-01 | 2026-12-03 |
-| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | 78 | ⭐ 1,331 | 2026-08-02 | 2026-12-06 |
-| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | 70 | ⭐ 74,136 | 2026-08-01 | 2026-12-06 |
-| [scala/scala3](../repos/scala/scala3.md) | 61 | ⭐ 6,349 | 2026-08-01 | 2026-12-07 |
-| [scala/scala](../repos/scala/scala.md) | 61 | ⭐ 14,547 | 2026-08-01 | 2026-12-03 |
+| [apache/spark](../repos/apache/spark.md) | 109 | ⭐ 44,758 | 2026-08-01 | 2026-12-08 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | 93 | ⭐ 19,105 | 2026-08-02 | 2026-12-08 |
+| [delta-io/delta](../repos/delta-io/delta.md) | 92 | ⭐ 9,098 | 2026-08-01 | 2026-12-08 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | 88 | ⭐ 7,458 | 2026-08-01 | 2026-12-08 |
+| [joernio/joern](../repos/joernio/joern.md) | 85 | ⭐ 3,700 | 2026-08-01 | 2026-12-08 |
+| [apache/gluten](../repos/apache/gluten.md) | 83 | ⭐ 1,636 | 2026-08-01 | 2026-12-08 |
+| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | 79 | ⭐ 1,333 | 2026-08-02 | 2026-12-08 |
+| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | 71 | ⭐ 74,129 | 2026-08-01 | 2026-12-08 |
+| [scala/scala3](../repos/scala/scala3.md) | 62 | ⭐ 6,349 | 2026-08-01 | 2026-12-08 |
+| [scala/scala](../repos/scala/scala.md) | 62 | ⭐ 14,549 | 2026-08-01 | 2026-12-08 |
 
 ---
 
@@ -206,7 +203,8 @@
 - [starlake-ai/qod](../repos/starlake-ai/qod.md) - Production-grade SQL gateway in front of DuckDB Quack + DuckLake + Iceberg. Multi-tenant pools, p...
 - [apache/incubator-s2graph](../repos/apache/incubator-s2graph.md) - Mirror of Apache S2Graph (Incubating)
 - [wvlet/wvlet](../repos/wvlet/wvlet.md) - Wvlet: a flow-style query language that compiles to SQL for DuckDB, Trino, Snowflake, and Hive. E...
+- [twosigma/flint](../repos/twosigma/flint.md) - A Time Series Library for Apache Spark
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.954Z*
+*Last updated: 2026-12-08T21:01:02.905Z*

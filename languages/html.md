@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 130
+- **Total Repositories**: 131
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-04
 
@@ -16,25 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,041 | 2026-08-08 | 19 |
+| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 15,831 | 2026-08-05 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 9,630 | 2026-08-19 | 18 |
+| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,066 | 2026-08-12 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [isjiamu/gzh-design-skill](../repos/isjiamu/gzh-design-skill.md) | ⭐ 4,590 | 2026-09-01 | 9 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 9,797 | 2026-08-19 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [baojie/shiji-kb](../repos/baojie/shiji-kb.md) | ⭐ 3,928 | 2026-09-19 | 10 |
+| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,557 | 2026-08-19 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sdli1995/dlssg_for_sm86](../repos/sdli1995/dlssg_for_sm86.md) | ⭐ 6,074 | 2026-11-08 | 8 |
+| [datawhalechina/Agent-Learning-Hub](../repos/datawhalechina/Agent-Learning-Hub.md) | ⭐ 9,906 | 2026-09-03 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [chen-006/meow-ai-arena](../repos/chen-006/meow-ai-arena.md) | ⭐ 790 | 2026-12-07 | 1 |
+| [Hisn00w/ASu-skills](../repos/Hisn00w/ASu-skills.md) | ⭐ 6,885 | 2026-10-12 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frank890417/taiwan-md](../repos/frank890417/taiwan-md.md) | ⭐ 1,293 | 2026-12-07 | 1 |
+| [sdli1995/dlssg_for_sm86](../repos/sdli1995/dlssg_for_sm86.md) | ⭐ 6,125 | 2026-11-08 | 9 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [fanhao375/microduck-replica](../repos/fanhao375/microduck-replica.md) | ⭐ 1,911 | 2026-11-11 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,795 | 2026-11-13 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ZWD11/house-plan-designer](../repos/ZWD11/house-plan-designer.md) | ⭐ 1,104 | 2026-12-08 | 1 |
 
 
 ---
@@ -43,16 +52,13 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [sdli1995/dlssg_for_sm86](../repos/sdli1995/dlssg_for_sm86.md) | ⭐ 6,074 | 2026-11-08 | Here is a dlssg for RTX30 Series GPU  |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [Weiss-UltimateSavior/Tyranor-Next](../repos/Weiss-UltimateSavior/Tyranor-Next.md) | ⭐ 826 | 2026-11-09 | 多引擎视觉小说（Galgame）模拟器，面向 Android 平台。内置 Kirikiri &#x2F; ONScripter &#x2F; Tyrano &#x2F; Artemis &#x2F; Siglus &#x2F; FVP 六套引擎... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [fanhao375/microduck-replica](../repos/fanhao375/microduck-replica.md) | ⭐ 1,888 | 2026-11-11 | Microduck 复刻：飞特 HD-1910 整机已实机验证（站立、行走、前滚翻起身）。镜像、Studio 网页中控、CAD&#x2F;BOM、装配教程、电路工程与训练平台 | Microduck ro... |
+| [fanhao375/microduck-replica](../repos/fanhao375/microduck-replica.md) | ⭐ 1,911 | 2026-11-11 | Microduck 复刻：飞特 HD-1910 整机已实机验证（站立、行走、前滚翻起身）。镜像、Studio 网页中控、CAD&#x2F;BOM、装配教程、电路工程与训练平台 | Microduck ro... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,464 | 2026-11-13 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,795 | 2026-11-13 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 149 | 2026-11-13 | GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team for especially restri... |
@@ -71,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [paullarionov/claude-certified-architect](../repos/paullarionov/claude-certified-architect.md) | ⭐ 5,548 | 2026-11-25 | This repository contains study materials for the **Claude Certified Architect — Foundations** cer... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [jasonku09/grill-with-ui](../repos/jasonku09/grill-with-ui.md) | ⭐ 546 | 2026-12-04 | Agent-agnostic skill: run a grilling design interview on a local browser page instead of the term... |
 
 
 ---
@@ -81,7 +90,7 @@
 |------------|-------|------------|---------------|
 | [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 212,193 | 2026-08-03 | 40 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,041 | 2026-08-08 | 19 |
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,464 | 2026-11-13 | 3 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,795 | 2026-11-13 | 4 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 76,773 | 2026-08-19 | 10 |
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,635 | 2026-08-01 | 39 |
 | [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,685 | 2026-08-01 | 11 |
@@ -90,9 +99,9 @@
 | [google/styleguide](../repos/google/styleguide.md) | ⭐ 39,722 | 2026-08-07 | 7 |
 | [fengdu78/Coursera-ML-AndrewNg-Notes](../repos/fengdu78/Coursera-ML-AndrewNg-Notes.md) | ⭐ 37,699 | 2026-09-06 | 1 |
 | [geekan/HowToLiveLonger](../repos/geekan/HowToLiveLonger.md) | ⭐ 36,035 | 2026-11-07 | 1 |
-| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 31,980 | 2026-08-12 | 2 |
+| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,066 | 2026-08-12 | 3 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | ⭐ 30,881 | 2026-08-04 | 20 |
-| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,526 | 2026-08-19 | 14 |
+| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,557 | 2026-08-19 | 15 |
 | [wilsonfreitas/awesome-quant](../repos/wilsonfreitas/awesome-quant.md) | ⭐ 30,478 | 2026-08-09 | 17 |
 | [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) | ⭐ 27,955 | 2026-10-09 | 7 |
 | [Tencent/weui](../repos/Tencent/weui.md) | ⭐ 27,434 | 2026-09-25 | 1 |
@@ -114,8 +123,8 @@
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 21 | ⭐ 6,340 | 2026-08-05 | 2026-12-06 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | 20 | ⭐ 30,881 | 2026-08-04 | 2026-12-04 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 19 | ⭐ 145,041 | 2026-08-08 | 2026-12-07 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | 19 | ⭐ 9,797 | 2026-08-19 | 2026-12-08 |
 | [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 18 | ⭐ 10,131 | 2026-08-01 | 2026-11-07 |
-| [averygan/reclip](../repos/averygan/reclip.md) | 18 | ⭐ 11,040 | 2026-08-03 | 2026-10-28 |
 
 ---
 
@@ -142,7 +151,6 @@
 - [adongwanai/AgentGuide](../repos/adongwanai/AgentGuide.md) - https:&#x2F;&#x2F;adongwanai.github.io&#x2F;AgentGuide | AI Agent开发指南 | LangGraph实战 | 高级RAG | 转行大模型 | 大模型面试 | 算法...
 - [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) - AI-agent Skill for generating polished HTML slide decks: editorial magazine and Swiss layouts, im...
 - [trickest/cve](../repos/trickest/cve.md) - Gather and update all available and newest CVEs with their PoC.
-- [DefectDojo/django-DefectDojo](../repos/DefectDojo/django-DefectDojo.md) - Open-Source Unified Vulnerability Management, DevSecOps &amp; ASPM
 - [gustavoguanabara/html-css](../repos/gustavoguanabara/html-css.md) - Curso de HTML5 e CSS3
 - [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) - Test suites for Web platform specs — including WHATWG, W3C, and others
 - [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) - Convert documents to structured data effortlessly. Unstructured is open-source ETL solution for t...
@@ -221,7 +229,8 @@
 - [pedrohcgs/claude-code-my-workflow](../repos/pedrohcgs/claude-code-my-workflow.md) - A ready-to-fork Claude Code template for academics using LaTeX&#x2F;Beamer + R. Multi-agent review, qu...
 - [alchaincyf/darwin-skill](../repos/alchaincyf/darwin-skill.md) - 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimizati...
 - [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) - Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 &#x2F; App 原型 &#x2F; 可编辑 PPTX &#x2F; 动画 &#x2F; 信息图 · 六个候选挑三个方向 · 84 种带样...
+- [EricTechPro/super-board](../repos/EricTechPro/super-board.md) - Autonomous GitHub Project build → QA → review loop for Claude Code. One-line install.
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.894Z*
+*Last updated: 2026-12-08T21:01:02.863Z*

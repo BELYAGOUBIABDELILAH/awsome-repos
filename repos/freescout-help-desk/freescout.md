@@ -1,6 +1,6 @@
 # freescout-help-desk&#x2F;freescout
 
-> FreeScout — Free self-hosted omnichannel AI-powered helpdesk &amp; shared mailbox
+> FreeScout — Free self-hosted help desk &amp; shared mailbox (Zendesk &#x2F; Help Scout alternative)
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;freescout-help-desk&#x2F;freescout) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PHP |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 4,671 |
-| **Forks** | 🍴 748 |
-| **Trending Days** | 16 |
+| **Stars** | ⭐ 4,698 |
+| **Forks** | 🍴 766 |
+| **Trending Days** | 17 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 14, 2026 |
-| **Last Seen** | Nov 17, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 16
+- **Trending Days**: 17
 - **Longest Streak**: 3 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:20.564Z*  
-*Data from 16 trending reports*
+*Last updated: 2026-12-08T21:01:05.929Z*  
+*Data from 17 trending reports*

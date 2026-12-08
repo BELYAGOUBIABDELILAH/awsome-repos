@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 28,764 |
-| **Forks** | 🍴 4,092 |
-| **Trending Days** | 2 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 29,483 |
+| **Forks** | 🍴 4,265 |
+| **Trending Days** | 3 |
+| **Peak Rank** | #19 |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Aug 19, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 8, 2026** — Rank #19 (+28 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Peak Rank**: #19
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +73,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 35&#x2F;100
-- **Historical Rank**: No ranking data
+- **Trending Score**: 50&#x2F;100
+- **Historical Rank**: Peak: #19
 
 
 ---
 
-*Last updated: 2026-12-07T21:01:20.148Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-08T21:01:05.629Z*  
+*Data from 3 trending reports*

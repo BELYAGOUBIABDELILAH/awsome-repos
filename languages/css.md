@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 81
+- **Total Repositories**: 82
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-03
 
@@ -16,16 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,502 | 2026-08-01 | 67 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,503 | 2026-08-01 | 68 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [missing-semester/missing-semester](../repos/missing-semester/missing-semester.md) | ⭐ 6,257 | 2026-08-02 | 10 |
+| [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,527 | 2026-08-04 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,706 | 2026-08-04 | 6 |
+| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,885 | 2026-08-04 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) | ⭐ 2,085 | 2026-12-07 | 1 |
+| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,711 | 2026-08-04 | 7 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [primefaces/primereact](../repos/primefaces/primereact.md) | ⭐ 8,310 | 2026-08-08 | 11 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,582 | 2026-09-02 | 21 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [wanteddev/wanted-sans](../repos/wanteddev/wanted-sans.md) | ⭐ 373 | 2026-10-15 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Adapta-Projects/Adapta-Colorpack](../repos/Adapta-Projects/Adapta-Colorpack.md) | ⭐ 43 | 2026-12-08 | 1 |
 
 
 ---
@@ -35,6 +47,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) | ⭐ 2,085 | 2026-12-07 |  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Adapta-Projects/Adapta-Colorpack](../repos/Adapta-Projects/Adapta-Colorpack.md) | ⭐ 43 | 2026-12-08 | Modified version of Adapta Theme created by Adapta Project |
 
 
 ---
@@ -46,23 +61,23 @@
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,098 | 2026-08-06 | 48 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 67,753 | 2026-08-02 | 64 |
 | [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,480 | 2026-08-01 | 15 |
-| [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,470 | 2026-08-04 | 35 |
+| [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,527 | 2026-08-04 | 36 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
-| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,706 | 2026-08-04 | 6 |
+| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,711 | 2026-08-04 | 7 |
 | [picocss/pico](../repos/picocss/pico.md) | ⭐ 16,847 | 2026-08-08 | 2 |
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
-| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,877 | 2026-08-04 | 9 |
+| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,885 | 2026-08-04 | 10 |
 | [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,821 | 2026-08-06 | 30 |
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
 | [jdan/98.css](../repos/jdan/98.css.md) | ⭐ 11,557 | 2026-08-09 | 3 |
 | [StylishThemes/GitHub-Dark](../repos/StylishThemes/GitHub-Dark.md) | ⭐ 9,966 | 2026-08-19 | 3 |
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,575 | 2026-09-02 | 20 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,582 | 2026-09-02 | 21 |
 | [troxler/awesome-css-frameworks](../repos/troxler/awesome-css-frameworks.md) | ⭐ 9,495 | 2026-08-23 | 2 |
 | [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,493 | 2026-08-01 | 20 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,803 | 2026-08-10 | 46 |
 | [barryclark/jekyll-now](../repos/barryclark/jekyll-now.md) | ⭐ 8,407 | 2026-08-03 | 8 |
-| [primefaces/primereact](../repos/primefaces/primereact.md) | ⭐ 8,311 | 2026-08-08 | 10 |
+| [primefaces/primereact](../repos/primefaces/primereact.md) | ⭐ 8,310 | 2026-08-08 | 11 |
 
 ---
 
@@ -70,16 +85,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 67 | ⭐ 1,502 | 2026-08-01 | 2026-12-07 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 68 | ⭐ 1,503 | 2026-08-01 | 2026-12-08 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 64 | ⭐ 67,753 | 2026-08-02 | 2026-12-06 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 46 | ⭐ 8,803 | 2026-08-10 | 2026-12-04 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 41 | ⭐ 927 | 2026-08-01 | 2026-12-06 |
-| [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 35 | ⭐ 45,470 | 2026-08-04 | 2026-11-14 |
+| [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 36 | ⭐ 45,527 | 2026-08-04 | 2026-12-08 |
 | [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 30 | ⭐ 1,440 | 2026-08-01 | 2026-12-05 |
 | [IBM/plex](../repos/IBM/plex.md) | 30 | ⭐ 11,821 | 2026-08-06 | 2026-12-03 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | 23 | ⭐ 12,511 | 2026-08-01 | 2026-10-09 |
-| [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | 20 | ⭐ 9,493 | 2026-08-01 | 2026-12-06 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | 21 | ⭐ 9,582 | 2026-09-02 | 2026-12-08 |
 
 ---
 
@@ -166,7 +181,8 @@
 - [NsCDE/NsCDE](../repos/NsCDE/NsCDE.md) - Modern and functional CDE desktop based on FVWM
 - [zhuozhiyongde/Advanced-Mathematics-B-2022-PKU](../repos/zhuozhiyongde/Advanced-Mathematics-B-2022-PKU.md) - 北京大学 2022 年高等数学 B 课程资料、笔记、经验
 - [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) - 
+- [Adapta-Projects/Adapta-Colorpack](../repos/Adapta-Projects/Adapta-Colorpack.md) - Modified version of Adapta Theme created by Adapta Project
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.855Z*
+*Last updated: 2026-12-08T21:01:02.838Z*

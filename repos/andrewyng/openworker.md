@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 21,892 |
-| **Forks** | 🍴 3,234 |
-| **Trending Days** | 6 |
+| **Stars** | ⭐ 22,125 |
+| **Forks** | 🍴 3,280 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Nov 14, 2026 |
-| **Last Seen** | Dec 7, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -45,12 +45,13 @@
 
 **Dec 4, 2026** — Rank #4 (+291 ⭐)  
 **Dec 6, 2026** — Rank #3 (+498 ⭐)  
+**Dec 8, 2026** — Rank #21 (+241 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 6
-- **Longest Streak**: 4 days
+- **Trending Days**: 7
+- **Longest Streak**: 5 days
 
 ---
 
@@ -93,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:23.251Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-08T21:01:07.751Z*  
+*Data from 7 trending reports*

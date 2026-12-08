@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Other |
-| **Stars** | ⭐ 32,585 |
-| **Forks** | 🍴 4,167 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 32,670 |
+| **Forks** | 🍴 4,188 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 27, 2026 |
-| **Last Seen** | Oct 26, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`cockroachdb`](../../topics/cockroachdb.md) [`database`](../../topics/database.md) [`distributed-database`](../../topics/distributed-database.md) [`go`](../../topics/go.md) [`sql`](../../topics/sql.md) 
+[`cockroachdb`](../../topics/cockroachdb.md) [`database`](../../topics/database.md) [`distributed-database`](../../topics/distributed-database.md) [`go`](../../topics/go.md) [`hacktoberfest`](../../topics/hacktoberfest.md) [`sql`](../../topics/sql.md) 
 
 ### Curated Categories
 `Databases` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-07T21:01:22.259Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-08T21:01:07.083Z*  
+*Data from 3 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | MIT |
-| **Stars** | ⭐ 16,403 |
-| **Forks** | 🍴 1,019 |
-| **Trending Days** | 17 |
+| **Stars** | ⭐ 16,551 |
+| **Forks** | 🍴 1,040 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #9 |
 
 | **First Seen** | Sep 21, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #9
-- **Trending Days**: 17
+- **Trending Days**: 18
 - **Longest Streak**: 6 days
 
 ---
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:22.129Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-12-08T21:01:06.990Z*  
+*Data from 18 trending reports*

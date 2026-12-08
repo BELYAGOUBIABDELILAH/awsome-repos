@@ -16,37 +16,37 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,842 | 2026-08-02 | 48 |
+| [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) | ⭐ 28 | 2026-08-01 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) | ⭐ 797 | 2026-08-02 | 35 |
+| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | 2026-08-01 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,379 | 2026-08-02 | 32 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PojavLauncherTeam/PojavLauncher_iOS](../repos/PojavLauncherTeam/PojavLauncher_iOS.md) | ⭐ 3,300 | 2026-08-02 | 27 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 61 | 2026-08-01 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,962 | 2026-08-03 | 36 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CleverTap/clevertap-ios-sdk](../repos/CleverTap/clevertap-ios-sdk.md) | ⭐ 68 | 2026-08-04 | 8 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,611 | 2026-08-01 | 64 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NeoFreeBird/app](../repos/NeoFreeBird/app.md) | ⭐ 2,196 | 2026-10-13 | 7 |
+| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,390 | 2026-08-02 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [skopevoj/spoti.pw](../repos/skopevoj/spoti.pw.md) | ⭐ 1,023 | 2026-11-08 | 9 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,965 | 2026-08-03 | 37 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [uber/ios-snapshot-test-case](../repos/uber/ios-snapshot-test-case.md) | ⭐ 1,865 | 2026-08-22 | 9 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [skopevoj/spoti.pw](../repos/skopevoj/spoti.pw.md) | ⭐ 1,023 | 2026-11-08 | Liquid Glass UI for the Spotify iOS app, no jailbreak |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [nakst/gf](../repos/nakst/gf.md) | ⭐ 3,541 | 2026-11-09 | A GDB frontend for Lïnux. |
@@ -72,7 +72,7 @@
 |------------|-------|------------|---------------|
 | [dcloudio/uni-app](../repos/dcloudio/uni-app.md) | ⭐ 41,600 | 2026-08-12 | 1 |
 | [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) | ⭐ 33,371 | 2026-08-02 | 7 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,611 | 2026-08-01 | 63 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,611 | 2026-08-01 | 64 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,842 | 2026-08-02 | 48 |
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,608 | 2026-08-04 | 55 |
@@ -81,7 +81,7 @@
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
 | [FLEXTool/FLEX](../repos/FLEXTool/FLEX.md) | ⭐ 14,650 | 2026-08-04 | 6 |
 | [marcuswestin/WebViewJavascriptBridge](../repos/marcuswestin/WebViewJavascriptBridge.md) | ⭐ 14,308 | 2026-09-13 | 1 |
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,962 | 2026-08-03 | 36 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,965 | 2026-08-03 | 37 |
 | [ccgus/fmdb](../repos/ccgus/fmdb.md) | ⭐ 13,828 | 2026-08-28 | 2 |
 | [CoderMJLee/MJRefresh](../repos/CoderMJLee/MJRefresh.md) | ⭐ 13,810 | 2026-09-01 | 1 |
 | [eczarny/spectacle](../repos/eczarny/spectacle.md) | ⭐ 13,632 | 2026-09-19 | 1 |
@@ -97,11 +97,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 76 | ⭐ 61 | 2026-08-01 | 2026-12-04 |
-| [google/promises](../repos/google/promises.md) | 75 | ⭐ 3,828 | 2026-08-01 | 2026-12-04 |
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 75 | ⭐ 136 | 2026-08-01 | 2026-12-04 |
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 75 | ⭐ 293 | 2026-08-01 | 2026-12-04 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 63 | ⭐ 25,611 | 2026-08-01 | 2026-12-05 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 77 | ⭐ 61 | 2026-08-01 | 2026-12-08 |
+| [google/promises](../repos/google/promises.md) | 76 | ⭐ 3,828 | 2026-08-01 | 2026-12-08 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 76 | ⭐ 136 | 2026-08-01 | 2026-12-08 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 76 | ⭐ 293 | 2026-08-01 | 2026-12-08 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 64 | ⭐ 25,611 | 2026-08-01 | 2026-12-08 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | 55 | ⭐ 16,608 | 2026-08-04 | 2026-12-05 |
 | [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 50 | ⭐ 2,046 | 2026-08-08 | 2026-12-05 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | 48 | ⭐ 22,842 | 2026-08-02 | 2026-12-07 |
@@ -125,7 +125,7 @@
 - [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) - Asynchronous image downloader with cache support as a UIImageView category
 - [opa334/TrollStore](../repos/opa334/TrollStore.md) - Jailed iOS app that can install IPAs permanently with arbitary entitlements and root helpers beca...
 - [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) - Manages installing and launching Geometry Dash for iOS
-- [iodefog/VipVideo](../repos/iodefog/VipVideo.md) - 这是一个Mac&#x2F;Windows聚合App，聚合常见电视&#x2F;视频&#x2F;音乐&#x2F;小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，bilibi...
+- [iodefog/VipVideo](../repos/iodefog/VipVideo.md) - 这是一个Mac&#x2F;Windows聚合App，聚合常见电视&#x2F;视频&#x2F;音乐&#x2F;小说。比如CCTV中央电视台直播免费观看, 爱奇艺、腾讯视频、芒果视频、优酷视频付费电影，VIP会员剧等免费观看，红果、河马短...
 - [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) - A delightful networking framework for iOS, macOS, watchOS, and tvOS.
 - [ReactiveCocoa/ReactiveObjC](../repos/ReactiveCocoa/ReactiveObjC.md) - The 2.x ReactiveCocoa Objective-C API: Streams of values over time
 - [34306/FilzaJailedDS](../repos/34306/FilzaJailedDS.md) - Filza Jailed Darksword, support iOS 17.0-26.0.1. This repo open source the tweak inject into the ...
@@ -215,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.928Z*
+*Last updated: 2026-12-08T21:01:02.887Z*

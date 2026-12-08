@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 366
+- **Total Repositories**: 368
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-07
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,502 | 2026-08-01 | 31 |
+| [golang/go](../repos/golang/go.md) | ⭐ 139,564 | 2026-07-31 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [XTLS/Xray-core](../repos/XTLS/Xray-core.md) | ⭐ 43,374 | 2026-08-02 | 12 |
+| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,548 | 2026-08-04 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bettercap/bettercap](../repos/bettercap/bettercap.md) | ⭐ 20,426 | 2026-08-03 | 2 |
+| [moby/moby](../repos/moby/moby.md) | ⭐ 72,382 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SagerNet/sing-box](../repos/SagerNet/sing-box.md) | ⭐ 40,679 | 2026-08-03 | 12 |
+| [k3s-io/k3s](../repos/k3s-io/k3s.md) | ⭐ 34,725 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [k3s-io/k3s](../repos/k3s-io/k3s.md) | ⭐ 34,710 | 2026-08-05 | 5 |
+| [kubernetes-sigs/kueue](../repos/kubernetes-sigs/kueue.md) | ⭐ 3,236 | 2026-08-08 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/osv.dev](../repos/google/osv.dev.md) | ⭐ 3,122 | 2026-08-05 | 3 |
+| [containerd/containerd](../repos/containerd/containerd.md) | ⭐ 21,576 | 2026-08-08 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TecharoHQ/anubis](../repos/TecharoHQ/anubis.md) | ⭐ 24,674 | 2026-08-10 | 5 |
+| [grafana/loki](../repos/grafana/loki.md) | ⭐ 29,483 | 2026-08-09 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,119 | 2026-08-11 | 2 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,373 | 2026-08-11 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 29,916 | 2026-08-12 | 12 |
+| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,189 | 2026-08-11 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fluxcd/flux2](../repos/fluxcd/flux2.md) | ⭐ 8,588 | 2026-08-19 | 4 |
+| [fluxcd/flux2](../repos/fluxcd/flux2.md) | ⭐ 8,666 | 2026-08-19 | 5 |
 
 
 ---
@@ -89,7 +89,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,502 | 2026-08-01 | 31 |
-| [golang/go](../repos/golang/go.md) | ⭐ 140,079 | 2026-07-31 | 21 |
+| [golang/go](../repos/golang/go.md) | ⭐ 139,564 | 2026-07-31 | 22 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 129,259 | 2026-08-04 | 17 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
 | [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 93,967 | 2026-08-06 | 15 |
@@ -97,17 +97,17 @@
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,599 | 2026-08-05 | 6 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
 | [caddyserver/caddy](../repos/caddyserver/caddy.md) | ⭐ 78,808 | 2026-08-03 | 9 |
-| [moby/moby](../repos/moby/moby.md) | ⭐ 72,358 | 2026-08-04 | 8 |
+| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,548 | 2026-08-04 | 6 |
+| [moby/moby](../repos/moby/moby.md) | ⭐ 72,382 | 2026-08-04 | 9 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | 2026-08-07 | 2 |
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 67,560 | 2026-08-11 | 9 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,373 | 2026-08-11 | 10 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
 | [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,239 | 2026-08-01 | 45 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 58,366 | 2026-08-20 | 25 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 58,922 | 2026-08-20 | 26 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,668 | 2026-08-22 | 7 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 52,173 | 2026-08-01 | 24 |
 | [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) | ⭐ 51,305 | 2026-08-04 | 3 |
-| [AlistGo/alist](../repos/AlistGo/alist.md) | ⭐ 50,430 | 2026-08-03 | 2 |
 
 ---
 
@@ -123,8 +123,8 @@
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 25 | ⭐ 58,366 | 2026-08-20 | 2026-12-05 |
-| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 24 | ⭐ 52,173 | 2026-08-01 | 2026-11-18 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 26 | ⭐ 58,922 | 2026-08-20 | 2026-12-08 |
+| [GopeedLab/gopeed](../repos/GopeedLab/gopeed.md) | 25 | ⭐ 29,351 | 2026-09-06 | 2026-12-08 |
 
 ---
 
@@ -173,6 +173,7 @@
 - [gohugoio/hugo](../repos/gohugoio/hugo.md) - The world’s fastest framework for building websites.
 - [AlistGo/alist](../repos/AlistGo/alist.md) - 🗂️A file list&#x2F;WebDAV program that supports multiple storages, powered by Gin and Solidjs. &#x2F; 一个支持...
 - [v2fly/v2ray-core](../repos/v2fly/v2ray-core.md) - A platform for building proxies to bypass network restrictions.
+- [grafana/grafana](../repos/grafana/grafana.md) - The open and composable observability and data visualization platform. Visualize metrics, logs, a...
 - [moby/moby](../repos/moby/moby.md) - The Moby Project - a collaborative project for the container ecosystem to assemble container-base...
 - [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) - Production-Grade Container Scheduling and Management
 - [projectdiscovery/nuclei](../repos/projectdiscovery/nuclei.md) - Nuclei is a fast, customizable vulnerability scanner powered by the global security community and...
@@ -229,8 +230,7 @@
 - [rorkai/App-Store-Connect-CLI](../repos/rorkai/App-Store-Connect-CLI.md) - Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, sig...
 - [OpenListTeam/OpenList](../repos/OpenListTeam/OpenList.md) - A new AList Fork to Anti Trust Crisis
 - [grafana/loki](../repos/grafana/loki.md) - Like Prometheus, but for logs.
-- [henrygd/beszel](../repos/henrygd/beszel.md) - Lightweight server monitoring with historical data, docker stats, and alerts.
 
 ---
 
-*Last updated: 2026-12-07T21:01:15.888Z*
+*Last updated: 2026-12-08T21:01:02.859Z*

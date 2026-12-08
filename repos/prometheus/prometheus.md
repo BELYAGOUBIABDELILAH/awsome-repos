@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 67,560 |
-| **Forks** | 🍴 11,011 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 68,373 |
+| **Forks** | 🍴 11,153 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #7 |
 
 | **First Seen** | Aug 11, 2026 |
-| **Last Seen** | Nov 8, 2026 |
+| **Last Seen** | Dec 8, 2026 |
 
 
 ---
@@ -45,11 +45,12 @@
 
 **Nov 6, 2026** — Rank #9 (+140 ⭐)  
 **Nov 7, 2026** — Rank #7 (+325 ⭐)  
+**Dec 8, 2026** — Rank #18 (+42 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #7
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 3 days
 
 ---
@@ -74,7 +75,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -93,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-07T21:01:20.349Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-08T21:01:05.775Z*  
+*Data from 10 trending reports*
