@@ -7,7 +7,7 @@
 ## December 2026
 
 **Period**: 2026-12-01 to 2026-12-28  
-**Gems Found**: 284
+**Gems Found**: 311
 
 ---
 
@@ -71,27 +71,7 @@
 
 ---
 
-### 4. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
-
-**Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,362 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 96/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Aug 2, 2026 |
-
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/vivizzz007/vivi-music.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;vivizzz007&#x2F;vivi-music)
-
----
-
-### 5. [ArnasDon&#x2F;wacrm](../../repos/ArnasDon/wacrm.md)
+### 4. [ArnasDon&#x2F;wacrm](../../repos/ArnasDon/wacrm.md)
 
 **Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.**
 
@@ -111,7 +91,7 @@
 
 ---
 
-### 6. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
+### 5. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
 
 **⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.**
 
@@ -131,7 +111,7 @@
 
 ---
 
-### 7. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
+### 6. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
 
 **A high-performance inference engine for AI models**
 
@@ -151,23 +131,43 @@
 
 ---
 
-### 8. [incoai&#x2F;splash](../../repos/incoai/splash.md)
+### 7. [incoai&#x2F;splash](../../repos/incoai/splash.md)
 
 **A local inference engine for Apple silicon, built around the model.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 3,640 |
+| ⭐ **Stars** | 3,750 |
 | 💻 **Language** | C++ |
 | 🏆 **Gem Score** | 96/100 |
-| 📈 **Trending Days** | 18 |
+| 📈 **Trending Days** | 19 |
 | 📅 **First Seen** | Nov 18, 2026 |
 
-**Why it's a gem**: High growth velocity (+63 stars&#x2F;day) • Trending 18 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+65 stars&#x2F;day) • Trending 19 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
 [View Passport](../../repos/incoai/splash.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;incoai&#x2F;splash)
+
+---
+
+### 8. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
+
+**Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,362 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 95/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Aug 2, 2026 |
+
+**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/vivizzz007/vivi-music.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;vivizzz007&#x2F;vivi-music)
 
 ---
 
@@ -211,27 +211,7 @@
 
 ---
 
-### 11. [realidkroo&#x2F;Mochy-Music](../../repos/realidkroo/Mochy-Music.md)
-
-**A modern, cool, sleek music player. made with &lt;3**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,934 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 13 |
-| 📅 **First Seen** | Oct 28, 2026 |
-
-**Why it's a gem**: High growth velocity (+138 stars&#x2F;day) • Trending 13 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/realidkroo/Mochy-Music.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;realidkroo&#x2F;Mochy-Music)
-
----
-
-### 12. [Helldez&#x2F;BigMoeOnEdge](../../repos/Helldez/BigMoeOnEdge.md)
+### 11. [Helldez&#x2F;BigMoeOnEdge](../../repos/Helldez/BigMoeOnEdge.md)
 
 **Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.**
 
@@ -251,7 +231,7 @@
 
 ---
 
-### 13. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
+### 12. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
 
 **Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud &amp; ownCloud. Local and cloud models side by side, with the cost on every answer.**
 
@@ -271,27 +251,7 @@
 
 ---
 
-### 14. [weave-os&#x2F;router](../../repos/weave-os/router.md)
-
-**Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,701 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 94/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Sep 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+71 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/weave-os/router.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;weave-os&#x2F;router)
-
----
-
-### 15. [michael-denyer&#x2F;pstack-claude](../../repos/michael-denyer/pstack-claude.md)
+### 13. [michael-denyer&#x2F;pstack-claude](../../repos/michael-denyer/pstack-claude.md)
 
 **Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto&#39;s pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.**
 
@@ -311,7 +271,27 @@
 
 ---
 
-### 16. [datazip-inc&#x2F;olake-go](../../repos/datazip-inc/olake-go.md)
+### 14. [realidkroo&#x2F;Mochy-Music](../../repos/realidkroo/Mochy-Music.md)
+
+**A modern, cool, sleek music player. made with &lt;3**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 5,568 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 94/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Oct 28, 2026 |
+
+**Why it's a gem**: High growth velocity (+175 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/realidkroo/Mochy-Music.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;realidkroo&#x2F;Mochy-Music)
+
+---
+
+### 15. [datazip-inc&#x2F;olake-go](../../repos/datazip-inc/olake-go.md)
 
 **OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc&#x2F;olake. Table maintenance lives in datazip-inc&#x2F;olake-fusion.**
 
@@ -328,6 +308,26 @@
 **Best for**: 
 
 [View Passport](../../repos/datazip-inc/olake-go.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;datazip-inc&#x2F;olake-go)
+
+---
+
+### 16. [weave-os&#x2F;router](../../repos/weave-os/router.md)
+
+**Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 5,701 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 93/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Sep 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+71 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/weave-os/router.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;weave-os&#x2F;router)
 
 ---
 
@@ -351,7 +351,27 @@
 
 ---
 
-### 18. [OpenAEC-Foundation&#x2F;open-pdf-studio](../../repos/OpenAEC-Foundation/open-pdf-studio.md)
+### 18. [Gamer92000&#x2F;echo-dot-assist](../../repos/Gamer92000/echo-dot-assist.md)
+
+**Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#39;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,900 |
+| 💻 **Language** | C |
+| 🏆 **Gem Score** | 93/100 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Dec 4, 2026 |
+
+**Why it's a gem**: High growth velocity (+47 stars&#x2F;day) • Trending 4 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/Gamer92000/echo-dot-assist.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gamer92000&#x2F;echo-dot-assist)
+
+---
+
+### 19. [OpenAEC-Foundation&#x2F;open-pdf-studio](../../repos/OpenAEC-Foundation/open-pdf-studio.md)
 
 **A free, open-source PDF editor for drawings: markup, measuring to scale, quantities, floor plans, review and CAD import, on Windows, macOS, Linux, Android and the web.**
 
@@ -371,7 +391,7 @@
 
 ---
 
-### 19. [guohuiyuan&#x2F;go-music-dl](../../repos/guohuiyuan/go-music-dl.md)
+### 20. [guohuiyuan&#x2F;go-music-dl](../../repos/guohuiyuan/go-music-dl.md)
 
 **一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443**
 
@@ -391,26 +411,6 @@
 
 ---
 
-### 20. [homeassistant-ai&#x2F;ha-mcp](../../repos/homeassistant-ai/ha-mcp.md)
-
-**Configure and automate Home Assistant with Claude, ChatGPT, and other AI assistants.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 8,339 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Oct 26, 2026 |
-
-**Why it's a gem**: High growth velocity (+614 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/homeassistant-ai/ha-mcp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;homeassistant-ai&#x2F;ha-mcp)
-
----
-
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-08T21:01:08.126Z*  
+*Generated: 2026-12-09T21:01:22.436Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

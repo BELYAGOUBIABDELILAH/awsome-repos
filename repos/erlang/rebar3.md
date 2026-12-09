@@ -13,12 +13,12 @@
 | **Language** | Erlang |
 | **License** | Apache-2.0 |
 | **Stars** | ⭐ 1,824 |
-| **Forks** | 🍴 534 |
-| **Trending Days** | 9 |
+| **Forks** | 🍴 535 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Dec 8, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 2 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:05.057Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-09T21:01:17.654Z*  
+*Data from 10 trending reports*

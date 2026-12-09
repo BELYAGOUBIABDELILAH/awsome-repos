@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | C++ |
+| **Language** | Swift |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 6,975 |
-| **Forks** | 🍴 1,823 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 7,015 |
+| **Forks** | 🍴 1,839 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Aug 12, 2026 |
-| **Last Seen** | Oct 23, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in C++ or ai*
+*Similar: Check repositories in Swift or ai*
 
 ---
 
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 3 days
 
 ---
@@ -69,12 +69,12 @@
 
 | Aspect | Rating | Details |
 |--------|--------|---------|
-| **Difficulty** | Advanced | Requires systems programming knowledge |
+| **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
-| **Learning Curve** | Hard | Requires domain expertise |
+| **Maintenance** | Very Active | Updated within last week |
+| **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
 - General purpose
@@ -82,15 +82,15 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in C++
+- Check similar projects in Swift
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 80&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #4)
 
 
 ---
 
-*Last updated: 2026-12-08T21:01:05.837Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-09T21:01:18.960Z*  
+*Data from 6 trending reports*

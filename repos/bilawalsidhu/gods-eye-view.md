@@ -1,6 +1,6 @@
 # bilawalsidhu&#x2F;gods-eye-view
 
-> A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.
+> God&#39;s Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;bilawalsidhu&#x2F;gods-eye-view) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | JavaScript |
 | **License** | Other |
-| **Stars** | ⭐ 65,279 |
-| **Forks** | 🍴 12,897 |
-| **Trending Days** | 16 |
+| **Stars** | ⭐ 68,799 |
+| **Forks** | 🍴 13,707 |
+| **Trending Days** | 17 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 27, 2026 |
-| **Last Seen** | Nov 16, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -55,7 +55,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 16
+- **Trending Days**: 17
 - **Longest Streak**: 5 days
 
 ---
@@ -80,7 +80,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -99,5 +99,5 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:06.426Z*  
-*Data from 16 trending reports*
+*Last updated: 2026-12-09T21:01:19.780Z*  
+*Data from 17 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 377
+- **Total Repositories**: 378
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 118,709 | 2026-08-01 | 15 |
+| [jamiepine/voicebox](../repos/jamiepine/voicebox.md) | ⭐ 62,360 | 2026-08-02 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jamiepine/voicebox](../repos/jamiepine/voicebox.md) | ⭐ 62,071 | 2026-08-02 | 9 |
+| [shiyu-coder/Kronos](../repos/shiyu-coder/Kronos.md) | ⭐ 48,650 | 2026-08-03 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DefectDojo/django-DefectDojo](../repos/DefectDojo/django-DefectDojo.md) | ⭐ 5,371 | 2026-08-04 | 3 |
+| [github/copilot-cli](../repos/github/copilot-cli.md) | ⭐ 11,544 | 2026-08-04 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [expo/skills](../repos/expo/skills.md) | ⭐ 4,355 | 2026-08-07 | 56 |
+| [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 154,791 | 2026-08-14 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vinta/awesome-python](../repos/vinta/awesome-python.md) | ⭐ 338,836 | 2026-09-07 | 2 |
+| [volcengine/OpenViking](../repos/volcengine/OpenViking.md) | ⭐ 43,434 | 2026-08-14 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [virattt/ai-hedge-fund](../repos/virattt/ai-hedge-fund.md) | ⭐ 65,051 | 2026-09-19 | 2 |
+| [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | ⭐ 60,238 | 2026-09-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 22,125 | 2026-11-14 | 7 |
+| [datawhalechina/hello-agents](../repos/datawhalechina/hello-agents.md) | ⭐ 89,556 | 2026-09-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 9,926 | 2026-12-06 | 3 |
+| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 200,603 | 2026-09-07 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 9,126 | 2026-12-06 | 3 |
+| [Usagi-org/ai-goofish-monitor](../repos/Usagi-org/ai-goofish-monitor.md) | ⭐ 21,939 | 2026-11-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langbot-app/LangBot](../repos/langbot-app/LangBot.md) | ⭐ 20,067 | 2026-12-07 | 2 |
+| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 10,528 | 2026-12-06 | 4 |
 
 
 ---
@@ -95,12 +95,12 @@
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 243,012 | 2026-08-01 | 17 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | 1 |
 | [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 213,661 | 2026-08-02 | 9 |
-| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 199,662 | 2026-09-07 | 17 |
+| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 200,603 | 2026-09-07 | 18 |
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 193,049 | 2026-08-11 | 13 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | 3 |
-| [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 153,674 | 2026-08-14 | 27 |
+| [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 154,791 | 2026-08-14 | 28 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 149,584 | 2026-08-03 | 12 |
 | [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 146,881 | 2026-08-04 | 9 |
 | [Comfy-Org/ComfyUI](../repos/Comfy-Org/ComfyUI.md) | ⭐ 141,991 | 2026-08-05 | 13 |
@@ -116,14 +116,14 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [expo/skills](../repos/expo/skills.md) | 56 | ⭐ 4,355 | 2026-08-07 | 2026-12-08 |
+| [github/spec-kit](../repos/github/spec-kit.md) | 28 | ⭐ 154,791 | 2026-08-14 | 2026-12-09 |
 | [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | 28 | ⭐ 70,466 | 2026-08-15 | 2026-12-03 |
 | [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | 27 | ⭐ 80,166 | 2026-08-01 | 2026-12-03 |
-| [github/spec-kit](../repos/github/spec-kit.md) | 27 | ⭐ 153,674 | 2026-08-14 | 2026-12-03 |
-| [github/copilot-cli](../repos/github/copilot-cli.md) | 25 | ⭐ 11,351 | 2026-08-04 | 2026-11-04 |
+| [github/copilot-cli](../repos/github/copilot-cli.md) | 26 | ⭐ 11,544 | 2026-08-04 | 2026-12-09 |
 | [p-e-w/heretic](../repos/p-e-w/heretic.md) | 24 | ⭐ 45,269 | 2026-08-29 | 2026-12-03 |
+| [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 22 | ⭐ 60,238 | 2026-09-01 | 2026-12-09 |
 | [superdesigndev/treg](../repos/superdesigndev/treg.md) | 22 | ⭐ 10,181 | 2026-09-22 | 2026-12-03 |
 | [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 21 | ⭐ 77,771 | 2026-08-03 | 2026-12-06 |
-| [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 21 | ⭐ 59,552 | 2026-09-01 | 2026-12-03 |
 | [jingyaogong/minimind](../repos/jingyaogong/minimind.md) | 20 | ⭐ 75,251 | 2026-09-01 | 2026-12-03 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.896Z*
+*Last updated: 2026-12-09T21:01:14.924Z*

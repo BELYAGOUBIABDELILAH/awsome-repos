@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 42
+- **Total Repositories**: 43
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,30 +16,32 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,867 | 2026-08-01 | 85 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 530 | 2026-08-01 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 528 | 2026-08-01 | 78 |
+| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,724 | 2026-08-01 | 58 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,724 | 2026-08-01 | 57 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,379 | 2026-08-01 | 90 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,375 | 2026-08-01 | 89 |
+| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,369 | 2026-08-03 | 56 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,074 | 2026-08-02 | 41 |
+| [LMS-Community/slimserver](../repos/LMS-Community/slimserver.md) | ⭐ 1,842 | 2026-08-09 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nginx/nginx-tests](../repos/nginx/nginx-tests.md) | ⭐ 139 | 2026-09-01 | 7 |
+| [RexOps/Rex](../repos/RexOps/Rex.md) | ⭐ 757 | 2026-12-09 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [RexOps/Rex](../repos/RexOps/Rex.md) | ⭐ 757 | 2026-12-09 | Rex, the friendly automation framework |
 
-*No new Perl repositories in the last 30 days*
 
 ---
 
@@ -50,15 +52,15 @@
 | [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,867 | 2026-08-01 | 85 |
 | [so-fancy/diff-so-fancy](../repos/so-fancy/diff-so-fancy.md) | ⭐ 18,090 | 2026-09-07 | 1 |
 | [major/MySQLTuner-perl](../repos/major/MySQLTuner-perl.md) | ⭐ 9,477 | 2026-09-04 | 5 |
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,375 | 2026-08-01 | 89 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,379 | 2026-08-01 | 90 |
 | [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,074 | 2026-08-02 | 41 |
 | [rsnapshot/rsnapshot](../repos/rsnapshot/rsnapshot.md) | ⭐ 3,683 | 2026-09-21 | 1 |
 | [ddclient/ddclient](../repos/ddclient/ddclient.md) | ⭐ 3,517 | 2026-08-10 | 5 |
 | [mojolicious/mojo](../repos/mojolicious/mojo.md) | ⭐ 2,758 | 2026-10-09 | 8 |
 | [szTheory/exifcleaner](../repos/szTheory/exifcleaner.md) | ⭐ 2,680 | 2026-08-01 | 32 |
-| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,367 | 2026-08-03 | 55 |
-| [LMS-Community/slimserver](../repos/LMS-Community/slimserver.md) | ⭐ 1,840 | 2026-08-09 | 18 |
-| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,724 | 2026-08-01 | 57 |
+| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,369 | 2026-08-03 | 56 |
+| [LMS-Community/slimserver](../repos/LMS-Community/slimserver.md) | ⭐ 1,842 | 2026-08-09 | 19 |
+| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,724 | 2026-08-01 | 58 |
 | [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,562 | 2026-08-01 | 65 |
 | [mrash/fwknop](../repos/mrash/fwknop.md) | ⭐ 1,441 | 2026-08-22 | 3 |
 | [brucemiller/LaTeXML](../repos/brucemiller/LaTeXML.md) | ⭐ 1,325 | 2026-11-06 | 2 |
@@ -74,12 +76,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 89 | ⭐ 5,375 | 2026-08-01 | 2026-12-08 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 90 | ⭐ 5,379 | 2026-08-01 | 2026-12-09 |
 | [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | 85 | ⭐ 19,867 | 2026-08-01 | 2026-12-08 |
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 78 | ⭐ 528 | 2026-08-01 | 2026-12-08 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 79 | ⭐ 530 | 2026-08-01 | 2026-12-09 |
 | [OpenKore/openkore](../repos/OpenKore/openkore.md) | 65 | ⭐ 1,562 | 2026-08-01 | 2026-12-05 |
-| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | 57 | ⭐ 1,724 | 2026-08-01 | 2026-12-08 |
-| [Perl/perl5](../repos/Perl/perl5.md) | 55 | ⭐ 2,367 | 2026-08-03 | 2026-12-04 |
+| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | 58 | ⭐ 1,724 | 2026-08-01 | 2026-12-09 |
+| [Perl/perl5](../repos/Perl/perl5.md) | 56 | ⭐ 2,369 | 2026-08-03 | 2026-12-09 |
 | [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | 52 | ⭐ 276 | 2026-08-02 | 2026-12-06 |
 | [holzschu/a-shell](../repos/holzschu/a-shell.md) | 41 | ⭐ 4,074 | 2026-08-02 | 2026-12-08 |
 | [znuny/Znuny](../repos/znuny/Znuny.md) | 33 | ⭐ 618 | 2026-08-01 | 2026-12-04 |
@@ -131,7 +133,8 @@
 - [mojolicious/mojo](../repos/mojolicious/mojo.md) - :sparkles: Mojolicious - Perl real-time web framework
 - [brucemiller/LaTeXML](../repos/brucemiller/LaTeXML.md) - LaTeXML: a TeX and LaTeX to XML&#x2F;HTML&#x2F;ePub&#x2F;MathML translator.
 - [PDLPorters/pdl](../repos/PDLPorters/pdl.md) - Scientific computing with Perl
+- [RexOps/Rex](../repos/RexOps/Rex.md) - Rex, the friendly automation framework
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.892Z*
+*Last updated: 2026-12-09T21:01:14.920Z*

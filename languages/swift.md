@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 162
+- **Total Repositories**: 164
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-05
 
@@ -16,19 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [momenbasel/PureMac](../repos/momenbasel/PureMac.md) | ⭐ 8,376 | 2026-08-04 | 14 |
+| [Beingpax/VoiceInk](../repos/Beingpax/VoiceInk.md) | ⭐ 7,320 | 2026-08-01 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ronitsingh10/FineTune](../repos/ronitsingh10/FineTune.md) | ⭐ 10,403 | 2026-08-22 | 11 |
+| [momenbasel/PureMac](../repos/momenbasel/PureMac.md) | ⭐ 8,405 | 2026-08-04 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,551 | 2026-09-21 | 18 |
+| [firebase/firebase-ios-sdk](../repos/firebase/firebase-ios-sdk.md) | ⭐ 7,015 | 2026-08-12 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ChrisMack32/Locus](../repos/ChrisMack32/Locus.md) | ⭐ 747 | 2026-09-27 | 7 |
+| [openai/tart](../repos/openai/tart.md) | ⭐ 8,227 | 2026-08-14 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 580 | 2026-12-08 | 1 |
+| [ronitsingh10/FineTune](../repos/ronitsingh10/FineTune.md) | ⭐ 10,419 | 2026-08-22 | 12 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,578 | 2026-08-24 | 14 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,588 | 2026-09-21 | 19 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [YangJiiii/3105](../repos/YangJiiii/3105.md) | ⭐ 1,035 | 2026-10-25 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ARahim3/DigUp](../repos/ARahim3/DigUp.md) | ⭐ 6,798 | 2026-12-09 | 1 |
 
 
 ---
@@ -87,10 +99,10 @@
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,685 | 2026-08-01 | 4 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,551 | 2026-09-21 | 18 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,588 | 2026-09-21 | 19 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,719 | 2026-11-17 | 16 |
+| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,578 | 2026-08-24 | 14 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
-| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,311 | 2026-08-24 | 13 |
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,217 | 2026-08-01 | 35 |
 | [Whisky-App/Whisky](../repos/Whisky-App/Whisky.md) | ⭐ 15,107 | 2026-09-06 | 2 |
 
@@ -109,7 +121,7 @@
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 22 | ⭐ 9,590 | 2026-08-02 | 2026-12-06 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 20 | ⭐ 70,676 | 2026-08-05 | 2026-12-05 |
 | [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 19 | ⭐ 14,316 | 2026-08-17 | 2026-12-03 |
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | 18 | ⭐ 37,279 | 2026-08-12 | 2026-12-07 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | 19 | ⭐ 16,588 | 2026-09-21 | 2026-12-09 |
 
 ---
 
@@ -170,6 +182,7 @@
 - [nicklockwood/SwiftFormat](../repos/nicklockwood/SwiftFormat.md) - A command-line tool and Xcode Extension for formatting Swift code
 - [github/CopilotForXcode](../repos/github/CopilotForXcode.md) - AI coding assistant for Xcode
 - [ml-explore/mlx-swift-lm](../repos/ml-explore/mlx-swift-lm.md) - LLMs and VLMs with MLX Swift
+- [firebase/firebase-ios-sdk](../repos/firebase/firebase-ios-sdk.md) - Firebase SDK for Apple App Development
 - [apple/coreai-models](../repos/apple/coreai-models.md) - Model export recipes, Python primitives, and Swift runtime utilities for on-device AI
 - [p0deje/Maccy](../repos/p0deje/Maccy.md) - Lightweight clipboard manager for macOS
 - [lihaoyun6/QuickRecorder](../repos/lihaoyun6/QuickRecorder.md) - A lightweight screen recorder based on ScreenCapture Kit for macOS &#x2F; 基于 ScreenCapture Kit 的轻量化多功能...
@@ -214,8 +227,7 @@
 - [Manic-EMU/ManicEMU](../repos/Manic-EMU/ManicEMU.md) - Manic EMU is an all-in-one retro game emulator for iOS. It packs powerful features while keeping ...
 - [PlayCover/PlayCover](../repos/PlayCover/PlayCover.md) - Community fork of PlayCover
 - [uzairansaruzi/hermex](../repos/uzairansaruzi/hermex.md) - Native iPhone app for your Hermes agent
-- [iFurySt/open-codex-computer-use](../repos/iFurySt/open-codex-computer-use.md) - 👾 Open Computer Use – Open-Source Alternative to Codex Computer Use
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.912Z*
+*Last updated: 2026-12-09T21:01:14.941Z*

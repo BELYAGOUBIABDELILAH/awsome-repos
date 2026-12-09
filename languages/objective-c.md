@@ -16,40 +16,37 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) | ⭐ 28 | 2026-08-01 | 39 |
+| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,035 | 2026-08-01 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | 2026-08-01 | 76 |
+| [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) | ⭐ 28 | 2026-08-01 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 76 |
+| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | 2026-08-01 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 61 | 2026-08-01 | 77 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 135 | 2026-08-01 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 76 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 61 | 2026-08-01 | 78 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,611 | 2026-08-01 | 64 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 292 | 2026-08-01 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,390 | 2026-08-02 | 33 |
+| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,399 | 2026-08-02 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,965 | 2026-08-03 | 37 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,977 | 2026-08-03 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [uber/ios-snapshot-test-case](../repos/uber/ios-snapshot-test-case.md) | ⭐ 1,865 | 2026-08-22 | 9 |
+| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,335 | 2026-08-04 | 34 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [nakst/gf](../repos/nakst/gf.md) | ⭐ 3,541 | 2026-11-09 | A GDB frontend for Lïnux. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [pookjw/HermesEnabler](../repos/pookjw/HermesEnabler.md) | ⭐ 2,175 | 2026-11-11 | Enable Hermès Watch Faces on any Apple Watch devices |
@@ -81,11 +78,11 @@
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
 | [FLEXTool/FLEX](../repos/FLEXTool/FLEX.md) | ⭐ 14,650 | 2026-08-04 | 6 |
 | [marcuswestin/WebViewJavascriptBridge](../repos/marcuswestin/WebViewJavascriptBridge.md) | ⭐ 14,308 | 2026-09-13 | 1 |
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,965 | 2026-08-03 | 37 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 13,977 | 2026-08-03 | 38 |
 | [ccgus/fmdb](../repos/ccgus/fmdb.md) | ⭐ 13,828 | 2026-08-28 | 2 |
 | [CoderMJLee/MJRefresh](../repos/CoderMJLee/MJRefresh.md) | ⭐ 13,810 | 2026-09-01 | 1 |
 | [eczarny/spectacle](../repos/eczarny/spectacle.md) | ⭐ 13,632 | 2026-09-19 | 1 |
-| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,335 | 2026-08-04 | 33 |
+| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,335 | 2026-08-04 | 34 |
 | [Instagram/IGListKit](../repos/Instagram/IGListKit.md) | ⭐ 13,093 | 2026-08-02 | 3 |
 | [SVProgressHUD/SVProgressHUD](../repos/SVProgressHUD/SVProgressHUD.md) | ⭐ 12,433 | 2026-08-06 | 8 |
 | [git-up/GitUp](../repos/git-up/GitUp.md) | ⭐ 12,162 | 2026-08-07 | 16 |
@@ -97,10 +94,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 77 | ⭐ 61 | 2026-08-01 | 2026-12-08 |
-| [google/promises](../repos/google/promises.md) | 76 | ⭐ 3,828 | 2026-08-01 | 2026-12-08 |
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 76 | ⭐ 136 | 2026-08-01 | 2026-12-08 |
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 76 | ⭐ 293 | 2026-08-01 | 2026-12-08 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 78 | ⭐ 61 | 2026-08-01 | 2026-12-09 |
+| [google/promises](../repos/google/promises.md) | 77 | ⭐ 3,828 | 2026-08-01 | 2026-12-09 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 77 | ⭐ 135 | 2026-08-01 | 2026-12-09 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 77 | ⭐ 292 | 2026-08-01 | 2026-12-09 |
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 64 | ⭐ 25,611 | 2026-08-01 | 2026-12-08 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | 55 | ⭐ 16,608 | 2026-08-04 | 2026-12-05 |
 | [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 50 | ⭐ 2,046 | 2026-08-08 | 2026-12-05 |
@@ -215,4 +212,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.887Z*
+*Last updated: 2026-12-09T21:01:14.915Z*

@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 133
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-08
+- **Last Updated**: 2026-12-09
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,344 | 2026-08-01 | 55 |
+| [glpi-project/glpi](../repos/glpi-project/glpi.md) | ⭐ 6,727 | 2026-08-01 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [glpi-project/glpi](../repos/glpi-project/glpi.md) | ⭐ 6,724 | 2026-08-01 | 50 |
+| [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | ⭐ 3,527 | 2026-08-01 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | ⭐ 3,525 | 2026-08-01 | 50 |
+| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,361 | 2026-08-01 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,361 | 2026-08-01 | 16 |
+| [lizhipay/acg-faka](../repos/lizhipay/acg-faka.md) | ⭐ 6,050 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PrestaShop/PrestaShop](../repos/PrestaShop/PrestaShop.md) | ⭐ 9,277 | 2026-08-01 | 30 |
+| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,687 | 2026-08-02 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,539 | 2026-08-02 | 47 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,777 | 2026-08-02 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,675 | 2026-08-02 | 34 |
+| [SuiteCRM/SuiteCRM](../repos/SuiteCRM/SuiteCRM.md) | ⭐ 5,904 | 2026-08-02 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,764 | 2026-08-02 | 47 |
+| [elementor/elementor](../repos/elementor/elementor.md) | ⭐ 7,113 | 2026-08-03 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [roundcube/roundcubemail](../repos/roundcube/roundcubemail.md) | ⭐ 7,327 | 2026-08-04 | 21 |
+| [laravel/ai](../repos/laravel/ai.md) | ⭐ 1,302 | 2026-08-05 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [magento/magento2](../repos/magento/magento2.md) | ⭐ 12,248 | 2026-08-04 | 34 |
+| [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | ⭐ 10,624 | 2026-08-06 | 48 |
 
 
 ---
@@ -85,15 +85,15 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,764 | 2026-08-02 | 47 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,777 | 2026-08-02 | 48 |
 | [laravel/framework](../repos/laravel/framework.md) | ⭐ 35,400 | 2026-08-01 | 58 |
-| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,675 | 2026-08-02 | 34 |
+| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,687 | 2026-08-02 | 35 |
 | [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,539 | 2026-08-02 | 47 |
 | [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,487 | 2026-08-01 | 34 |
 | [monicahq/monica](../repos/monicahq/monica.md) | ⭐ 25,791 | 2026-08-04 | 25 |
 | [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | ⭐ 24,254 | 2026-08-07 | 42 |
 | [guzzle/guzzle](../repos/guzzle/guzzle.md) | ⭐ 23,445 | 2026-10-20 | 1 |
-| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,361 | 2026-08-01 | 16 |
+| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,361 | 2026-08-01 | 17 |
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,088 | 2026-08-01 | 52 |
 | [koel/koel](../repos/koel/koel.md) | ⭐ 17,364 | 2026-09-28 | 5 |
 | [easychen/opc-methodology](../repos/easychen/opc-methodology.md) | ⭐ 17,034 | 2026-08-04 | 9 |
@@ -115,11 +115,11 @@
 | [laravel/framework](../repos/laravel/framework.md) | 58 | ⭐ 35,400 | 2026-08-01 | 2026-12-04 |
 | [grokability/snipe-it](../repos/grokability/snipe-it.md) | 55 | ⭐ 15,344 | 2026-08-01 | 2026-12-08 |
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | 52 | ⭐ 22,088 | 2026-08-01 | 2026-12-07 |
-| [glpi-project/glpi](../repos/glpi-project/glpi.md) | 50 | ⭐ 6,724 | 2026-08-01 | 2026-12-08 |
-| [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | 50 | ⭐ 3,525 | 2026-08-01 | 2026-12-08 |
+| [glpi-project/glpi](../repos/glpi-project/glpi.md) | 51 | ⭐ 6,727 | 2026-08-01 | 2026-12-09 |
+| [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | 51 | ⭐ 3,527 | 2026-08-01 | 2026-12-09 |
+| [nextcloud/server](../repos/nextcloud/server.md) | 48 | ⭐ 37,777 | 2026-08-02 | 2026-12-09 |
+| [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | 48 | ⭐ 10,624 | 2026-08-06 | 2026-12-09 |
 | [symfony/symfony](../repos/symfony/symfony.md) | 47 | ⭐ 31,539 | 2026-08-02 | 2026-12-08 |
-| [nextcloud/server](../repos/nextcloud/server.md) | 47 | ⭐ 37,764 | 2026-08-02 | 2026-12-08 |
-| [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | 47 | ⭐ 10,624 | 2026-08-06 | 2026-12-08 |
 | [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | 42 | ⭐ 24,254 | 2026-08-07 | 2026-12-03 |
 | [cedar2025/Xboard](../repos/cedar2025/Xboard.md) | 41 | ⭐ 4,934 | 2026-08-02 | 2026-12-03 |
 
@@ -230,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.889Z*
+*Last updated: 2026-12-09T21:01:14.917Z*

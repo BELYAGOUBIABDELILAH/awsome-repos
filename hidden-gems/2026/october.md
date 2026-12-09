@@ -7,7 +7,7 @@
 ## October 2026
 
 **Period**: 2026-10-01 to 2026-10-28  
-**Gems Found**: 322
+**Gems Found**: 317
 
 ---
 
@@ -99,7 +99,7 @@
 |---|---|
 | ⭐ **Stars** | 5,640 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 88/100 |
+| 🏆 **Gem Score** | 87/100 |
 | 📈 **Trending Days** | 9 |
 | 📅 **First Seen** | Aug 11, 2026 |
 
@@ -331,27 +331,7 @@
 
 ---
 
-### 17. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
-
-**给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 863 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 84/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Oct 12, 2026 |
-
-**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wuwangzhang1216&#x2F;ChinaTextbookStudyFree)
-
----
-
-### 18. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
+### 17. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
 
 **Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT**
 
@@ -371,7 +351,7 @@
 
 ---
 
-### 19. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
+### 18. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
 
 **LLM Inference Engine for Metal, CUDA and Vulkan.**
 
@@ -391,7 +371,7 @@
 
 ---
 
-### 20. [chthollyphile&#x2F;folia-major](../../repos/chthollyphile/folia-major.md)
+### 19. [chthollyphile&#x2F;folia-major](../../repos/chthollyphile/folia-major.md)
 
 **专注于绚丽的歌词动画效果的本地音乐&#x2F;navidrome&#x2F;第三方多平台在线音乐播放器**
 
@@ -411,6 +391,26 @@
 
 ---
 
+### 20. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
+
+**给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 863 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 83/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Oct 12, 2026 |
+
+**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wuwangzhang1216&#x2F;ChinaTextbookStudyFree)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-08T21:01:08.131Z*  
+*Generated: 2026-12-09T21:01:22.443Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

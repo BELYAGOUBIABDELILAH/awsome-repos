@@ -16,28 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,503 | 2026-08-01 | 68 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,504 | 2026-08-01 | 69 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,527 | 2026-08-04 | 36 |
+| [zarazhangrui/codebase-to-course](../repos/zarazhangrui/codebase-to-course.md) | ⭐ 5,875 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,885 | 2026-08-04 | 10 |
+| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,835 | 2026-08-06 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,711 | 2026-08-04 | 7 |
+| [primefaces/primereact](../repos/primefaces/primereact.md) | ⭐ 8,311 | 2026-08-08 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [primefaces/primereact](../repos/primefaces/primereact.md) | ⭐ 8,310 | 2026-08-08 | 11 |
+| [froala/wysiwyg-editor](../repos/froala/wysiwyg-editor.md) | ⭐ 5,394 | 2026-08-09 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,582 | 2026-09-02 | 21 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [wanteddev/wanted-sans](../repos/wanteddev/wanted-sans.md) | ⭐ 373 | 2026-10-15 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Adapta-Projects/Adapta-Colorpack](../repos/Adapta-Projects/Adapta-Colorpack.md) | ⭐ 43 | 2026-12-08 | 1 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 9,614 | 2026-08-10 | 47 |
 
 
 ---
@@ -68,16 +62,16 @@
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
 | [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,885 | 2026-08-04 | 10 |
-| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,821 | 2026-08-06 | 30 |
+| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,835 | 2026-08-06 | 31 |
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
 | [jdan/98.css](../repos/jdan/98.css.md) | ⭐ 11,557 | 2026-08-09 | 3 |
 | [StylishThemes/GitHub-Dark](../repos/StylishThemes/GitHub-Dark.md) | ⭐ 9,966 | 2026-08-19 | 3 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 9,614 | 2026-08-10 | 47 |
 | [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,582 | 2026-09-02 | 21 |
 | [troxler/awesome-css-frameworks](../repos/troxler/awesome-css-frameworks.md) | ⭐ 9,495 | 2026-08-23 | 2 |
 | [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,493 | 2026-08-01 | 20 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 8,803 | 2026-08-10 | 46 |
 | [barryclark/jekyll-now](../repos/barryclark/jekyll-now.md) | ⭐ 8,407 | 2026-08-03 | 8 |
-| [primefaces/primereact](../repos/primefaces/primereact.md) | ⭐ 8,310 | 2026-08-08 | 11 |
+| [primefaces/primereact](../repos/primefaces/primereact.md) | ⭐ 8,311 | 2026-08-08 | 12 |
 
 ---
 
@@ -85,14 +79,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 68 | ⭐ 1,503 | 2026-08-01 | 2026-12-08 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 69 | ⭐ 1,504 | 2026-08-01 | 2026-12-09 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 64 | ⭐ 67,753 | 2026-08-02 | 2026-12-06 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 46 | ⭐ 8,803 | 2026-08-10 | 2026-12-04 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 47 | ⭐ 9,614 | 2026-08-10 | 2026-12-09 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 41 | ⭐ 927 | 2026-08-01 | 2026-12-06 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 36 | ⭐ 45,527 | 2026-08-04 | 2026-12-08 |
+| [IBM/plex](../repos/IBM/plex.md) | 31 | ⭐ 11,835 | 2026-08-06 | 2026-12-09 |
 | [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 30 | ⭐ 1,440 | 2026-08-01 | 2026-12-05 |
-| [IBM/plex](../repos/IBM/plex.md) | 30 | ⭐ 11,821 | 2026-08-06 | 2026-12-03 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | 23 | ⭐ 12,511 | 2026-08-01 | 2026-10-09 |
 | [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | 21 | ⭐ 9,582 | 2026-09-02 | 2026-12-08 |
 
@@ -185,4 +179,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.838Z*
+*Last updated: 2026-12-09T21:01:14.862Z*

@@ -16,43 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vivizzz007/vivi-music](../repos/vivizzz007/vivi-music.md) | ⭐ 4,362 | 2026-08-02 | 14 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,562 | 2026-08-03 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | ⭐ 3,121 | 2026-08-09 | 22 |
+| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 5,634 | 2026-08-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PimpinPumpkin/Vela](../repos/PimpinPumpkin/Vela.md) | ⭐ 2,968 | 2026-10-06 | 14 |
+| [android/skills](../repos/android/skills.md) | ⭐ 10,945 | 2026-08-07 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kushagrasinghx/BitChord](../repos/kushagrasinghx/BitChord.md) | ⭐ 8,228 | 2026-10-12 | 17 |
+| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,410 | 2026-08-11 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ackites/Nrfr](../repos/Ackites/Nrfr.md) | ⭐ 9,890 | 2026-10-13 | 5 |
+| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 5,568 | 2026-10-28 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mahmud0808/TeleDrive](../repos/Mahmud0808/TeleDrive.md) | ⭐ 696 | 2026-10-25 | 5 |
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 3,478 | 2026-12-08 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 4,934 | 2026-10-28 | 13 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 1,877 | 2026-12-04 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 401 | 2026-12-07 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 3,383 | 2026-12-08 | 1 |
+| [Ahmed-Abousaif/Omnidroid](../repos/Ahmed-Abousaif/Omnidroid.md) | ⭐ 244 | 2026-12-08 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [tidain/YunX-Desktop](../repos/tidain/YunX-Desktop.md) | ⭐ 5,907 | 2026-11-09 | YunX（云析）的官方 windows 桌面端 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [babalae/bettergi-pocket](../repos/babalae/bettergi-pocket.md) | ⭐ 164 | 2026-11-11 | BetterGI 安卓版本 |
@@ -80,6 +68,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 888 | 2026-11-18 | A free, open-source Android music app with no ads, synced lyrics, background playback, and custom... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,177 | 2026-11-21 | 安卓 TV 红果短剧客户端 |
 
 
 ---
@@ -96,7 +87,7 @@
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 44,223 | 2026-08-03 | 18 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 35,696 | 2026-08-08 | 25 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,537 | 2026-08-05 | 8 |
-| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,285 | 2026-08-11 | 20 |
+| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,410 | 2026-08-11 | 21 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,966 | 2026-08-01 | 21 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
 | [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,479 | 2026-08-05 | 6 |
@@ -124,7 +115,7 @@
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 22 | ⭐ 3,121 | 2026-08-09 | 2026-12-08 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 21 | ⭐ 25,966 | 2026-08-01 | 2026-12-06 |
-| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 20 | ⭐ 29,285 | 2026-08-11 | 2026-12-05 |
+| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 21 | ⭐ 29,410 | 2026-08-11 | 2026-12-09 |
 
 ---
 
@@ -233,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.875Z*
+*Last updated: 2026-12-09T21:01:14.902Z*

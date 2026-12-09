@@ -14,8 +14,13 @@
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,103 | 2026-08-01 | 53 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | ⭐ 1,170 | 2026-08-06 | 17 |
 
-*No CoffeeScript repositories trending today*
 
 ---
 
@@ -35,9 +40,9 @@
 | [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,603 | 2026-08-01 | 46 |
 | [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,971 | 2026-08-01 | 25 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | ⭐ 16,594 | 2026-08-09 | 14 |
-| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,100 | 2026-08-01 | 52 |
+| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,103 | 2026-08-01 | 53 |
 | [atmos/camo](../repos/atmos/camo.md) | ⭐ 1,880 | 2026-11-12 | 1 |
-| [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | ⭐ 1,168 | 2026-08-06 | 16 |
+| [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | ⭐ 1,170 | 2026-08-06 | 17 |
 | [taigaio/taiga-front](../repos/taigaio/taiga-front.md) | ⭐ 385 | 2026-10-13 | 2 |
 
 ---
@@ -46,10 +51,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | 52 | ⭐ 16,100 | 2026-08-01 | 2026-12-06 |
+| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | 53 | ⭐ 16,103 | 2026-08-01 | 2026-12-09 |
 | [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | 46 | ⭐ 22,603 | 2026-08-01 | 2026-12-03 |
 | [mojs/mojs](../repos/mojs/mojs.md) | 25 | ⭐ 18,971 | 2026-08-01 | 2026-12-06 |
-| [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | 16 | ⭐ 1,168 | 2026-08-06 | 2026-12-07 |
+| [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | 17 | ⭐ 1,170 | 2026-08-06 | 2026-12-09 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | 14 | ⭐ 16,594 | 2026-08-09 | 2026-11-12 |
 | [taigaio/taiga-front](../repos/taigaio/taiga-front.md) | 2 | ⭐ 385 | 2026-10-13 | 2026-10-19 |
 | [atmos/camo](../repos/atmos/camo.md) | 1 | ⭐ 1,880 | 2026-11-12 | 2026-11-12 |
@@ -68,4 +73,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.841Z*
+*Last updated: 2026-12-09T21:01:14.866Z*

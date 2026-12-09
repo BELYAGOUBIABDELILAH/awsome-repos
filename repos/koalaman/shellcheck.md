@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Haskell |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 40,446 |
-| **Forks** | 🍴 1,994 |
-| **Trending Days** | 94 |
+| **Stars** | ⭐ 40,447 |
+| **Forks** | 🍴 1,993 |
+| **Trending Days** | 95 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 8, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 94
+- **Trending Days**: 95
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:04.577Z*  
-*Data from 94 trending reports*
+*Last updated: 2026-12-09T21:01:16.907Z*  
+*Data from 95 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 10,809 |
-| **Forks** | 🍴 564 |
-| **Trending Days** | 22 |
+| **Stars** | ⭐ 10,942 |
+| **Forks** | 🍴 528 |
+| **Trending Days** | 23 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 22
+- **Trending Days**: 23
 - **Longest Streak**: 15 days
 
 ---
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:05.377Z*  
-*Data from 22 trending reports*
+*Last updated: 2026-12-09T21:01:18.176Z*  
+*Data from 23 trending reports*

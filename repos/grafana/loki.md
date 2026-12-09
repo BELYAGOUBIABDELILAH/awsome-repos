@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 29,483 |
-| **Forks** | 🍴 4,265 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 29,634 |
+| **Forks** | 🍴 4,268 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #19 |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Dec 8, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -48,8 +48,8 @@
 ### Highlights
 
 - **Peak Rank**: #19
-- **Trending Days**: 3
-- **Longest Streak**: 1 days
+- **Trending Days**: 4
+- **Longest Streak**: 2 days
 
 ---
 
@@ -86,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 70&#x2F;100
 - **Historical Rank**: Peak: #19
 
 
 ---
 
-*Last updated: 2026-12-08T21:01:05.629Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-09T21:01:18.615Z*  
+*Data from 4 trending reports*

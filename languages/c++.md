@@ -16,49 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,497 | 2026-08-02 | 11 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,411 | 2026-08-01 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,224 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,467 | 2026-08-03 | 14 |
+| [ArduPilot/ardupilot](../repos/ArduPilot/ardupilot.md) | ⭐ 16,535 | 2026-08-02 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dmlc/xgboost](../repos/dmlc/xgboost.md) | ⭐ 29,073 | 2026-08-04 | 4 |
+| [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,443 | 2026-08-08 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,736 | 2026-08-05 | 7 |
+| [kvcache-ai/Mooncake](../repos/kvcache-ai/Mooncake.md) | ⭐ 7,235 | 2026-08-15 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [envoyproxy/envoy](../repos/envoyproxy/envoy.md) | ⭐ 29,363 | 2026-08-05 | 5 |
+| [zeux/meshoptimizer](../repos/zeux/meshoptimizer.md) | ⭐ 9,406 | 2026-10-23 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/WSL](../repos/microsoft/WSL.md) | ⭐ 34,587 | 2026-08-08 | 13 |
+| [ros-navigation/navigation2](../repos/ros-navigation/navigation2.md) | ⭐ 5,181 | 2026-10-29 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dragonflydb/dragonfly](../repos/dragonflydb/dragonfly.md) | ⭐ 32,072 | 2026-08-27 | 6 |
+| [jimmgreen/pulse](../repos/jimmgreen/pulse.md) | ⭐ 2,553 | 2026-11-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zeux/meshoptimizer](../repos/zeux/meshoptimizer.md) | ⭐ 9,283 | 2026-10-23 | 3 |
+| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,750 | 2026-11-18 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,640 | 2026-11-18 | 18 |
+| [handy-computer/transcribe.cpp](../repos/handy-computer/transcribe.cpp.md) | ⭐ 2,266 | 2026-12-09 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [JakeATX/llamAmpere](../repos/JakeATX/llamAmpere.md) | ⭐ 514 | 2026-11-09 | llama.cpp fork for significantly improved performance on Ampere generation cards : 3090 example (... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [melonDS-emu/melonDS](../repos/melonDS-emu/melonDS.md) | ⭐ 5,194 | 2026-11-09 | DS emulator, sorta |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [skizzophrenic/SquachWatch-CYD](../repos/skizzophrenic/SquachWatch-CYD.md) | ⭐ 494 | 2026-11-09 | SquachWatch is a firmware for the Cheap Yellow Display that gamifies detecting things like Flock ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [mg-chao/snow-shot](../repos/mg-chao/snow-shot.md) | ⭐ 8,210 | 2026-11-11 | Snow Shot is free, open-source screenshot software and a screen recording tool for Windows and ma... |
@@ -80,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [canonical/multipass](../repos/canonical/multipass.md) | ⭐ 9,389 | 2026-11-14 | Multipass orchestrates virtual Ubuntu instances |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [sonicnext-dev/MarathonRecomp](../repos/sonicnext-dev/MarathonRecomp.md) | ⭐ 942 | 2026-11-15 | An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the pr... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 43,449 | 2026-11-15 | Self-hosted game stream host for Moonlight. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [clice-io/clice](../repos/clice-io/clice.md) | ⭐ 1,772 | 2026-11-17 | A C&#x2F;C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C+... |
 
 
 ---
@@ -89,15 +89,15 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 201,616 | 2026-07-30 | 34 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,053 | 2026-08-01 | 43 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,411 | 2026-08-01 | 44 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 126,803 | 2026-08-04 | 7 |
 | [electron/electron](../repos/electron/electron.md) | ⭐ 123,622 | 2026-08-01 | 7 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | 2026-08-01 | 14 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
+| [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,443 | 2026-08-08 | 20 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
-| [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,136 | 2026-08-08 | 19 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,214 | 2026-08-01 | 23 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,224 | 2026-08-01 | 24 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,467 | 2026-08-03 | 14 |
@@ -118,13 +118,13 @@
 | [espressif/esp-dl](../repos/espressif/esp-dl.md) | 56 | ⭐ 1,250 | 2026-08-01 | 2026-12-03 |
 | [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | 54 | ⭐ 2,472 | 2026-08-04 | 2026-12-07 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 43 | ⭐ 138,053 | 2026-08-01 | 2026-12-07 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 44 | ⭐ 138,411 | 2026-08-01 | 2026-12-09 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
 | [google/googletest](../repos/google/googletest.md) | 31 | ⭐ 39,828 | 2026-08-04 | 2026-12-05 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 30 | ⭐ 29,901 | 2026-08-01 | 2026-12-03 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 23 | ⭐ 72,214 | 2026-08-01 | 2026-12-04 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 24 | ⭐ 72,224 | 2026-08-01 | 2026-12-09 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.836Z*
+*Last updated: 2026-12-09T21:01:14.860Z*

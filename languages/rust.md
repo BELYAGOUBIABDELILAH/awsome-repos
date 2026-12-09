@@ -16,40 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 122,566 | 2026-07-30 | 17 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 46,364 | 2026-08-05 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel/turborepo](../repos/vercel/turborepo.md) | ⭐ 31,451 | 2026-08-02 | 4 |
+| [block/buzz](../repos/block/buzz.md) | ⭐ 38,029 | 2026-08-19 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rust-lang/cargo](../repos/rust-lang/cargo.md) | ⭐ 15,899 | 2026-08-03 | 4 |
+| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 14,606 | 2026-08-20 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hyperium/hyper](../repos/hyperium/hyper.md) | ⭐ 16,613 | 2026-08-05 | 2 |
+| [warpdotdev/warp](../repos/warpdotdev/warp.md) | ⭐ 66,260 | 2026-08-20 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 12,923 | 2026-08-20 | 15 |
+| [slint-ui/slint](../repos/slint-ui/slint.md) | ⭐ 24,899 | 2026-08-23 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [matthart1983/netwatch](../repos/matthart1983/netwatch.md) | ⭐ 4,127 | 2026-12-08 | 1 |
+| [rust-lang/rust-analyzer](../repos/rust-lang/rust-analyzer.md) | ⭐ 17,056 | 2026-08-23 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 787 | 2026-12-07 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Universal-Debloater-Alliance/universal-android-debloater-next-generation](../repos/Universal-Debloater-Alliance/universal-android-debloater-next-generation.md) | ⭐ 10,027 | 2026-11-09 | Cross-platform GUI written in Rust using ADB to debloat non-rooted Android devices. Improve your ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [infosave2007/aivpn](../repos/infosave2007/aivpn.md) | ⭐ 879 | 2026-11-09 |  AI-VPN that makes your traffic invisible to deep packet inspection |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ooolabdev/ooosplat](../repos/ooolabdev/ooosplat.md) | ⭐ 2,437 | 2026-11-09 | A local desktop app that turns videos and images into 3D Gaussian Splats in one click. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ViceVerse-cz/Serein](../repos/ViceVerse-cz/Serein.md) | ⭐ 1,419 | 2026-11-09 | Tiny, Performant &amp; 100% Native client for Discord made in Rust |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [alvr-org/ALVR](../repos/alvr-org/ALVR.md) | ⭐ 8,078 | 2026-11-10 | Stream VR games from your PC to your headset via Wi-Fi |
@@ -68,6 +59,18 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [lapce/lapce](../repos/lapce/lapce.md) | ⭐ 39,068 | 2026-11-16 | Lightning-fast and Powerful Code Editor written in Rust |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,659 | 2026-11-18 | ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex &amp; Gemini CLI. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [microsoft/edit](../repos/microsoft/edit.md) | ⭐ 14,786 | 2026-11-18 | We all edit. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,740 | 2026-11-18 | Multi-platform SDK for integrating GitHub Copilot Agent into apps and services |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [perspective-dev/perspective](../repos/perspective-dev/perspective.md) | ⭐ 12,002 | 2026-11-19 | A data visualization and analytics component, especially well-suited for large and&#x2F;or streaming d... |
 
 
 ---
@@ -87,7 +90,7 @@
 | [tauri-apps/tauri](../repos/tauri-apps/tauri.md) | ⭐ 76,500 | 2026-07-30 | 3 |
 | [unionlabs/union](../repos/unionlabs/union.md) | ⭐ 73,859 | 2026-08-15 | 1 |
 | [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 70,748 | 2026-08-05 | 14 |
-| [warpdotdev/warp](../repos/warpdotdev/warp.md) | ⭐ 65,345 | 2026-08-20 | 5 |
+| [warpdotdev/warp](../repos/warpdotdev/warp.md) | ⭐ 66,260 | 2026-08-20 | 6 |
 | [alacritty/alacritty](../repos/alacritty/alacritty.md) | ⭐ 65,327 | 2026-08-11 | 1 |
 | [rust-lang/rustlings](../repos/rust-lang/rustlings.md) | ⭐ 64,099 | 2026-08-03 | 2 |
 | [rust-unofficial/awesome-rust](../repos/rust-unofficial/awesome-rust.md) | ⭐ 59,459 | 2026-09-03 | 3 |
@@ -105,7 +108,7 @@
 |------------|---------------|-------|------------|-----------|
 | [t8y2/dbx](../repos/t8y2/dbx.md) | 32 | ⭐ 32,335 | 2026-08-01 | 2026-12-03 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 30 | ⭐ 112,097 | 2026-08-05 | 2026-11-17 |
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 25 | ⭐ 45,966 | 2026-08-05 | 2026-12-03 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 26 | ⭐ 46,364 | 2026-08-05 | 2026-12-09 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 25 | ⭐ 104,032 | 2026-08-09 | 2026-11-11 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
@@ -221,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.904Z*
+*Last updated: 2026-12-09T21:01:14.932Z*

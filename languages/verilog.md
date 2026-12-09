@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 23
+- **Total Repositories**: 24
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-03
 
@@ -16,19 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,313 | 2026-08-01 | 76 |
+| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,313 | 2026-08-01 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,366 | 2026-08-01 | 106 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,372 | 2026-08-01 | 107 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 840 | 2026-08-01 | 73 |
+| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 841 | 2026-08-01 | 74 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TinyTapeout/ttsky-verilog-template](../repos/TinyTapeout/ttsky-verilog-template.md) | ⭐ 74 | 2026-08-14 | 41 |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,787 | 2026-12-04 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,782 | 2026-12-04 | 4 |
+| [lsils/benchmarks](../repos/lsils/benchmarks.md) | ⭐ 280 | 2026-12-09 | 1 |
 
 
 ---
@@ -37,7 +37,10 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,782 | 2026-12-04 | Icarus Verilog |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,787 | 2026-12-04 | Icarus Verilog |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [lsils/benchmarks](../repos/lsils/benchmarks.md) | ⭐ 280 | 2026-12-09 | EPFL logic synthesis benchmarks |
 
 
 ---
@@ -47,8 +50,8 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | ⭐ 4,397 | 2026-08-01 | 80 |
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,782 | 2026-12-04 | 4 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,366 | 2026-08-01 | 106 |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,787 | 2026-12-04 | 5 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,372 | 2026-08-01 | 107 |
 | [alexforencich/verilog-ethernet](../repos/alexforencich/verilog-ethernet.md) | ⭐ 3,133 | 2026-08-02 | 10 |
 | [corundum/corundum](../repos/corundum/corundum.md) | ⭐ 2,508 | 2026-08-07 | 8 |
 | [nvdla/hw](../repos/nvdla/hw.md) | ⭐ 2,170 | 2026-09-25 | 1 |
@@ -57,15 +60,15 @@
 | [ufrisk/pcileech-fpga](../repos/ufrisk/pcileech-fpga.md) | ⭐ 1,858 | 2026-10-25 | 3 |
 | [XUANTIE-RV/openc910](../repos/XUANTIE-RV/openc910.md) | ⭐ 1,462 | 2026-08-06 | 2 |
 | [chili-chips-ba/wireguard-fpga](../repos/chili-chips-ba/wireguard-fpga.md) | ⭐ 1,352 | 2026-08-09 | 1 |
-| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,313 | 2026-08-01 | 76 |
+| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,313 | 2026-08-01 | 77 |
 | [Digital-EDA/Digital-IDE](../repos/Digital-EDA/Digital-IDE.md) | ⭐ 1,180 | 2026-09-19 | 1 |
-| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 840 | 2026-08-01 | 73 |
+| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 841 | 2026-08-01 | 74 |
 | [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | ⭐ 661 | 2026-08-03 | 24 |
 | [sheldonucr/ucr-eecs168-lab](../repos/sheldonucr/ucr-eecs168-lab.md) | ⭐ 595 | 2026-10-01 | 11 |
 | [openecos-projects/icsprout55-pdk](../repos/openecos-projects/icsprout55-pdk.md) | ⭐ 323 | 2026-10-29 | 1 |
+| [lsils/benchmarks](../repos/lsils/benchmarks.md) | ⭐ 280 | 2026-12-09 | 1 |
 | [MiSTle-Dev/NanoMig](../repos/MiSTle-Dev/NanoMig.md) | ⭐ 265 | 2026-09-28 | 6 |
 | [nand2mario/z486_MiSTer](../repos/nand2mario/z486_MiSTer.md) | ⭐ 114 | 2026-10-01 | 2 |
-| [OSCPU/yosys-sta](../repos/OSCPU/yosys-sta.md) | ⭐ 97 | 2026-08-02 | 2 |
 
 ---
 
@@ -73,10 +76,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 106 | ⭐ 3,366 | 2026-08-01 | 2026-12-08 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 107 | ⭐ 3,372 | 2026-08-01 | 2026-12-09 |
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | 80 | ⭐ 4,397 | 2026-08-01 | 2026-12-03 |
-| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | 76 | ⭐ 1,313 | 2026-08-01 | 2026-12-08 |
-| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 73 | ⭐ 840 | 2026-08-01 | 2026-12-08 |
+| [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | 77 | ⭐ 1,313 | 2026-08-01 | 2026-12-09 |
+| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 74 | ⭐ 841 | 2026-08-01 | 2026-12-09 |
 | [TinyTapeout/ttsky-verilog-template](../repos/TinyTapeout/ttsky-verilog-template.md) | 41 | ⭐ 74 | 2026-08-14 | 2026-12-08 |
 | [analogdevicesinc/hdl](../repos/analogdevicesinc/hdl.md) | 34 | ⭐ 2,014 | 2026-08-01 | 2026-09-12 |
 | [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | 24 | ⭐ 661 | 2026-08-03 | 2026-12-07 |
@@ -111,7 +114,8 @@
 - [openecos-projects/icsprout55-pdk](../repos/openecos-projects/icsprout55-pdk.md) - 55nm CMOS Open Source PDK for Digital, Analog, and Mixed-Signal Circuit Design. It supports an op...
 - [riscv-mcu/e203_hbirdv2](../repos/riscv-mcu/e203_hbirdv2.md) - The Ultra-Low Power RISC-V Core
 - [steveicarus/iverilog](../repos/steveicarus/iverilog.md) - Icarus Verilog
+- [lsils/benchmarks](../repos/lsils/benchmarks.md) - EPFL logic synthesis benchmarks
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.921Z*
+*Last updated: 2026-12-09T21:01:14.948Z*

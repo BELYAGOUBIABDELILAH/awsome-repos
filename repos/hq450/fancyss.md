@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 13,735 |
-| **Forks** | 🍴 3,246 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 13,862 |
+| **Forks** | 🍴 3,238 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 6, 2026 |
-| **Last Seen** | Sep 6, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`arm`](../../topics/arm.md) [`koolgame`](../../topics/koolgame.md) [`merlin`](../../topics/merlin.md) [`naiveproxy`](../../topics/naiveproxy.md) [`shadowsocks`](../../topics/shadowsocks.md) [`shadowsocks-rust`](../../topics/shadowsocks-rust.md) [`ss`](../../topics/ss.md) [`ssr`](../../topics/ssr.md) [`trojan`](../../topics/trojan.md) [`v2ray`](../../topics/v2ray.md) [`x64`](../../topics/x64.md) [`xray`](../../topics/xray.md) 
+[`arm`](../../topics/arm.md) [`koolgame`](../../topics/koolgame.md) [`merlin`](../../topics/merlin.md) [`naiveproxy`](../../topics/naiveproxy.md) [`shadowsocks`](../../topics/shadowsocks.md) [`ss`](../../topics/ss.md) [`ssr`](../../topics/ssr.md) [`trojan`](../../topics/trojan.md) [`v2ray`](../../topics/v2ray.md) [`xray`](../../topics/xray.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Game Development` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Inactive | No recent updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-08T21:01:06.689Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-09T21:01:20.179Z*  
+*Data from 2 trending reports*

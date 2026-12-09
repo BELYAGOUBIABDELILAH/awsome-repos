@@ -1,6 +1,6 @@
 # LibreChat-AI&#x2F;LibreChat
 
-> Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active
+> The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models &amp; more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice &amp; Image Generation, and secure multi-user access. Every AI for Everyone.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;LibreChat-AI&#x2F;LibreChat) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 45,931 |
-| **Forks** | 🍴 9,451 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 48,031 |
+| **Forks** | 🍴 9,908 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 18, 2026 |
-| **Last Seen** | Oct 18, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or ai*
+*Similar: Check repositories in TypeScript or agentic-ai*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`ai`](../../topics/ai.md) [`anthropic`](../../topics/anthropic.md) [`artifacts`](../../topics/artifacts.md) [`aws`](../../topics/aws.md) [`azure`](../../topics/azure.md) [`chatgpt`](../../topics/chatgpt.md) [`chatgpt-clone`](../../topics/chatgpt-clone.md) [`claude`](../../topics/claude.md) [`clone`](../../topics/clone.md) [`deepseek`](../../topics/deepseek.md) [`gemini`](../../topics/gemini.md) [`google`](../../topics/google.md) [`gpt-5`](../../topics/gpt-5.md) [`librechat`](../../topics/librechat.md) [`mcp`](../../topics/mcp.md) [`o1`](../../topics/o1.md) [`openai`](../../topics/openai.md) [`responses-api`](../../topics/responses-api.md) [`vision`](../../topics/vision.md) [`webui`](../../topics/webui.md) 
+[`agentic-ai`](../../topics/agentic-ai.md) [`ai`](../../topics/ai.md) [`ai-agents`](../../topics/ai-agents.md) [`anthropic`](../../topics/anthropic.md) [`artificial-intelligence`](../../topics/artificial-intelligence.md) [`claude`](../../topics/claude.md) [`deepseek`](../../topics/deepseek.md) [`gemini`](../../topics/gemini.md) [`generative-ai`](../../topics/generative-ai.md) [`librechat`](../../topics/librechat.md) [`llm`](../../topics/llm.md) [`llm-ui`](../../topics/llm-ui.md) [`mcp`](../../topics/mcp.md) [`mcp-client`](../../topics/mcp-client.md) [`multi-agent`](../../topics/multi-agent.md) [`ollama`](../../topics/ollama.md) [`openai`](../../topics/openai.md) [`rag`](../../topics/rag.md) [`self-hosted`](../../topics/self-hosted.md) [`skills`](../../topics/skills.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Web Development` `Frontend Development` `Backend Development` `Cloud &amp; Infrastructure` `Systems Programming` 
+`Artificial Intelligence` `Large Language Models` `Generative AI` `Frontend Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-08T21:01:07.395Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-09T21:01:21.346Z*  
+*Data from 2 trending reports*

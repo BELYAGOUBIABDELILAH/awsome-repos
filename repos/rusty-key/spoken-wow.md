@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Lua |
 | **License** | Other |
-| **Stars** | ⭐ 95 |
-| **Forks** | 🍴 39 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 149 |
+| **Forks** | 🍴 58 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 7, 2026 |
-| **Last Seen** | Nov 10, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 4 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`world-of-warcraft`](../../topics/world-of-warcraft.md) [`wow-addon`](../../topics/wow-addon.md) [`wow-classic`](../../topics/wow-classic.md) 
+[`world-of-warcraft`](../../topics/world-of-warcraft.md) [`wow-addon`](../../topics/wow-addon.md) [`wow-classic`](../../topics/wow-classic.md) [`wow-forever`](../../topics/wow-forever.md) 
 
 ### Curated Categories
 `Systems Programming` 
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 95+ stars, strong contributor base |
+| **Community** | Very Active | 149+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -84,12 +84,12 @@
 - Check similar projects in Lua
 
 #### Metrics
-- **Hidden Gem**: ✗ No
+- **Hidden Gem**: ✓ Yes
 - **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-08T21:01:07.657Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-09T21:01:21.772Z*  
+*Data from 5 trending reports*

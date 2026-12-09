@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | MATLAB |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 795 |
-| **Forks** | 🍴 256 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 834 |
+| **Forks** | 🍴 280 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Aug 4, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in MATLAB or cuda*
+*Similar: Check repositories in MATLAB or cat-imaging*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`cuda`](../../topics/cuda.md) [`gpus`](../../topics/gpus.md) [`image-reconstruction`](../../topics/image-reconstruction.md) [`matlab`](../../topics/matlab.md) [`python`](../../topics/python.md) [`tigre`](../../topics/tigre.md) [`tomography`](../../topics/tomography.md) [`toolbox`](../../topics/toolbox.md) [`x-ray`](../../topics/x-ray.md) 
+[`cat-imaging`](../../topics/cat-imaging.md) [`cuda`](../../topics/cuda.md) [`gpus`](../../topics/gpus.md) [`image-reconstruction`](../../topics/image-reconstruction.md) [`matlab`](../../topics/matlab.md) [`python`](../../topics/python.md) [`tigre`](../../topics/tigre.md) [`tomography`](../../topics/tomography.md) [`toolbox`](../../topics/toolbox.md) [`x-ray`](../../topics/x-ray.md) 
 
 ### Curated Categories
 `Systems Programming` 
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 795+ stars, strong contributor base |
+| **Community** | Very Active | 834+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-08T21:01:05.245Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-09T21:01:17.966Z*  
+*Data from 2 trending reports*

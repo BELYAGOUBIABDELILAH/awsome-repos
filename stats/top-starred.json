@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T21:01:08.293Z",
+  "generated_at": "2026-12-09T21:01:22.632Z",
   "total_count": 100,
   "repositories": [
     {
@@ -177,10 +177,10 @@
       "full_name": "microsoft/markitdown",
       "owner": "microsoft",
       "name": "markitdown",
-      "stars": 199662,
+      "stars": 200603,
       "language": "Python",
       "first_seen": "2026-09-07",
-      "trending_days": 17
+      "trending_days": 18
     },
     {
       "rank": 19,
@@ -227,10 +227,10 @@
       "full_name": "flutter/flutter",
       "owner": "flutter",
       "name": "flutter",
-      "stars": 181693,
+      "stars": 181631,
       "language": "Dart",
       "first_seen": "2026-08-01",
-      "trending_days": 58
+      "trending_days": 59
     },
     {
       "rank": 24,
@@ -244,6 +244,16 @@
     },
     {
       "rank": 25,
+      "full_name": "stablyai/orca",
+      "owner": "stablyai",
+      "name": "orca",
+      "stars": 169197,
+      "language": "TypeScript",
+      "first_seen": "2026-08-11",
+      "trending_days": 29
+    },
+    {
+      "rank": 26,
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
       "name": "ui-ux-pro-max-skill",
@@ -253,7 +263,7 @@
       "trending_days": 3
     },
     {
-      "rank": 26,
+      "rank": 27,
       "full_name": "Snailclimb/JavaGuide",
       "owner": "Snailclimb",
       "name": "JavaGuide",
@@ -263,7 +273,7 @@
       "trending_days": 4
     },
     {
-      "rank": 27,
+      "rank": 28,
       "full_name": "langgenius/dify",
       "owner": "langgenius",
       "name": "dify",
@@ -271,16 +281,6 @@
       "language": "TypeScript",
       "first_seen": "2026-09-01",
       "trending_days": 4
-    },
-    {
-      "rank": 28,
-      "full_name": "stablyai/orca",
-      "owner": "stablyai",
-      "name": "orca",
-      "stars": 158096,
-      "language": "TypeScript",
-      "first_seen": "2026-08-11",
-      "trending_days": 28
     },
     {
       "rank": 29,
@@ -307,10 +307,10 @@
       "full_name": "github/spec-kit",
       "owner": "github",
       "name": "spec-kit",
-      "stars": 153674,
+      "stars": 154791,
       "language": "Python",
       "first_seen": "2026-08-14",
-      "trending_days": 27
+      "trending_days": 28
     },
     {
       "rank": 32,
@@ -347,10 +347,10 @@
       "full_name": "ripienaar/free-for-dev",
       "owner": "ripienaar",
       "name": "free-for-dev",
-      "stars": 145041,
+      "stars": 145200,
       "language": "HTML",
       "first_seen": "2026-08-08",
-      "trending_days": 19
+      "trending_days": 20
     },
     {
       "rank": 36,
@@ -427,10 +427,10 @@
       "full_name": "ggml-org/llama.cpp",
       "owner": "ggml-org",
       "name": "llama.cpp",
-      "stars": 138053,
+      "stars": 138411,
       "language": "C++",
       "first_seen": "2026-08-01",
-      "trending_days": 43
+      "trending_days": 44
     },
     {
       "rank": 44,
@@ -687,10 +687,10 @@
       "full_name": "tt-a1i/archify",
       "owner": "tt-a1i",
       "name": "archify",
-      "stars": 106267,
+      "stars": 106818,
       "language": "JavaScript",
       "first_seen": "2026-08-04",
-      "trending_days": 25
+      "trending_days": 26
     },
     {
       "rank": 70,
@@ -757,10 +757,10 @@
       "full_name": "localsend/localsend",
       "owner": "localsend",
       "name": "localsend",
-      "stars": 102889,
+      "stars": 103047,
       "language": "Dart",
       "first_seen": "2026-08-02",
-      "trending_days": 59
+      "trending_days": 60
     },
     {
       "rank": 77,
@@ -834,6 +834,16 @@
     },
     {
       "rank": 84,
+      "full_name": "microsoft/Web-Dev-For-Beginners",
+      "owner": "microsoft",
+      "name": "Web-Dev-For-Beginners",
+      "stars": 97290,
+      "language": "JavaScript",
+      "first_seen": "2026-08-06",
+      "trending_days": 4
+    },
+    {
+      "rank": 85,
       "full_name": "oven-sh/bun",
       "owner": "oven-sh",
       "name": "bun",
@@ -843,24 +853,14 @@
       "trending_days": 10
     },
     {
-      "rank": 85,
-      "full_name": "microsoft/Web-Dev-For-Beginners",
-      "owner": "microsoft",
-      "name": "Web-Dev-For-Beginners",
-      "stars": 96607,
-      "language": "JavaScript",
-      "first_seen": "2026-08-06",
-      "trending_days": 3
-    },
-    {
       "rank": 86,
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96403,
+      "stars": 96316,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 75
+      "trending_days": 76
     },
     {
       "rank": 87,
@@ -874,6 +874,16 @@
     },
     {
       "rank": 88,
+      "full_name": "infiniflow/ragflow",
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "stars": 95371,
+      "language": "Go",
+      "first_seen": "2026-08-06",
+      "trending_days": 16
+    },
+    {
+      "rank": 89,
       "full_name": "ryanmcdermott/clean-code-javascript",
       "owner": "ryanmcdermott",
       "name": "clean-code-javascript",
@@ -881,16 +891,6 @@
       "language": "JavaScript",
       "first_seen": "2026-08-04",
       "trending_days": 1
-    },
-    {
-      "rank": 89,
-      "full_name": "infiniflow/ragflow",
-      "owner": "infiniflow",
-      "name": "ragflow",
-      "stars": 93967,
-      "language": "Go",
-      "first_seen": "2026-08-06",
-      "trending_days": 15
     },
     {
       "rank": 90,
@@ -947,10 +947,10 @@
       "full_name": "koala73/worldmonitor",
       "owner": "koala73",
       "name": "worldmonitor",
-      "stars": 91678,
+      "stars": 91831,
       "language": "TypeScript",
       "first_seen": "2026-08-28",
-      "trending_days": 10
+      "trending_days": 11
     },
     {
       "rank": 96,

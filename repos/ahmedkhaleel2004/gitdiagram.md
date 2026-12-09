@@ -1,6 +1,6 @@
 # ahmedkhaleel2004&#x2F;gitdiagram
 
-> Free, simple, fast interactive diagrams for any GitHub repository
+> Visualize any GitHub codebase: free interactive architecture diagrams and one-minute explainer videos. Replace &#39;hub&#39; with &#39;diagram&#39; in any GitHub URL.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;ahmedkhaleel2004&#x2F;gitdiagram) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 16,761 |
-| **Forks** | 🍴 1,276 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 19,566 |
+| **Forks** | 🍴 1,481 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 19, 2026 |
-| **Last Seen** | Sep 20, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`ai`](../../topics/ai.md) [`code`](../../topics/code.md) [`github`](../../topics/github.md) [`system-design`](../../topics/system-design.md) 
+[`ai`](../../topics/ai.md) [`architecture-diagram`](../../topics/architecture-diagram.md) [`code`](../../topics/code.md) [`code-visualization`](../../topics/code-visualization.md) [`codebase-visualization`](../../topics/codebase-visualization.md) [`developer-tools`](../../topics/developer-tools.md) [`diagram-generator`](../../topics/diagram-generator.md) [`gemini-cli-extension`](../../topics/gemini-cli-extension.md) [`github`](../../topics/github.md) [`llm`](../../topics/llm.md) [`mermaid`](../../topics/mermaid.md) [`nextjs`](../../topics/nextjs.md) [`repository-visualization`](../../topics/repository-visualization.md) [`software-architecture`](../../topics/software-architecture.md) [`system-design`](../../topics/system-design.md) [`video`](../../topics/video.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Systems Programming` 
+`Artificial Intelligence` `Large Language Models` `Web Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-08T21:01:06.914Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-09T21:01:20.553Z*  
+*Data from 3 trending reports*

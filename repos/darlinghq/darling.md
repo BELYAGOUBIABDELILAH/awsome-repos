@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Objective-C |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 13,965 |
-| **Forks** | 🍴 592 |
-| **Trending Days** | 37 |
+| **Stars** | ⭐ 13,977 |
+| **Forks** | 🍴 593 |
+| **Trending Days** | 38 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Dec 8, 2026 |
+| **Last Seen** | Dec 9, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 37
-- **Longest Streak**: 5 days
+- **Trending Days**: 38
+- **Longest Streak**: 6 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:05.073Z*  
-*Data from 37 trending reports*
+*Last updated: 2026-12-09T21:01:17.681Z*  
+*Data from 38 trending reports*

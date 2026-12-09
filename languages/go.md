@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [golang/go](../repos/golang/go.md) | ⭐ 139,564 | 2026-07-31 | 22 |
+| [getarcaneapp/arcane](../repos/getarcaneapp/arcane.md) | ⭐ 10,942 | 2026-08-06 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,548 | 2026-08-04 | 6 |
+| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,371 | 2026-08-06 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [moby/moby](../repos/moby/moby.md) | ⭐ 72,382 | 2026-08-04 | 9 |
+| [livekit/livekit](../repos/livekit/livekit.md) | ⭐ 22,613 | 2026-08-07 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [k3s-io/k3s](../repos/k3s-io/k3s.md) | ⭐ 34,725 | 2026-08-05 | 6 |
+| [charmbracelet/crush](../repos/charmbracelet/crush.md) | ⭐ 29,322 | 2026-08-08 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kubernetes-sigs/kueue](../repos/kubernetes-sigs/kueue.md) | ⭐ 3,236 | 2026-08-08 | 3 |
+| [grafana/loki](../repos/grafana/loki.md) | ⭐ 29,634 | 2026-08-09 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [containerd/containerd](../repos/containerd/containerd.md) | ⭐ 21,576 | 2026-08-08 | 9 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,492 | 2026-08-11 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grafana/loki](../repos/grafana/loki.md) | ⭐ 29,483 | 2026-08-09 | 3 |
+| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,353 | 2026-08-11 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,373 | 2026-08-11 | 10 |
+| [fluxcd/flux2](../repos/fluxcd/flux2.md) | ⭐ 8,779 | 2026-08-19 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,189 | 2026-08-11 | 3 |
+| [maximhq/bifrost](../repos/maximhq/bifrost.md) | ⭐ 10,321 | 2026-08-19 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fluxcd/flux2](../repos/fluxcd/flux2.md) | ⭐ 8,666 | 2026-08-19 | 5 |
+| [milvus-io/milvus](../repos/milvus-io/milvus.md) | ⭐ 46,843 | 2026-08-19 | 6 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [opensandbox-group/OpenSandbox](../repos/opensandbox-group/OpenSandbox.md) | ⭐ 18,138 | 2026-11-09 | Secure, Fast, and Extensible Sandbox runtime for AI agents. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [k0sproject/k0s](../repos/k0sproject/k0s.md) | ⭐ 6,583 | 2026-11-10 | k0s - The Zero Friction Kubernetes |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [trustwallet/assets](../repos/trustwallet/assets.md) | ⭐ 5,416 | 2026-11-15 | A comprehensive, up-to-date collection of information about several thousands (!) of crypto tokens. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 721 | 2026-11-15 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A ... |
 
 
 ---
@@ -92,7 +92,7 @@
 | [golang/go](../repos/golang/go.md) | ⭐ 139,564 | 2026-07-31 | 22 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 129,259 | 2026-08-04 | 17 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
-| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 93,967 | 2026-08-06 | 15 |
+| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,371 | 2026-08-06 | 16 |
 | [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 90,509 | 2026-08-03 | 6 |
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,599 | 2026-08-05 | 6 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
@@ -100,11 +100,11 @@
 | [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,548 | 2026-08-04 | 6 |
 | [moby/moby](../repos/moby/moby.md) | ⭐ 72,382 | 2026-08-04 | 9 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | 2026-08-07 | 2 |
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,373 | 2026-08-11 | 10 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,492 | 2026-08-11 | 11 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
 | [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,239 | 2026-08-01 | 45 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 58,922 | 2026-08-20 | 26 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 59,070 | 2026-08-20 | 27 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,668 | 2026-08-22 | 7 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 52,173 | 2026-08-01 | 24 |
 | [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) | ⭐ 51,305 | 2026-08-04 | 3 |
@@ -122,9 +122,9 @@
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 31 | ⭐ 29,358 | 2026-08-04 | 2026-12-03 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 27 | ⭐ 59,070 | 2026-08-20 | 2026-12-09 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 26 | ⭐ 58,922 | 2026-08-20 | 2026-12-08 |
-| [GopeedLab/gopeed](../repos/GopeedLab/gopeed.md) | 25 | ⭐ 29,351 | 2026-09-06 | 2026-12-08 |
+| [GopeedLab/gopeed](../repos/GopeedLab/gopeed.md) | 26 | ⭐ 29,493 | 2026-09-06 | 2026-12-09 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.859Z*
+*Last updated: 2026-12-09T21:01:14.885Z*

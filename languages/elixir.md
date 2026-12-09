@@ -16,19 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,856 | 2026-08-01 | 95 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,497 | 2026-08-01 | 66 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,371 | 2026-08-02 | 95 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,377 | 2026-08-02 | 96 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,220 | 2026-08-02 | 67 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,222 | 2026-08-02 | 68 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,318 | 2026-08-03 | 75 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,318 | 2026-08-03 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenFn/lightning](../repos/OpenFn/lightning.md) | ⭐ 336 | 2026-08-23 | 7 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,006 | 2026-08-05 | 25 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [AFK-surf/Comma](../repos/AFK-surf/Comma.md) | ⭐ 832 | 2026-11-30 | 5 |
 
 
 ---
@@ -43,7 +46,7 @@
 | [AndrewDryga/emisar](../repos/AndrewDryga/emisar.md) | ⭐ 474 | 2026-11-21 | Let AI agents investigate and operate infrastructure through declared actions, bounded by policy ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [AFK-surf/Comma](../repos/AFK-surf/Comma.md) | ⭐ 814 | 2026-11-30 | Best free &amp; open source super agent. Always-on, proactive, sessionless. Browser, computer use, fi... |
+| [AFK-surf/Comma](../repos/AFK-surf/Comma.md) | ⭐ 832 | 2026-11-30 | Best free &amp; open source super agent. Always-on, proactive, sessionless. Browser, computer use, fi... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [hexlet-codebattle/codebattle](../repos/hexlet-codebattle/codebattle.md) | ⭐ 909 | 2026-12-05 | Codebattle - Game for programmers, where you solved algorithmic problems with other players in re... |
@@ -64,15 +67,15 @@
 | [anoma/anoma](../repos/anoma/anoma.md) | ⭐ 33,620 | 2026-09-04 | 4 |
 | [openai/symphony](../repos/openai/symphony.md) | ⭐ 27,756 | 2026-08-01 | 57 |
 | [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,856 | 2026-08-01 | 95 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,318 | 2026-08-03 | 75 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,318 | 2026-08-03 | 76 |
 | [h4cc/awesome-elixir](../repos/h4cc/awesome-elixir.md) | ⭐ 13,166 | 2026-09-08 | 1 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,371 | 2026-08-02 | 95 |
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,220 | 2026-08-02 | 67 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,377 | 2026-08-02 | 96 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,222 | 2026-08-02 | 68 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | ⭐ 6,839 | 2026-08-01 | 27 |
 | [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,500 | 2026-08-06 | 8 |
 | [papercups-io/papercups](../repos/papercups-io/papercups.md) | ⭐ 6,113 | 2026-09-21 | 2 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 5,985 | 2026-08-05 | 24 |
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,492 | 2026-08-01 | 65 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,006 | 2026-08-05 | 25 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,497 | 2026-08-01 | 66 |
 | [ash-project/ash](../repos/ash-project/ash.md) | ⭐ 2,559 | 2026-09-01 | 23 |
 | [expert-lsp/expert](../repos/expert-lsp/expert.md) | ⭐ 2,048 | 2026-08-01 | 6 |
 | [agentjido/jido](../repos/agentjido/jido.md) | ⭐ 1,932 | 2026-11-19 | 2 |
@@ -88,15 +91,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 96 | ⭐ 9,377 | 2026-08-02 | 2026-12-09 |
 | [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 95 | ⭐ 26,856 | 2026-08-01 | 2026-12-08 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 95 | ⭐ 9,371 | 2026-08-02 | 2026-12-08 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 75 | ⭐ 23,318 | 2026-08-03 | 2026-12-08 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 67 | ⭐ 9,220 | 2026-08-02 | 2026-12-08 |
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 65 | ⭐ 5,492 | 2026-08-01 | 2026-12-07 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 76 | ⭐ 23,318 | 2026-08-03 | 2026-12-09 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 68 | ⭐ 9,222 | 2026-08-02 | 2026-12-09 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 66 | ⭐ 5,497 | 2026-08-01 | 2026-12-09 |
 | [openai/symphony](../repos/openai/symphony.md) | 57 | ⭐ 27,756 | 2026-08-01 | 2026-10-20 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | 27 | ⭐ 6,839 | 2026-08-01 | 2026-11-17 |
 | [open-telemetry/opentelemetry-erlang-contrib](../repos/open-telemetry/opentelemetry-erlang-contrib.md) | 26 | ⭐ 220 | 2026-08-01 | 2026-11-14 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 24 | ⭐ 5,985 | 2026-08-05 | 2026-12-03 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 25 | ⭐ 6,006 | 2026-08-05 | 2026-12-09 |
 | [ash-project/ash](../repos/ash-project/ash.md) | 23 | ⭐ 2,559 | 2026-09-01 | 2026-11-11 |
 
 ---
@@ -161,4 +164,4 @@
 
 ---
 
-*Last updated: 2026-12-08T21:01:02.853Z*
+*Last updated: 2026-12-09T21:01:14.879Z*
