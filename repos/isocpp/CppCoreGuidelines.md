@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | CSS |
 | **License** | Other |
-| **Stars** | ⭐ 45,527 |
+| **Stars** | ⭐ 45,532 |
 | **Forks** | 🍴 5,549 |
-| **Trending Days** | 36 |
+| **Trending Days** | 37 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 8, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 36
+- **Trending Days**: 37
 - **Longest Streak**: 3 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:17.911Z*  
-*Data from 36 trending reports*
+*Last updated: 2026-12-10T21:01:21.128Z*  
+*Data from 37 trending reports*

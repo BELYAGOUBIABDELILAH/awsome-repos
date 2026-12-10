@@ -1,6 +1,6 @@
 # langbot-app&#x2F;LangBot
 
-> Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台&#x2F; Agent、知识库编排、插件系统 &#x2F; Bots for Discord &#x2F; Slack &#x2F; LINE &#x2F; Telegram &#x2F; WeChat(企业微信, 企微智能机器人, 公众号) &#x2F; 飞书 &#x2F; 钉钉 &#x2F; QQ &#x2F; Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw &#x2F; hermes agent, deerflow
+> AI agents that work in your chats - 让 AI 在对话里干活 &#x2F; Workflow、Agent、知识库编排、插件系统 &#x2F; Bots for Discord &#x2F; Slack &#x2F; LINE &#x2F; Telegram &#x2F; WeChat(企业微信, 企微智能机器人, 公众号) &#x2F; 飞书 &#x2F; 钉钉 &#x2F; QQ &#x2F; Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw &#x2F; hermes agent, Multica
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;langbot-app&#x2F;LangBot) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 20,541 |
-| **Forks** | 🍴 1,940 |
-| **Trending Days** | 3 |
-| **Peak Rank** | #8 |
+| **Stars** | ⭐ 21,610 |
+| **Forks** | 🍴 2,024 |
+| **Trending Days** | 4 |
+| **Peak Rank** | #1 |
 
 | **First Seen** | Dec 7, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -44,12 +44,13 @@
 ## Trending Timeline
 
 **Dec 9, 2026** — Rank #8 (+387 ⭐)  
+**Dec 10, 2026** — Rank #1 (+845 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #8
-- **Trending Days**: 3
-- **Longest Streak**: 3 days
+- **Peak Rank**: #1
+- **Trending Days**: 4
+- **Longest Streak**: 4 days
 
 ---
 
@@ -86,11 +87,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 60&#x2F;100
-- **Historical Rank**: Top 10 (Peak: #8)
+- **Trending Score**: 80&#x2F;100
+- **Historical Rank**: Reached #1
 
 
 ---
 
-*Last updated: 2026-12-09T21:01:22.159Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-10T21:01:25.171Z*  
+*Data from 4 trending reports*

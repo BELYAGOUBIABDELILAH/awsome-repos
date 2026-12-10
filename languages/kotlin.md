@@ -16,25 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,562 | 2026-08-03 | 19 |
+| [bmax121/APatch](../repos/bmax121/APatch.md) | ⭐ 8,309 | 2026-08-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 5,634 | 2026-08-03 | 8 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,583 | 2026-08-03 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [android/skills](../repos/android/skills.md) | ⭐ 10,945 | 2026-08-07 | 10 |
+| [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,184 | 2026-08-03 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,410 | 2026-08-11 | 21 |
+| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,926 | 2026-08-06 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 5,568 | 2026-10-28 | 14 |
+| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 5,967 | 2026-10-28 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 3,478 | 2026-12-08 | 2 |
+| [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,768 | 2026-12-04 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ahmed-Abousaif/Omnidroid](../repos/Ahmed-Abousaif/Omnidroid.md) | ⭐ 244 | 2026-12-08 | 2 |
+| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 2,482 | 2026-12-04 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Ahmed-Abousaif/Omnidroid](../repos/Ahmed-Abousaif/Omnidroid.md) | ⭐ 257 | 2026-12-08 | 3 |
 
 
 ---
@@ -81,10 +84,10 @@
 |------------|-------|------------|---------------|
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 67,242 | 2026-08-02 | 27 |
 | [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,065 | 2026-08-03 | 19 |
-| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,522 | 2026-08-06 | 35 |
+| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,926 | 2026-08-06 | 36 |
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,561 | 2026-08-04 | 15 |
+| [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,184 | 2026-08-03 | 19 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
-| [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 44,223 | 2026-08-03 | 18 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 35,696 | 2026-08-08 | 25 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,537 | 2026-08-05 | 8 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,410 | 2026-08-11 | 21 |
@@ -106,7 +109,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 35 | ⭐ 58,522 | 2026-08-06 | 2026-12-04 |
+| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 36 | ⭐ 58,926 | 2026-08-06 | 2026-12-10 |
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 27 | ⭐ 67,242 | 2026-08-02 | 2026-12-06 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 25 | ⭐ 35,696 | 2026-08-08 | 2026-12-06 |
@@ -224,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.902Z*
+*Last updated: 2026-12-10T21:01:17.227Z*

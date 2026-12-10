@@ -11,14 +11,14 @@
 | | |
 |---|---|
 | **Language** | Python |
-| **License** | MIT |
-| **Stars** | ⭐ 243,012 |
-| **Forks** | 🍴 50,024 |
-| **Trending Days** | 17 |
+| **License** | Other |
+| **Stars** | ⭐ 270,150 |
+| **Forks** | 🍴 61,692 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Sep 7, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -50,11 +50,12 @@
 **Sep 4, 2026** — Rank #7 (+721 ⭐)  
 **Sep 5, 2026** — Rank #4 (+573 ⭐)  
 **Sep 6, 2026** — Rank #4 (+520 ⭐)  
+**Dec 10, 2026** — Rank #5 (+376 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 17
+- **Trending Days**: 18
 - **Longest Streak**: 6 days
 
 ---
@@ -77,9 +78,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 243,012+ stars, strong contributor base |
+| **Community** | Very Active | 270,150+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -98,5 +99,5 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:16.616Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-12-10T21:01:19.888Z*  
+*Data from 18 trending reports*

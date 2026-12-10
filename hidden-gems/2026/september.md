@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 140
+**Gems Found**: 138
 
 ---
 
@@ -171,27 +171,7 @@
 
 ---
 
-### 9. [cactus-compute&#x2F;needle](../../repos/cactus-compute/needle.md)
-
-**Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 12,523 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 75/100 |
-| 📈 **Trending Days** | 10 |
-| 📅 **First Seen** | Aug 11, 2026 |
-
-**Why it's a gem**: High growth velocity (+626 stars&#x2F;day) • Trending 10 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/cactus-compute/needle.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;cactus-compute&#x2F;needle)
-
----
-
-### 10. [superradcompany&#x2F;microsandbox](../../repos/superradcompany/microsandbox.md)
+### 9. [superradcompany&#x2F;microsandbox](../../repos/superradcompany/microsandbox.md)
 
 **🧱 Easy fast local-first microVM runtime and library**
 
@@ -208,6 +188,26 @@
 **Best for**: 
 
 [View Passport](../../repos/superradcompany/microsandbox.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;superradcompany&#x2F;microsandbox)
+
+---
+
+### 10. [cactus-compute&#x2F;needle](../../repos/cactus-compute/needle.md)
+
+**Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 12,523 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 74/100 |
+| 📈 **Trending Days** | 10 |
+| 📅 **First Seen** | Aug 11, 2026 |
+
+**Why it's a gem**: High growth velocity (+626 stars&#x2F;day) • Trending 10 times • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/cactus-compute/needle.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;cactus-compute&#x2F;needle)
 
 ---
 
@@ -391,23 +391,23 @@
 
 ---
 
-### 20. [Unity-Technologies&#x2F;skills](../../repos/Unity-Technologies/skills.md)
+### 20. [Tencent&#x2F;BrowserSkill](../../repos/Tencent/BrowserSkill.md)
 
-**A collection of reusable skills for AI coding agents — prompts, slash commands, and tools built for Unity workflows**
+**Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 875 |
-| 💻 **Language** | C# |
+| ⭐ **Stars** | 6,026 |
+| 💻 **Language** | TypeScript |
 | 🏆 **Gem Score** | 70/100 |
-| 📈 **Trending Days** | 11 |
-| 📅 **First Seen** | Aug 14, 2026 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Aug 27, 2026 |
 
-**Why it's a gem**: High growth velocity (+35 stars&#x2F;day) • Trending 11 times • Underrated project
+**Why it's a gem**: High growth velocity (+552 stars&#x2F;day) • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/Unity-Technologies/skills.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Unity-Technologies&#x2F;skills)
+[View Passport](../../repos/Tencent/BrowserSkill.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Tencent&#x2F;BrowserSkill)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-09T21:01:22.445Z*  
+*Generated: 2026-12-10T21:01:25.567Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

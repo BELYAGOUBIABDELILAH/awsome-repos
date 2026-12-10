@@ -13,12 +13,12 @@
 | **Language** | Swift |
 | **License** | Apache-2.0 |
 | **Stars** | ⭐ 7,015 |
-| **Forks** | 🍴 1,839 |
-| **Trending Days** | 6 |
+| **Forks** | 🍴 1,838 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Aug 12, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 6
+- **Trending Days**: 7
 - **Longest Streak**: 3 days
 
 ---
@@ -86,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 95&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #4)
 
 
 ---
 
-*Last updated: 2026-12-09T21:01:18.960Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-10T21:01:22.090Z*  
+*Data from 7 trending reports*

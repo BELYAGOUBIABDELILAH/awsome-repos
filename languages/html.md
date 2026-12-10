@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 131
+- **Total Repositories**: 132
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-04
 
@@ -16,28 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,200 | 2026-08-08 | 20 |
+| [datawhalechina/Agent-Learning-Hub](../repos/datawhalechina/Agent-Learning-Hub.md) | ⭐ 9,993 | 2026-09-03 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 9,889 | 2026-08-19 | 20 |
+| [CoolDude2349/Offline-HTML-Games-Pack](../repos/CoolDude2349/Offline-HTML-Games-Pack.md) | ⭐ 314 | 2026-09-29 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,569 | 2026-08-19 | 16 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,982 | 2026-11-13 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [datawhalechina/Agent-Learning-Hub](../repos/datawhalechina/Agent-Learning-Hub.md) | ⭐ 9,957 | 2026-09-03 | 14 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Hisn00w/ASu-skills](../repos/Hisn00w/ASu-skills.md) | ⭐ 6,900 | 2026-10-12 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,899 | 2026-11-13 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 43 | 2026-12-04 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [ZWD11/house-plan-designer](../repos/ZWD11/house-plan-designer.md) | ⭐ 1,121 | 2026-12-08 | 2 |
+| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 614 | 2026-12-10 | 1 |
 
 
 ---
@@ -49,7 +37,7 @@
 | [fanhao375/microduck-replica](../repos/fanhao375/microduck-replica.md) | ⭐ 1,911 | 2026-11-11 | Microduck 复刻：飞特 HD-1910 整机已实机验证（站立、行走、前滚翻起身）。镜像、Studio 网页中控、CAD&#x2F;BOM、装配教程、电路工程与训练平台 | Microduck ro... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,899 | 2026-11-13 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,982 | 2026-11-13 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 149 | 2026-11-13 | GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team for especially restri... |
@@ -84,7 +72,7 @@
 |------------|-------|------------|---------------|
 | [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 212,193 | 2026-08-03 | 40 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,200 | 2026-08-08 | 20 |
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,899 | 2026-11-13 | 5 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,982 | 2026-11-13 | 6 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 76,773 | 2026-08-19 | 10 |
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,635 | 2026-08-01 | 39 |
 | [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,685 | 2026-08-01 | 11 |
@@ -227,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.890Z*
+*Last updated: 2026-12-10T21:01:17.209Z*

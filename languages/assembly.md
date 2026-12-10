@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 54
+- **Total Repositories**: 55
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-09
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | ⭐ 492 | 2026-08-01 | 94 |
+| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | ⭐ 495 | 2026-08-01 | 95 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aws/aws-lc](../repos/aws/aws-lc.md) | ⭐ 894 | 2026-08-01 | 85 |
+| [aws/aws-lc](../repos/aws/aws-lc.md) | ⭐ 894 | 2026-08-01 | 86 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [briansmith/ring](../repos/briansmith/ring.md) | ⭐ 4,291 | 2026-08-01 | 19 |
+| [hiteshchoudhary/open-source-contribution](../repos/hiteshchoudhary/open-source-contribution.md) | ⭐ 551 | 2026-08-01 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,748 | 2026-08-01 | 65 |
+| [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | ⭐ 2,244 | 2026-08-01 | 63 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [virtualagc/virtualagc](../repos/virtualagc/virtualagc.md) | ⭐ 3,401 | 2026-08-01 | 12 |
+| [riscv-software-src/riscv-tests](../repos/riscv-software-src/riscv-tests.md) | ⭐ 1,276 | 2026-08-01 | 49 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | ⭐ 2,244 | 2026-08-01 | 62 |
+| [boostorg/context](../repos/boostorg/context.md) | ⭐ 373 | 2026-08-01 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [riscv-software-src/riscv-tests](../repos/riscv-software-src/riscv-tests.md) | ⭐ 1,276 | 2026-08-01 | 48 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,570 | 2026-08-01 | 63 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [boostorg/context](../repos/boostorg/context.md) | ⭐ 373 | 2026-08-01 | 56 |
+| [leachim6/hello-world](../repos/leachim6/hello-world.md) | ⭐ 12,065 | 2026-08-02 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxunderground/MalwareSourceCode](../repos/vxunderground/MalwareSourceCode.md) | ⭐ 18,997 | 2026-08-01 | 78 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,171 | 2026-08-04 | 64 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,569 | 2026-08-01 | 62 |
+| [pq-code-package/mldsa-native](../repos/pq-code-package/mldsa-native.md) | ⭐ 149 | 2026-08-05 | 4 |
 
 
 ---
@@ -59,6 +59,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [pq-code-package/mlkem-native](../repos/pq-code-package/mlkem-native.md) | ⭐ 280 | 2026-12-08 | Secure, fast, and portable C90 implementation of ML-KEM &#x2F; FIPS 203 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [PrincetonUniversity/openpiton](../repos/PrincetonUniversity/openpiton.md) | ⭐ 852 | 2026-12-10 | The OpenPiton Platform |
 
 
 ---
@@ -68,22 +71,22 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [vxunderground/MalwareSourceCode](../repos/vxunderground/MalwareSourceCode.md) | ⭐ 18,997 | 2026-08-01 | 78 |
-| [leachim6/hello-world](../repos/leachim6/hello-world.md) | ⭐ 12,063 | 2026-08-02 | 43 |
+| [leachim6/hello-world](../repos/leachim6/hello-world.md) | ⭐ 12,065 | 2026-08-02 | 44 |
 | [kanaka/mal](../repos/kanaka/mal.md) | ⭐ 10,761 | 2026-08-11 | 22 |
 | [jmechner/Prince-of-Persia-Apple-II](../repos/jmechner/Prince-of-Persia-Apple-II.md) | ⭐ 6,906 | 2026-09-28 | 3 |
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,569 | 2026-08-01 | 62 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,570 | 2026-08-01 | 63 |
 | [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,054 | 2026-08-01 | 60 |
 | [below/HelloSilicon](../repos/below/HelloSilicon.md) | ⭐ 4,994 | 2026-09-02 | 2 |
 | [briansmith/ring](../repos/briansmith/ring.md) | ⭐ 4,291 | 2026-08-01 | 19 |
-| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,169 | 2026-08-04 | 63 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,171 | 2026-08-04 | 64 |
 | [virtualagc/virtualagc](../repos/virtualagc/virtualagc.md) | ⭐ 3,401 | 2026-08-01 | 12 |
 | [netwide-assembler/nasm](../repos/netwide-assembler/nasm.md) | ⭐ 3,322 | 2026-09-01 | 8 |
 | [SpinalHDL/VexRiscv](../repos/SpinalHDL/VexRiscv.md) | ⭐ 3,265 | 2026-09-19 | 1 |
-| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,243 | 2026-09-19 | 54 |
+| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,242 | 2026-09-19 | 55 |
 | [openhwgroup/cva6](../repos/openhwgroup/cva6.md) | ⭐ 3,111 | 2026-08-01 | 34 |
 | [SheerSt/pokewilds](../repos/SheerSt/pokewilds.md) | ⭐ 2,921 | 2026-08-03 | 17 |
 | [pret/pokecrystal](../repos/pret/pokecrystal.md) | ⭐ 2,568 | 2026-08-01 | 46 |
-| [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | ⭐ 2,244 | 2026-08-01 | 62 |
+| [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | ⭐ 2,244 | 2026-08-01 | 63 |
 | [PlummersSoftwareLLC/TinyRetroPad](../repos/PlummersSoftwareLLC/TinyRetroPad.md) | ⭐ 1,750 | 2026-08-04 | 15 |
 | [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,748 | 2026-08-01 | 65 |
 | [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,706 | 2026-08-01 | 78 |
@@ -94,16 +97,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | 94 | ⭐ 492 | 2026-08-01 | 2026-12-09 |
-| [aws/aws-lc](../repos/aws/aws-lc.md) | 85 | ⭐ 894 | 2026-08-01 | 2026-12-09 |
+| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | 95 | ⭐ 495 | 2026-08-01 | 2026-12-10 |
+| [aws/aws-lc](../repos/aws/aws-lc.md) | 86 | ⭐ 894 | 2026-08-01 | 2026-12-10 |
 | [vxunderground/MalwareSourceCode](../repos/vxunderground/MalwareSourceCode.md) | 78 | ⭐ 18,997 | 2026-08-01 | 2026-12-09 |
 | [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 78 | ⭐ 1,706 | 2026-08-01 | 2026-12-07 |
 | [apple/swift-crypto](../repos/apple/swift-crypto.md) | 65 | ⭐ 1,748 | 2026-08-01 | 2026-12-09 |
-| [ebitengine/purego](../repos/ebitengine/purego.md) | 63 | ⭐ 4,169 | 2026-08-04 | 2026-12-09 |
-| [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | 62 | ⭐ 2,244 | 2026-08-01 | 2026-12-09 |
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | 62 | ⭐ 6,569 | 2026-08-01 | 2026-12-09 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | 64 | ⭐ 4,171 | 2026-08-04 | 2026-12-10 |
+| [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | 63 | ⭐ 2,244 | 2026-08-01 | 2026-12-10 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | 63 | ⭐ 6,570 | 2026-08-01 | 2026-12-10 |
 | [pret/pokered](../repos/pret/pokered.md) | 60 | ⭐ 5,054 | 2026-08-01 | 2026-12-07 |
-| [boostorg/context](../repos/boostorg/context.md) | 56 | ⭐ 373 | 2026-08-01 | 2026-12-09 |
+| [boostorg/context](../repos/boostorg/context.md) | 57 | ⭐ 373 | 2026-08-01 | 2026-12-10 |
 
 ---
 
@@ -163,7 +166,8 @@
 - [VitorVilela7/SA1-Root](../repos/VitorVilela7/SA1-Root.md) - Project for accelerating SNES games using the SA-1 chip.
 - [Project-Silicium/Mu-Silicium](../repos/Project-Silicium/Mu-Silicium.md) - Project Mu UEFI Ports for ARM64-Based Devices
 - [pq-code-package/mlkem-native](../repos/pq-code-package/mlkem-native.md) - Secure, fast, and portable C90 implementation of ML-KEM &#x2F; FIPS 203
+- [PrincetonUniversity/openpiton](../repos/PrincetonUniversity/openpiton.md) - The OpenPiton Platform
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.849Z*
+*Last updated: 2026-12-10T21:01:17.147Z*

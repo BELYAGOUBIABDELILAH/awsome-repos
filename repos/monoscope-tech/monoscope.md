@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Haskell |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 2,189 |
+| **Stars** | ⭐ 2,193 |
 | **Forks** | 🍴 92 |
-| **Trending Days** | 66 |
+| **Trending Days** | 67 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Haskell or haskell*
+*Similar: Check repositories in Haskell or ai-sre*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 66
+- **Trending Days**: 67
 - **Longest Streak**: 10 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`haskell`](../../topics/haskell.md) [`logs`](../../topics/logs.md) [`metrics`](../../topics/metrics.md) [`monitoring`](../../topics/monitoring.md) [`observability`](../../topics/observability.md) [`opentelemetry`](../../topics/opentelemetry.md) [`s3`](../../topics/s3.md) [`self-hosted`](../../topics/self-hosted.md) [`timescaledb`](../../topics/timescaledb.md) [`tracing`](../../topics/tracing.md) 
+[`ai-sre`](../../topics/ai-sre.md) [`apm`](../../topics/apm.md) [`datadog-alternative`](../../topics/datadog-alternative.md) [`distributed-tracing`](../../topics/distributed-tracing.md) [`haskell`](../../topics/haskell.md) [`logging`](../../topics/logging.md) [`logs`](../../topics/logs.md) [`mcp`](../../topics/mcp.md) [`mcp-server`](../../topics/mcp-server.md) [`metrics`](../../topics/metrics.md) [`monitoring`](../../topics/monitoring.md) [`observability`](../../topics/observability.md) [`observability-platform`](../../topics/observability-platform.md) [`opentelemetry`](../../topics/opentelemetry.md) [`s3`](../../topics/s3.md) [`self-hosted`](../../topics/self-hosted.md) [`timescaledb`](../../topics/timescaledb.md) [`tracing`](../../topics/tracing.md) 
 
 ### Curated Categories
-`Systems Programming` 
+`Artificial Intelligence` `Backend Development` `Systems Programming` 
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:16.912Z*  
-*Data from 66 trending reports*
+*Last updated: 2026-12-10T21:01:20.190Z*  
+*Data from 67 trending reports*

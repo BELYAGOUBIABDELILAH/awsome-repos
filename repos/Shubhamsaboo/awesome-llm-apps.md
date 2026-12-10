@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 146,881 |
-| **Forks** | 🍴 21,678 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 147,559 |
+| **Forks** | 🍴 21,794 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #10 |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 4, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #10
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 146,881+ stars, strong contributor base |
+| **Community** | Very Active | 147,559+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:17.732Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-10T21:01:20.958Z*  
+*Data from 10 trending reports*

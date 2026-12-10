@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,714 | 2026-08-01 | 67 |
+| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,741 | 2026-08-01 | 68 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,417 | 2026-08-01 | 44 |
+| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,418 | 2026-08-01 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,472 | 2026-08-01 | 56 |
+| [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | ⭐ 315 | 2026-08-01 | 71 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ntop/ntopng](../repos/ntop/ntopng.md) | ⭐ 8,397 | 2026-08-02 | 17 |
+| [folke/sidekick.nvim](../repos/folke/sidekick.nvim.md) | ⭐ 2,837 | 2026-08-02 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,595 | 2026-08-03 | 31 |
+| [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | ⭐ 4,381 | 2026-08-03 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MeanderingProgrammer/render-markdown.nvim](../repos/MeanderingProgrammer/render-markdown.nvim.md) | ⭐ 5,320 | 2026-08-04 | 22 |
+| [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,616 | 2026-08-03 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | ⭐ 8,268 | 2026-08-08 | 45 |
+| [LazyVim/LazyVim](../repos/LazyVim/LazyVim.md) | ⭐ 27,975 | 2026-08-04 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PathOfBuildingCommunity/PathOfBuilding](../repos/PathOfBuildingCommunity/PathOfBuilding.md) | ⭐ 5,584 | 2026-08-09 | 36 |
+| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | ⭐ 8,271 | 2026-08-08 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 20,048 | 2026-08-11 | 37 |
+| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | ⭐ 2,017 | 2026-08-20 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | ⭐ 2,005 | 2026-08-20 | 38 |
+| [FrSkyRC/ETHOS-Feedback-Community](../repos/FrSkyRC/ETHOS-Feedback-Community.md) | ⭐ 254 | 2026-08-20 | 37 |
 
 
 ---
@@ -58,7 +58,7 @@
 | [yuhonas/awesome-job-seeking](../repos/yuhonas/awesome-job-seeking.md) | ⭐ 23 | 2026-11-12 | :octocat: A curated awesome list of job seeking resources. Feel free to contribute! :mag: |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [folke/trouble.nvim](../repos/folke/trouble.nvim.md) | ⭐ 7,063 | 2026-11-13 | 🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you so... |
+| [folke/trouble.nvim](../repos/folke/trouble.nvim.md) | ⭐ 7,068 | 2026-11-13 | 🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you so... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [nvim-lua/plenary.nvim](../repos/nvim-lua/plenary.nvim.md) | ⭐ 3,674 | 2026-11-13 | plenary: full; complete; entire; absolute; unqualified. All the lua functions I don&#39;t want to wri... |
@@ -89,18 +89,18 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,472 | 2026-08-01 | 56 |
-| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 37,844 | 2026-09-12 | 7 |
+| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 37,892 | 2026-09-12 | 8 |
+| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,741 | 2026-08-01 | 68 |
 | [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,739 | 2026-08-04 | 60 |
-| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,714 | 2026-08-01 | 67 |
 | [NvChad/NvChad](../repos/NvChad/NvChad.md) | ⭐ 28,507 | 2026-10-01 | 2 |
 | [nagadomi/waifu2x](../repos/nagadomi/waifu2x.md) | ⭐ 28,218 | 2026-08-01 | 2 |
-| [LazyVim/LazyVim](../repos/LazyVim/LazyVim.md) | ⭐ 27,963 | 2026-08-04 | 34 |
+| [LazyVim/LazyVim](../repos/LazyVim/LazyVim.md) | ⭐ 27,975 | 2026-08-04 | 35 |
 | [folke/lazy.nvim](../repos/folke/lazy.nvim.md) | ⭐ 21,888 | 2026-08-06 | 29 |
-| [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,595 | 2026-08-03 | 31 |
+| [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,616 | 2026-08-03 | 32 |
 | [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 20,048 | 2026-08-11 | 37 |
 | [LunarVim/LunarVim](../repos/LunarVim/LunarVim.md) | ⭐ 19,254 | 2026-10-23 | 1 |
 | [yetone/avante.nvim](../repos/yetone/avante.nvim.md) | ⭐ 18,120 | 2026-08-03 | 5 |
-| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,417 | 2026-08-01 | 44 |
+| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,418 | 2026-08-01 | 45 |
 | [xmake-io/xmake](../repos/xmake-io/xmake.md) | ⭐ 12,342 | 2026-08-04 | 18 |
 | [Sjj1024/PakePlus-Android](../repos/Sjj1024/PakePlus-Android.md) | ⭐ 11,531 | 2026-12-04 | 2 |
 | [mason-org/mason.nvim](../repos/mason-org/mason.nvim.md) | ⭐ 10,682 | 2026-08-04 | 10 |
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | 70 | ⭐ 314 | 2026-08-01 | 2026-12-03 |
-| [koreader/koreader](../repos/koreader/koreader.md) | 67 | ⭐ 31,714 | 2026-08-01 | 2026-12-09 |
+| [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | 71 | ⭐ 315 | 2026-08-01 | 2026-12-10 |
+| [koreader/koreader](../repos/koreader/koreader.md) | 68 | ⭐ 31,741 | 2026-08-01 | 2026-12-10 |
 | [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | 60 | ⭐ 31,739 | 2026-08-04 | 2026-12-07 |
 | [Kong/kong](../repos/Kong/kong.md) | 56 | ⭐ 44,472 | 2026-08-01 | 2026-12-09 |
-| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | 45 | ⭐ 8,268 | 2026-08-08 | 2026-12-09 |
-| [apache/apisix](../repos/apache/apisix.md) | 44 | ⭐ 17,417 | 2026-08-01 | 2026-12-09 |
+| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | 46 | ⭐ 8,271 | 2026-08-08 | 2026-12-10 |
+| [apache/apisix](../repos/apache/apisix.md) | 45 | ⭐ 17,418 | 2026-08-01 | 2026-12-10 |
 | [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | 40 | ⭐ 5,288 | 2026-08-01 | 2026-12-03 |
-| [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | 39 | ⭐ 4,373 | 2026-08-03 | 2026-12-03 |
-| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | 38 | ⭐ 2,005 | 2026-08-20 | 2026-12-09 |
+| [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | 40 | ⭐ 4,381 | 2026-08-03 | 2026-12-10 |
+| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | 39 | ⭐ 2,017 | 2026-08-20 | 2026-12-10 |
 | [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | 37 | ⭐ 20,048 | 2026-08-11 | 2026-12-09 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.904Z*
+*Last updated: 2026-12-10T21:01:17.230Z*

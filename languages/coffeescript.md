@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 7
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-03
+- **Last Updated**: 2026-12-10
 
 ---
 
@@ -16,10 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,103 | 2026-08-01 | 53 |
+| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,597 | 2026-08-01 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | ⭐ 1,170 | 2026-08-06 | 17 |
+| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,982 | 2026-08-01 | 26 |
 
 
 ---
@@ -37,8 +37,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,603 | 2026-08-01 | 46 |
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,971 | 2026-08-01 | 25 |
+| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,597 | 2026-08-01 | 47 |
+| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,982 | 2026-08-01 | 26 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | ⭐ 16,594 | 2026-08-09 | 14 |
 | [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,103 | 2026-08-01 | 53 |
 | [atmos/camo](../repos/atmos/camo.md) | ⭐ 1,880 | 2026-11-12 | 1 |
@@ -52,8 +52,8 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | 53 | ⭐ 16,103 | 2026-08-01 | 2026-12-09 |
-| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | 46 | ⭐ 22,603 | 2026-08-01 | 2026-12-03 |
-| [mojs/mojs](../repos/mojs/mojs.md) | 25 | ⭐ 18,971 | 2026-08-01 | 2026-12-06 |
+| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | 47 | ⭐ 22,597 | 2026-08-01 | 2026-12-10 |
+| [mojs/mojs](../repos/mojs/mojs.md) | 26 | ⭐ 18,982 | 2026-08-01 | 2026-12-10 |
 | [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | 17 | ⭐ 1,170 | 2026-08-06 | 2026-12-09 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | 14 | ⭐ 16,594 | 2026-08-09 | 2026-11-12 |
 | [taigaio/taiga-front](../repos/taigaio/taiga-front.md) | 2 | ⭐ 385 | 2026-10-13 | 2026-10-19 |
@@ -73,4 +73,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.866Z*
+*Last updated: 2026-12-10T21:01:17.173Z*

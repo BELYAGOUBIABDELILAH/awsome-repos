@@ -1,6 +1,6 @@
 # superplanehq&#x2F;superplane
 
-> Open source factory for one-shot engineering
+> Open source workflow engine for building and running your software factory.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;superplanehq&#x2F;superplane) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Other |
-| **Stars** | ⭐ 10,031 |
-| **Forks** | 🍴 707 |
-| **Trending Days** | 16 |
+| **Stars** | ⭐ 10,386 |
+| **Forks** | 🍴 743 |
+| **Trending Days** | 17 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 12, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 16
+- **Trending Days**: 17
 - **Longest Streak**: 4 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:17.189Z*  
-*Data from 16 trending reports*
+*Last updated: 2026-12-10T21:01:20.466Z*  
+*Data from 17 trending reports*

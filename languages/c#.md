@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 214
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-04
+- **Last Updated**: 2026-12-10
 
 ---
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,871 | 2026-08-01 | 41 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,921 | 2026-08-01 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,103 | 2026-08-01 | 20 |
+| [dotnet/eShop](../repos/dotnet/eShop.md) | ⭐ 11,066 | 2026-08-01 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,567 | 2026-08-01 | 31 |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,143 | 2026-08-01 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,614 | 2026-08-02 | 14 |
+| [microsoft/mcp](../repos/microsoft/mcp.md) | ⭐ 3,929 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AssetRipper/AssetRipper](../repos/AssetRipper/AssetRipper.md) | ⭐ 9,116 | 2026-08-02 | 10 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,564 | 2026-08-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,534 | 2026-08-03 | 48 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,560 | 2026-08-02 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DataDog/dd-trace-dotnet](../repos/DataDog/dd-trace-dotnet.md) | ⭐ 575 | 2026-08-04 | 9 |
+| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,541 | 2026-08-03 | 49 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,459 | 2026-08-06 | 28 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,489 | 2026-08-04 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Azure/azure-powershell](../repos/Azure/azure-powershell.md) | ⭐ 4,817 | 2026-08-06 | 5 |
+| [dotnet/dotnet](../repos/dotnet/dotnet.md) | ⭐ 1,341 | 2026-08-08 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/sdk](../repos/dotnet/sdk.md) | ⭐ 3,259 | 2026-08-11 | 7 |
+| [dotnet/sdk](../repos/dotnet/sdk.md) | ⭐ 3,257 | 2026-08-11 | 8 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [microsoft/microsoft-ui-reactor](../repos/microsoft/microsoft-ui-reactor.md) | ⭐ 896 | 2026-11-10 | Reactor is an experimental set of extensions to WinUI |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [LagrangeDev/Lagrange.Core](../repos/LagrangeDev/Lagrange.Core.md) | ⭐ 3,044 | 2026-11-12 | An Implementation of NTQQ Protocol, with Pure C#, Derived from Konata.Core |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,272 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,014 | 2026-12-06 | Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related... |
 
 
 ---
@@ -88,14 +88,14 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,123 | 2026-08-02 | 51 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,560 | 2026-08-02 | 52 |
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,292 | 2026-08-02 | 29 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,459 | 2026-08-06 | 28 |
-| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,103 | 2026-08-01 | 20 |
-| [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 40,927 | 2026-08-14 | 10 |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,143 | 2026-08-01 | 21 |
+| [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,059 | 2026-08-14 | 11 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,237 | 2026-08-03 | 18 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,567 | 2026-08-01 | 31 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,871 | 2026-08-01 | 41 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,564 | 2026-08-01 | 32 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,921 | 2026-08-01 | 42 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
 | [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,359 | 2026-08-22 | 7 |
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
@@ -115,13 +115,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 51 | ⭐ 122,123 | 2026-08-02 | 2026-12-04 |
-| [dotnet/skills](../repos/dotnet/skills.md) | 48 | ⭐ 6,534 | 2026-08-03 | 2026-12-09 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 52 | ⭐ 122,560 | 2026-08-02 | 2026-12-10 |
+| [dotnet/skills](../repos/dotnet/skills.md) | 49 | ⭐ 6,541 | 2026-08-03 | 2026-12-10 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 41 | ⭐ 33,871 | 2026-08-01 | 2026-12-09 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 42 | ⭐ 33,921 | 2026-08-01 | 2026-12-10 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 33 | ⭐ 8,057 | 2026-08-02 | 2026-12-06 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 31 | ⭐ 38,567 | 2026-08-01 | 2026-12-09 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 32 | ⭐ 38,564 | 2026-08-01 | 2026-12-10 |
 | [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 31 | ⭐ 13,874 | 2026-08-04 | 2026-12-03 |
 | [bitwarden/server](../repos/bitwarden/server.md) | 30 | ⭐ 20,812 | 2026-08-01 | 2026-12-08 |
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 29 | ⭐ 60,292 | 2026-08-02 | 2026-12-08 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.857Z*
+*Last updated: 2026-12-10T21:01:17.158Z*

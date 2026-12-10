@@ -1,6 +1,6 @@
 # JakeATX&#x2F;llamAmpere
 
-> llama.cpp fork for significantly improved performance on Ampere generation cards : 3090 example (temp&#x3D;1):  330TPS (5K prefill) at 100k depth on qwen4 35a3b; 120+ tok&#x2F;s at 100k depth for qwen 27b; Supports low memory (12gb) configs for 200k+ ctx. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth
+> llama.cpp fork for significantly improved performance on Ampere generation cards : 3090 example (temp&#x3D;1): 340TPS (5.9K prefill) at 100k depth on qwen4 35a3b; 120+ tok&#x2F;s at 100k depth for qwen 27b; Supports low memory (12gb) configs for 200k+ ctx. 120+ TPS, 3300+ prefill for QFN 3.8. Inkling-2-mini: 185+ TPS @100k depth
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;JakeATX&#x2F;llamAmpere) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | MIT |
-| **Stars** | ⭐ 514 |
-| **Forks** | 🍴 65 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 541 |
+| **Forks** | 🍴 68 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 9, 2026 |
-| **Last Seen** | Dec 7, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-09T21:01:21.805Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-10T21:01:24.808Z*  
+*Data from 4 trending reports*

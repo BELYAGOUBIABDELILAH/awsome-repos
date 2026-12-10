@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Go |
+| **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 1,115 |
-| **Forks** | 🍴 314 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 1,680 |
+| **Forks** | 🍴 461 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 12, 2026 |
-| **Last Seen** | Oct 13, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Go or ai-agents*
+*Similar: Check repositories in TypeScript or ai-agents*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,15 +81,15 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Go
+- Check similar projects in TypeScript
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-09T21:01:21.189Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-10T21:01:24.232Z*  
+*Data from 3 trending reports*

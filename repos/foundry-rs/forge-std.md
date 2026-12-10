@@ -13,12 +13,12 @@
 | **Language** | Solidity |
 | **License** | Apache-2.0 |
 | **Stars** | ⭐ 1,066 |
-| **Forks** | 🍴 552 |
-| **Trending Days** | 106 |
+| **Forks** | 🍴 553 |
+| **Trending Days** | 107 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 106
+- **Trending Days**: 107
 - **Longest Streak**: 29 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:17.090Z*  
-*Data from 106 trending reports*
+*Last updated: 2026-12-10T21:01:20.369Z*  
+*Data from 107 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Solidity |
 | **License** | Other |
-| **Stars** | ⭐ 4,287 |
+| **Stars** | ⭐ 4,286 |
 | **Forks** | 🍴 707 |
-| **Trending Days** | 96 |
+| **Trending Days** | 97 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 96
+- **Trending Days**: 97
 - **Longest Streak**: 29 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:17.110Z*  
-*Data from 96 trending reports*
+*Last updated: 2026-12-10T21:01:20.391Z*  
+*Data from 97 trending reports*

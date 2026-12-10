@@ -13,12 +13,12 @@
 | **Language** | Lua |
 | **License** | AGPL-3.0 |
 | **Stars** | ⭐ 1,374 |
-| **Forks** | 🍴 50 |
-| **Trending Days** | 6 |
+| **Forks** | 🍴 51 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 17, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 6
+- **Trending Days**: 7
 - **Longest Streak**: 2 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 95&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-09T21:01:21.335Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-10T21:01:24.379Z*  
+*Data from 7 trending reports*

@@ -16,28 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,631 | 2026-08-01 | 59 |
+| [DataDog/dd-sdk-flutter](../repos/DataDog/dd-sdk-flutter.md) | ⭐ 73 | 2026-08-01 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dart-lang/sdk](../repos/dart-lang/sdk.md) | ⭐ 11,374 | 2026-08-01 | 27 |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,220 | 2026-08-02 | 61 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flutter/packages](../repos/flutter/packages.md) | ⭐ 5,354 | 2026-08-01 | 31 |
+| [venera-app/venera](../repos/venera-app/venera.md) | ⭐ 11,620 | 2026-08-02 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 21,944 | 2026-08-02 | 49 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,047 | 2026-08-02 | 60 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [gokadzev/Musify](../repos/gokadzev/Musify.md) | ⭐ 4,539 | 2026-08-02 | 22 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [firebase/flutterfire](../repos/firebase/flutterfire.md) | ⭐ 9,283 | 2026-08-03 | 16 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Moonfin-Client/Moonfin-Core](../repos/Moonfin-Client/Moonfin-Core.md) | ⭐ 1,329 | 2026-12-07 | 3 |
+| [rusty4444/ares](../repos/rusty4444/ares.md) | ⭐ 665 | 2026-11-19 | 16 |
 
 
 ---
@@ -61,7 +49,7 @@
 | [z7786/wenxi](../repos/z7786/wenxi.md) | ⭐ 2,597 | 2026-11-19 | 文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [rusty4444/ares](../repos/rusty4444/ares.md) | ⭐ 634 | 2026-11-19 | Ares (formerly Hermes Android): one free, open-source Hermes Agent app for Android, iPhone, iPad,... |
+| [rusty4444/ares](../repos/rusty4444/ares.md) | ⭐ 665 | 2026-11-19 | Ares (formerly Hermes Android): one free, open-source Hermes Agent app for Android, iPhone, iPad,... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [liuchuancong/pure_live_TV](../repos/liuchuancong/pure_live_TV.md) | ⭐ 936 | 2026-11-19 | 纯粹直播:哔哩哔哩&#x2F;虎牙&#x2F;斗鱼&#x2F;快手&#x2F;抖音&#x2F;网易cc&#x2F;M38自定义源应有尽有。 |
@@ -83,7 +71,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,631 | 2026-08-01 | 59 |
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,047 | 2026-08-02 | 60 |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,220 | 2026-08-02 | 61 |
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,146 | 2026-08-01 | 53 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | ⭐ 65,672 | 2026-08-02 | 55 |
 | [KRTirtho/spotube](../repos/KRTirtho/spotube.md) | ⭐ 49,303 | 2026-08-04 | 20 |
@@ -99,7 +87,7 @@
 | [guozhigq/pilipala](../repos/guozhigq/pilipala.md) | ⭐ 13,848 | 2026-08-20 | 2 |
 | [Notsfsssf/pixez-flutter](../repos/Notsfsssf/pixez-flutter.md) | ⭐ 13,574 | 2026-08-09 | 25 |
 | [cfug/dio](../repos/cfug/dio.md) | ⭐ 12,840 | 2026-09-05 | 1 |
-| [venera-app/venera](../repos/venera-app/venera.md) | ⭐ 11,599 | 2026-08-02 | 30 |
+| [venera-app/venera](../repos/venera-app/venera.md) | ⭐ 11,620 | 2026-08-02 | 31 |
 | [dart-lang/sdk](../repos/dart-lang/sdk.md) | ⭐ 11,374 | 2026-08-01 | 27 |
 | [KaringX/clashmi](../repos/KaringX/clashmi.md) | ⭐ 10,998 | 2026-08-02 | 33 |
 
@@ -109,7 +97,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [localsend/localsend](../repos/localsend/localsend.md) | 60 | ⭐ 103,047 | 2026-08-02 | 2026-12-09 |
+| [localsend/localsend](../repos/localsend/localsend.md) | 61 | ⭐ 103,220 | 2026-08-02 | 2026-12-10 |
 | [flutter/flutter](../repos/flutter/flutter.md) | 59 | ⭐ 181,631 | 2026-08-01 | 2026-12-09 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | 55 | ⭐ 65,672 | 2026-08-02 | 2026-11-26 |
 | [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | 55 | ⭐ 34,868 | 2026-08-02 | 2026-12-07 |
@@ -227,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.877Z*
+*Last updated: 2026-12-10T21:01:17.191Z*

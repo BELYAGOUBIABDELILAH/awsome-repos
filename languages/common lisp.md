@@ -14,13 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [lem-project/lem](../repos/lem-project/lem.md) | ⭐ 3,097 | 2026-08-01 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,690 | 2026-08-03 | 63 |
 
+*No Common Lisp repositories trending today*
 
 ---
 
@@ -71,4 +66,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.867Z*
+*Last updated: 2026-12-10T21:01:17.176Z*

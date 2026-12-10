@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,132 | 2026-08-01 | 32 |
+| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,138 | 2026-08-01 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,203 | 2026-08-02 | 31 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,402 | 2026-08-02 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opendataloader-project/opendataloader-pdf](../repos/opendataloader-project/opendataloader-pdf.md) | ⭐ 30,441 | 2026-08-03 | 17 |
+| [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,923 | 2026-08-06 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [adityatandon15/Low-Level-Design-Course](../repos/adityatandon15/Low-Level-Design-Course.md) | ⭐ 1,499 | 2026-08-03 | 11 |
+| [thingsboard/thingsboard](../repos/thingsboard/thingsboard.md) | ⭐ 22,772 | 2026-08-08 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/flink](../repos/apache/flink.md) | ⭐ 26,514 | 2026-08-04 | 16 |
+| [apache/fluss](../repos/apache/fluss.md) | ⭐ 2,267 | 2026-08-08 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/camel](../repos/apache/camel.md) | ⭐ 6,439 | 2026-08-05 | 7 |
+| [apache/iceberg](../repos/apache/iceberg.md) | ⭐ 9,485 | 2026-08-12 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,888 | 2026-08-06 | 17 |
+| [apache/beam](../repos/apache/beam.md) | ⭐ 8,736 | 2026-08-16 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thingsboard/thingsboard](../repos/thingsboard/thingsboard.md) | ⭐ 22,769 | 2026-08-08 | 11 |
+| [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,622 | 2026-08-22 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/iceberg](../repos/apache/iceberg.md) | ⭐ 9,477 | 2026-08-12 | 17 |
+| [ZCShou/GoGoGo](../repos/ZCShou/GoGoGo.md) | ⭐ 12,078 | 2026-08-22 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zhukunpenglinyutong/jetbrains-cc-gui](../repos/zhukunpenglinyutong/jetbrains-cc-gui.md) | ⭐ 7,948 | 2026-08-14 | 23 |
+| [zed-0xff/ZombieBuddy](../repos/zed-0xff/ZombieBuddy.md) | ⭐ 404 | 2026-09-29 | 9 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [graphhopper/graphhopper](../repos/graphhopper/graphhopper.md) | ⭐ 6,806 | 2026-11-10 | Open source routing engine for OpenStreetMap. Use it as Java library or standalone web server. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [apache/solr](../repos/apache/solr.md) | ⭐ 1,713 | 2026-11-12 | Apache Solr open-source search software |
@@ -67,7 +64,7 @@
 | [GrimAnticheat/Grim](../repos/GrimAnticheat/Grim.md) | ⭐ 1,809 | 2026-11-14 | Fully async, multithreaded, predictive, open source, 3.01 reach, 1.005 timer, 0.01% speed, 99.99%... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [LiteLDev/LeviLauncher-Android](../repos/LiteLDev/LeviLauncher-Android.md) | ⭐ 720 | 2026-11-16 | LeviLauncher for Android |
+| [LiteLDev/LeviLauncher-Android](../repos/LiteLDev/LeviLauncher-Android.md) | ⭐ 783 | 2026-11-16 | The launcher for Minecraft: Bedrock Edition on Android |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [TelegramMessenger/Telegram-Android](../repos/TelegramMessenger/Telegram-Android.md) | ⭐ 30,529 | 2026-11-16 | Telegram for Android source |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [apache/polaris](../repos/apache/polaris.md) | ⭐ 2,130 | 2026-11-19 | Apache Polaris, the interoperable, open source catalog for Apache Iceberg |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [apache/skywalking](../repos/apache/skywalking.md) | ⭐ 25,041 | 2026-11-19 | APM, Application Performance Monitoring System |
 
 
 ---
@@ -90,7 +90,7 @@
 |------------|-------|------------|---------------|
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 102,317 | 2026-08-03 | 34 |
 | [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,005 | 2026-08-04 | 27 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,203 | 2026-08-02 | 31 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,402 | 2026-08-02 | 32 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,448 | 2026-08-04 | 16 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
@@ -102,8 +102,8 @@
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
 | [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,739 | 2026-08-05 | 23 |
 | [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,271 | 2026-08-02 | 17 |
-| [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,888 | 2026-08-06 | 17 |
-| [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,592 | 2026-08-22 | 7 |
+| [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,923 | 2026-08-06 | 18 |
+| [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,622 | 2026-08-22 | 8 |
 | [PhilJay/MPAndroidChart](../repos/PhilJay/MPAndroidChart.md) | ⭐ 38,169 | 2026-09-21 | 1 |
 | [alibaba/arthas](../repos/alibaba/arthas.md) | ⭐ 37,526 | 2026-08-28 | 2 |
 | [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,010 | 2026-08-04 | 28 |
@@ -119,9 +119,9 @@
 | [kestra-io/kestra](../repos/kestra-io/kestra.md) | 41 | ⭐ 30,455 | 2026-08-04 | 2026-12-04 |
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 34 | ⭐ 102,317 | 2026-08-03 | 2026-12-06 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
+| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
 | [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 33 | ⭐ 12,329 | 2026-08-05 | 2026-12-06 |
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 32 | ⭐ 14,132 | 2026-08-01 | 2026-12-09 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 31 | ⭐ 79,203 | 2026-08-02 | 2026-12-09 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 32 | ⭐ 79,402 | 2026-08-02 | 2026-12-10 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 30 | ⭐ 4,574 | 2026-08-01 | 2026-12-03 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 30 | ⭐ 52,631 | 2026-08-04 | 2026-12-05 |
 | [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | 28 | ⭐ 37,010 | 2026-08-04 | 2026-12-07 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.895Z*
+*Last updated: 2026-12-10T21:01:17.216Z*

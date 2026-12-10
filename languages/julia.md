@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 744 | 2026-08-01 | 75 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 744 | 2026-08-01 | 76 |
 
 
 ---
@@ -50,7 +50,7 @@
 | [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,459 | 2026-08-02 | 41 |
 | [JuliaGPU/CUDA.jl](../repos/JuliaGPU/CUDA.jl.md) | ⭐ 1,443 | 2026-08-12 | 2 |
 | [JuliaStats/Distributions.jl](../repos/JuliaStats/Distributions.jl.md) | ⭐ 1,196 | 2026-08-12 | 1 |
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 744 | 2026-08-01 | 75 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 744 | 2026-08-01 | 76 |
 | [trixi-framework/Trixi.jl](../repos/trixi-framework/Trixi.jl.md) | ⭐ 736 | 2026-08-07 | 3 |
 | [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 721 | 2026-08-12 | 1 |
 | [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 586 | 2026-09-09 | 2 |
@@ -70,7 +70,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 75 | ⭐ 744 | 2026-08-01 | 2026-12-09 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 76 | ⭐ 744 | 2026-08-01 | 2026-12-10 |
 | [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 41 | ⭐ 1,459 | 2026-08-02 | 2026-12-06 |
 | [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 18 | ⭐ 56 | 2026-11-09 | 2026-12-03 |
 | [CliMA/ClimaCoupler.jl](../repos/CliMA/ClimaCoupler.jl.md) | 15 | ⭐ 46 | 2026-08-02 | 2026-08-25 |
@@ -116,4 +116,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.899Z*
+*Last updated: 2026-12-10T21:01:17.222Z*

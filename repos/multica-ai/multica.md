@@ -1,6 +1,6 @@
 # multica-ai&#x2F;multica
 
-> Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
+> The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;multica-ai&#x2F;multica) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Other |
-| **Stars** | ⭐ 59,239 |
-| **Forks** | 🍴 7,799 |
-| **Trending Days** | 45 |
+| **Stars** | ⭐ 60,028 |
+| **Forks** | 🍴 7,880 |
+| **Trending Days** | 46 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 45
+- **Trending Days**: 46
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:16.678Z*  
-*Data from 45 trending reports*
+*Last updated: 2026-12-10T21:01:19.952Z*  
+*Data from 46 trending reports*

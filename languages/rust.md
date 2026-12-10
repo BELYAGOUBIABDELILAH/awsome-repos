@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 46,364 | 2026-08-05 | 26 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 46,471 | 2026-08-05 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [block/buzz](../repos/block/buzz.md) | ⭐ 38,029 | 2026-08-19 | 14 |
+| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 16,261 | 2026-08-20 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 14,606 | 2026-08-20 | 16 |
+| [slint-ui/slint](../repos/slint-ui/slint.md) | ⭐ 24,935 | 2026-08-23 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [warpdotdev/warp](../repos/warpdotdev/warp.md) | ⭐ 66,260 | 2026-08-20 | 6 |
+| [xai-org/x-algorithm](../repos/xai-org/x-algorithm.md) | ⭐ 34,723 | 2026-09-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [slint-ui/slint](../repos/slint-ui/slint.md) | ⭐ 24,899 | 2026-08-23 | 6 |
+| [longbridge/gpui-kit](../repos/longbridge/gpui-kit.md) | ⭐ 22,244 | 2026-09-04 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rust-lang/rust-analyzer](../repos/rust-lang/rust-analyzer.md) | ⭐ 17,056 | 2026-08-23 | 3 |
+| [martin-olivier/airgorah](../repos/martin-olivier/airgorah.md) | ⭐ 7,617 | 2026-09-13 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 787 | 2026-12-07 | 2 |
+| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 904 | 2026-12-07 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [alvr-org/ALVR](../repos/alvr-org/ALVR.md) | ⭐ 8,078 | 2026-11-10 | Stream VR games from your PC to your headset via Wi-Fi |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ja7ad/hydra](../repos/ja7ad/hydra.md) | ⭐ 1,408 | 2026-11-11 | A fast, resilient, multi-source file retriever and download engine |
@@ -71,6 +68,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [perspective-dev/perspective](../repos/perspective-dev/perspective.md) | ⭐ 12,002 | 2026-11-19 | A data visualization and analytics component, especially well-suited for large and&#x2F;or streaming d... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [rustls/rustls](../repos/rustls/rustls.md) | ⭐ 7,929 | 2026-12-04 | A modern TLS library in Rust |
 
 
 ---
@@ -108,7 +108,7 @@
 |------------|---------------|-------|------------|-----------|
 | [t8y2/dbx](../repos/t8y2/dbx.md) | 32 | ⭐ 32,335 | 2026-08-01 | 2026-12-03 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 30 | ⭐ 112,097 | 2026-08-05 | 2026-11-17 |
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 26 | ⭐ 46,364 | 2026-08-05 | 2026-12-09 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 27 | ⭐ 46,471 | 2026-08-05 | 2026-12-10 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 25 | ⭐ 104,032 | 2026-08-09 | 2026-11-11 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
@@ -224,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.932Z*
+*Last updated: 2026-12-10T21:01:17.278Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | CSS |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 9,614 |
-| **Forks** | 🍴 892 |
-| **Trending Days** | 47 |
-| **Peak Rank** | #11 |
+| **Stars** | ⭐ 10,873 |
+| **Forks** | 🍴 998 |
+| **Trending Days** | 48 |
+| **Peak Rank** | #7 |
 
 | **First Seen** | Aug 10, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -44,11 +44,12 @@
 ## Trending Timeline
 
 **Dec 9, 2026** — Rank #11 (+217 ⭐)  
+**Dec 10, 2026** — Rank #7 (+1193 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #11
-- **Trending Days**: 47
+- **Peak Rank**: #7
+- **Trending Days**: 48
 - **Longest Streak**: 14 days
 
 ---
@@ -70,9 +71,9 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
-| **Maturity** | Stable | Established project |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Growing | Emerging community |
+| **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
@@ -87,10 +88,10 @@
 #### Metrics
 - **Hidden Gem**: ✓ Yes
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: Peak: #11
+- **Historical Rank**: Top 10 (Peak: #7)
 
 
 ---
 
-*Last updated: 2026-12-09T21:01:18.806Z*  
-*Data from 47 trending reports*
+*Last updated: 2026-12-10T21:01:21.945Z*  
+*Data from 48 trending reports*

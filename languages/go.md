@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [getarcaneapp/arcane](../repos/getarcaneapp/arcane.md) | ⭐ 10,942 | 2026-08-06 | 23 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,028 | 2026-08-01 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,371 | 2026-08-06 | 16 |
+| [superplanehq/superplane](../repos/superplanehq/superplane.md) | ⭐ 10,386 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [livekit/livekit](../repos/livekit/livekit.md) | ⭐ 22,613 | 2026-08-07 | 9 |
+| [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | 2026-08-04 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [charmbracelet/crush](../repos/charmbracelet/crush.md) | ⭐ 29,322 | 2026-08-08 | 8 |
+| [grafana/loki](../repos/grafana/loki.md) | ⭐ 29,636 | 2026-08-09 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grafana/loki](../repos/grafana/loki.md) | ⭐ 29,634 | 2026-08-09 | 4 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,505 | 2026-08-11 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,492 | 2026-08-11 | 11 |
+| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,432 | 2026-08-11 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,353 | 2026-08-11 | 4 |
+| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 29,998 | 2026-08-12 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fluxcd/flux2](../repos/fluxcd/flux2.md) | ⭐ 8,779 | 2026-08-19 | 6 |
+| [fluxcd/flux2](../repos/fluxcd/flux2.md) | ⭐ 8,785 | 2026-08-19 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [maximhq/bifrost](../repos/maximhq/bifrost.md) | ⭐ 10,321 | 2026-08-19 | 7 |
+| [hatchet-dev/hatchet](../repos/hatchet-dev/hatchet.md) | ⭐ 8,416 | 2026-08-19 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [milvus-io/milvus](../repos/milvus-io/milvus.md) | ⭐ 46,843 | 2026-08-19 | 6 |
+| [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,707 | 2026-08-22 | 8 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [k0sproject/k0s](../repos/k0sproject/k0s.md) | ⭐ 6,583 | 2026-11-10 | k0s - The Zero Friction Kubernetes |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [dsx-ai-factory/run-ai](../repos/dsx-ai-factory/run-ai.md) | ⭐ 756 | 2026-11-10 | Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the contr... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Tencent/LoopForge](../repos/Tencent/LoopForge.md) | ⭐ 6,254 | 2026-11-11 | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code wit... |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 721 | 2026-11-15 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [gravitational/teleport](../repos/gravitational/teleport.md) | ⭐ 21,099 | 2026-11-15 | The easiest, and most secure way to access and protect all of your infrastructure. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [erigontech/erigon](../repos/erigontech/erigon.md) | ⭐ 3,637 | 2026-11-15 | Ethereum implementation on the efficiency frontier  |
 
 
 ---
@@ -90,7 +90,7 @@
 |------------|-------|------------|---------------|
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,502 | 2026-08-01 | 31 |
 | [golang/go](../repos/golang/go.md) | ⭐ 139,564 | 2026-07-31 | 22 |
-| [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 129,259 | 2026-08-04 | 17 |
+| [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | 2026-08-04 | 18 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
 | [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,371 | 2026-08-06 | 16 |
 | [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 90,509 | 2026-08-03 | 6 |
@@ -100,12 +100,12 @@
 | [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,548 | 2026-08-04 | 6 |
 | [moby/moby](../repos/moby/moby.md) | ⭐ 72,382 | 2026-08-04 | 9 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | 2026-08-07 | 2 |
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,492 | 2026-08-11 | 11 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,505 | 2026-08-11 | 12 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 59,239 | 2026-08-01 | 45 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,028 | 2026-08-01 | 46 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 59,070 | 2026-08-20 | 27 |
-| [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,668 | 2026-08-22 | 7 |
+| [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,707 | 2026-08-22 | 8 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 52,173 | 2026-08-01 | 24 |
 | [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) | ⭐ 51,305 | 2026-08-04 | 3 |
 
@@ -115,7 +115,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | 45 | ⭐ 59,239 | 2026-08-01 | 2026-12-05 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | 46 | ⭐ 60,028 | 2026-08-01 | 2026-12-10 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 41 | ⭐ 8,749 | 2026-08-02 | 2026-12-03 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 33 | ⭐ 35,696 | 2026-08-06 | 2026-12-04 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
@@ -135,7 +135,7 @@
 - [adithyan-ak/AgentHound](../repos/adithyan-ak/AgentHound.md) - Offensive security framework for AI agent infrastructure - recon, credential looting, model exfil...
 - [github/gh-stack](../repos/github/gh-stack.md) - GitHub Stacked PRs
 - [Ed1s0nZ/CyberStrikeAI](../repos/Ed1s0nZ/CyberStrikeAI.md) - The system of action for AI-native cybersecurity—where intent becomes governed execution, evidenc...
-- [multica-ai/multica](../repos/multica-ai/multica.md) - Shared task board where people and AI coding agents work as teammates. Source-available, self-hos...
+- [multica-ai/multica](../repos/multica-ai/multica.md) - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one sh...
 - [heroiclabs/nakama](../repos/heroiclabs/nakama.md) - Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and socia...
 - [aquasecurity/trivy](../repos/aquasecurity/trivy.md) - Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositori...
 - [Tencent/WeKnora](../repos/Tencent/WeKnora.md) - Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reason...
@@ -149,7 +149,7 @@
 - [looplj/axonhub](../repos/looplj/axonhub.md) - ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cos...
 - [ys-ll/uniterm](../repos/ys-ll/uniterm.md) - All-in-one terminal covering 30+ protocols — SSH, RDP, SFTP, databases, Kubernetes and more. With...
 - [esengine/DeepSeek-Reasonix](../repos/esengine/DeepSeek-Reasonix.md) - DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — lea...
-- [superplanehq/superplane](../repos/superplanehq/superplane.md) - Open source factory for one-shot engineering
+- [superplanehq/superplane](../repos/superplanehq/superplane.md) - Open source workflow engine for building and running your software factory.
 - [stretchr/testify](../repos/stretchr/testify.md) - A toolkit with common assertions and mocks that plays nicely with the standard library
 - [agent-substrate/substrate](../repos/agent-substrate/substrate.md) - Agent Substrate: the core system
 - [Solr159/JavBoss](../repos/Solr159/JavBoss.md) - 开箱即用的本地 JAV&#x2F;视频 刮削、管理、播放软件，支持命令行一键安装和 Docker 部署。只需简单添加目录，即可打造你的私人 JAV&#x2F;视频 媒体库，带给你顶级的浏览体验，懒人必备。| You...
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.885Z*
+*Last updated: 2026-12-10T21:01:17.203Z*

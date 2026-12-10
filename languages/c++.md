@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 323
+- **Total Repositories**: 326
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-18
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,411 | 2026-08-01 | 44 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,224 | 2026-08-01 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,224 | 2026-08-01 | 24 |
+| [optiscaler/OptiScaler](../repos/optiscaler/OptiScaler.md) | ⭐ 13,482 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ArduPilot/ardupilot](../repos/ArduPilot/ardupilot.md) | ⭐ 16,535 | 2026-08-02 | 11 |
+| [ArduPilot/ardupilot](../repos/ArduPilot/ardupilot.md) | ⭐ 16,549 | 2026-08-02 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,443 | 2026-08-08 | 20 |
+| [google/googletest](../repos/google/googletest.md) | ⭐ 39,862 | 2026-08-04 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kvcache-ai/Mooncake](../repos/kvcache-ai/Mooncake.md) | ⭐ 7,235 | 2026-08-15 | 23 |
+| [aseprite/aseprite](../repos/aseprite/aseprite.md) | ⭐ 41,482 | 2026-08-07 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zeux/meshoptimizer](../repos/zeux/meshoptimizer.md) | ⭐ 9,406 | 2026-10-23 | 4 |
+| [kvcache-ai/Mooncake](../repos/kvcache-ai/Mooncake.md) | ⭐ 7,250 | 2026-08-15 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ros-navigation/navigation2](../repos/ros-navigation/navigation2.md) | ⭐ 5,181 | 2026-10-29 | 3 |
+| [zeux/meshoptimizer](../repos/zeux/meshoptimizer.md) | ⭐ 9,438 | 2026-10-23 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jimmgreen/pulse](../repos/jimmgreen/pulse.md) | ⭐ 2,553 | 2026-11-03 | 4 |
+| [JakeATX/llamAmpere](../repos/JakeATX/llamAmpere.md) | ⭐ 541 | 2026-11-09 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,750 | 2026-11-18 | 19 |
+| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,857 | 2026-11-18 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [handy-computer/transcribe.cpp](../repos/handy-computer/transcribe.cpp.md) | ⭐ 2,266 | 2026-12-09 | 1 |
+| [phforner0/Xendroid-Plus](../repos/phforner0/Xendroid-Plus.md) | ⭐ 349 | 2026-12-08 | 2 |
 
 
 ---
@@ -97,7 +97,7 @@
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,443 | 2026-08-08 | 20 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,224 | 2026-08-01 | 24 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,224 | 2026-08-01 | 25 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,467 | 2026-08-03 | 14 |
@@ -120,11 +120,11 @@
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 44 | ⭐ 138,411 | 2026-08-01 | 2026-12-09 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
-| [google/googletest](../repos/google/googletest.md) | 31 | ⭐ 39,828 | 2026-08-04 | 2026-12-05 |
+| [google/googletest](../repos/google/googletest.md) | 32 | ⭐ 39,862 | 2026-08-04 | 2026-12-10 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 30 | ⭐ 29,901 | 2026-08-01 | 2026-12-03 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 24 | ⭐ 72,224 | 2026-08-01 | 2026-12-09 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 25 | ⭐ 72,224 | 2026-08-01 | 2026-12-10 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.860Z*
+*Last updated: 2026-12-10T21:01:17.164Z*

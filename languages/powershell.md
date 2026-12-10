@@ -16,22 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,646 | 2026-08-01 | 83 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,650 | 2026-08-01 | 84 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,719 | 2026-08-01 | 50 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,672 | 2026-08-01 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 22 |
+| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,071 | 2026-08-02 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Kiterlin/anti-defensive-writing](../repos/Kiterlin/anti-defensive-writing.md) | ⭐ 2,609 | 2026-10-13 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,525 | 2026-11-05 | 13 |
+| [actions/python-versions](../repos/actions/python-versions.md) | ⭐ 243 | 2026-08-03 | 17 |
 
 
 ---
@@ -54,9 +48,9 @@
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,525 | 2026-11-05 | 13 |
-| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 22 |
+| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,071 | 2026-08-02 | 23 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,646 | 2026-08-01 | 83 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,650 | 2026-08-01 | 84 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
@@ -79,13 +73,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 83 | ⭐ 13,646 | 2026-08-01 | 2026-12-09 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 84 | ⭐ 13,650 | 2026-08-01 | 2026-12-10 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 66 | ⭐ 960 | 2026-08-01 | 2026-12-08 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 50 | ⭐ 8,719 | 2026-08-01 | 2026-12-09 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 40 | ⭐ 2,839 | 2026-08-11 | 2026-12-05 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 35 | ⭐ 1,672 | 2026-08-01 | 2026-12-10 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 35 | ⭐ 11,331 | 2026-09-02 | 2026-12-09 |
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 34 | ⭐ 1,664 | 2026-08-01 | 2026-12-08 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | 29 | ⭐ 3,576 | 2026-08-01 | 2026-11-12 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | 29 | ⭐ 6,178 | 2026-08-01 | 2026-11-11 |
 | [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 29 | ⭐ 1,596 | 2026-08-01 | 2026-12-08 |
@@ -166,4 +160,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.921Z*
+*Last updated: 2026-12-10T21:01:17.259Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | Other |
-| **Stars** | ⭐ 29,093 |
-| **Forks** | 🍴 2,730 |
-| **Trending Days** | 29 |
+| **Stars** | ⭐ 29,148 |
+| **Forks** | 🍴 2,739 |
+| **Trending Days** | 30 |
 | **Peak Rank** | #9 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 6, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #9
-- **Trending Days**: 29
+- **Trending Days**: 30
 - **Longest Streak**: 4 days
 
 ---
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:16.818Z*  
-*Data from 29 trending reports*
+*Last updated: 2026-12-10T21:01:20.096Z*  
+*Data from 30 trending reports*

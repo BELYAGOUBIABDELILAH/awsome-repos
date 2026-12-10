@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 28,601 |
-| **Forks** | 🍴 4,013 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 31,934 |
+| **Forks** | 🍴 4,533 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Aug 27, 2026 |
+| **Last Seen** | Dec 10, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 2 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`ai`](../../topics/ai.md) [`deepagents`](../../topics/deepagents.md) [`langchain`](../../topics/langchain.md) [`langgraph`](../../topics/langgraph.md) [`python`](../../topics/python.md) [`typescript`](../../topics/typescript.md) 
+[`ai`](../../topics/ai.md) [`deepagents`](../../topics/deepagents.md) [`harness`](../../topics/harness.md) [`harness-engineering`](../../topics/harness-engineering.md) [`langchain`](../../topics/langchain.md) [`langgraph`](../../topics/langgraph.md) [`python`](../../topics/python.md) [`typescript`](../../topics/typescript.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Large Language Models` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 65&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-09T21:01:16.621Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-10T21:01:19.893Z*  
+*Data from 5 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 351
+- **Total Repositories**: 355
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [makeplane/plane](../repos/makeplane/plane.md) | ⭐ 64,031 | 2026-08-06 | 10 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 95,741 | 2026-08-01 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 83,756 | 2026-08-10 | 23 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 158,844 | 2026-08-07 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 169,197 | 2026-08-11 | 29 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 84,028 | 2026-08-10 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [THU-MAIC/OpenMAIC](../repos/THU-MAIC/OpenMAIC.md) | ⭐ 46,509 | 2026-08-15 | 6 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 172,483 | 2026-08-11 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 91,831 | 2026-08-28 | 11 |
+| [THU-MAIC/OpenMAIC](../repos/THU-MAIC/OpenMAIC.md) | ⭐ 46,688 | 2026-08-15 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 22,031 | 2026-09-13 | 15 |
+| [bookorbit/bookorbit](../repos/bookorbit/bookorbit.md) | ⭐ 7,467 | 2026-08-20 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ahmedkhaleel2004/gitdiagram](../repos/ahmedkhaleel2004/gitdiagram.md) | ⭐ 19,566 | 2026-09-19 | 3 |
+| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 92,200 | 2026-08-28 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Fission-AI/OpenSpec](../repos/Fission-AI/OpenSpec.md) | ⭐ 76,782 | 2026-09-19 | 21 |
+| [ahmedkhaleel2004/gitdiagram](../repos/ahmedkhaleel2004/gitdiagram.md) | ⭐ 19,720 | 2026-09-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex-security](../repos/openai/codex-security.md) | ⭐ 14,645 | 2026-10-08 | 6 |
+| [vercel/eve](../repos/vercel/eve.md) | ⭐ 6,250 | 2026-10-07 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LibreChat-AI/LibreChat](../repos/LibreChat-AI/LibreChat.md) | ⭐ 48,031 | 2026-10-18 | 2 |
+| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 1,680 | 2026-10-12 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [WhiteTowerAI/ohmygame](../repos/WhiteTowerAI/ohmygame.md) | ⭐ 5,320 | 2026-11-10 | The open-source studio for making games with AI. Your own one-person game studio. Everything you ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [GoogleChrome/modern-web-guidance-src](../repos/GoogleChrome/modern-web-guidance-src.md) | ⭐ 7,924 | 2026-11-11 | Keep your coding agent up to date with the latest web best practices |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [assistant-ui/assistant-ui](../repos/assistant-ui/assistant-ui.md) | ⭐ 13,237 | 2026-11-15 | Typescript&#x2F;React Library for AI Chat 💬🚀 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [nolly-studio/cult-ui](../repos/nolly-studio/cult-ui.md) | ⭐ 7,457 | 2026-11-15 | Animated components for design engineers. 150+ free shadcn&#x2F;ui components, built with Tailwind CSS... |
 
 
 ---
@@ -93,9 +93,9 @@
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 169,197 | 2026-08-11 | 29 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 172,483 | 2026-08-11 | 30 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 158,844 | 2026-08-07 | 22 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 158,228 | 2026-09-01 | 4 |
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 154,905 | 2026-08-07 | 21 |
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 140,636 | 2026-08-02 | 19 |
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,603 | 2026-08-08 | 19 |
@@ -107,7 +107,7 @@
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,442 | 2026-08-04 | 9 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | 2026-10-15 | 2 |
 | [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) | ⭐ 98,649 | 2026-08-04 | 6 |
-| [puppeteer/puppeteer](../repos/puppeteer/puppeteer.md) | ⭐ 95,488 | 2026-08-22 | 1 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 95,741 | 2026-08-01 | 21 |
 
 ---
 
@@ -117,14 +117,14 @@
 |------------|---------------|-------|------------|-----------|
 | [cursor/plugins](../repos/cursor/plugins.md) | 43 | ⭐ 22,085 | 2026-08-01 | 2026-12-06 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
-| [stablyai/orca](../repos/stablyai/orca.md) | 29 | ⭐ 169,197 | 2026-08-11 | 2026-12-09 |
+| [stablyai/orca](../repos/stablyai/orca.md) | 30 | ⭐ 172,483 | 2026-08-11 | 2026-12-10 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 24 | ⭐ 84,028 | 2026-08-10 | 2026-12-10 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 23 | ⭐ 83,756 | 2026-08-10 | 2026-12-09 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | 22 | ⭐ 158,844 | 2026-08-07 | 2026-12-10 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 22 | ⭐ 54,008 | 2026-08-07 | 2026-11-17 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | 22 | ⭐ 216,159 | 2026-08-07 | 2026-12-03 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.944Z*
+*Last updated: 2026-12-10T21:01:17.295Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 162
+- **Total Repositories**: 163
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,316 | 2026-08-01 | 76 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,312 | 2026-08-01 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,416 | 2026-08-02 | 15 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,046 | 2026-08-02 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
+| [jqssun/android-titanium-browser](../repos/jqssun/android-titanium-browser.md) | ⭐ 3,405 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/oss-fuzz](../repos/google/oss-fuzz.md) | ⭐ 13,012 | 2026-08-04 | 28 |
+| [openshift/release](../repos/openshift/release.md) | ⭐ 335 | 2026-08-04 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,905 | 2026-08-04 | 18 |
+| [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,542 | 2026-08-06 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,530 | 2026-08-06 | 16 |
+| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | ⭐ 9,486 | 2026-08-12 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | ⭐ 9,450 | 2026-08-12 | 28 |
+| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 3,287 | 2026-08-14 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 3,239 | 2026-08-14 | 11 |
+| [rawfilejson/awesome-osint-arsenal](../repos/rawfilejson/awesome-osint-arsenal.md) | ⭐ 4,591 | 2026-08-19 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rawfilejson/awesome-osint-arsenal](../repos/rawfilejson/awesome-osint-arsenal.md) | ⭐ 4,567 | 2026-08-19 | 18 |
+| [ophub/fnnas](../repos/ophub/fnnas.md) | ⭐ 3,452 | 2026-08-22 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bioconda/bioconda-recipes](../repos/bioconda/bioconda-recipes.md) | ⭐ 1,890 | 2026-08-25 | 6 |
+| [bioconda/bioconda-recipes](../repos/bioconda/bioconda-recipes.md) | ⭐ 1,891 | 2026-08-25 | 7 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [htr-tech/nexphisher](../repos/htr-tech/nexphisher.md) | ⭐ 4,010 | 2026-11-10 | Advanced Phishing tool |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ublue-os/bazzite](../repos/ublue-os/bazzite.md) | ⭐ 9,352 | 2026-11-11 | Bazzite makes gaming and everyday use smoother and simpler across desktop PCs, handhelds, tablets... |
@@ -70,7 +67,7 @@
 | [VIKINGYFY/OpenWRT-CI](../repos/VIKINGYFY/OpenWRT-CI.md) | ⭐ 1,197 | 2026-11-17 | 云编译OpenWRT开源固件 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,094 | 2026-11-19 |  |
+| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,135 | 2026-11-19 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [home-assistant/apps](../repos/home-assistant/apps.md) | ⭐ 2,281 | 2026-11-19 | :toolbox: The official Apps repository for Home Assistant |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [testssl/testssl.sh](../repos/testssl/testssl.sh.md) | ⭐ 9,326 | 2026-12-04 | Testing TLS&#x2F;SSL encryption anywhere on any port  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [weicj/vLLM-2080Ti-Definitive](../repos/weicj/vLLM-2080Ti-Definitive.md) | ⭐ 1,303 | 2026-12-05 | The definitive vLLM runtime for dual RTX 2080 Ti 22GB + NVLink, delivering Qwen 27B local inferen... |
 
 
 ---
@@ -90,11 +90,11 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 110,960 | 2026-10-27 | 1 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,316 | 2026-08-01 | 76 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,312 | 2026-08-01 | 77 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
-| [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,530 | 2026-08-06 | 16 |
+| [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,542 | 2026-08-06 | 17 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,259 | 2026-08-29 | 20 |
 | [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,037 | 2026-08-04 | 16 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
@@ -105,7 +105,7 @@
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,905 | 2026-08-04 | 18 |
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
 | [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,434 | 2026-08-07 | 12 |
-| [dockur/macos](../repos/dockur/macos.md) | ⭐ 21,963 | 2026-08-02 | 4 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,046 | 2026-08-02 | 5 |
 | [lewagon/dotfiles](../repos/lewagon/dotfiles.md) | ⭐ 21,783 | 2026-08-25 | 1 |
 | [agarrharr/awesome-cli-apps](../repos/agarrharr/awesome-cli-apps.md) | ⭐ 20,681 | 2026-11-04 | 2 |
 
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 76 | ⭐ 96,316 | 2026-08-01 | 2026-12-09 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 77 | ⭐ 96,312 | 2026-08-01 | 2026-12-10 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 31 | ⭐ 2,402 | 2026-08-01 | 2026-12-08 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 30 | ⭐ 3,591 | 2026-08-05 | 2026-12-03 |
+| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 29 | ⭐ 9,486 | 2026-08-12 | 2026-12-10 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 28 | ⭐ 13,012 | 2026-08-04 | 2026-12-09 |
-| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 28 | ⭐ 9,450 | 2026-08-12 | 2026-12-09 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | 22 | ⭐ 29,961 | 2026-09-02 | 2026-12-05 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | 20 | ⭐ 48,259 | 2026-08-29 | 2026-12-07 |
-| [itsnotkubrick/3X-UI_KIT](../repos/itsnotkubrick/3X-UI_KIT.md) | 19 | ⭐ 775 | 2026-10-15 | 2026-12-03 |
+| [rawfilejson/awesome-osint-arsenal](../repos/rawfilejson/awesome-osint-arsenal.md) | 19 | ⭐ 4,591 | 2026-08-19 | 2026-12-10 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-09T21:01:14.937Z*
+*Last updated: 2026-12-10T21:01:17.285Z*
