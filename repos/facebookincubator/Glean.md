@@ -13,12 +13,12 @@
 | **Language** | Hack |
 | **License** | Other |
 | **Stars** | ⭐ 1,456 |
-| **Forks** | 🍴 95 |
-| **Trending Days** | 2 |
+| **Forks** | 🍴 96 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 8, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 11, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 2 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-10T21:01:25.216Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-11T21:01:09.490Z*  
+*Data from 3 trending reports*

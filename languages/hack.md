@@ -8,14 +8,16 @@
 
 - **Total Repositories**: 1
 - **First Seen**: 2026-12-08
-- **Last Updated**: 2026-12-09
+- **Last Updated**: 2026-12-11
 
 ---
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,456 | 2026-12-08 | 3 |
 
-*No Hack repositories trending today*
 
 ---
 
@@ -32,7 +34,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,456 | 2026-12-08 | 2 |
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,456 | 2026-12-08 | 3 |
 
 ---
 
@@ -40,7 +42,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | 2 | ⭐ 1,456 | 2026-12-08 | 2026-12-09 |
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | 3 | ⭐ 1,456 | 2026-12-08 | 2026-12-11 |
 
 ---
 
@@ -50,4 +52,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.211Z*
+*Last updated: 2026-12-11T21:01:01.982Z*

@@ -13,12 +13,12 @@
 | **Language** | PowerShell |
 | **License** | CC-BY-4.0 |
 | **Stars** | ⭐ 155 |
-| **Forks** | 🍴 563 |
-| **Trending Days** | 14 |
+| **Forks** | 🍴 570 |
+| **Trending Days** | 15 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Dec 4, 2026 |
+| **Last Seen** | Dec 11, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 14
+- **Trending Days**: 15
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Very Active | 155+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:21.336Z*  
-*Data from 14 trending reports*
+*Last updated: 2026-12-11T21:01:05.259Z*  
+*Data from 15 trending reports*

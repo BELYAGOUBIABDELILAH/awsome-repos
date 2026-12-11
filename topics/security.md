@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 319
+- **Total Repositories**: 324
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 15417
+- **Average Stars**: 15482
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,896 | Ruby |  |
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,612 | Java |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,703 | Scala |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,706 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,765 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,874 | Clojure |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,889 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,848 | Clojure |  |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,858 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,358 | Vim Script |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,360 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [vim-test/vim-test](../repos/vim-test/vim-test.md) | ⭐ 3,167 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,748 | Assembly |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
 | [vlang/v](../repos/vlang/v.md) | ⭐ 38,238 | V |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | ⭐ 27,386 | Solidity |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | R |  |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | ⭐ 27,390 | Solidity |  |
 
 
 ---
@@ -56,7 +56,7 @@
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 440,692 | TypeScript | 2026-10-06 | 11 |
 | [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 154,980 | C | 2026-08-07 | 20 |
 | [sherlock-project/sherlock](../repos/sherlock-project/sherlock.md) | ⭐ 110,002 | Python | 2026-08-02 | 10 |
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 104,032 | Rust | 2026-08-09 | 25 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 107,032 | Rust | 2026-08-09 | 26 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | TypeScript | 2026-10-15 | 2 |
 | [puppeteer/puppeteer](../repos/puppeteer/puppeteer.md) | ⭐ 95,488 | TypeScript | 2026-08-22 | 1 |
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | C++ | 2026-08-02 | 17 |
@@ -68,6 +68,9 @@
 
 ## 📈 Trending This Week
 
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,612 | Java | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [pestphp/pest](../repos/pestphp/pest.md) | ⭐ 11,798 | PHP | 1 |
@@ -82,22 +85,19 @@
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,896 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,703 | Scala | 9 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,706 | Scala | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | Scala | 9 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,765 | Scala | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,874 | Clojure | 9 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,889 | Clojure | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,848 | Clojure | 9 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,858 | Clojure | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,358 | Vim Script | 7 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [vim-test/vim-test](../repos/vim-test/vim-test.md) | ⭐ 3,167 | Vim Script | 1 |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,360 | Vim Script | 8 |
 
 ---
 
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-11](../archive/2026/12/2026-12-11.md)
+- 28 repositories trending
+- Top: ruvnet&#x2F;RuView
+
 ### [2026-12-10](../archive/2026/12/2026-12-10.md)
 - 23 repositories trending
 - Top: metabase&#x2F;metabase
@@ -162,10 +166,6 @@
 - 30 repositories trending
 - Top: bitcoin&#x2F;bitcoin
 
-### [2026-12-04](../archive/2026/12/2026-12-04.md)
-- 22 repositories trending
-- Top: bitcoin&#x2F;bitcoin
-
 
 ---
 
@@ -175,16 +175,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 111 days | 2026-08-01 | 2026-12-10 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 111 days | 2026-08-01 | 2026-12-10 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 108 days | 2026-08-01 | 2026-12-10 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 105 days | 2026-08-01 | 2026-12-10 |
-| [vlang/v](../repos/vlang/v.md) | 104 days | 2026-08-01 | 2026-12-10 |
-| [joernio/joern](../repos/joernio/joern.md) | 87 days | 2026-08-01 | 2026-12-10 |
-| [vim/vim](../repos/vim/vim.md) | 83 days | 2026-08-01 | 2026-12-10 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 69 days | 2026-08-02 | 2026-12-10 |
+| [apache/spark](../repos/apache/spark.md) | 112 days | 2026-08-01 | 2026-12-11 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 112 days | 2026-08-01 | 2026-12-11 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 109 days | 2026-08-01 | 2026-12-11 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 106 days | 2026-08-01 | 2026-12-11 |
+| [vlang/v](../repos/vlang/v.md) | 105 days | 2026-08-01 | 2026-12-11 |
+| [joernio/joern](../repos/joernio/joern.md) | 88 days | 2026-08-01 | 2026-12-11 |
+| [vim/vim](../repos/vim/vim.md) | 84 days | 2026-08-01 | 2026-12-11 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 70 days | 2026-08-02 | 2026-12-11 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 68 days | 2026-08-01 | 2026-12-10 |
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 65 days | 2026-08-01 | 2026-12-09 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 66 days | 2026-08-01 | 2026-12-11 |
 
 ---
 
@@ -192,7 +192,7 @@
 
 ### Language Breakdown
 - **C**: 55 repositories (17%)
-- **Go**: 44 repositories (14%)
+- **Go**: 46 repositories (14%)
 - **Python**: 30 repositories (9%)
 - **TypeScript**: 17 repositories (5%)
 - **C++**: 16 repositories (5%)
@@ -200,7 +200,7 @@
 ### Trending Frequency
 - **Daily Average**: 28.7 repositories
 - **Peak Day**: 2026-11-06 (54 repositories)
-- **Growth Rate**: 7% this month
+- **Growth Rate**: 8% this month
 
 ---
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:16.856Z*
+*Last updated: 2026-12-11T21:01:01.736Z*

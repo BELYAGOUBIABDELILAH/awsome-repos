@@ -13,12 +13,12 @@
 | **Language** | MATLAB |
 | **License** | BSD-3-Clause |
 | **Stars** | ⭐ 834 |
-| **Forks** | 🍴 280 |
-| **Trending Days** | 2 |
+| **Forks** | 🍴 281 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 11, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-10T21:01:21.178Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-11T21:01:05.099Z*  
+*Data from 3 trending reports*

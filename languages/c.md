@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Klipper3d/klipper](../repos/Klipper3d/klipper.md) | ⭐ 12,180 | 2026-08-01 | 6 |
+| [HandBrake/HandBrake](../repos/HandBrake/HandBrake.md) | ⭐ 25,338 | 2026-08-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,311 | 2026-08-06 | 48 |
+| [Mbed-TLS/mbedtls](../repos/Mbed-TLS/mbedtls.md) | ⭐ 7,119 | 2026-08-04 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [madler/zlib](../repos/madler/zlib.md) | ⭐ 7,367 | 2026-08-07 | 30 |
+| [sonic-net/sonic-buildimage](../repos/sonic-net/sonic-buildimage.md) | ⭐ 1,047 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pgvector/pgvector](../repos/pgvector/pgvector.md) | ⭐ 23,996 | 2026-08-12 | 28 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,320 | 2026-08-06 | 49 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [containers/bubblewrap](../repos/containers/bubblewrap.md) | ⭐ 9,817 | 2026-08-28 | 5 |
+| [madler/zlib](../repos/madler/zlib.md) | ⭐ 7,372 | 2026-08-07 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA-RTX/Streamline](../repos/NVIDIA-RTX/Streamline.md) | ⭐ 1,583 | 2026-09-03 | 6 |
+| [stackia/rtp2httpd](../repos/stackia/rtp2httpd.md) | ⭐ 2,723 | 2026-08-22 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [valinet/ExplorerPatcher](../repos/valinet/ExplorerPatcher.md) | ⭐ 34,527 | 2026-09-06 | 6 |
+| [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,145 | 2026-12-04 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/nuttx](../repos/apache/nuttx.md) | ⭐ 4,160 | 2026-09-13 | 5 |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 1,998 | 2026-12-04 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 2,857 | 2026-11-19 | 17 |
+| [bmdhacks/malisx2](../repos/bmdhacks/malisx2.md) | ⭐ 288 | 2026-12-06 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,124 | 2026-12-04 | 3 |
+| [antirez/ds4](../repos/antirez/ds4.md) | ⭐ 24,580 | 2026-12-10 | 2 |
 
 
 ---
@@ -67,10 +67,10 @@
 | [ESPARGOS/esp-sdr](../repos/ESPARGOS/esp-sdr.md) | ⭐ 1,417 | 2026-11-28 | ESP-SDR uses the undocumented raw I&#x2F;Q capture functionality of ESP32 family chips to turn them in... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,124 | 2026-12-04 | Open source SDK to build Muse gadgets |
+| [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,145 | 2026-12-04 | Open source SDK to build Muse gadgets |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 1,900 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 1,998 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [OISF/suricata](../repos/OISF/suricata.md) | ⭐ 6,987 | 2026-12-05 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Securit... |
@@ -116,10 +116,10 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 | ⭐ 18,174 | 2026-08-01 | 2026-12-03 |
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 48 | ⭐ 17,311 | 2026-08-06 | 2026-12-10 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 49 | ⭐ 17,320 | 2026-08-06 | 2026-12-11 |
+| [madler/zlib](../repos/madler/zlib.md) | 31 | ⭐ 7,372 | 2026-08-07 | 2026-12-11 |
 | [JustVugg/colibri](../repos/JustVugg/colibri.md) | 31 | ⭐ 55,636 | 2026-09-01 | 2026-12-09 |
 | [php/php-src](../repos/php/php-src.md) | 30 | ⭐ 41,904 | 2026-08-01 | 2026-12-09 |
-| [madler/zlib](../repos/madler/zlib.md) | 30 | ⭐ 7,367 | 2026-08-07 | 2026-12-10 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | 29 | ⭐ 49,861 | 2026-08-07 | 2026-12-09 |
 | [pgvector/pgvector](../repos/pgvector/pgvector.md) | 28 | ⭐ 23,996 | 2026-08-12 | 2026-12-10 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | 26 | ⭐ 140,879 | 2026-08-01 | 2026-11-11 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.154Z*
+*Last updated: 2026-12-11T21:01:01.939Z*

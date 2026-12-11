@@ -16,25 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DataDog/dd-sdk-flutter](../repos/DataDog/dd-sdk-flutter.md) | ⭐ 73 | 2026-08-01 | 5 |
+| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,273 | 2026-08-01 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,220 | 2026-08-02 | 61 |
+| [flutter/packages](../repos/flutter/packages.md) | ⭐ 5,354 | 2026-08-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [venera-app/venera](../repos/venera-app/venera.md) | ⭐ 11,620 | 2026-08-02 | 31 |
+| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 45,831 | 2026-08-01 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rusty4444/ares](../repos/rusty4444/ares.md) | ⭐ 665 | 2026-11-19 | 16 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,046 | 2026-08-02 | 50 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,364 | 2026-08-02 | 62 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [krille-chan/fluffychat](../repos/krille-chan/fluffychat.md) | ⭐ 3,360 | 2026-08-05 | 19 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [TNT-Likely/BeeCount](../repos/TNT-Likely/BeeCount.md) | ⭐ 3,039 | 2026-08-06 | 29 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [jameskokoska/Cashew](../repos/jameskokoska/Cashew.md) | ⭐ 4,879 | 2026-08-09 | 16 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [FoxSensei001/LoveIwara](../repos/FoxSensei001/LoveIwara.md) | ⭐ 1,667 | 2026-08-29 | 8 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [AneryCoft/course_helper](../repos/AneryCoft/course_helper.md) | ⭐ 617 | 2026-10-14 | 23 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [1wc10086/Han1mePlus](../repos/1wc10086/Han1mePlus.md) | ⭐ 750 | 2026-11-11 | ​一款基于 Flutter &amp; Dart 构建的跨平台 Hanime1 第三方客户端，支持 Android、iOS、macOS 及 Windows。 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ZhFahim/anchor](../repos/ZhFahim/anchor.md) | ⭐ 1,711 | 2026-11-12 | Offline first, self hostable note taking application |
@@ -71,15 +86,15 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,631 | 2026-08-01 | 59 |
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,220 | 2026-08-02 | 61 |
-| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,146 | 2026-08-01 | 53 |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,364 | 2026-08-02 | 62 |
+| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,273 | 2026-08-01 | 54 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | ⭐ 65,672 | 2026-08-02 | 55 |
 | [KRTirtho/spotube](../repos/KRTirtho/spotube.md) | ⭐ 49,303 | 2026-08-04 | 20 |
-| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 45,163 | 2026-08-01 | 46 |
+| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 45,831 | 2026-08-01 | 47 |
 | [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 34,868 | 2026-08-02 | 55 |
 | [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | ⭐ 33,897 | 2026-08-01 | 41 |
 | [mitesh77/Best-Flutter-UI-Templates](../repos/mitesh77/Best-Flutter-UI-Templates.md) | ⭐ 22,819 | 2026-08-01 | 2 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 21,944 | 2026-08-02 | 49 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,046 | 2026-08-02 | 50 |
 | [flutter/samples](../repos/flutter/samples.md) | ⭐ 19,271 | 2026-08-06 | 6 |
 | [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,525 | 2026-08-02 | 47 |
 | [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,299 | 2026-08-01 | 28 |
@@ -97,14 +112,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [localsend/localsend](../repos/localsend/localsend.md) | 61 | ⭐ 103,220 | 2026-08-02 | 2026-12-10 |
+| [localsend/localsend](../repos/localsend/localsend.md) | 62 | ⭐ 103,364 | 2026-08-02 | 2026-12-11 |
 | [flutter/flutter](../repos/flutter/flutter.md) | 59 | ⭐ 181,631 | 2026-08-01 | 2026-12-09 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | 55 | ⭐ 65,672 | 2026-08-02 | 2026-11-26 |
 | [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | 55 | ⭐ 34,868 | 2026-08-02 | 2026-12-07 |
-| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | 53 | ⭐ 80,146 | 2026-08-01 | 2026-12-08 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 49 | ⭐ 21,944 | 2026-08-02 | 2026-12-09 |
+| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | 54 | ⭐ 80,273 | 2026-08-01 | 2026-12-11 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 50 | ⭐ 22,046 | 2026-08-02 | 2026-12-11 |
+| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | 47 | ⭐ 45,831 | 2026-08-01 | 2026-12-11 |
 | [KaringX/karing](../repos/KaringX/karing.md) | 47 | ⭐ 16,525 | 2026-08-02 | 2026-12-06 |
-| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | 46 | ⭐ 45,163 | 2026-08-01 | 2026-12-04 |
 | [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | 46 | ⭐ 4,936 | 2026-08-02 | 2026-12-08 |
 | [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | 41 | ⭐ 33,897 | 2026-08-01 | 2026-12-05 |
 
@@ -189,7 +204,7 @@
 - [DonutWare/Fladder](../repos/DonutWare/Fladder.md) - Fladder - A cross-platform Jellyfin Frontend built on top of Flutter.
 - [OneXray/OneXray](../repos/OneXray/OneXray.md) - Cross Platform Xray-core Client
 - [miguelpruivo/flutter_file_picker](../repos/miguelpruivo/flutter_file_picker.md) - File picker plugin for Flutter, compatible with mobile (iOS &amp; Android), Web, Desktop (Mac, Linux,...
-- [FoxSensei001/LoveIwara](../repos/FoxSensei001/LoveIwara.md) - Love Iwara (i-iwara or 2i). An unofficial iwara flutter app - Supporting multiple platforms and d...
+- [FoxSensei001/LoveIwara](../repos/FoxSensei001/LoveIwara.md) - Love Iwara (2i) — 非官方 Iwara 跨平台客户端，Flutter 打造：Android · Meta Quest · Windows · macOS · Linux · iO...
 - [bepass-org/oblivion](../repos/bepass-org/oblivion.md) - Unofficial warp client for android
 - [code3-dev/ProxyCloud](../repos/code3-dev/ProxyCloud.md) - Proxy Cloud is an open-source VPN that’s fast, unlimited, secure, and completely free.
 - [Aaalice233/Aaalice_NAI_Launcher](../repos/Aaalice233/Aaalice_NAI_Launcher.md) - Aaalice的NAI启动器
@@ -215,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.191Z*
+*Last updated: 2026-12-11T21:01:01.966Z*

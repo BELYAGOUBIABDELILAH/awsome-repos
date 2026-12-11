@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 46,471 | 2026-08-05 | 27 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 46,568 | 2026-08-05 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 16,261 | 2026-08-20 | 17 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 107,032 | 2026-08-09 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [slint-ui/slint](../repos/slint-ui/slint.md) | ⭐ 24,935 | 2026-08-23 | 7 |
+| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 17,479 | 2026-08-20 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xai-org/x-algorithm](../repos/xai-org/x-algorithm.md) | ⭐ 34,723 | 2026-09-03 | 8 |
+| [ai-dynamo/dynamo](../repos/ai-dynamo/dynamo.md) | ⭐ 8,665 | 2026-08-27 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [longbridge/gpui-kit](../repos/longbridge/gpui-kit.md) | ⭐ 22,244 | 2026-09-04 | 15 |
+| [longbridge/gpui-kit](../repos/longbridge/gpui-kit.md) | ⭐ 22,312 | 2026-09-04 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [martin-olivier/airgorah](../repos/martin-olivier/airgorah.md) | ⭐ 7,617 | 2026-09-13 | 13 |
+| [ShayanAbbas1/dbdelve](../repos/ShayanAbbas1/dbdelve.md) | ⭐ 2,445 | 2026-10-27 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 904 | 2026-12-07 | 3 |
+| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 26,494 | 2026-10-29 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 977 | 2026-12-07 | 4 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ja7ad/hydra](../repos/ja7ad/hydra.md) | ⭐ 1,408 | 2026-11-11 | A fast, resilient, multi-source file retriever and download engine |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [aimod-cc/Agent2API](../repos/aimod-cc/Agent2API.md) | ⭐ 2,462 | 2026-11-13 | Local AI routing gateway with Agent client takeover — reuse existing client logins, call 50+ AI c... |
@@ -71,6 +71,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [rustls/rustls](../repos/rustls/rustls.md) | ⭐ 7,929 | 2026-12-04 | A modern TLS library in Rust |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [google/comprehensive-rust](../repos/google/comprehensive-rust.md) | ⭐ 33,632 | 2026-12-05 | This is the Rust course used by the Android team at Google. It provides you the material to quick... |
 
 
 ---
@@ -83,7 +86,7 @@
 | [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 122,566 | 2026-07-30 | 17 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 112,097 | 2026-08-05 | 30 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 104,032 | 2026-08-09 | 25 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 107,032 | 2026-08-09 | 26 |
 | [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 96,635 | 2026-08-11 | 10 |
 | [astral-sh/uv](../repos/astral-sh/uv.md) | ⭐ 92,198 | 2026-07-31 | 11 |
 | [storytold/photocraft](../repos/storytold/photocraft.md) | ⭐ 83,532 | 2026-12-07 | 1 |
@@ -108,8 +111,8 @@
 |------------|---------------|-------|------------|-----------|
 | [t8y2/dbx](../repos/t8y2/dbx.md) | 32 | ⭐ 32,335 | 2026-08-01 | 2026-12-03 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 30 | ⭐ 112,097 | 2026-08-05 | 2026-11-17 |
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 27 | ⭐ 46,471 | 2026-08-05 | 2026-12-10 |
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | 25 | ⭐ 104,032 | 2026-08-09 | 2026-11-11 |
+| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | 26 | ⭐ 107,032 | 2026-08-09 | 2026-12-11 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
 | [pola-rs/polars](../repos/pola-rs/polars.md) | 21 | ⭐ 40,692 | 2026-08-05 | 2026-12-03 |
@@ -224,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.278Z*
+*Last updated: 2026-12-11T21:01:02.029Z*

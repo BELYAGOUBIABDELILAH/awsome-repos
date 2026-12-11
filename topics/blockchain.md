@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 463
+- **Total Repositories**: 468
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 21882
+- **Average Stars**: 21992
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 270,150 | Python |  |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 96,917 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) | ⭐ 31,934 | Python |  |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,960 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 95,741 | TypeScript |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,706 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,921 | C# |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,765 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,896 | Ruby |  |
+| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,475 | Lua |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,703 | Scala |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,889 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,263 | Scala |  |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,829 | HTML |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | Scala |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,360 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,874 | Clojure |  |
+| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,984 | CoffeeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,129 | OCaml |  |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | ⭐ 1,066 | Solidity |  |
 
 
 ---
@@ -76,13 +76,10 @@
 | [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) | ⭐ 31,934 | Python | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 95,741 | TypeScript | 1 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 96,917 | TypeScript | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 38,859 | Go | 1 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,921 | C# | 2 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,960 | C# | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,487 | PHP | 2 |
@@ -91,13 +88,16 @@
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,896 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,703 | Scala | 9 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,706 | Scala | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,263 | Scala | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | Scala | 9 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,765 | Scala | 10 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,631 | Dart | 2 |
 
 ---
 
@@ -111,7 +111,7 @@
 | [tidyverse/dbplyr](../repos/tidyverse/dbplyr.md) | ⭐ 518 | R | 2026-11-12 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [langchain-ai/langgraph](../repos/langchain-ai/langgraph.md) | ⭐ 44,913 | Python | 2026-11-13 |
+| [langchain-ai/langgraph](../repos/langchain-ai/langgraph.md) | ⭐ 46,196 | Python | 2026-11-13 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [GoogleChrome/lighthouse](../repos/GoogleChrome/lighthouse.md) | ⭐ 31,089 | JavaScript | 2026-11-14 |
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-11](../archive/2026/12/2026-12-11.md)
+- 34 repositories trending
+- Top: pingdotgg&#x2F;t3code
+
 ### [2026-12-10](../archive/2026/12/2026-12-10.md)
 - 28 repositories trending
 - Top: NousResearch&#x2F;hermes-agent
@@ -152,7 +156,7 @@
 
 ### [2026-12-07](../archive/2026/12/2026-12-07.md)
 - 35 repositories trending
-- Top: bitcoin&#x2F;bitcoin
+- Top: koala73&#x2F;worldmonitor
 
 ### [2026-12-06](../archive/2026/12/2026-12-06.md)
 - 33 repositories trending
@@ -160,10 +164,6 @@
 
 ### [2026-12-05](../archive/2026/12/2026-12-05.md)
 - 24 repositories trending
-- Top: bitcoin&#x2F;bitcoin
-
-### [2026-12-04](../archive/2026/12/2026-12-04.md)
-- 27 repositories trending
 - Top: bitcoin&#x2F;bitcoin
 
 
@@ -175,14 +175,14 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 111 days | 2026-08-01 | 2026-12-10 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 111 days | 2026-08-01 | 2026-12-10 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 108 days | 2026-08-01 | 2026-12-10 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 108 days | 2026-08-01 | 2026-12-10 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 107 days | 2026-08-01 | 2026-12-10 |
-| [joernio/joern](../repos/joernio/joern.md) | 87 days | 2026-08-01 | 2026-12-10 |
-| [vim/vim](../repos/vim/vim.md) | 83 days | 2026-08-01 | 2026-12-10 |
-| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 75 days | 2026-08-01 | 2026-12-10 |
+| [apache/spark](../repos/apache/spark.md) | 112 days | 2026-08-01 | 2026-12-11 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 112 days | 2026-08-01 | 2026-12-11 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 109 days | 2026-08-01 | 2026-12-11 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 109 days | 2026-08-01 | 2026-12-11 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 108 days | 2026-08-01 | 2026-12-11 |
+| [joernio/joern](../repos/joernio/joern.md) | 88 days | 2026-08-01 | 2026-12-11 |
+| [vim/vim](../repos/vim/vim.md) | 84 days | 2026-08-01 | 2026-12-11 |
+| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 76 days | 2026-08-01 | 2026-12-11 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 68 days | 2026-08-01 | 2026-12-10 |
 | [OpenKore/openkore](../repos/OpenKore/openkore.md) | 65 days | 2026-08-01 | 2026-12-05 |
 
@@ -191,16 +191,16 @@
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Python**: 69 repositories (15%)
+- **Python**: 70 repositories (15%)
 - **TypeScript**: 64 repositories (14%)
-- **C**: 44 repositories (10%)
-- **Go**: 41 repositories (9%)
+- **C**: 44 repositories (9%)
+- **Go**: 42 repositories (9%)
 - **Rust**: 37 repositories (8%)
 
 ### Trending Frequency
 - **Daily Average**: 36.8 repositories
 - **Peak Day**: 2026-11-06 (58 repositories)
-- **Growth Rate**: 6% this month
+- **Growth Rate**: 7% this month
 
 ---
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:16.841Z*
+*Last updated: 2026-12-11T21:01:01.723Z*

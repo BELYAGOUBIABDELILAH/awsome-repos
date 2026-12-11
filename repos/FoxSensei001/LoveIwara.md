@@ -1,6 +1,6 @@
 # FoxSensei001&#x2F;LoveIwara
 
-> Love Iwara (i-iwara or 2i). An unofficial iwara flutter app - Supporting multiple platforms and devices including mobile phones, tablets and computers. Compatible with Android, Meta Horizon OS, Windows and other systems. 第三方的Iwara应用 - 支持多个平台和设备，包括手机、平板和计算机。兼容 安卓、Meta Horizon OS、IOS、Windows、MacOS等系统。
+> Love Iwara (2i) — 非官方 Iwara 跨平台客户端，Flutter 打造：Android · Meta Quest · Windows · macOS · Linux · iOS。An unofficial cross-platform Iwara client built with Flutter.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;FoxSensei001&#x2F;LoveIwara) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | MIT |
-| **Stars** | ⭐ 1,585 |
+| **Stars** | ⭐ 1,667 |
 | **Forks** | 🍴 63 |
-| **Trending Days** | 7 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 29, 2026 |
-| **Last Seen** | Nov 10, 2026 |
+| **Last Seen** | Dec 11, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`android`](../../topics/android.md) [`flutter`](../../topics/flutter.md) [`ios`](../../topics/ios.md) [`iwara`](../../topics/iwara.md) [`macos`](../../topics/macos.md) [`metahorizon`](../../topics/metahorizon.md) [`multiscreen-apps`](../../topics/multiscreen-apps.md) [`windows`](../../topics/windows.md) 
+[`android`](../../topics/android.md) [`cross-platform`](../../topics/cross-platform.md) [`dart`](../../topics/dart.md) [`flutter`](../../topics/flutter.md) [`ios`](../../topics/ios.md) [`iwara`](../../topics/iwara.md) [`linux`](../../topics/linux.md) [`macos`](../../topics/macos.md) [`meta-quest`](../../topics/meta-quest.md) [`metahorizon`](../../topics/metahorizon.md) [`multiscreen-apps`](../../topics/multiscreen-apps.md) [`windows`](../../topics/windows.md) 
 
 ### Curated Categories
-`Mobile Development` `Systems Programming` 
+`Mobile Development` `Systems Programming` `Robotics` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:23.015Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-11T21:01:07.211Z*  
+*Data from 8 trending reports*

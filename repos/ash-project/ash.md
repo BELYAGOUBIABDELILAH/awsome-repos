@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Elixir |
 | **License** | Not specified |
-| **Stars** | ⭐ 2,559 |
-| **Forks** | 🍴 469 |
-| **Trending Days** | 23 |
+| **Stars** | ⭐ 2,578 |
+| **Forks** | 🍴 481 |
+| **Trending Days** | 24 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 1, 2026 |
-| **Last Seen** | Nov 11, 2026 |
+| **Last Seen** | Dec 11, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 23
+- **Trending Days**: 24
 - **Longest Streak**: 5 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:23.079Z*  
-*Data from 23 trending reports*
+*Last updated: 2026-12-11T21:01:07.280Z*  
+*Data from 24 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 114
+- **Total Repositories**: 115
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-08-12
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/promises](../repos/google/promises.md) | ⭐ 3,829 | 2026-08-01 | 78 |
+| [google/promises](../repos/google/promises.md) | ⭐ 3,829 | 2026-08-01 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 78 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 79 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 80 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 78 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | 2026-08-01 | 65 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | 2026-08-01 | 66 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,408 | 2026-08-02 | 35 |
+| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,415 | 2026-08-02 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | ⭐ 679 | 2026-08-04 | 42 |
+| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,335 | 2026-08-04 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AzureAD/microsoft-authentication-library-common-for-objc](../repos/AzureAD/microsoft-authentication-library-common-for-objc.md) | ⭐ 66 | 2026-08-07 | 36 |
+| [SVProgressHUD/SVProgressHUD](../repos/SVProgressHUD/SVProgressHUD.md) | ⭐ 12,433 | 2026-08-06 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | ⭐ 2,052 | 2026-08-08 | 51 |
+| [AzureAD/microsoft-authentication-library-common-for-objc](../repos/AzureAD/microsoft-authentication-library-common-for-objc.md) | ⭐ 66 | 2026-08-07 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleSignIn-iOS](../repos/google/GoogleSignIn-iOS.md) | ⭐ 766 | 2026-08-19 | 30 |
+| [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | ⭐ 2,052 | 2026-08-08 | 52 |
 
 
 ---
@@ -52,16 +52,13 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [pookjw/HermesEnabler](../repos/pookjw/HermesEnabler.md) | ⭐ 2,175 | 2026-11-11 | Enable Hermès Watch Faces on any Apple Watch devices |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Turbo1123/Turbo-IO](../repos/Turbo1123/Turbo-IO.md) | ⭐ 346 | 2026-11-11 | 雷鸟 iO &#x2F; RayNeo iO 非官方 SDK：原生鸿蒙 HarmonyOS SDK&#x2F;客户端、iOS 客户端及 iOS&#x2F;Android 官方 App 扩展。自有模型、联网搜索、眼镜导航、录音... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [Alinto/sogo](../repos/Alinto/sogo.md) | ⭐ 2,187 | 2026-11-15 | SOGo is a very fast and scalable modern collaboration suite (groupware). It offers calendaring, a... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [facebookarchive/WebDriverAgent](../repos/facebookarchive/WebDriverAgent.md) | ⭐ 4,262 | 2026-12-05 | A WebDriver server for iOS that runs inside the Simulator. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [moonlight-stream/moonlight-ios](../repos/moonlight-stream/moonlight-ios.md) | ⭐ 1,751 | 2026-12-11 | GameStream client for iOS&#x2F;tvOS |
 
 
 ---
@@ -72,7 +69,7 @@
 |------------|-------|------------|---------------|
 | [dcloudio/uni-app](../repos/dcloudio/uni-app.md) | ⭐ 41,600 | 2026-08-12 | 1 |
 | [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) | ⭐ 33,371 | 2026-08-02 | 7 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | 2026-08-01 | 65 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | 2026-08-01 | 66 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,842 | 2026-08-02 | 48 |
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,608 | 2026-08-04 | 55 |
@@ -85,9 +82,9 @@
 | [ccgus/fmdb](../repos/ccgus/fmdb.md) | ⭐ 13,828 | 2026-08-28 | 2 |
 | [CoderMJLee/MJRefresh](../repos/CoderMJLee/MJRefresh.md) | ⭐ 13,810 | 2026-09-01 | 1 |
 | [eczarny/spectacle](../repos/eczarny/spectacle.md) | ⭐ 13,632 | 2026-09-19 | 1 |
-| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,335 | 2026-08-04 | 34 |
+| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,335 | 2026-08-04 | 35 |
 | [Instagram/IGListKit](../repos/Instagram/IGListKit.md) | ⭐ 13,093 | 2026-08-02 | 3 |
-| [SVProgressHUD/SVProgressHUD](../repos/SVProgressHUD/SVProgressHUD.md) | ⭐ 12,433 | 2026-08-06 | 8 |
+| [SVProgressHUD/SVProgressHUD](../repos/SVProgressHUD/SVProgressHUD.md) | ⭐ 12,433 | 2026-08-06 | 9 |
 | [git-up/GitUp](../repos/git-up/GitUp.md) | ⭐ 12,162 | 2026-08-07 | 16 |
 | [dzenbot/DZNEmptyDataSet](../repos/dzenbot/DZNEmptyDataSet.md) | ⭐ 12,015 | 2026-08-02 | 4 |
 
@@ -97,13 +94,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 79 | ⭐ 62 | 2026-08-01 | 2026-12-10 |
-| [google/promises](../repos/google/promises.md) | 78 | ⭐ 3,829 | 2026-08-01 | 2026-12-10 |
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 78 | ⭐ 136 | 2026-08-01 | 2026-12-10 |
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 78 | ⭐ 293 | 2026-08-01 | 2026-12-10 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 65 | ⭐ 25,610 | 2026-08-01 | 2026-12-10 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 80 | ⭐ 62 | 2026-08-01 | 2026-12-11 |
+| [google/promises](../repos/google/promises.md) | 79 | ⭐ 3,829 | 2026-08-01 | 2026-12-11 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 79 | ⭐ 136 | 2026-08-01 | 2026-12-11 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 79 | ⭐ 293 | 2026-08-01 | 2026-12-11 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 66 | ⭐ 25,610 | 2026-08-01 | 2026-12-11 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | 55 | ⭐ 16,608 | 2026-08-04 | 2026-12-05 |
-| [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 51 | ⭐ 2,052 | 2026-08-08 | 2026-12-10 |
+| [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 52 | ⭐ 2,052 | 2026-08-08 | 2026-12-11 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | 48 | ⭐ 22,842 | 2026-08-02 | 2026-12-07 |
 | [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 45 | ⭐ 4,514 | 2026-08-05 | 2026-12-04 |
 | [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 42 | ⭐ 679 | 2026-08-04 | 2026-12-10 |
@@ -215,4 +212,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.246Z*
+*Last updated: 2026-12-11T21:01:02.009Z*

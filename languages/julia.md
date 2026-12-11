@@ -16,16 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 744 | 2026-08-01 | 76 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 744 | 2026-08-01 | 77 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,462 | 2026-08-02 | 42 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [FourierFlows/FourierFlows.jl](../repos/FourierFlows/FourierFlows.jl.md) | ⭐ 219 | 2026-11-11 | Tools for building fast, hackable, pseudospectral partial differential equation solvers on period... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [SciFracX/FractionalCalculus.jl](../repos/SciFracX/FractionalCalculus.jl.md) | ⭐ 44 | 2026-11-12 | FractionalCalculus.jl: A Julia package for high performance, comprehensive and high precision num... |
@@ -47,10 +47,10 @@
 | [jump-dev/JuMP.jl](../repos/jump-dev/JuMP.jl.md) | ⭐ 2,462 | 2026-08-12 | 1 |
 | [TuringLang/Turing.jl](../repos/TuringLang/Turing.jl.md) | ⭐ 2,246 | 2026-08-12 | 1 |
 | [FluxML/Zygote.jl](../repos/FluxML/Zygote.jl.md) | ⭐ 1,568 | 2026-08-12 | 1 |
-| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,459 | 2026-08-02 | 41 |
+| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,462 | 2026-08-02 | 42 |
 | [JuliaGPU/CUDA.jl](../repos/JuliaGPU/CUDA.jl.md) | ⭐ 1,443 | 2026-08-12 | 2 |
 | [JuliaStats/Distributions.jl](../repos/JuliaStats/Distributions.jl.md) | ⭐ 1,196 | 2026-08-12 | 1 |
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 744 | 2026-08-01 | 76 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 744 | 2026-08-01 | 77 |
 | [trixi-framework/Trixi.jl](../repos/trixi-framework/Trixi.jl.md) | ⭐ 736 | 2026-08-07 | 3 |
 | [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 721 | 2026-08-12 | 1 |
 | [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 586 | 2026-09-09 | 2 |
@@ -70,8 +70,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 76 | ⭐ 744 | 2026-08-01 | 2026-12-10 |
-| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 41 | ⭐ 1,459 | 2026-08-02 | 2026-12-06 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 77 | ⭐ 744 | 2026-08-01 | 2026-12-11 |
+| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 42 | ⭐ 1,462 | 2026-08-02 | 2026-12-11 |
 | [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 18 | ⭐ 56 | 2026-11-09 | 2026-12-03 |
 | [CliMA/ClimaCoupler.jl](../repos/CliMA/ClimaCoupler.jl.md) | 15 | ⭐ 46 | 2026-08-02 | 2026-08-25 |
 | [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | 14 | ⭐ 126 | 2026-08-01 | 2026-09-12 |
@@ -116,4 +116,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.222Z*
+*Last updated: 2026-12-11T21:01:01.991Z*

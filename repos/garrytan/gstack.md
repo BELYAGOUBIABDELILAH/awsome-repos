@@ -1,6 +1,6 @@
 # garrytan&#x2F;gstack
 
-> Use Garry Tan&#39;s exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA
+> Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;garrytan&#x2F;gstack) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 140,636 |
-| **Forks** | 🍴 20,761 |
-| **Trending Days** | 19 |
+| **Stars** | ⭐ 143,603 |
+| **Forks** | 🍴 21,336 |
+| **Trending Days** | 20 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 7, 2026 |
+| **Last Seen** | Dec 11, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or similar-topics*
+*Similar: Check repositories in TypeScript or agent-skills*
 
 ---
 
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 19
+- **Trending Days**: 20
 - **Longest Streak**: 3 days
 
 ---
@@ -57,10 +57,10 @@
 ## Categories
 
 ### Topics
-
+[`agent-skills`](../../topics/agent-skills.md) [`ai-agents`](../../topics/ai-agents.md) [`claude-code`](../../topics/claude-code.md) [`code-review`](../../topics/code-review.md) [`codex`](../../topics/codex.md) 
 
 ### Curated Categories
-`General` 
+`Artificial Intelligence` `Large Language Models` `Systems Programming` 
 
 ---
 
@@ -72,9 +72,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 140,636+ stars, strong contributor base |
+| **Community** | Very Active | 143,603+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:20.439Z*  
-*Data from 19 trending reports*
+*Last updated: 2026-12-11T21:01:04.365Z*  
+*Data from 20 trending reports*

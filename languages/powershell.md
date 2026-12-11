@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 69
+- **Total Repositories**: 70
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-21
 
@@ -16,16 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,650 | 2026-08-01 | 84 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,651 | 2026-08-01 | 85 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,672 | 2026-08-01 | 35 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,729 | 2026-08-01 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,071 | 2026-08-02 | 23 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,676 | 2026-08-01 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/python-versions](../repos/actions/python-versions.md) | ⭐ 243 | 2026-08-03 | 17 |
+| [Euro-Office/DesktopEditors](../repos/Euro-Office/DesktopEditors.md) | ⭐ 1,116 | 2026-08-01 | 22 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | ⭐ 961 | 2026-08-01 | 67 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 24 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [microsoftgraph/microsoft-graph-docs-contrib](../repos/microsoftgraph/microsoft-graph-docs-contrib.md) | ⭐ 155 | 2026-08-05 | 15 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,416 | 2026-08-06 | 25 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [microsoft/MSRC-Microsoft-Security-Updates-API](../repos/microsoft/MSRC-Microsoft-Security-Updates-API.md) | ⭐ 539 | 2026-12-11 | 1 |
 
 
 ---
@@ -38,6 +56,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,094 | 2026-12-07 | EhTagTranslation 项目的翻译数据。 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [microsoft/MSRC-Microsoft-Security-Updates-API](../repos/microsoft/MSRC-Microsoft-Security-Updates-API.md) | ⭐ 539 | 2026-12-11 | Repo with getting started projects for the Microsoft Security Updates API (msrc.microsoft.com&#x2F;upd... |
 
 
 ---
@@ -48,16 +69,16 @@
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,525 | 2026-11-05 | 13 |
-| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,071 | 2026-08-02 | 23 |
+| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 24 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,650 | 2026-08-01 | 84 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,651 | 2026-08-01 | 85 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
 | [samratashok/nishang](../repos/samratashok/nishang.md) | ⭐ 10,136 | 2026-08-03 | 11 |
-| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,321 | 2026-08-06 | 24 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,719 | 2026-08-01 | 50 |
-| [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 8,542 | 2026-10-23 | 14 |
+| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,416 | 2026-08-06 | 25 |
+| [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,729 | 2026-08-01 | 51 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
 | [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 23 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,178 | 2026-08-01 | 29 |
@@ -73,12 +94,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 84 | ⭐ 13,650 | 2026-08-01 | 2026-12-10 |
-| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 66 | ⭐ 960 | 2026-08-01 | 2026-12-08 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 50 | ⭐ 8,719 | 2026-08-01 | 2026-12-09 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 85 | ⭐ 13,651 | 2026-08-01 | 2026-12-11 |
+| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 67 | ⭐ 961 | 2026-08-01 | 2026-12-11 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 51 | ⭐ 8,729 | 2026-08-01 | 2026-12-11 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 40 | ⭐ 2,839 | 2026-08-11 | 2026-12-05 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 35 | ⭐ 1,672 | 2026-08-01 | 2026-12-10 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 36 | ⭐ 1,676 | 2026-08-01 | 2026-12-11 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 35 | ⭐ 11,331 | 2026-09-02 | 2026-12-09 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | 29 | ⭐ 3,576 | 2026-08-01 | 2026-11-12 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | 29 | ⭐ 6,178 | 2026-08-01 | 2026-11-11 |
@@ -157,7 +178,8 @@
 - [Azure/Azure-Landing-Zones](../repos/Azure/Azure-Landing-Zones.md) - Azure Landing Zones documentation
 - [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) - Windows-friendly Zapret 2 bundle with familiar batch launchers
 - [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) - EhTagTranslation 项目的翻译数据。
+- [microsoft/MSRC-Microsoft-Security-Updates-API](../repos/microsoft/MSRC-Microsoft-Security-Updates-API.md) - Repo with getting started projects for the Microsoft Security Updates API (msrc.microsoft.com&#x2F;upd...
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.259Z*
+*Last updated: 2026-12-11T21:01:02.017Z*

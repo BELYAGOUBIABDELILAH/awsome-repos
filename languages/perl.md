@@ -16,19 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,869 | 2026-08-01 | 86 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 532 | 2026-08-01 | 81 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 530 | 2026-08-01 | 80 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,398 | 2026-08-01 | 92 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,388 | 2026-08-01 | 91 |
+| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,080 | 2026-08-02 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,076 | 2026-08-02 | 42 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,371 | 2026-08-03 | 57 |
+| [nginx/nginx-tests](../repos/nginx/nginx-tests.md) | ⭐ 139 | 2026-09-01 | 8 |
 
 
 ---
@@ -49,8 +46,8 @@
 | [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,869 | 2026-08-01 | 86 |
 | [so-fancy/diff-so-fancy](../repos/so-fancy/diff-so-fancy.md) | ⭐ 18,090 | 2026-09-07 | 1 |
 | [major/MySQLTuner-perl](../repos/major/MySQLTuner-perl.md) | ⭐ 9,477 | 2026-09-04 | 5 |
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,388 | 2026-08-01 | 91 |
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,076 | 2026-08-02 | 42 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,398 | 2026-08-01 | 92 |
+| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,080 | 2026-08-02 | 43 |
 | [rsnapshot/rsnapshot](../repos/rsnapshot/rsnapshot.md) | ⭐ 3,683 | 2026-09-21 | 1 |
 | [ddclient/ddclient](../repos/ddclient/ddclient.md) | ⭐ 3,517 | 2026-08-10 | 5 |
 | [mojolicious/mojo](../repos/mojolicious/mojo.md) | ⭐ 2,758 | 2026-10-09 | 8 |
@@ -73,14 +70,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 91 | ⭐ 5,388 | 2026-08-01 | 2026-12-10 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 92 | ⭐ 5,398 | 2026-08-01 | 2026-12-11 |
 | [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | 86 | ⭐ 19,869 | 2026-08-01 | 2026-12-10 |
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 80 | ⭐ 530 | 2026-08-01 | 2026-12-10 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 81 | ⭐ 532 | 2026-08-01 | 2026-12-11 |
 | [OpenKore/openkore](../repos/OpenKore/openkore.md) | 65 | ⭐ 1,562 | 2026-08-01 | 2026-12-05 |
 | [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | 58 | ⭐ 1,724 | 2026-08-01 | 2026-12-09 |
 | [Perl/perl5](../repos/Perl/perl5.md) | 57 | ⭐ 2,371 | 2026-08-03 | 2026-12-10 |
 | [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | 52 | ⭐ 276 | 2026-08-02 | 2026-12-06 |
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | 42 | ⭐ 4,076 | 2026-08-02 | 2026-12-10 |
+| [holzschu/a-shell](../repos/holzschu/a-shell.md) | 43 | ⭐ 4,080 | 2026-08-02 | 2026-12-11 |
 | [znuny/Znuny](../repos/znuny/Znuny.md) | 33 | ⭐ 618 | 2026-08-01 | 2026-12-04 |
 | [szTheory/exifcleaner](../repos/szTheory/exifcleaner.md) | 32 | ⭐ 2,680 | 2026-08-01 | 2026-09-14 |
 
@@ -134,4 +131,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.256Z*
+*Last updated: 2026-12-11T21:01:02.015Z*

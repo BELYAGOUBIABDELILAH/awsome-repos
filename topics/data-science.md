@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 145
+- **Total Repositories**: 146
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-16
-- **Average Stars**: 15785
+- **Average Stars**: 16035
 
 ---
 
@@ -17,34 +17,31 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,896 | Ruby |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,706 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,703 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,765 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,263 | Scala |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,889 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | Scala |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,874 | Clojure |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,358 | Vim Script |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,360 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [fieldtrip/fieldtrip](../repos/fieldtrip/fieldtrip.md) | ⭐ 994 | MATLAB |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | R |  |
+| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,034 | R |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,033 | R |  |
+| [mitchellh/libxev](../repos/mitchellh/libxev.md) | ⭐ 3,628 | Zig |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [man-group/ArcticDB](../repos/man-group/ArcticDB.md) | ⭐ 2,885 | C++ |  |
+| [man-group/ArcticDB](../repos/man-group/ArcticDB.md) | ⭐ 2,925 | C++ |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,252 | JavaScript |  |
 
 
 ---
@@ -62,7 +59,7 @@
 | [git/git](../repos/git/git.md) | ⭐ 64,639 | C | 2026-08-05 | 11 |
 | [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,296 | JavaScript | 2026-11-10 | 2 |
 | [K-Dense-AI/scientific-agent-skills](../repos/K-Dense-AI/scientific-agent-skills.md) | ⭐ 52,636 | Python | 2026-08-03 | 16 |
-| [TanStack/query](../repos/TanStack/query.md) | ⭐ 50,893 | TypeScript | 2026-08-22 | 2 |
+| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,252 | JavaScript | 2026-12-11 | 1 |
 
 ---
 
@@ -73,22 +70,22 @@
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,896 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,703 | Scala | 9 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,706 | Scala | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,263 | Scala | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | Scala | 9 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,765 | Scala | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,874 | Clojure | 9 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,889 | Clojure | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,358 | Vim Script | 7 |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,360 | Vim Script | 8 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [fieldtrip/fieldtrip](../repos/fieldtrip/fieldtrip.md) | ⭐ 994 | MATLAB | 2 |
+| [fieldtrip/fieldtrip](../repos/fieldtrip/fieldtrip.md) | ⭐ 994 | MATLAB | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,028 | C | 1 |
@@ -126,11 +123,18 @@
 | [apache/superset](../repos/apache/superset.md) | ⭐ 75,846 | Python | 2026-12-08 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [man-group/ArcticDB](../repos/man-group/ArcticDB.md) | ⭐ 2,885 | C++ | 2026-12-10 |
+| [man-group/ArcticDB](../repos/man-group/ArcticDB.md) | ⭐ 2,925 | C++ | 2026-12-10 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,252 | JavaScript | 2026-12-11 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-11](../archive/2026/12/2026-12-11.md)
+- 9 repositories trending
+- Top: serhii-londar&#x2F;open-source-mac-os-apps
 
 ### [2026-12-10](../archive/2026/12/2026-12-10.md)
 - 10 repositories trending
@@ -156,10 +160,6 @@
 - 13 repositories trending
 - Top: git&#x2F;git
 
-### [2026-12-04](../archive/2026/12/2026-12-04.md)
-- 8 repositories trending
-- Top: metabase&#x2F;metabase
-
 
 ---
 
@@ -169,10 +169,10 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 111 days | 2026-08-01 | 2026-12-10 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 108 days | 2026-08-01 | 2026-12-10 |
-| [joernio/joern](../repos/joernio/joern.md) | 87 days | 2026-08-01 | 2026-12-10 |
-| [vim/vim](../repos/vim/vim.md) | 83 days | 2026-08-01 | 2026-12-10 |
+| [apache/spark](../repos/apache/spark.md) | 112 days | 2026-08-01 | 2026-12-11 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 109 days | 2026-08-01 | 2026-12-11 |
+| [joernio/joern](../repos/joernio/joern.md) | 88 days | 2026-08-01 | 2026-12-11 |
+| [vim/vim](../repos/vim/vim.md) | 84 days | 2026-08-01 | 2026-12-11 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 68 days | 2026-08-01 | 2026-12-10 |
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 days | 2026-08-01 | 2026-12-03 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 54 days | 2026-08-02 | 2026-12-10 |
@@ -308,4 +308,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:16.737Z*
+*Last updated: 2026-12-11T21:01:01.658Z*

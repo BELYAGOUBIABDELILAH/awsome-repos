@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 355
+- **Total Repositories**: 357
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 95,741 | 2026-08-01 | 21 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 96,917 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 158,844 | 2026-08-07 | 22 |
+| [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 143,603 | 2026-08-02 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 84,028 | 2026-08-10 | 24 |
+| [can1357/oh-my-pi](../repos/can1357/oh-my-pi.md) | ⭐ 40,991 | 2026-08-02 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 172,483 | 2026-08-11 | 30 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 159,000 | 2026-08-07 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [THU-MAIC/OpenMAIC](../repos/THU-MAIC/OpenMAIC.md) | ⭐ 46,688 | 2026-08-15 | 7 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 175,597 | 2026-08-11 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bookorbit/bookorbit](../repos/bookorbit/bookorbit.md) | ⭐ 7,467 | 2026-08-20 | 5 |
+| [THU-MAIC/OpenMAIC](../repos/THU-MAIC/OpenMAIC.md) | ⭐ 46,871 | 2026-08-15 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 92,200 | 2026-08-28 | 12 |
+| [tradingview/lightweight-charts](../repos/tradingview/lightweight-charts.md) | ⭐ 18,257 | 2026-08-27 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ahmedkhaleel2004/gitdiagram](../repos/ahmedkhaleel2004/gitdiagram.md) | ⭐ 19,720 | 2026-09-19 | 4 |
+| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 92,862 | 2026-08-28 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel/eve](../repos/vercel/eve.md) | ⭐ 6,250 | 2026-10-07 | 3 |
+| [ArnasDon/wacrm](../repos/ArnasDon/wacrm.md) | ⭐ 4,388 | 2026-08-28 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 1,680 | 2026-10-12 | 3 |
+| [vercel-labs/json-render](../repos/vercel-labs/json-render.md) | ⭐ 20,089 | 2026-09-19 | 7 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [GoogleChrome/modern-web-guidance-src](../repos/GoogleChrome/modern-web-guidance-src.md) | ⭐ 7,924 | 2026-11-11 | Keep your coding agent up to date with the latest web best practices |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [block/buzz-app](../repos/block/buzz-app.md) | ⭐ 222 | 2026-11-12 | A new desktop&#x2F;web app experience for buzz |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [nolly-studio/cult-ui](../repos/nolly-studio/cult-ui.md) | ⭐ 7,457 | 2026-11-15 | Animated components for design engineers. 150+ free shadcn&#x2F;ui components, built with Tailwind CSS... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [motion-canvas/motion-canvas](../repos/motion-canvas/motion-canvas.md) | ⭐ 19,979 | 2026-11-15 | Visualize Your Ideas With Code |
 
 
 ---
@@ -93,11 +93,11 @@
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 172,483 | 2026-08-11 | 30 |
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 158,844 | 2026-08-07 | 22 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 175,597 | 2026-08-11 | 31 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 159,000 | 2026-08-07 | 23 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 158,228 | 2026-09-01 | 4 |
+| [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 143,603 | 2026-08-02 | 20 |
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
-| [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 140,636 | 2026-08-02 | 19 |
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,603 | 2026-08-08 | 19 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
@@ -107,7 +107,7 @@
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,442 | 2026-08-04 | 9 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | 2026-10-15 | 2 |
 | [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) | ⭐ 98,649 | 2026-08-04 | 6 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 95,741 | 2026-08-01 | 21 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 96,917 | 2026-08-01 | 22 |
 
 ---
 
@@ -117,14 +117,14 @@
 |------------|---------------|-------|------------|-----------|
 | [cursor/plugins](../repos/cursor/plugins.md) | 43 | ⭐ 22,085 | 2026-08-01 | 2026-12-06 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
-| [stablyai/orca](../repos/stablyai/orca.md) | 30 | ⭐ 172,483 | 2026-08-11 | 2026-12-10 |
+| [stablyai/orca](../repos/stablyai/orca.md) | 31 | ⭐ 175,597 | 2026-08-11 | 2026-12-11 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
 | [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 24 | ⭐ 84,028 | 2026-08-10 | 2026-12-10 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | 23 | ⭐ 159,000 | 2026-08-07 | 2026-12-11 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | 22 | ⭐ 158,844 | 2026-08-07 | 2026-12-10 |
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 22 | ⭐ 54,008 | 2026-08-07 | 2026-11-17 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 22 | ⭐ 96,917 | 2026-08-01 | 2026-12-11 |
 
 ---
 
@@ -152,7 +152,7 @@
 - [gitroomhq/postiz-app](../repos/gitroomhq/postiz-app.md) - 📨 The ultimate agentic social media scheduling tool 🤖
 - [NateBJones-Projects/OB1](../repos/NateBJones-Projects/OB1.md) - Open Brain — The infrastructure layer for your thinking. One database, one AI gateway, one chat c...
 - [nrwl/nx](../repos/nrwl/nx.md) - The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, sca...
-- [garrytan/gstack](../repos/garrytan/gstack.md) - Use Garry Tan&#39;s exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Ma...
+- [garrytan/gstack](../repos/garrytan/gstack.md) - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry...
 - [CyberTimon/RapidRAW](../repos/CyberTimon/RapidRAW.md) - A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.
 - [elizaOS/eliza](../repos/elizaOS/eliza.md) - Open source agentic operating system
 - [paperclipai/paperclip](../repos/paperclipai/paperclip.md) - The open-source app everyone uses to manage agents at work
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.295Z*
+*Last updated: 2026-12-11T21:01:02.041Z*

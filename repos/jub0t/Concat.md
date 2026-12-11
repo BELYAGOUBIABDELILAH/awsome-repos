@@ -1,6 +1,6 @@
 # jub0t&#x2F;Concat
 
-> Beta: The truly free, open-source, local-first, cross-platform video editor. Scriptable through a JSON-RPC API &amp; MCP.
+> The open-source CapCut alternative (with MCP).
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;jub0t&#x2F;Concat) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 16,148 |
-| **Forks** | 🍴 2,005 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 26,494 |
+| **Forks** | 🍴 3,289 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 29, 2026 |
-| **Last Seen** | Nov 9, 2026 |
+| **Last Seen** | Dec 11, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -84,12 +84,12 @@
 - Check similar projects in Rust
 
 #### Metrics
-- **Hidden Gem**: ✓ Yes
-- **Trending Score**: 70&#x2F;100
+- **Hidden Gem**: ✗ No
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-10T21:01:24.600Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-11T21:01:08.873Z*  
+*Data from 5 trending reports*

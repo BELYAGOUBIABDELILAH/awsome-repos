@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 571
+- **Total Repositories**: 574
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 21437
+- **Average Stars**: 21494
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,896 | Ruby |  |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,197 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,163 | Ruby |  |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,188 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,703 | Scala |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,706 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,765 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,312 | Shell |  |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,317 | Shell |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [frappe/crm](../repos/frappe/crm.md) | ⭐ 4,111 | Vue |  |
+| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,541 | Vue |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [frappe/crm](../repos/frappe/crm.md) | ⭐ 4,120 | JavaScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | Objective-C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,358 | Vim Script |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,360 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [vlang/v](../repos/vlang/v.md) | ⭐ 38,238 | V |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,982 | CoffeeScript |  |
 
 
 ---
@@ -79,25 +79,25 @@
 | [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,748 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,185 | Ruby | 1 |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,197 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,896 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,163 | Ruby | 9 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,188 | Ruby | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,703 | Scala | 9 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,706 | Scala | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,298 | Scala | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,758 | Scala | 9 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,765 | Scala | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,312 | Shell | 5 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,317 | Shell | 6 |
 
 ---
 
@@ -117,7 +117,7 @@
 | [tidyverse/dbplyr](../repos/tidyverse/dbplyr.md) | ⭐ 518 | R | 2026-11-12 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 149 | HTML | 2026-11-13 |
+| [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 165 | HTML | 2026-11-13 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [karlseguin/websocket.zig](../repos/karlseguin/websocket.zig.md) | ⭐ 529 | Zig | 2026-11-13 |
@@ -137,6 +137,10 @@
 ---
 
 ## 📅 Recent History
+
+### [2026-12-11](../archive/2026/12/2026-12-11.md)
+- 35 repositories trending
+- Top: ruvnet&#x2F;RuView
 
 ### [2026-12-10](../archive/2026/12/2026-12-10.md)
 - 39 repositories trending
@@ -162,10 +166,6 @@
 - 37 repositories trending
 - Top: nextlevelbuilder&#x2F;ui-ux-pro-max-skill
 
-### [2026-12-04](../archive/2026/12/2026-12-04.md)
-- 39 repositories trending
-- Top: nextlevelbuilder&#x2F;ui-ux-pro-max-skill
-
 
 ---
 
@@ -175,16 +175,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 111 days | 2026-08-01 | 2026-12-10 |
-| [vlang/v](../repos/vlang/v.md) | 104 days | 2026-08-01 | 2026-12-10 |
-| [joernio/joern](../repos/joernio/joern.md) | 87 days | 2026-08-01 | 2026-12-10 |
-| [vim/vim](../repos/vim/vim.md) | 83 days | 2026-08-01 | 2026-12-10 |
-| [opf/openproject](../repos/opf/openproject.md) | 77 days | 2026-08-01 | 2026-12-10 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 77 days | 2026-08-01 | 2026-12-10 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 77 days | 2026-08-03 | 2026-12-10 |
-| [frappe/crm](../repos/frappe/crm.md) | 71 days | 2026-08-01 | 2026-12-10 |
+| [apache/spark](../repos/apache/spark.md) | 112 days | 2026-08-01 | 2026-12-11 |
+| [vlang/v](../repos/vlang/v.md) | 105 days | 2026-08-01 | 2026-12-11 |
+| [joernio/joern](../repos/joernio/joern.md) | 88 days | 2026-08-01 | 2026-12-11 |
+| [vim/vim](../repos/vim/vim.md) | 84 days | 2026-08-01 | 2026-12-11 |
+| [opf/openproject](../repos/opf/openproject.md) | 78 days | 2026-08-01 | 2026-12-11 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 78 days | 2026-08-01 | 2026-12-11 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 78 days | 2026-08-03 | 2026-12-11 |
+| [frappe/crm](../repos/frappe/crm.md) | 72 days | 2026-08-01 | 2026-12-11 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 68 days | 2026-08-01 | 2026-12-10 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 65 days | 2026-08-01 | 2026-12-10 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 66 days | 2026-08-01 | 2026-12-11 |
 
 ---
 
@@ -192,15 +192,15 @@
 
 ### Language Breakdown
 - **TypeScript**: 97 repositories (17%)
-- **JavaScript**: 54 repositories (9%)
-- **Vue**: 54 repositories (9%)
-- **Go**: 44 repositories (8%)
+- **JavaScript**: 56 repositories (10%)
+- **Vue**: 53 repositories (9%)
+- **Go**: 46 repositories (8%)
 - **C**: 42 repositories (7%)
 
 ### Trending Frequency
-- **Daily Average**: 43.4 repositories
+- **Daily Average**: 43.3 repositories
 - **Peak Day**: 2026-11-06 (79 repositories)
-- **Growth Rate**: 8% this month
+- **Growth Rate**: 9% this month
 
 ---
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:16.768Z*
+*Last updated: 2026-12-11T21:01:01.677Z*

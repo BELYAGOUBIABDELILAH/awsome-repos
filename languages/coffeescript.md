@@ -16,10 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,597 | 2026-08-01 | 47 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,982 | 2026-08-01 | 26 |
+| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,984 | 2026-08-01 | 27 |
 
 
 ---
@@ -38,7 +35,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,597 | 2026-08-01 | 47 |
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,982 | 2026-08-01 | 26 |
+| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,984 | 2026-08-01 | 27 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | ⭐ 16,594 | 2026-08-09 | 14 |
 | [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,103 | 2026-08-01 | 53 |
 | [atmos/camo](../repos/atmos/camo.md) | ⭐ 1,880 | 2026-11-12 | 1 |
@@ -53,7 +50,7 @@
 |------------|---------------|-------|------------|-----------|
 | [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | 53 | ⭐ 16,103 | 2026-08-01 | 2026-12-09 |
 | [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | 47 | ⭐ 22,597 | 2026-08-01 | 2026-12-10 |
-| [mojs/mojs](../repos/mojs/mojs.md) | 26 | ⭐ 18,982 | 2026-08-01 | 2026-12-10 |
+| [mojs/mojs](../repos/mojs/mojs.md) | 27 | ⭐ 18,984 | 2026-08-01 | 2026-12-11 |
 | [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | 17 | ⭐ 1,170 | 2026-08-06 | 2026-12-09 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | 14 | ⭐ 16,594 | 2026-08-09 | 2026-11-12 |
 | [taigaio/taiga-front](../repos/taigaio/taiga-front.md) | 2 | ⭐ 385 | 2026-10-13 | 2026-10-19 |
@@ -73,4 +70,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.173Z*
+*Last updated: 2026-12-11T21:01:01.953Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 165
+- **Total Repositories**: 167
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-05
 
@@ -16,40 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FluidInference/FluidAudio](../repos/FluidInference/FluidAudio.md) | ⭐ 3,391 | 2026-08-01 | 10 |
+| [FluidInference/FluidAudio](../repos/FluidInference/FluidAudio.md) | ⭐ 3,399 | 2026-08-01 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Beingpax/VoiceInk](../repos/Beingpax/VoiceInk.md) | ⭐ 7,331 | 2026-08-01 | 14 |
+| [uzairansaruzi/hermex](../repos/uzairansaruzi/hermex.md) | ⭐ 2,178 | 2026-09-08 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 29,148 | 2026-08-01 | 30 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 2,763 | 2026-09-13 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | ⭐ 9,619 | 2026-08-02 | 23 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 17,399 | 2026-09-21 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mozilla-mobile/firefox-ios](../repos/mozilla-mobile/firefox-ios.md) | ⭐ 13,083 | 2026-08-05 | 3 |
+| [Mak5er/AirCard](../repos/Mak5er/AirCard.md) | ⭐ 7,322 | 2026-12-11 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firebase/firebase-ios-sdk](../repos/firebase/firebase-ios-sdk.md) | ⭐ 7,015 | 2026-08-12 | 7 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [ronitsingh10/FineTune](../repos/ronitsingh10/FineTune.md) | ⭐ 10,430 | 2026-08-22 | 13 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [ARahim3/DigUp](../repos/ARahim3/DigUp.md) | ⭐ 6,816 | 2026-12-09 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [alejandrobujan/tendedero](../repos/alejandrobujan/tendedero.md) | ⭐ 3,561 | 2026-12-10 | 1 |
+| [coteditor/CotEditor](../repos/coteditor/CotEditor.md) | ⭐ 8,776 | 2026-12-11 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [frs0n/GestaltEdit](../repos/frs0n/GestaltEdit.md) | ⭐ 1,234 | 2026-11-11 | iOS 27 MobileGestalt editor |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [microsoft/Procexp-Mac](../repos/microsoft/Procexp-Mac.md) | ⭐ 906 | 2026-11-12 | Process Explorer for MacOS |
@@ -77,6 +65,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [driceroland/Search](../repos/driceroland/Search.md) | ⭐ 4,557 | 2026-11-20 | A small, fast WebKit browser for macOS, by Office Commun. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [youshen2/MeloX](../repos/youshen2/MeloX.md) | ⭐ 643 | 2026-12-04 | 专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 &#x2F; MacOS 26.6 版 Apple Music 的 UI 并提... |
 
 
 ---
@@ -99,7 +90,7 @@
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,685 | 2026-08-01 | 4 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 16,588 | 2026-09-21 | 19 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 17,399 | 2026-09-21 | 20 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,719 | 2026-11-17 | 16 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,578 | 2026-08-24 | 14 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
@@ -115,13 +106,13 @@
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 35 | ⭐ 15,217 | 2026-08-01 | 2026-12-07 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 30 | ⭐ 29,148 | 2026-08-01 | 2026-12-10 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 27 | ⭐ 2,544 | 2026-09-13 | 2026-12-03 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 28 | ⭐ 2,763 | 2026-09-13 | 2026-12-11 |
 | [apple/container](../repos/apple/container.md) | 26 | ⭐ 52,237 | 2026-08-01 | 2026-12-04 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 23 | ⭐ 9,619 | 2026-08-02 | 2026-12-10 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 23 | ⭐ 15,048 | 2026-08-04 | 2026-12-04 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 20 | ⭐ 70,676 | 2026-08-05 | 2026-12-05 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | 20 | ⭐ 17,399 | 2026-09-21 | 2026-12-11 |
 | [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 19 | ⭐ 14,316 | 2026-08-17 | 2026-12-03 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | 19 | ⭐ 16,588 | 2026-09-21 | 2026-12-09 |
 
 ---
 
@@ -230,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.290Z*
+*Last updated: 2026-12-11T21:01:02.038Z*

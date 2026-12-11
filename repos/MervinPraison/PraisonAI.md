@@ -1,6 +1,6 @@
 # MervinPraison&#x2F;PraisonAI
 
-> PraisonAI 🦞 — Hire a 24&#x2F;7 AI Workforce. Stop writing boilerplate and start shipping autonomous self-improving agents that research, plan, code, and execute tasks. Deployed in 5 lines of code with built-in memory, RAG, and support for 100+ LLMs.
+> Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;MervinPraison&#x2F;PraisonAI) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 8,770 |
-| **Forks** | 🍴 1,375 |
-| **Trending Days** | 1 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 10,018 |
+| **Forks** | 🍴 1,730 |
+| **Trending Days** | 2 |
+| **Peak Rank** | #9 |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Aug 9, 2026 |
+| **Last Seen** | Dec 11, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 11, 2026** — Rank #9 (+24 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Peak Rank**: #9
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +56,10 @@
 ## Categories
 
 ### Topics
-[`agents`](../../topics/agents.md) [`ai`](../../topics/ai.md) [`ai-agent-framework`](../../topics/ai-agent-framework.md) [`ai-agent-sdk`](../../topics/ai-agent-sdk.md) [`ai-agents`](../../topics/ai-agents.md) [`ai-agents-framework`](../../topics/ai-agents-framework.md) [`ai-agents-sdk`](../../topics/ai-agents-sdk.md) [`ai-framwork`](../../topics/ai-framwork.md) [`aiagent`](../../topics/aiagent.md) [`aiagentframework`](../../topics/aiagentframework.md) [`aiagents`](../../topics/aiagents.md) [`aiagentsframework`](../../topics/aiagentsframework.md) [`framework`](../../topics/framework.md) [`hermes`](../../topics/hermes.md) [`hermes-agent`](../../topics/hermes-agent.md) [`multi-agent`](../../topics/multi-agent.md) [`multi-agent-system`](../../topics/multi-agent-system.md) [`multi-agents`](../../topics/multi-agents.md) [`multi-ai-agents`](../../topics/multi-ai-agents.md) [`openclaw`](../../topics/openclaw.md) 
+[`agents`](../../topics/agents.md) [`ai`](../../topics/ai.md) [`ai-agent-framework`](../../topics/ai-agent-framework.md) [`ai-agent-sdk`](../../topics/ai-agent-sdk.md) [`ai-agents`](../../topics/ai-agents.md) [`ai-agents-sdk`](../../topics/ai-agents-sdk.md) [`aiagents`](../../topics/aiagents.md) [`air-gapped`](../../topics/air-gapped.md) [`framework`](../../topics/framework.md) [`llm`](../../topics/llm.md) [`multi-agent`](../../topics/multi-agent.md) [`multi-agent-system`](../../topics/multi-agent-system.md) [`multi-agents`](../../topics/multi-agents.md) [`on-premise`](../../topics/on-premise.md) [`openclaw`](../../topics/openclaw.md) [`private-ai`](../../topics/private-ai.md) [`python`](../../topics/python.md) [`regulated-industries`](../../topics/regulated-industries.md) [`self-hosted`](../../topics/self-hosted.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Systems Programming` 
+`Artificial Intelligence` `Large Language Models` `Systems Programming` 
 
 ---
 
@@ -69,10 +70,10 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
-| **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Growing | Emerging community |
+| **Maturity** | Stable | Mature with proven track record |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
-- **Historical Rank**: No ranking data
+- **Trending Score**: 35&#x2F;100
+- **Historical Rank**: Top 10 (Peak: #9)
 
 
 ---
 
-*Last updated: 2026-12-10T21:01:21.742Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-11T21:01:05.666Z*  
+*Data from 2 trending reports*

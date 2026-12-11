@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 198
+- **Total Repositories**: 199
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-06
 
@@ -16,40 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bmax121/APatch](../repos/bmax121/APatch.md) | ⭐ 8,309 | 2026-08-02 | 8 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,598 | 2026-08-03 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,583 | 2026-08-03 | 20 |
+| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,184 | 2026-08-03 | 19 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,198 | 2026-08-08 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,926 | 2026-08-06 | 36 |
+| [d4rken-org/sdmaid-se](../repos/d4rken-org/sdmaid-se.md) | ⭐ 8,466 | 2026-08-28 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 5,967 | 2026-10-28 | 15 |
+| [aquamarine5/ChaoxingSignFaker](../repos/aquamarine5/ChaoxingSignFaker.md) | ⭐ 1,760 | 2026-09-24 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,768 | 2026-12-04 | 2 |
+| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 6,405 | 2026-10-28 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 2,482 | 2026-12-04 | 6 |
+| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 2,772 | 2026-12-04 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ahmed-Abousaif/Omnidroid](../repos/Ahmed-Abousaif/Omnidroid.md) | ⭐ 257 | 2026-12-08 | 3 |
+| [Cyletix/CyIME](../repos/Cyletix/CyIME.md) | ⭐ 2,937 | 2026-12-11 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [babalae/bettergi-pocket](../repos/babalae/bettergi-pocket.md) | ⭐ 164 | 2026-11-11 | BetterGI 安卓版本 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [mollyim/mollyim-android](../repos/mollyim/mollyim-android.md) | ⭐ 3,832 | 2026-11-11 | Enhanced and security-focused fork of Signal. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [HydeYYHH/Litube](../repos/HydeYYHH/Litube.md) | ⭐ 609 | 2026-11-12 | An unofficial, open-source YouTube client for Android. |
@@ -74,6 +68,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,177 | 2026-11-21 | 安卓 TV 红果短剧客户端 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,768 | 2026-12-04 | 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [freestylefly/WeChatBridge](../repos/freestylefly/WeChatBridge.md) | ⭐ 2,649 | 2026-12-04 | 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 |
 
 
 ---
@@ -84,11 +84,11 @@
 |------------|-------|------------|---------------|
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 67,242 | 2026-08-02 | 27 |
 | [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,065 | 2026-08-03 | 19 |
-| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,926 | 2026-08-06 | 36 |
+| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,561 | 2026-08-04 | 15 |
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,184 | 2026-08-03 | 19 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 35,696 | 2026-08-08 | 25 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,198 | 2026-08-08 | 26 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,537 | 2026-08-05 | 8 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,410 | 2026-08-11 | 21 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,966 | 2026-08-01 | 21 |
@@ -109,16 +109,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 36 | ⭐ 58,926 | 2026-08-06 | 2026-12-10 |
+| [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 37 | ⭐ 58,959 | 2026-08-06 | 2026-12-11 |
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 27 | ⭐ 67,242 | 2026-08-02 | 2026-12-06 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 25 | ⭐ 35,696 | 2026-08-08 | 2026-12-06 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 26 | ⭐ 36,198 | 2026-08-08 | 2026-12-11 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 23 | ⭐ 3,636 | 2026-08-02 | 2026-12-05 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 22 | ⭐ 3,121 | 2026-08-09 | 2026-12-08 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 21 | ⭐ 25,966 | 2026-08-01 | 2026-12-06 |
-| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 21 | ⭐ 29,410 | 2026-08-11 | 2026-12-09 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | 21 | ⭐ 11,598 | 2026-08-03 | 2026-12-11 |
 
 ---
 
@@ -227,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.227Z*
+*Last updated: 2026-12-11T21:01:01.995Z*

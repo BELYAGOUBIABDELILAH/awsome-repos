@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 380
+- **Total Repositories**: 384
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,49 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 270,150 | 2026-08-01 | 18 |
+| [jamiepine/voicebox](../repos/jamiepine/voicebox.md) | ⭐ 62,633 | 2026-08-02 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langchain-ai/deepagents](../repos/langchain-ai/deepagents.md) | ⭐ 31,934 | 2026-08-01 | 5 |
+| [browser-use/video-use](../repos/browser-use/video-use.md) | ⭐ 32,238 | 2026-08-04 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jamiepine/voicebox](../repos/jamiepine/voicebox.md) | ⭐ 62,522 | 2026-08-02 | 11 |
+| [ComposioHQ/awesome-claude-skills](../repos/ComposioHQ/awesome-claude-skills.md) | ⭐ 81,462 | 2026-08-06 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 159,487 | 2026-08-03 | 13 |
+| [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) | ⭐ 10,018 | 2026-08-09 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 147,559 | 2026-08-04 | 10 |
+| [forcedotcom/sf-skills](../repos/forcedotcom/sf-skills.md) | ⭐ 1,489 | 2026-08-22 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [forcedotcom/sf-skills](../repos/forcedotcom/sf-skills.md) | ⭐ 1,317 | 2026-08-22 | 2 |
+| [Kruk2/jasna](../repos/Kruk2/jasna.md) | ⭐ 6,333 | 2026-10-18 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-quickstarts](../repos/anthropics/claude-quickstarts.md) | ⭐ 22,325 | 2026-08-22 | 8 |
+| [langchain-ai/langgraph](../repos/langchain-ai/langgraph.md) | ⭐ 46,196 | 2026-11-13 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | ⭐ 60,374 | 2026-09-01 | 23 |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 10,989 | 2026-12-06 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/artemis](../repos/google/artemis.md) | ⭐ 18,895 | 2026-10-16 | 5 |
+| [langbot-app/LangBot](../repos/langbot-app/LangBot.md) | ⭐ 22,950 | 2026-12-07 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 10,568 | 2026-12-06 | 5 |
+| [hindsightai/hindsight](../repos/hindsightai/hindsight.md) | ⭐ 70,741 | 2026-12-09 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [dmunozv04/iSponsorBlockTV](../repos/dmunozv04/iSponsorBlockTV.md) | ⭐ 7,105 | 2026-11-11 | SponsorBlock client for all YouTube for TV clients. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [googleads/google-ads-mcp](../repos/googleads/google-ads-mcp.md) | ⭐ 1,157 | 2026-11-11 |  |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [saleor/saleor](../repos/saleor/saleor.md) | ⭐ 23,548 | 2026-11-11 | Saleor Core: the high performance, composable, headless commerce API. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [oaustegard/claude-skills](../repos/oaustegard/claude-skills.md) | ⭐ 366 | 2026-11-12 | My collection of Claude skills |
@@ -79,7 +70,16 @@
 | [avenoxai/avenoxbeyin](../repos/avenoxai/avenoxbeyin.md) | ⭐ 453 | 2026-11-13 | Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent c... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [langchain-ai/langgraph](../repos/langchain-ai/langgraph.md) | ⭐ 44,913 | 2026-11-13 | Build resilient agents. |
+| [langchain-ai/langgraph](../repos/langchain-ai/langgraph.md) | ⭐ 46,196 | 2026-11-13 | Build resilient agents. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 22,125 | 2026-11-14 |  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [pnnbao97/VieNeu-TTS](../repos/pnnbao97/VieNeu-TTS.md) | ⭐ 3,331 | 2026-11-14 | Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio qua... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 5,727 | 2026-11-14 | Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs fr... |
 
 
 ---
@@ -218,7 +218,7 @@
 - [Universal-Commerce-Protocol/ucp](../repos/Universal-Commerce-Protocol/ucp.md) - Specification and documentation for the Universal Commerce Protocol (UCP)
 - [ZhuLinsen/daily_stock_analysis](../repos/ZhuLinsen/daily_stock_analysis.md) - LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system...
 - [funstory-ai/BabelDOC](../repos/funstory-ai/BabelDOC.md) - Yet Another Document Translator
-- [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) - PraisonAI 🦞 — Hire a 24&#x2F;7 AI Workforce. Stop writing boilerplate and start shipping autonomous s...
+- [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) - Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. ...
 - [vectorize-io/hindsight](../repos/vectorize-io/hindsight.md) - Hindsight: Agent Memory That Learns
 - [stanfordnlp/dspy](../repos/stanfordnlp/dspy.md) - DSPy: The framework for programming—not prompting—language models
 - [3b1b/manim](../repos/3b1b/manim.md) - Animation engine for explanatory math videos
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.264Z*
+*Last updated: 2026-12-11T21:01:02.020Z*

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:01:25.830Z",
+  "generated_at": "2026-12-11T21:01:10.046Z",
   "total_count": 100,
   "repositories": [
     {
@@ -17,19 +17,6 @@
     },
     {
       "rank": 2,
-      "full_name": "hindsightai/hindsight",
-      "owner": "hindsightai",
-      "name": "hindsight",
-      "stars": 69581,
-      "estimated_initial_stars": 69481,
-      "growth": 100,
-      "growth_rate": 100,
-      "language": "Python",
-      "first_seen": "2026-12-09",
-      "trending_days": 2
-    },
-    {
-      "rank": 3,
       "full_name": "karpathy/nanochat",
       "owner": "karpathy",
       "name": "nanochat",
@@ -42,7 +29,7 @@
       "trending_days": 2
     },
     {
-      "rank": 4,
+      "rank": 3,
       "full_name": "Zie619/n8n-workflows",
       "owner": "Zie619",
       "name": "n8n-workflows",
@@ -55,7 +42,7 @@
       "trending_days": 2
     },
     {
-      "rank": 5,
+      "rank": 4,
       "full_name": "chinese-poetry/chinese-poetry",
       "owner": "chinese-poetry",
       "name": "chinese-poetry",
@@ -68,7 +55,7 @@
       "trending_days": 2
     },
     {
-      "rank": 6,
+      "rank": 5,
       "full_name": "microsoft/monaco-editor",
       "owner": "microsoft",
       "name": "monaco-editor",
@@ -81,7 +68,7 @@
       "trending_days": 2
     },
     {
-      "rank": 7,
+      "rank": 6,
       "full_name": "paperless-ngx/paperless-ngx",
       "owner": "paperless-ngx",
       "name": "paperless-ngx",
@@ -94,7 +81,7 @@
       "trending_days": 2
     },
     {
-      "rank": 8,
+      "rank": 7,
       "full_name": "google/zx",
       "owner": "google",
       "name": "zx",
@@ -107,7 +94,7 @@
       "trending_days": 2
     },
     {
-      "rank": 9,
+      "rank": 8,
       "full_name": "getsentry/sentry",
       "owner": "getsentry",
       "name": "sentry",
@@ -120,7 +107,7 @@
       "trending_days": 2
     },
     {
-      "rank": 10,
+      "rank": 9,
       "full_name": "AstrBotDevs/AstrBot",
       "owner": "AstrBotDevs",
       "name": "AstrBot",
@@ -133,7 +120,7 @@
       "trending_days": 2
     },
     {
-      "rank": 11,
+      "rank": 10,
       "full_name": "sxyazi/yazi",
       "owner": "sxyazi",
       "name": "yazi",
@@ -146,7 +133,7 @@
       "trending_days": 2
     },
     {
-      "rank": 12,
+      "rank": 11,
       "full_name": "google/leveldb",
       "owner": "google",
       "name": "leveldb",
@@ -159,7 +146,7 @@
       "trending_days": 2
     },
     {
-      "rank": 13,
+      "rank": 12,
       "full_name": "HKUDS/LightRAG",
       "owner": "HKUDS",
       "name": "LightRAG",
@@ -172,7 +159,7 @@
       "trending_days": 2
     },
     {
-      "rank": 14,
+      "rank": 13,
       "full_name": "AdguardTeam/AdGuardHome",
       "owner": "AdguardTeam",
       "name": "AdGuardHome",
@@ -185,7 +172,7 @@
       "trending_days": 2
     },
     {
-      "rank": 15,
+      "rank": 14,
       "full_name": "gchq/CyberChef",
       "owner": "gchq",
       "name": "CyberChef",
@@ -198,7 +185,7 @@
       "trending_days": 2
     },
     {
-      "rank": 16,
+      "rank": 15,
       "full_name": "onyx-dot-app/onyx",
       "owner": "onyx-dot-app",
       "name": "onyx",
@@ -211,7 +198,7 @@
       "trending_days": 2
     },
     {
-      "rank": 17,
+      "rank": 16,
       "full_name": "iOfficeAI/AionUi",
       "owner": "iOfficeAI",
       "name": "AionUi",
@@ -224,7 +211,7 @@
       "trending_days": 2
     },
     {
-      "rank": 18,
+      "rank": 17,
       "full_name": "openai/openai-python",
       "owner": "openai",
       "name": "openai-python",
@@ -237,7 +224,7 @@
       "trending_days": 2
     },
     {
-      "rank": 19,
+      "rank": 18,
       "full_name": "SillyTavern/SillyTavern",
       "owner": "SillyTavern",
       "name": "SillyTavern",
@@ -250,7 +237,7 @@
       "trending_days": 2
     },
     {
-      "rank": 20,
+      "rank": 19,
       "full_name": "ATH-MaaS/Pixelle-Video",
       "owner": "ATH-MaaS",
       "name": "Pixelle-Video",
@@ -263,7 +250,7 @@
       "trending_days": 2
     },
     {
-      "rank": 21,
+      "rank": 20,
       "full_name": "maotoumao/MusicFree",
       "owner": "maotoumao",
       "name": "MusicFree",
@@ -273,6 +260,19 @@
       "growth_rate": 100,
       "language": "TypeScript",
       "first_seen": "2026-09-08",
+      "trending_days": 2
+    },
+    {
+      "rank": 21,
+      "full_name": "antirez/ds4",
+      "owner": "antirez",
+      "name": "ds4",
+      "stars": 24580,
+      "estimated_initial_stars": 24480,
+      "growth": 100,
+      "growth_rate": 100,
+      "language": "C",
+      "first_seen": "2026-12-10",
       "trending_days": 2
     },
     {
@@ -1278,6 +1278,19 @@
     },
     {
       "rank": 99,
+      "full_name": "majidmanzarpour/threejs-game-skills",
+      "owner": "majidmanzarpour",
+      "name": "threejs-game-skills",
+      "stars": 3679,
+      "estimated_initial_stars": 3579,
+      "growth": 100,
+      "growth_rate": 100,
+      "language": "Python",
+      "first_seen": "2026-12-10",
+      "trending_days": 2
+    },
+    {
+      "rank": 100,
       "full_name": "CopilotC-Nvim/CopilotChat.nvim",
       "owner": "CopilotC-Nvim",
       "name": "CopilotChat.nvim",
@@ -1287,19 +1300,6 @@
       "growth_rate": 100,
       "language": "Lua",
       "first_seen": "2026-08-04",
-      "trending_days": 2
-    },
-    {
-      "rank": 100,
-      "full_name": "erigontech/erigon",
-      "owner": "erigontech",
-      "name": "erigon",
-      "stars": 3637,
-      "estimated_initial_stars": 3537,
-      "growth": 100,
-      "growth_rate": 100,
-      "language": "Go",
-      "first_seen": "2026-11-15",
       "trending_days": 2
     }
   ]

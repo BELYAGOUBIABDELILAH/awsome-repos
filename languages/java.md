@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | ⭐ 14,138 | 2026-08-01 | 33 |
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | ⭐ 4,612 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,402 | 2026-08-02 | 32 |
+| [debezium/debezium](../repos/debezium/debezium.md) | ⭐ 13,427 | 2026-08-01 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,923 | 2026-08-06 | 18 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,488 | 2026-08-02 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thingsboard/thingsboard](../repos/thingsboard/thingsboard.md) | ⭐ 22,772 | 2026-08-08 | 12 |
+| [bazelbuild/bazel](../repos/bazelbuild/bazel.md) | ⭐ 26,201 | 2026-08-02 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/fluss](../repos/apache/fluss.md) | ⭐ 2,267 | 2026-08-08 | 8 |
+| [Apicurio/apicurio-registry](../repos/Apicurio/apicurio-registry.md) | ⭐ 969 | 2026-08-04 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/iceberg](../repos/apache/iceberg.md) | ⭐ 9,485 | 2026-08-12 | 18 |
+| [apache/doris](../repos/apache/doris.md) | ⭐ 16,305 | 2026-08-05 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/beam](../repos/apache/beam.md) | ⭐ 8,736 | 2026-08-16 | 4 |
+| [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,940 | 2026-08-06 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,622 | 2026-08-22 | 8 |
+| [quarkusio/quarkus](../repos/quarkusio/quarkus.md) | ⭐ 16,033 | 2026-08-07 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ZCShou/GoGoGo](../repos/ZCShou/GoGoGo.md) | ⭐ 12,078 | 2026-08-22 | 8 |
+| [apache/iceberg](../repos/apache/iceberg.md) | ⭐ 9,489 | 2026-08-12 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zed-0xff/ZombieBuddy](../repos/zed-0xff/ZombieBuddy.md) | ⭐ 404 | 2026-09-29 | 9 |
+| [eddyizm/tempus](../repos/eddyizm/tempus.md) | ⭐ 1,479 | 2026-08-17 | 2 |
 
 
 ---
@@ -64,7 +64,7 @@
 | [GrimAnticheat/Grim](../repos/GrimAnticheat/Grim.md) | ⭐ 1,809 | 2026-11-14 | Fully async, multithreaded, predictive, open source, 3.01 reach, 1.005 timer, 0.01% speed, 99.99%... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [LiteLDev/LeviLauncher-Android](../repos/LiteLDev/LeviLauncher-Android.md) | ⭐ 783 | 2026-11-16 | The launcher for Minecraft: Bedrock Edition on Android |
+| [LiteLDev/LeviLauncher-Android](../repos/LiteLDev/LeviLauncher-Android.md) | ⭐ 785 | 2026-11-16 | The launcher for Minecraft: Bedrock Edition on Android |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [TelegramMessenger/Telegram-Android](../repos/TelegramMessenger/Telegram-Android.md) | ⭐ 30,529 | 2026-11-16 | Telegram for Android source |
@@ -90,7 +90,7 @@
 |------------|-------|------------|---------------|
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 102,317 | 2026-08-03 | 34 |
 | [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,005 | 2026-08-04 | 27 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,402 | 2026-08-02 | 32 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,488 | 2026-08-02 | 33 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,448 | 2026-08-04 | 16 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
@@ -102,7 +102,7 @@
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
 | [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,739 | 2026-08-05 | 23 |
 | [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,271 | 2026-08-02 | 17 |
-| [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,923 | 2026-08-06 | 18 |
+| [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,940 | 2026-08-06 | 19 |
 | [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,622 | 2026-08-22 | 8 |
 | [PhilJay/MPAndroidChart](../repos/PhilJay/MPAndroidChart.md) | ⭐ 38,169 | 2026-09-21 | 1 |
 | [alibaba/arthas](../repos/alibaba/arthas.md) | ⭐ 37,526 | 2026-08-28 | 2 |
@@ -120,9 +120,9 @@
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 34 | ⭐ 102,317 | 2026-08-03 | 2026-12-06 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 33 | ⭐ 79,488 | 2026-08-02 | 2026-12-11 |
 | [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 33 | ⭐ 12,329 | 2026-08-05 | 2026-12-06 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 32 | ⭐ 79,402 | 2026-08-02 | 2026-12-10 |
-| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 30 | ⭐ 4,574 | 2026-08-01 | 2026-12-03 |
+| [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 31 | ⭐ 4,612 | 2026-08-01 | 2026-12-11 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 30 | ⭐ 52,631 | 2026-08-04 | 2026-12-05 |
 | [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | 28 | ⭐ 37,010 | 2026-08-04 | 2026-12-07 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.216Z*
+*Last updated: 2026-12-11T21:01:01.986Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 368
+- **Total Repositories**: 375
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-07
 
@@ -16,49 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,028 | 2026-08-01 | 46 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,164 | 2026-08-01 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [superplanehq/superplane](../repos/superplanehq/superplane.md) | ⭐ 10,386 | 2026-08-02 | 17 |
+| [Solr159/JavBoss](../repos/Solr159/JavBoss.md) | ⭐ 1,134 | 2026-08-02 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | 2026-08-04 | 18 |
+| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,582 | 2026-08-04 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grafana/loki](../repos/grafana/loki.md) | ⭐ 29,636 | 2026-08-09 | 5 |
+| [safing/portmaster](../repos/safing/portmaster.md) | ⭐ 14,286 | 2026-08-11 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,505 | 2026-08-11 | 12 |
+| [juicedata/juicefs](../repos/juicedata/juicefs.md) | ⭐ 14,828 | 2026-08-14 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,432 | 2026-08-11 | 5 |
+| [opentofu/opentofu](../repos/opentofu/opentofu.md) | ⭐ 31,170 | 2026-08-15 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 29,998 | 2026-08-12 | 13 |
+| [open-telemetry/opentelemetry-collector-contrib](../repos/open-telemetry/opentelemetry-collector-contrib.md) | ⭐ 5,091 | 2026-08-26 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fluxcd/flux2](../repos/fluxcd/flux2.md) | ⭐ 8,785 | 2026-08-19 | 7 |
+| [temporalio/temporal](../repos/temporalio/temporal.md) | ⭐ 25,020 | 2026-08-26 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hatchet-dev/hatchet](../repos/hatchet-dev/hatchet.md) | ⭐ 8,416 | 2026-08-19 | 3 |
+| [weave-os/router](../repos/weave-os/router.md) | ⭐ 5,976 | 2026-09-19 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,707 | 2026-08-22 | 8 |
+| [google/ax](../repos/google/ax.md) | ⭐ 15,246 | 2026-09-22 | 11 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Tencent/LoopForge](../repos/Tencent/LoopForge.md) | ⭐ 6,254 | 2026-11-11 | Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code wit... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [everywall/ladder](../repos/everywall/ladder.md) | ⭐ 9,415 | 2026-11-11 | Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and modify HTML |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [devaccuracy/ledgerforge](../repos/devaccuracy/ledgerforge.md) | ⭐ 218 | 2026-11-11 | The ledger for AI-native money movement. An open-source double-entry ledger for wallets, payouts,... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [databricks/cli](../repos/databricks/cli.md) | ⭐ 430 | 2026-11-12 | Databricks CLI |
@@ -80,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [erigontech/erigon](../repos/erigontech/erigon.md) | ⭐ 3,637 | 2026-11-15 | Ethereum implementation on the efficiency frontier  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [black-ant/Ant-Browser](../repos/black-ant/Ant-Browser.md) | ⭐ 2,188 | 2026-11-15 | 指纹浏览器 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [basketikun/chatgpt2api](../repos/basketikun/chatgpt2api.md) | ⭐ 6,936 | 2026-11-17 | ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图&#x2F;改图、GIF 动图、文本模型与语音合成&#x2F;转写，兼容 Ope... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [datazip-inc/olake-go](../repos/datazip-inc/olake-go.md) | ⭐ 2,575 | 2026-11-19 | OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sou... |
 
 
 ---
@@ -103,7 +103,7 @@
 | [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,505 | 2026-08-11 | 12 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,028 | 2026-08-01 | 46 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,164 | 2026-08-01 | 47 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 59,070 | 2026-08-20 | 27 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,707 | 2026-08-22 | 8 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 52,173 | 2026-08-01 | 24 |
@@ -115,11 +115,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | 46 | ⭐ 60,028 | 2026-08-01 | 2026-12-10 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | 47 | ⭐ 60,164 | 2026-08-01 | 2026-12-11 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 41 | ⭐ 8,749 | 2026-08-02 | 2026-12-03 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 33 | ⭐ 35,696 | 2026-08-06 | 2026-12-04 |
+| [gastownhall/beads](../repos/gastownhall/beads.md) | 32 | ⭐ 29,582 | 2026-08-04 | 2026-12-11 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
-| [gastownhall/beads](../repos/gastownhall/beads.md) | 31 | ⭐ 29,358 | 2026-08-04 | 2026-12-03 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 27 | ⭐ 59,070 | 2026-08-20 | 2026-12-09 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-10T21:01:17.203Z*
+*Last updated: 2026-12-11T21:01:01.975Z*

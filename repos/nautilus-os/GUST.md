@@ -1,6 +1,6 @@
 # nautilus-os&#x2F;GUST
 
-> GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team for especially restrictive environments. It&#39;s a fully static, single HTML file allows it to be downloaded, shared, and distributed with ease, and with no reliance on serviceworkers, GUST can be used without the need to host it on an admin-blockable website.
+> GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team. It&#39;s a fully static, single HTML file, which allows it to be downloaded, shared, and distributed with ease, and with no reliance on serviceworkers, GUST can be used without the need to host it on an admin-blockable website. Join the Discord! https:&#x2F;&#x2F;discord.gg&#x2F;Vvwf4rT5uF
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;nautilus-os&#x2F;GUST) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 149 |
-| **Forks** | 🍴 307 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 165 |
+| **Forks** | 🍴 354 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 13, 2026 |
-| **Last Seen** | Nov 13, 2026 |
+| **Last Seen** | Dec 11, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 149+ stars, strong contributor base |
+| **Community** | Very Active | 165+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-10T21:01:24.898Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-11T21:01:09.184Z*  
+*Data from 2 trending reports*
