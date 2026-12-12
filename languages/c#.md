@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 217
+- **Total Repositories**: 220
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-10
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,960 | 2026-08-01 | 43 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,988 | 2026-08-01 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/eShop](../repos/dotnet/eShop.md) | ⭐ 11,068 | 2026-08-01 | 10 |
+| [microsoft/mcp](../repos/microsoft/mcp.md) | ⭐ 3,936 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/mcp](../repos/microsoft/mcp.md) | ⭐ 3,931 | 2026-08-01 | 23 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,569 | 2026-08-01 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,569 | 2026-08-01 | 33 |
+| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,553 | 2026-08-03 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,687 | 2026-08-02 | 15 |
+| [actions/runner](../repos/actions/runner.md) | ⭐ 6,458 | 2026-08-04 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,550 | 2026-08-03 | 50 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,494 | 2026-08-04 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,627 | 2026-08-03 | 19 |
+| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,503 | 2026-08-06 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,494 | 2026-08-04 | 29 |
+| [builtbybel/FlyOOBE](../repos/builtbybel/FlyOOBE.md) | ⭐ 7,376 | 2026-08-11 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DataDog/dd-trace-dotnet](../repos/DataDog/dd-trace-dotnet.md) | ⭐ 575 | 2026-08-04 | 10 |
+| [Facepunch/sbox-public](../repos/Facepunch/sbox-public.md) | ⭐ 6,661 | 2026-08-23 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 11,861 | 2026-11-04 | 5 |
+| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 11,909 | 2026-11-04 | 6 |
 
 
 ---
@@ -52,19 +52,13 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [LagrangeDev/Lagrange.Core](../repos/LagrangeDev/Lagrange.Core.md) | ⭐ 3,044 | 2026-11-12 | An Implementation of NTQQ Protocol, with Pure C#, Derived from Konata.Core |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [SakiRinn/LiveCaptions-Translator](../repos/SakiRinn/LiveCaptions-Translator.md) | ⭐ 4,091 | 2026-11-12 | Lightweight and powerful real-time audio&#x2F;speech translation tool based on Windows LiveCaptions. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [lay295/TwitchDownloader](../repos/lay295/TwitchDownloader.md) | ⭐ 4,169 | 2026-11-16 | Twitch VOD&#x2F;Clip Downloader - Chat Download&#x2F;Render&#x2F;Replay |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [WalletWasabi/WalletWasabi](../repos/WalletWasabi/WalletWasabi.md) | ⭐ 2,636 | 2026-11-17 | Open-source, non-custodial, privacy preserving Bitcoin wallet for Windows, Linux, and Mac. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Unity-Technologies/unity-agent-plugin](../repos/Unity-Technologies/unity-agent-plugin.md) | ⭐ 657 | 2026-11-18 | Unity plugin for third-party agent platforms |
+| [Unity-Technologies/unity-agent-plugin](../repos/Unity-Technologies/unity-agent-plugin.md) | ⭐ 736 | 2026-11-18 | Unity plugin for third-party agent platforms |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [dlsandy/Transub-Player](../repos/dlsandy/Transub-Player.md) | ⭐ 1,652 | 2026-11-19 | Open a video. Subtitles follow. Windows player with live dual-language subtitles. |
@@ -79,7 +73,13 @@
 | [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,272 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,014 | 2026-12-06 | Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related... |
+| [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,052 | 2026-12-06 | Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [clockworklabs/BitCraftPublic](../repos/clockworklabs/BitCraftPublic.md) | ⭐ 645 | 2026-12-06 | The open source server code for the BitCraft MMORPG |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [teesofttech/SMSBridge](../repos/teesofttech/SMSBridge.md) | ⭐ 261 | 2026-12-06 | SMSBridge is a provider-agnostic .NET SDK for sending SMS through multiple providers with deliver... |
 
 
 ---
@@ -90,12 +90,12 @@
 |------------|-------|------------|---------------|
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,560 | 2026-08-02 | 52 |
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,292 | 2026-08-02 | 29 |
-| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,459 | 2026-08-06 | 28 |
+| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,503 | 2026-08-06 | 29 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,143 | 2026-08-01 | 21 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,059 | 2026-08-14 | 11 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,627 | 2026-08-03 | 19 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,569 | 2026-08-01 | 33 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,960 | 2026-08-01 | 43 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,569 | 2026-08-01 | 34 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,988 | 2026-08-01 | 44 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
 | [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,359 | 2026-08-22 | 7 |
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
@@ -116,15 +116,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | 52 | ⭐ 122,560 | 2026-08-02 | 2026-12-10 |
-| [dotnet/skills](../repos/dotnet/skills.md) | 50 | ⭐ 6,550 | 2026-08-03 | 2026-12-11 |
+| [dotnet/skills](../repos/dotnet/skills.md) | 51 | ⭐ 6,553 | 2026-08-03 | 2026-12-12 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 43 | ⭐ 33,960 | 2026-08-01 | 2026-12-11 |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 44 | ⭐ 33,988 | 2026-08-01 | 2026-12-12 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 33 | ⭐ 38,569 | 2026-08-01 | 2026-12-11 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 34 | ⭐ 38,569 | 2026-08-01 | 2026-12-12 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 33 | ⭐ 8,057 | 2026-08-02 | 2026-12-06 |
 | [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 31 | ⭐ 13,874 | 2026-08-04 | 2026-12-03 |
 | [bitwarden/server](../repos/bitwarden/server.md) | 30 | ⭐ 20,812 | 2026-08-01 | 2026-12-08 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 29 | ⭐ 60,292 | 2026-08-02 | 2026-12-08 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | 30 | ⭐ 18,494 | 2026-08-04 | 2026-12-12 |
 
 ---
 
@@ -210,7 +210,7 @@
 - [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) - 🛠「Watt Toolkit」是一个开源跨平台的多功能 Steam 工具箱。
 - [intro-skipper/intro-skipper](../repos/intro-skipper/intro-skipper.md) - Automatically detect and skip intro&#x2F;credit sequences in Jellyfin
 - [dpadGuy/SalsaNOW](../repos/dpadGuy/SalsaNOW.md) - SalsaNOW, the tool that sets up your GeForce NOW session experiences into local ones !
-- [builtbybel/FlyOOBE](../repos/builtbybel/FlyOOBE.md) - Fly through your Windows 11 setup 🐝
+- [builtbybel/FlyOOBE](../repos/builtbybel/FlyOOBE.md) - Flyoobe is the Control Panel for setting up Windows
 - [Decimation/SmartImage](../repos/Decimation/SmartImage.md) - Reverse image search tool (SauceNao, IQDB, Ascii2D, trace.moe, and more)
 - [dotnet/sdk](../repos/dotnet/sdk.md) - Core functionality needed to create .NET projects, that is shared between Visual Studio and CLI
 - [Tichau/FileConverter](../repos/Tichau/FileConverter.md) - File Converter is a very simple tool which allows you to convert and compress files using the con...
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.943Z*
+*Last updated: 2026-12-12T21:01:06.112Z*

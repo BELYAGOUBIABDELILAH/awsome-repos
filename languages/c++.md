@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,070 | 2026-08-01 | 8 |
+| [ROCm/rocm-systems](../repos/ROCm/rocm-systems.md) | ⭐ 592 | 2026-08-01 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ceph/ceph](../repos/ceph/ceph.md) | ⭐ 17,317 | 2026-08-03 | 8 |
+| [google/benchmark](../repos/google/benchmark.md) | ⭐ 10,567 | 2026-08-01 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/googletest](../repos/google/googletest.md) | ⭐ 39,869 | 2026-08-04 | 33 |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,329 | 2026-08-01 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kvcache-ai/Mooncake](../repos/kvcache-ai/Mooncake.md) | ⭐ 7,259 | 2026-08-15 | 25 |
+| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 34,529 | 2026-08-03 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,999 | 2026-08-19 | 16 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,525 | 2026-08-03 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [simdjson/simdjson](../repos/simdjson/simdjson.md) | ⭐ 24,891 | 2026-08-20 | 6 |
+| [imputnet/helium](../repos/imputnet/helium.md) | ⭐ 23,700 | 2026-08-03 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Atmosphere-NX/Atmosphere](../repos/Atmosphere-NX/Atmosphere.md) | ⭐ 20,537 | 2026-09-12 | 9 |
+| [google/googletest](../repos/google/googletest.md) | ⭐ 39,871 | 2026-08-04 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,962 | 2026-11-18 | 21 |
+| [PX4/PX4-Autopilot](../repos/PX4/PX4-Autopilot.md) | ⭐ 13,204 | 2026-08-06 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [man-group/ArcticDB](../repos/man-group/ArcticDB.md) | ⭐ 2,925 | 2026-12-10 | 2 |
+| [google-ai-edge/LiteRT](../repos/google-ai-edge/LiteRT.md) | ⭐ 3,677 | 2026-08-08 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LingCore/WinShun](../repos/LingCore/WinShun.md) | ⭐ 1,858 | 2026-12-10 | 2 |
+| [hrydgard/ppsspp](../repos/hrydgard/ppsspp.md) | ⭐ 15,203 | 2026-08-17 | 6 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [love2d/love](../repos/love2d/love.md) | ⭐ 8,957 | 2026-11-12 | LÖVE is an awesome 2D game framework for Lua. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Likely7/Veyra-NRVideo](../repos/Likely7/Veyra-NRVideo.md) | ⭐ 3,043 | 2026-11-13 | Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement to... |
@@ -73,13 +70,16 @@
 | [sonicnext-dev/MarathonRecomp](../repos/sonicnext-dev/MarathonRecomp.md) | ⭐ 942 | 2026-11-15 | An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the pr... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 43,449 | 2026-11-15 | Self-hosted game stream host for Moonlight. |
+| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,780 | 2026-11-15 | Self-hosted game stream host for Moonlight. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [clice-io/clice](../repos/clice-io/clice.md) | ⭐ 1,772 | 2026-11-17 | A C&#x2F;C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C+... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,962 | 2026-11-18 | A local inference engine for Apple silicon, built around the model. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [intrinsic-ai/intrinsic-core](../repos/intrinsic-ai/intrinsic-core.md) | ⭐ 827 | 2026-11-19 | Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control fr... |
 
 
 ---
@@ -91,7 +91,7 @@
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 201,616 | 2026-07-30 | 34 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,411 | 2026-08-01 | 44 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 126,803 | 2026-08-04 | 7 |
-| [electron/electron](../repos/electron/electron.md) | ⭐ 123,622 | 2026-08-01 | 7 |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,329 | 2026-08-01 | 8 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | 2026-08-01 | 14 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
@@ -100,11 +100,11 @@
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,224 | 2026-08-01 | 25 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,467 | 2026-08-03 | 14 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,525 | 2026-08-03 | 15 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,497 | 2026-08-02 | 11 |
+| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,780 | 2026-11-15 | 2 |
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,999 | 2026-08-19 | 16 |
-| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 43,449 | 2026-11-15 | 1 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,696 | 2026-08-09 | 31 |
 | [facebookresearch/faiss](../repos/facebookresearch/faiss.md) | ⭐ 41,612 | 2026-08-06 | 7 |
@@ -120,7 +120,7 @@
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 44 | ⭐ 138,411 | 2026-08-01 | 2026-12-09 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
-| [google/googletest](../repos/google/googletest.md) | 33 | ⭐ 39,869 | 2026-08-04 | 2026-12-11 |
+| [google/googletest](../repos/google/googletest.md) | 34 | ⭐ 39,871 | 2026-08-04 | 2026-12-12 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 30 | ⭐ 29,901 | 2026-08-01 | 2026-12-03 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.946Z*
+*Last updated: 2026-12-12T21:01:06.115Z*

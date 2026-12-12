@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 375
+- **Total Repositories**: 376
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-07
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,164 | 2026-08-01 | 47 |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,397 | 2026-08-01 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Solr159/JavBoss](../repos/Solr159/JavBoss.md) | ⭐ 1,134 | 2026-08-02 | 4 |
+| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 8,990 | 2026-08-02 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,582 | 2026-08-04 | 32 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 36,119 | 2026-08-06 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [safing/portmaster](../repos/safing/portmaster.md) | ⭐ 14,286 | 2026-08-11 | 3 |
+| [pocket-id/pocket-id](../repos/pocket-id/pocket-id.md) | ⭐ 10,870 | 2026-08-08 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juicedata/juicefs](../repos/juicedata/juicefs.md) | ⭐ 14,828 | 2026-08-14 | 3 |
+| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 30,036 | 2026-08-12 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opentofu/opentofu](../repos/opentofu/opentofu.md) | ⭐ 31,170 | 2026-08-15 | 6 |
+| [opentofu/opentofu](../repos/opentofu/opentofu.md) | ⭐ 31,182 | 2026-08-15 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-telemetry/opentelemetry-collector-contrib](../repos/open-telemetry/opentelemetry-collector-contrib.md) | ⭐ 5,091 | 2026-08-26 | 8 |
+| [Gaurav-Gosain/tuios](../repos/Gaurav-Gosain/tuios.md) | ⭐ 6,964 | 2026-08-19 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [temporalio/temporal](../repos/temporalio/temporal.md) | ⭐ 25,020 | 2026-08-26 | 5 |
+| [kagent-dev/kagent](../repos/kagent-dev/kagent.md) | ⭐ 4,722 | 2026-08-20 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [weave-os/router](../repos/weave-os/router.md) | ⭐ 5,976 | 2026-09-19 | 8 |
+| [grafana/alloy](../repos/grafana/alloy.md) | ⭐ 3,759 | 2026-08-25 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/ax](../repos/google/ax.md) | ⭐ 15,246 | 2026-09-22 | 11 |
+| [weave-os/router](../repos/weave-os/router.md) | ⭐ 6,248 | 2026-09-19 | 9 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [databricks/cli](../repos/databricks/cli.md) | ⭐ 430 | 2026-11-12 | Databricks CLI |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [modelcontextprotocol/go-sdk](../repos/modelcontextprotocol/go-sdk.md) | ⭐ 5,343 | 2026-11-13 | The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration w... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [datazip-inc/olake-go](../repos/datazip-inc/olake-go.md) | ⭐ 2,575 | 2026-11-19 | OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sou... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 5,949 | 2026-12-03 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English de... |
 
 
 ---
@@ -105,8 +105,8 @@
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
 | [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,164 | 2026-08-01 | 47 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 59,070 | 2026-08-20 | 27 |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,397 | 2026-08-01 | 25 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,707 | 2026-08-22 | 8 |
-| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 52,173 | 2026-08-01 | 24 |
 | [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) | ⭐ 51,305 | 2026-08-04 | 3 |
 
 ---
@@ -116,8 +116,8 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [multica-ai/multica](../repos/multica-ai/multica.md) | 47 | ⭐ 60,164 | 2026-08-01 | 2026-12-11 |
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 41 | ⭐ 8,749 | 2026-08-02 | 2026-12-03 |
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 33 | ⭐ 35,696 | 2026-08-06 | 2026-12-04 |
+| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 42 | ⭐ 8,990 | 2026-08-02 | 2026-12-12 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 34 | ⭐ 36,119 | 2026-08-06 | 2026-12-12 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 32 | ⭐ 29,582 | 2026-08-04 | 2026-12-11 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.975Z*
+*Last updated: 2026-12-12T21:01:06.145Z*

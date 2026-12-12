@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Kotlin |
 | **License** | BSD-2-Clause |
-| **Stars** | ⭐ 29,410 |
-| **Forks** | 🍴 3,581 |
-| **Trending Days** | 21 |
+| **Stars** | ⭐ 29,523 |
+| **Forks** | 🍴 3,592 |
+| **Trending Days** | 22 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 11, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 21
+- **Trending Days**: 22
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:06.250Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-12-12T21:01:10.460Z*  
+*Data from 22 trending reports*

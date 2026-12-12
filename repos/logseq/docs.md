@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Clojure |
 | **License** | MIT |
-| **Stars** | ⭐ 206 |
+| **Stars** | ⭐ 207 |
 | **Forks** | 🍴 96 |
-| **Trending Days** | 24 |
+| **Trending Days** | 25 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 25, 2026 |
-| **Last Seen** | Dec 8, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 24
+- **Trending Days**: 25
 - **Longest Streak**: 8 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 206+ stars, strong contributor base |
+| **Community** | Very Active | 207+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:08.125Z*  
-*Data from 24 trending reports*
+*Last updated: 2026-12-12T21:01:12.144Z*  
+*Data from 25 trending reports*

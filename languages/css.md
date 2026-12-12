@@ -16,10 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,504 | 2026-08-01 | 70 |
+| [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | ⭐ 927 | 2026-08-01 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,062 | 2026-08-10 | 49 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,508 | 2026-08-10 | 50 |
 
 
 ---
@@ -49,7 +49,7 @@
 | [picocss/pico](../repos/picocss/pico.md) | ⭐ 16,847 | 2026-08-08 | 2 |
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,062 | 2026-08-10 | 49 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,508 | 2026-08-10 | 50 |
 | [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,885 | 2026-08-04 | 10 |
 | [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,839 | 2026-08-06 | 32 |
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
@@ -69,9 +69,9 @@
 |------------|---------------|-------|------------|-----------|
 | [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 70 | ⭐ 1,504 | 2026-08-01 | 2026-12-11 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 64 | ⭐ 67,753 | 2026-08-02 | 2026-12-06 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 49 | ⭐ 12,062 | 2026-08-10 | 2026-12-11 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 50 | ⭐ 12,508 | 2026-08-10 | 2026-12-12 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
-| [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 41 | ⭐ 927 | 2026-08-01 | 2026-12-06 |
+| [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 42 | ⭐ 927 | 2026-08-01 | 2026-12-12 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 37 | ⭐ 45,532 | 2026-08-04 | 2026-12-10 |
 | [IBM/plex](../repos/IBM/plex.md) | 32 | ⭐ 11,839 | 2026-08-06 | 2026-12-10 |
 | [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 30 | ⭐ 1,440 | 2026-08-01 | 2026-12-05 |
@@ -167,4 +167,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.949Z*
+*Last updated: 2026-12-12T21:01:06.118Z*

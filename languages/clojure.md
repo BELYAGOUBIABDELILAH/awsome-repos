@@ -16,16 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,889 | 2026-08-01 | 109 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,900 | 2026-08-01 | 110 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,237 | 2026-08-01 | 82 |
+| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,433 | 2026-08-01 | 101 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,407 | 2026-08-01 | 100 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,869 | 2026-08-01 | 107 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,858 | 2026-08-01 | 106 |
+| [logseq/docs](../repos/logseq/docs.md) | ⭐ 207 | 2026-09-25 | 25 |
 
 
 ---
@@ -44,9 +44,9 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,237 | 2026-08-01 | 82 |
-| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,407 | 2026-08-01 | 100 |
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,889 | 2026-08-01 | 109 |
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,858 | 2026-08-01 | 106 |
+| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,433 | 2026-08-01 | 101 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,900 | 2026-08-01 | 110 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,869 | 2026-08-01 | 107 |
 | [clojure/clojurescript](../repos/clojure/clojurescript.md) | ⭐ 9,393 | 2026-09-07 | 1 |
 | [jepsen-io/jepsen](../repos/jepsen-io/jepsen.md) | ⭐ 7,611 | 2026-11-04 | 18 |
 | [babashka/babashka](../repos/babashka/babashka.md) | ⭐ 4,630 | 2026-10-27 | 2 |
@@ -58,7 +58,7 @@
 | [clj-kondo/clj-kondo](../repos/clj-kondo/clj-kondo.md) | ⭐ 1,865 | 2026-09-24 | 5 |
 | [logseq/og](../repos/logseq/og.md) | ⭐ 328 | 2026-08-02 | 26 |
 | [cognitect-labs/test-runner](../repos/cognitect-labs/test-runner.md) | ⭐ 308 | 2026-08-01 | 12 |
-| [logseq/docs](../repos/logseq/docs.md) | ⭐ 206 | 2026-09-25 | 24 |
+| [logseq/docs](../repos/logseq/docs.md) | ⭐ 207 | 2026-09-25 | 25 |
 | [ObneyAI/grain](../repos/ObneyAI/grain.md) | ⭐ 172 | 2026-11-16 | 2 |
 | [miniforge-ai/miniforge](../repos/miniforge-ai/miniforge.md) | ⭐ 46 | 2026-10-01 | 2 |
 
@@ -68,14 +68,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [metabase/metabase](../repos/metabase/metabase.md) | 109 | ⭐ 50,889 | 2026-08-01 | 2026-12-11 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 106 | ⭐ 45,858 | 2026-08-01 | 2026-12-11 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 100 | ⭐ 63,407 | 2026-08-01 | 2026-12-11 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 110 | ⭐ 50,900 | 2026-08-01 | 2026-12-12 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 107 | ⭐ 45,869 | 2026-08-01 | 2026-12-12 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 101 | ⭐ 63,433 | 2026-08-01 | 2026-12-12 |
 | [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | 82 | ⭐ 82,237 | 2026-08-01 | 2026-12-11 |
 | [unclebob/swarm-forge](../repos/unclebob/swarm-forge.md) | 61 | ⭐ 4,106 | 2026-08-02 | 2026-11-15 |
 | [status-im/status-legacy](../repos/status-im/status-legacy.md) | 26 | ⭐ 4,022 | 2026-08-02 | 2026-12-10 |
 | [logseq/og](../repos/logseq/og.md) | 26 | ⭐ 328 | 2026-08-02 | 2026-10-12 |
-| [logseq/docs](../repos/logseq/docs.md) | 24 | ⭐ 206 | 2026-09-25 | 2026-12-08 |
+| [logseq/docs](../repos/logseq/docs.md) | 25 | ⭐ 207 | 2026-09-25 | 2026-12-12 |
 | [jepsen-io/jepsen](../repos/jepsen-io/jepsen.md) | 18 | ⭐ 7,611 | 2026-11-04 | 2026-12-03 |
 | [cognitect-labs/test-runner](../repos/cognitect-labs/test-runner.md) | 12 | ⭐ 308 | 2026-08-01 | 2026-08-29 |
 
@@ -104,4 +104,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.951Z*
+*Last updated: 2026-12-12T21:01:06.120Z*

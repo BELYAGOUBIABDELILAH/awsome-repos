@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 51,467 |
-| **Forks** | 🍴 9,399 |
-| **Trending Days** | 14 |
+| **Stars** | ⭐ 51,525 |
+| **Forks** | 🍴 9,425 |
+| **Trending Days** | 15 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Dec 8, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 14
+- **Trending Days**: 15
 - **Longest Streak**: 2 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:04.719Z*  
-*Data from 14 trending reports*
+*Last updated: 2026-12-12T21:01:09.324Z*  
+*Data from 15 trending reports*

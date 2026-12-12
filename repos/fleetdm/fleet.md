@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Other |
-| **Stars** | ⭐ 7,142 |
-| **Forks** | 🍴 1,122 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 7,355 |
+| **Forks** | 🍴 1,231 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 23, 2026 |
-| **Last Seen** | Nov 6, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Go or binary-authorization*
+*Similar: Check repositories in Go or ai-native*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`binary-authorization`](../../topics/binary-authorization.md) [`configuration-management`](../../topics/configuration-management.md) [`device-management`](../../topics/device-management.md) [`gitops`](../../topics/gitops.md) [`ios`](../../topics/ios.md) [`linux`](../../topics/linux.md) [`macos`](../../topics/macos.md) [`mdm`](../../topics/mdm.md) [`open-source`](../../topics/open-source.md) [`orchestration`](../../topics/orchestration.md) [`osquery`](../../topics/osquery.md) [`patching`](../../topics/patching.md) [`powershell`](../../topics/powershell.md) [`scripting`](../../topics/scripting.md) [`security`](../../topics/security.md) [`software-management`](../../topics/software-management.md) [`telemetry`](../../topics/telemetry.md) [`vulnerability-management`](../../topics/vulnerability-management.md) 
+[`ai-native`](../../topics/ai-native.md) [`device-management`](../../topics/device-management.md) [`endpoint`](../../topics/endpoint.md) [`gitops`](../../topics/gitops.md) [`ios`](../../topics/ios.md) [`ipados`](../../topics/ipados.md) [`linux`](../../topics/linux.md) [`macos`](../../topics/macos.md) [`mdm`](../../topics/mdm.md) [`open-source`](../../topics/open-source.md) [`orchestration`](../../topics/orchestration.md) [`osquery`](../../topics/osquery.md) [`patching`](../../topics/patching.md) [`powershell`](../../topics/powershell.md) [`rugged`](../../topics/rugged.md) [`scripting`](../../topics/scripting.md) [`security`](../../topics/security.md) [`software-management`](../../topics/software-management.md) [`telemetry`](../../topics/telemetry.md) [`vulnerability-management`](../../topics/vulnerability-management.md) 
 
 ### Curated Categories
-`Mobile Development` `Containers &amp; Orchestration` `Cybersecurity` `Systems Programming` `Automation` 
+`Artificial Intelligence` `Mobile Development` `Containers &amp; Orchestration` `Cybersecurity` `Systems Programming` `Automation` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-11T21:01:08.718Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-12T21:01:12.701Z*  
+*Data from 4 trending reports*

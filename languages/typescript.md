@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 357
+- **Total Repositories**: 361
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 96,917 | 2026-08-01 | 22 |
+| [EveryInc/compound-engineering-plugin](../repos/EveryInc/compound-engineering-plugin.md) | ⭐ 26,433 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 143,603 | 2026-08-02 | 20 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 159,076 | 2026-08-07 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [can1357/oh-my-pi](../repos/can1357/oh-my-pi.md) | ⭐ 40,991 | 2026-08-02 | 15 |
+| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 93,440 | 2026-08-28 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 159,000 | 2026-08-07 | 23 |
+| [awslabs/aidlc-workflows](../repos/awslabs/aidlc-workflows.md) | ⭐ 6,528 | 2026-09-03 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 175,597 | 2026-08-11 | 31 |
+| [OpenCTI-Platform/opencti](../repos/OpenCTI-Platform/opencti.md) | ⭐ 10,567 | 2026-09-29 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [THU-MAIC/OpenMAIC](../repos/THU-MAIC/OpenMAIC.md) | ⭐ 46,871 | 2026-08-15 | 8 |
+| [genspark-ai/genoffice](../repos/genspark-ai/genoffice.md) | ⭐ 14,606 | 2026-10-22 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tradingview/lightweight-charts](../repos/tradingview/lightweight-charts.md) | ⭐ 18,257 | 2026-08-27 | 4 |
+| [CopilotKit/OpenBot](../repos/CopilotKit/OpenBot.md) | ⭐ 15,474 | 2026-10-22 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 92,862 | 2026-08-28 | 13 |
+| [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) | ⭐ 19,021 | 2026-11-13 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ArnasDon/wacrm](../repos/ArnasDon/wacrm.md) | ⭐ 4,388 | 2026-08-28 | 6 |
+| [BytePioneer-AI/codex-host](../repos/BytePioneer-AI/codex-host.md) | ⭐ 4,060 | 2026-12-09 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel-labs/json-render](../repos/vercel-labs/json-render.md) | ⭐ 20,089 | 2026-09-19 | 7 |
+| [MiniMax-AI/minimax-code](../repos/MiniMax-AI/minimax-code.md) | ⭐ 3,469 | 2026-12-10 | 3 |
 
 
 ---
@@ -52,16 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [block/buzz-app](../repos/block/buzz-app.md) | ⭐ 222 | 2026-11-12 | A new desktop&#x2F;web app experience for buzz |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [adewaskar/jarvis](../repos/adewaskar/jarvis.md) | ⭐ 888 | 2026-11-12 | J.A.R.V.I.S for automating your daily tasks using Claude Code |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [shanliuling/dsh-image-gen](../repos/shanliuling/dsh-image-gen.md) | ⭐ 1,469 | 2026-11-12 |  可在对话内生成、编辑、对比图像；内置 500 + 提示词、图库、多模型工作流，支持 ComfyUI。AI image studio for DeepSeek Harness — generat... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) | ⭐ 18,534 | 2026-11-13 | Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, Deep... |
+| [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) | ⭐ 19,021 | 2026-11-13 | Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, Deep... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [totec448-spec/chat-on-steroids](../repos/totec448-spec/chat-on-steroids.md) | ⭐ 5,184 | 2026-11-14 | Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact &amp; Resume... |
@@ -80,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [motion-canvas/motion-canvas](../repos/motion-canvas/motion-canvas.md) | ⭐ 19,979 | 2026-11-15 | Visualize Your Ideas With Code |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [s0ld13rr/pentestcode](../repos/s0ld13rr/pentestcode.md) | ⭐ 1,086 | 2026-11-16 | PentestCode - Multi-agent AI penetration testing system with persistent engagement state, strateg... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [esengine/estella](../repos/esengine/estella.md) | ⭐ 1,170 | 2026-11-16 | A fast 2D and 3D game engine — TypeScript SDK, C++&#x2F;WebAssembly core, visual editor. Ship one proj... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [bendlang/bend](../repos/bendlang/bend.md) | ⭐ 26,164 | 2026-11-19 | Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https:&#x2F;&#x2F;bend-lang.... |
 
 
 ---
@@ -94,7 +94,7 @@
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 175,597 | 2026-08-11 | 31 |
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 159,000 | 2026-08-07 | 23 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 159,076 | 2026-08-07 | 24 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 158,228 | 2026-09-01 | 4 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 143,603 | 2026-08-02 | 20 |
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
@@ -121,8 +121,8 @@
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | 24 | ⭐ 159,076 | 2026-08-07 | 2026-12-12 |
 | [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 24 | ⭐ 84,028 | 2026-08-10 | 2026-12-10 |
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | 23 | ⭐ 159,000 | 2026-08-07 | 2026-12-11 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 22 | ⭐ 96,917 | 2026-08-01 | 2026-12-11 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:02.041Z*
+*Last updated: 2026-12-12T21:01:06.215Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | MPL-2.0 |
-| **Stars** | ⭐ 8,008 |
-| **Forks** | 🍴 1,029 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 8,013 |
+| **Forks** | 🍴 1,031 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 3, 2026 |
-| **Last Seen** | Dec 11, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 2 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:08.301Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-12T21:01:12.317Z*  
+*Data from 8 trending reports*

@@ -16,31 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FluidInference/FluidAudio](../repos/FluidInference/FluidAudio.md) | ⭐ 3,399 | 2026-08-01 | 11 |
+| [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,959 | 2026-08-04 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [uzairansaruzi/hermex](../repos/uzairansaruzi/hermex.md) | ⭐ 2,178 | 2026-09-08 | 3 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,329 | 2026-08-12 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 2,763 | 2026-09-13 | 28 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 17,772 | 2026-09-21 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 17,399 | 2026-09-21 | 20 |
+| [ARahim3/DigUp](../repos/ARahim3/DigUp.md) | ⭐ 6,865 | 2026-12-09 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mak5er/AirCard](../repos/Mak5er/AirCard.md) | ⭐ 7,322 | 2026-12-11 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [coteditor/CotEditor](../repos/coteditor/CotEditor.md) | ⭐ 8,776 | 2026-12-11 | 1 |
+| [coteditor/CotEditor](../repos/coteditor/CotEditor.md) | ⭐ 8,779 | 2026-12-11 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [microsoft/Procexp-Mac](../repos/microsoft/Procexp-Mac.md) | ⭐ 906 | 2026-11-12 | Process Explorer for MacOS |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [chocoford/ExcalidrawZ](../repos/chocoford/ExcalidrawZ.md) | ⭐ 1,898 | 2026-11-14 | Excalidraw app for mac. Powered by pure SwiftUI. |
@@ -68,6 +62,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [youshen2/MeloX](../repos/youshen2/MeloX.md) | ⭐ 643 | 2026-12-04 | 专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 &#x2F; MacOS 26.6 版 Apple Music 的 UI 并提... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [jo32/tvbox-silicon](../repos/jo32/tvbox-silicon.md) | ⭐ 725 | 2026-12-04 | Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac. |
 
 
 ---
@@ -79,18 +76,18 @@
 | [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,676 | 2026-08-05 | 20 |
 | [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 54,214 | 2026-09-04 | 6 |
 | [apple/container](../repos/apple/container.md) | ⭐ 52,237 | 2026-08-01 | 26 |
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,279 | 2026-08-12 | 18 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,329 | 2026-08-12 | 19 |
 | [MonitorControl/MonitorControl](../repos/MonitorControl/MonitorControl.md) | ⭐ 34,763 | 2026-09-01 | 6 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 29,148 | 2026-08-01 | 30 |
-| [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,997 | 2026-08-04 | 4 |
+| [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,959 | 2026-08-04 | 5 |
 | [airbnb/lottie-ios](../repos/airbnb/lottie-ios.md) | ⭐ 26,944 | 2026-08-04 | 17 |
 | [ReactiveX/RxSwift](../repos/ReactiveX/RxSwift.md) | ⭐ 24,646 | 2026-08-15 | 1 |
 | [p0deje/Maccy](../repos/p0deje/Maccy.md) | ⭐ 22,281 | 2026-08-12 | 11 |
 | [JohnCoates/Aerial](../repos/JohnCoates/Aerial.md) | ⭐ 21,122 | 2026-10-23 | 4 |
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,685 | 2026-08-01 | 4 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 17,772 | 2026-09-21 | 21 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 17,399 | 2026-09-21 | 20 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,719 | 2026-11-17 | 16 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,578 | 2026-08-24 | 14 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
@@ -110,9 +107,9 @@
 | [apple/container](../repos/apple/container.md) | 26 | ⭐ 52,237 | 2026-08-01 | 2026-12-04 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 23 | ⭐ 9,619 | 2026-08-02 | 2026-12-10 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 23 | ⭐ 15,048 | 2026-08-04 | 2026-12-04 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | 21 | ⭐ 17,772 | 2026-09-21 | 2026-12-12 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 20 | ⭐ 70,676 | 2026-08-05 | 2026-12-05 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | 20 | ⭐ 17,399 | 2026-09-21 | 2026-12-11 |
-| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 19 | ⭐ 14,316 | 2026-08-17 | 2026-12-03 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | 19 | ⭐ 37,329 | 2026-08-12 | 2026-12-12 |
 
 ---
 
@@ -221,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:02.038Z*
+*Last updated: 2026-12-12T21:01:06.211Z*

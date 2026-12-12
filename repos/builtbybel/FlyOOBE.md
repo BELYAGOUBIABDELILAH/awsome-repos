@@ -1,6 +1,6 @@
 # builtbybel&#x2F;FlyOOBE
 
-> Fly through your Windows 11 setup 🐝
+> Flyoobe is the Control Panel for setting up Windows
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;builtbybel&#x2F;Flyoobe) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | MIT |
-| **Stars** | ⭐ 7,352 |
-| **Forks** | 🍴 380 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 7,376 |
+| **Forks** | 🍴 393 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 11, 2026 |
-| **Last Seen** | Sep 22, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 2 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 70&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-11T21:01:06.236Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-12T21:01:10.447Z*  
+*Data from 5 trending reports*

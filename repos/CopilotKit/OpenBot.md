@@ -1,6 +1,6 @@
 # CopilotKit&#x2F;OpenBot
 
-> Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
+> The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;CopilotKit&#x2F;OpenBot) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 12,264 |
-| **Forks** | 🍴 1,510 |
-| **Trending Days** | 5 |
-| **Peak Rank** | #9 |
+| **Stars** | ⭐ 15,474 |
+| **Forks** | 🍴 2,223 |
+| **Trending Days** | 6 |
+| **Peak Rank** | #8 |
 
 | **First Seen** | Oct 22, 2026 |
-| **Last Seen** | Nov 14, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -45,11 +45,12 @@
 
 **Oct 29, 2026** — Rank #9 (+240 ⭐)  
 **Nov 12, 2026** — Rank #11 (+291 ⭐)  
+**Dec 12, 2026** — Rank #8 (+223 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #9
-- **Trending Days**: 5
+- **Peak Rank**: #8
+- **Trending Days**: 6
 - **Longest Streak**: 3 days
 
 ---
@@ -74,7 +75,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -87,11 +88,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 90&#x2F;100
-- **Historical Rank**: Top 10 (Peak: #9)
+- **Trending Score**: 95&#x2F;100
+- **Historical Rank**: Top 10 (Peak: #8)
 
 
 ---
 
-*Last updated: 2026-12-11T21:01:08.705Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-12T21:01:12.689Z*  
+*Data from 6 trending reports*

@@ -14,19 +14,15 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 18,984 | 2026-08-01 | 27 |
 
+*No CoffeeScript repositories trending today*
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [atmos/camo](../repos/atmos/camo.md) | ⭐ 1,880 | 2026-11-12 | :lock: an http proxy to route images through SSL |
 
+*No new CoffeeScript repositories in the last 30 days*
 
 ---
 
@@ -70,4 +66,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.953Z*
+*Last updated: 2026-12-12T21:01:06.122Z*

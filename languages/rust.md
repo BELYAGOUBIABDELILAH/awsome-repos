@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 257
+- **Total Repositories**: 259
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-05
 
@@ -16,28 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | ⭐ 46,568 | 2026-08-05 | 28 |
+| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 18,314 | 2026-08-20 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 107,032 | 2026-08-09 | 26 |
+| [harry0703/MangoDisk](../repos/harry0703/MangoDisk.md) | ⭐ 6,989 | 2026-10-07 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [magnitudedev/magnitude](../repos/magnitudedev/magnitude.md) | ⭐ 17,479 | 2026-08-20 | 18 |
+| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 26,822 | 2026-10-29 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ai-dynamo/dynamo](../repos/ai-dynamo/dynamo.md) | ⭐ 8,665 | 2026-08-27 | 11 |
+| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 12,113 | 2026-12-12 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [longbridge/gpui-kit](../repos/longbridge/gpui-kit.md) | ⭐ 22,312 | 2026-09-04 | 16 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [ShayanAbbas1/dbdelve](../repos/ShayanAbbas1/dbdelve.md) | ⭐ 2,445 | 2026-10-27 | 6 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 26,494 | 2026-10-29 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 977 | 2026-12-07 | 4 |
+| [Ray-lea/Argus](../repos/Ray-lea/Argus.md) | ⭐ 15,909 | 2026-12-12 | 1 |
 
 
 ---
@@ -227,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:02.029Z*
+*Last updated: 2026-12-12T21:01:06.202Z*

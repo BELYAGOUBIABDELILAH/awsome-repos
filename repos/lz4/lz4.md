@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | Other |
-| **Stars** | ⭐ 12,700 |
-| **Forks** | 🍴 1,647 |
-| **Trending Days** | 8 |
+| **Stars** | ⭐ 13,036 |
+| **Forks** | 🍴 1,697 |
+| **Trending Days** | 9 |
 | **Peak Rank** | #8 |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Nov 7, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #8
-- **Trending Days**: 8
+- **Trending Days**: 9
 - **Longest Streak**: 3 days
 
 ---
@@ -74,7 +74,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:05.170Z*  
-*Data from 8 trending reports*
+*Last updated: 2026-12-12T21:01:09.736Z*  
+*Data from 9 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 56
+- **Total Repositories**: 57
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-09
 
@@ -16,22 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,388 | 2026-08-02 | 98 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,774 | 2026-08-01 | 97 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,222 | 2026-08-02 | 70 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,393 | 2026-08-02 | 99 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,319 | 2026-08-03 | 78 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,223 | 2026-08-02 | 71 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ash-project/ash](../repos/ash-project/ash.md) | ⭐ 2,578 | 2026-09-01 | 24 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,239 | 2026-08-03 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agentjido/jido](../repos/agentjido/jido.md) | ⭐ 1,946 | 2026-11-19 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rrrene/credo](../repos/rrrene/credo.md) | ⭐ 5,237 | 2026-12-11 | 1 |
+| [team-alembic/ash_authentication](../repos/team-alembic/ash_authentication.md) | ⭐ 171 | 2026-12-12 | 1 |
 
 
 ---
@@ -59,6 +56,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [rrrene/credo](../repos/rrrene/credo.md) | ⭐ 5,237 | 2026-12-11 | A static code analysis tool for the Elixir language with a focus on code consistency and teaching. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [team-alembic/ash_authentication](../repos/team-alembic/ash_authentication.md) | ⭐ 171 | 2026-12-12 | The Ash Authentication framework |
 
 
 ---
@@ -69,11 +69,11 @@
 |------------|-------|------------|---------------|
 | [anoma/anoma](../repos/anoma/anoma.md) | ⭐ 33,620 | 2026-09-04 | 4 |
 | [openai/symphony](../repos/openai/symphony.md) | ⭐ 27,756 | 2026-08-01 | 57 |
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,851 | 2026-08-01 | 96 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,319 | 2026-08-03 | 78 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,774 | 2026-08-01 | 97 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,239 | 2026-08-03 | 79 |
 | [h4cc/awesome-elixir](../repos/h4cc/awesome-elixir.md) | ⭐ 13,166 | 2026-09-08 | 1 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,388 | 2026-08-02 | 98 |
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,222 | 2026-08-02 | 70 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,393 | 2026-08-02 | 99 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,223 | 2026-08-02 | 71 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | ⭐ 6,839 | 2026-08-01 | 27 |
 | [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,500 | 2026-08-06 | 8 |
 | [papercups-io/papercups](../repos/papercups-io/papercups.md) | ⭐ 6,113 | 2026-09-21 | 2 |
@@ -94,10 +94,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 98 | ⭐ 9,388 | 2026-08-02 | 2026-12-11 |
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 96 | ⭐ 26,851 | 2026-08-01 | 2026-12-10 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 78 | ⭐ 23,319 | 2026-08-03 | 2026-12-11 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 70 | ⭐ 9,222 | 2026-08-02 | 2026-12-11 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 99 | ⭐ 9,393 | 2026-08-02 | 2026-12-12 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 97 | ⭐ 26,774 | 2026-08-01 | 2026-12-12 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 79 | ⭐ 23,239 | 2026-08-03 | 2026-12-12 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 71 | ⭐ 9,223 | 2026-08-02 | 2026-12-12 |
 | [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 66 | ⭐ 5,497 | 2026-08-01 | 2026-12-09 |
 | [openai/symphony](../repos/openai/symphony.md) | 57 | ⭐ 27,756 | 2026-08-01 | 2026-10-20 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | 27 | ⭐ 6,839 | 2026-08-01 | 2026-11-17 |
@@ -165,7 +165,8 @@
 - [harmont-dev/hyper](../repos/harmont-dev/hyper.md) - Distributed Firecracker VM Orchestrator written in Elixir
 - [wanderer-industries/wanderer](../repos/wanderer-industries/wanderer.md) - #1 EVE Online Mapper
 - [rrrene/credo](../repos/rrrene/credo.md) - A static code analysis tool for the Elixir language with a focus on code consistency and teaching.
+- [team-alembic/ash_authentication](../repos/team-alembic/ash_authentication.md) - The Ash Authentication framework
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.968Z*
+*Last updated: 2026-12-12T21:01:06.138Z*

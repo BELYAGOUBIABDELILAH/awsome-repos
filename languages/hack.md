@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,456 | 2026-12-08 | 3 |
 
+*No Hack repositories trending today*
 
 ---
 
@@ -52,4 +50,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.982Z*
+*Last updated: 2026-12-12T21:01:06.152Z*

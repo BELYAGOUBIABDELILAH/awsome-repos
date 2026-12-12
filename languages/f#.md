@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 6
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-11
+- **Last Updated**: 2026-12-12
 
 ---
 
@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,360 | 2026-08-01 | 59 |
+| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,361 | 2026-08-01 | 60 |
 
 
 ---
@@ -32,7 +32,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,360 | 2026-08-01 | 59 |
+| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,361 | 2026-08-01 | 60 |
 | [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | ⭐ 3,161 | 2026-10-07 | 12 |
 | [fsprojects/Paket](../repos/fsprojects/Paket.md) | ⭐ 2,095 | 2026-08-09 | 24 |
 | [fsprojects/FAKE](../repos/fsprojects/FAKE.md) | ⭐ 1,327 | 2026-10-26 | 2 |
@@ -45,7 +45,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | 59 | ⭐ 4,360 | 2026-08-01 | 2026-12-11 |
+| [dotnet/fsharp](../repos/dotnet/fsharp.md) | 60 | ⭐ 4,361 | 2026-08-01 | 2026-12-12 |
 | [fsprojects/Paket](../repos/fsprojects/Paket.md) | 24 | ⭐ 2,095 | 2026-08-09 | 2026-12-10 |
 | [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | 12 | ⭐ 3,161 | 2026-10-07 | 2026-11-06 |
 | [leafOfTree/WindowTabs](../repos/leafOfTree/WindowTabs.md) | 3 | ⭐ 1,034 | 2026-10-25 | 2026-11-09 |
@@ -65,4 +65,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.971Z*
+*Last updated: 2026-12-12T21:01:06.141Z*

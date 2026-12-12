@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 384
+- **Total Repositories**: 386
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,52 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jamiepine/voicebox](../repos/jamiepine/voicebox.md) | ⭐ 62,633 | 2026-08-02 | 12 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 271,058 | 2026-08-01 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [browser-use/video-use](../repos/browser-use/video-use.md) | ⭐ 32,238 | 2026-08-04 | 11 |
+| [ComposioHQ/awesome-claude-skills](../repos/ComposioHQ/awesome-claude-skills.md) | ⭐ 81,531 | 2026-08-06 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ComposioHQ/awesome-claude-skills](../repos/ComposioHQ/awesome-claude-skills.md) | ⭐ 81,462 | 2026-08-06 | 12 |
+| [google/skills](../repos/google/skills.md) | ⭐ 25,998 | 2026-08-07 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) | ⭐ 10,018 | 2026-08-09 | 2 |
+| [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) | ⭐ 10,130 | 2026-08-09 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [forcedotcom/sf-skills](../repos/forcedotcom/sf-skills.md) | ⭐ 1,489 | 2026-08-22 | 3 |
+| [forcedotcom/sf-skills](../repos/forcedotcom/sf-skills.md) | ⭐ 1,581 | 2026-08-22 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Kruk2/jasna](../repos/Kruk2/jasna.md) | ⭐ 6,333 | 2026-10-18 | 4 |
+| [anthropics/claude-quickstarts](../repos/anthropics/claude-quickstarts.md) | ⭐ 22,442 | 2026-08-22 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langchain-ai/langgraph](../repos/langchain-ai/langgraph.md) | ⭐ 46,196 | 2026-11-13 | 2 |
+| [elder-plinius/OBLITERATUS](../repos/elder-plinius/OBLITERATUS.md) | ⭐ 10,507 | 2026-08-23 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 10,989 | 2026-12-06 | 6 |
+| [NVIDIA/Megatron-LM](../repos/NVIDIA/Megatron-LM.md) | ⭐ 18,706 | 2026-08-25 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langbot-app/LangBot](../repos/langbot-app/LangBot.md) | ⭐ 22,950 | 2026-12-07 | 5 |
+| [karpathy/autoresearch](../repos/karpathy/autoresearch.md) | ⭐ 102,107 | 2026-12-05 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hindsightai/hindsight](../repos/hindsightai/hindsight.md) | ⭐ 70,741 | 2026-12-09 | 3 |
+| [langbot-app/LangBot](../repos/langbot-app/LangBot.md) | ⭐ 23,835 | 2026-12-07 | 6 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [oaustegard/claude-skills](../repos/oaustegard/claude-skills.md) | ⭐ 366 | 2026-11-12 | My collection of Claude skills |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | All Algorithms implemented in Python |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Qiskit/qiskit](../repos/Qiskit/qiskit.md) | ⭐ 7,968 | 2026-11-12 | Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [NVIDIA/SkillEvaluator](../repos/NVIDIA/SkillEvaluator.md) | ⭐ 3,655 | 2026-11-12 | Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic over... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [tradermonty/claude-trading-skills](../repos/tradermonty/claude-trading-skills.md) | ⭐ 6,830 | 2026-11-13 | Claude Code skills for equity investors and traders — market analysis, technical charting, econom... |
@@ -80,6 +68,18 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 5,727 | 2026-11-14 | Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs fr... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [microsoft/PyRIT](../repos/microsoft/PyRIT.md) | ⭐ 4,837 | 2026-11-14 | Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scan... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [SigmaHQ/sigma](../repos/SigmaHQ/sigma.md) | ⭐ 11,509 | 2026-11-14 | Main Sigma Rule Repository |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [bojieli/ai-infra-book](../repos/bojieli/ai-infra-book.md) | ⭐ 7,818 | 2026-11-15 | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [PrefectHQ/fastmcp](../repos/PrefectHQ/fastmcp.md) | ⭐ 28,519 | 2026-11-15 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
 
 
 ---
@@ -92,7 +92,7 @@
 | [donnemartin/system-design-primer](../repos/donnemartin/system-design-primer.md) | ⭐ 377,251 | 2026-08-03 | 7 |
 | [vinta/awesome-python](../repos/vinta/awesome-python.md) | ⭐ 338,836 | 2026-09-07 | 2 |
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | 2026-08-08 | 4 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 270,150 | 2026-08-01 | 18 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 271,058 | 2026-08-01 | 19 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | 1 |
 | [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 213,661 | 2026-08-02 | 9 |
 | [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 200,603 | 2026-09-07 | 18 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:02.020Z*
+*Last updated: 2026-12-12T21:01:06.193Z*

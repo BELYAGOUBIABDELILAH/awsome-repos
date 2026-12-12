@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,273 | 2026-08-01 | 54 |
+| [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,304 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flutter/packages](../repos/flutter/packages.md) | ⭐ 5,354 | 2026-08-01 | 32 |
+| [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,606 | 2026-08-02 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 45,831 | 2026-08-01 | 47 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,082 | 2026-08-02 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,046 | 2026-08-02 | 50 |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,527 | 2026-08-02 | 63 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,364 | 2026-08-02 | 62 |
+| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | ⭐ 4,990 | 2026-08-02 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [krille-chan/fluffychat](../repos/krille-chan/fluffychat.md) | ⭐ 3,360 | 2026-08-05 | 19 |
+| [gokadzev/Musify](../repos/gokadzev/Musify.md) | ⭐ 4,561 | 2026-08-02 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TNT-Likely/BeeCount](../repos/TNT-Likely/BeeCount.md) | ⭐ 3,039 | 2026-08-06 | 29 |
+| [saber-notes/saber](../repos/saber-notes/saber.md) | ⭐ 5,159 | 2026-08-12 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jameskokoska/Cashew](../repos/jameskokoska/Cashew.md) | ⭐ 4,879 | 2026-08-09 | 16 |
+| [HemantKArya/BloomeeTunes](../repos/HemantKArya/BloomeeTunes.md) | ⭐ 2,359 | 2026-08-15 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FoxSensei001/LoveIwara](../repos/FoxSensei001/LoveIwara.md) | ⭐ 1,667 | 2026-08-29 | 8 |
+| [FoxSensei001/LoveIwara](../repos/FoxSensei001/LoveIwara.md) | ⭐ 1,670 | 2026-08-29 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AneryCoft/course_helper](../repos/AneryCoft/course_helper.md) | ⭐ 617 | 2026-10-14 | 23 |
+| [AneryCoft/course_helper](../repos/AneryCoft/course_helper.md) | ⭐ 622 | 2026-10-14 | 24 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ZhFahim/anchor](../repos/ZhFahim/anchor.md) | ⭐ 1,711 | 2026-11-12 | Offline first, self hostable note taking application |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ch6vip/novel-sound](../repos/ch6vip/novel-sound.md) | ⭐ 1,987 | 2026-11-13 | 「什锦铺」免费开源的内容聚合客户端：小说、短剧、漫剧、听书、漫画一站搞定 | Flutter UI + Rust 核心 | Android &#x2F; Windows &#x2F; Linux | 无广告 |
@@ -86,7 +83,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,631 | 2026-08-01 | 59 |
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,364 | 2026-08-02 | 62 |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 103,527 | 2026-08-02 | 63 |
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,273 | 2026-08-01 | 54 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | ⭐ 65,672 | 2026-08-02 | 55 |
 | [KRTirtho/spotube](../repos/KRTirtho/spotube.md) | ⭐ 49,303 | 2026-08-04 | 20 |
@@ -94,10 +91,10 @@
 | [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 34,868 | 2026-08-02 | 55 |
 | [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | ⭐ 33,897 | 2026-08-01 | 41 |
 | [mitesh77/Best-Flutter-UI-Templates](../repos/mitesh77/Best-Flutter-UI-Templates.md) | ⭐ 22,819 | 2026-08-01 | 2 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,046 | 2026-08-02 | 50 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,082 | 2026-08-02 | 51 |
 | [flutter/samples](../repos/flutter/samples.md) | ⭐ 19,271 | 2026-08-06 | 6 |
-| [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,525 | 2026-08-02 | 47 |
-| [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,299 | 2026-08-01 | 28 |
+| [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,606 | 2026-08-02 | 48 |
+| [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,304 | 2026-08-01 | 29 |
 | [wanghongenpin/proxypin](../repos/wanghongenpin/proxypin.md) | ⭐ 14,571 | 2026-08-06 | 24 |
 | [guozhigq/pilipala](../repos/guozhigq/pilipala.md) | ⭐ 13,848 | 2026-08-20 | 2 |
 | [Notsfsssf/pixez-flutter](../repos/Notsfsssf/pixez-flutter.md) | ⭐ 13,574 | 2026-08-09 | 25 |
@@ -112,15 +109,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [localsend/localsend](../repos/localsend/localsend.md) | 62 | ⭐ 103,364 | 2026-08-02 | 2026-12-11 |
+| [localsend/localsend](../repos/localsend/localsend.md) | 63 | ⭐ 103,527 | 2026-08-02 | 2026-12-12 |
 | [flutter/flutter](../repos/flutter/flutter.md) | 59 | ⭐ 181,631 | 2026-08-01 | 2026-12-09 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | 55 | ⭐ 65,672 | 2026-08-02 | 2026-11-26 |
 | [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | 55 | ⭐ 34,868 | 2026-08-02 | 2026-12-07 |
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | 54 | ⭐ 80,273 | 2026-08-01 | 2026-12-11 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 50 | ⭐ 22,046 | 2026-08-02 | 2026-12-11 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 51 | ⭐ 22,082 | 2026-08-02 | 2026-12-12 |
+| [KaringX/karing](../repos/KaringX/karing.md) | 48 | ⭐ 16,606 | 2026-08-02 | 2026-12-12 |
 | [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | 47 | ⭐ 45,831 | 2026-08-01 | 2026-12-11 |
-| [KaringX/karing](../repos/KaringX/karing.md) | 47 | ⭐ 16,525 | 2026-08-02 | 2026-12-06 |
-| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | 46 | ⭐ 4,936 | 2026-08-02 | 2026-12-08 |
+| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | 47 | ⭐ 4,990 | 2026-08-02 | 2026-12-12 |
 | [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | 41 | ⭐ 33,897 | 2026-08-01 | 2026-12-05 |
 
 ---
@@ -230,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.966Z*
+*Last updated: 2026-12-12T21:01:06.136Z*

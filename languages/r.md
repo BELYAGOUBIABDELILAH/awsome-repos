@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 38
+- **Total Repositories**: 39
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-11
+- **Last Updated**: 2026-12-12
 
 ---
 
@@ -16,16 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,630 | 2026-08-01 | 74 |
+| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,630 | 2026-08-01 | 75 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 700 | 2026-08-01 | 80 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 700 | 2026-08-01 | 81 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 900 | 2026-08-01 | 58 |
+| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 900 | 2026-08-01 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,034 | 2026-08-04 | 40 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,090 | 2026-08-04 | 52 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,034 | 2026-08-04 | 41 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [nschiett/fishualize](../repos/nschiett/fishualize.md) | ⭐ 247 | 2026-12-12 | 1 |
 
 
 ---
@@ -34,7 +40,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [tidyverse/dbplyr](../repos/tidyverse/dbplyr.md) | ⭐ 518 | 2026-11-12 | Database (DBI) backend for dplyr |
+| [nschiett/fishualize](../repos/nschiett/fishualize.md) | ⭐ 247 | 2026-12-12 | The fishualize package provides color scales and silhouettes for plotting in R based on nature’s ... |
 
 
 ---
@@ -43,11 +49,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,034 | 2026-08-04 | 40 |
+| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,034 | 2026-08-04 | 41 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | 2026-08-02 | 54 |
 | [hadley/r4ds](../repos/hadley/r4ds.md) | ⭐ 5,187 | 2026-08-04 | 23 |
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,089 | 2026-08-04 | 51 |
-| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,630 | 2026-08-01 | 74 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,090 | 2026-08-04 | 52 |
+| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,630 | 2026-08-01 | 75 |
 | [briatte/awesome-network-analysis](../repos/briatte/awesome-network-analysis.md) | ⭐ 4,134 | 2026-10-18 | 2 |
 | [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,930 | 2026-08-04 | 40 |
 | [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,072 | 2026-08-08 | 28 |
@@ -62,7 +68,7 @@
 | [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | 2026-11-06 | 1 |
 | [allisonhorst/palmerpenguins](../repos/allisonhorst/palmerpenguins.md) | ⭐ 1,020 | 2026-10-06 | 3 |
 | [r-lib/usethis](../repos/r-lib/usethis.md) | ⭐ 922 | 2026-09-24 | 1 |
-| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 900 | 2026-08-01 | 58 |
+| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 900 | 2026-08-01 | 59 |
 
 ---
 
@@ -70,15 +76,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 80 | ⭐ 700 | 2026-08-01 | 2026-12-11 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 81 | ⭐ 700 | 2026-08-01 | 2026-12-12 |
 | [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 76 | ⭐ 456 | 2026-08-08 | 2026-12-07 |
-| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 74 | ⭐ 4,630 | 2026-08-01 | 2026-12-11 |
+| [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 75 | ⭐ 4,630 | 2026-08-01 | 2026-12-12 |
 | [satijalab/seurat](../repos/satijalab/seurat.md) | 68 | ⭐ 2,827 | 2026-08-01 | 2026-12-07 |
-| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 58 | ⭐ 900 | 2026-08-01 | 2026-12-11 |
+| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 59 | ⭐ 900 | 2026-08-01 | 2026-12-12 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 54 | ⭐ 5,709 | 2026-08-02 | 2026-12-10 |
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 51 | ⭐ 5,089 | 2026-08-04 | 2026-12-09 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 52 | ⭐ 5,090 | 2026-08-04 | 2026-12-12 |
+| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 41 | ⭐ 7,034 | 2026-08-04 | 2026-12-12 |
 | [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 40 | ⭐ 3,930 | 2026-08-04 | 2026-12-10 |
-| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 40 | ⭐ 7,034 | 2026-08-04 | 2026-12-11 |
 | [r-spatial/sf](../repos/r-spatial/sf.md) | 37 | ⭐ 1,461 | 2026-08-04 | 2026-12-06 |
 
 ---
@@ -123,7 +129,8 @@
 - [tidyverse/readr](../repos/tidyverse/readr.md) - Read flat files (csv, tsv, fwf) into R
 - [luisDVA/unheadr](../repos/luisDVA/unheadr.md) - Handle Data With Embedded Subheaders
 - [tidyverse/dbplyr](../repos/tidyverse/dbplyr.md) - Database (DBI) backend for dplyr
+- [nschiett/fishualize](../repos/nschiett/fishualize.md) - The fishualize package provides color scales and silhouettes for plotting in R based on nature’s ...
 
 ---
 
-*Last updated: 2026-12-11T21:01:02.023Z*
+*Last updated: 2026-12-12T21:01:06.196Z*

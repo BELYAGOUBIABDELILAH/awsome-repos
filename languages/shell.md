@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 165
+- **Total Repositories**: 168
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,317 | 2026-08-01 | 78 |
+| [jqssun/android-titanium-browser](../repos/jqssun/android-titanium-browser.md) | ⭐ 3,433 | 2026-08-02 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,085 | 2026-08-02 | 6 |
+| [super-linter/super-linter](../repos/super-linter/super-linter.md) | ⭐ 10,701 | 2026-08-04 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jqssun/android-titanium-browser](../repos/jqssun/android-titanium-browser.md) | ⭐ 3,420 | 2026-08-02 | 14 |
+| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | ⭐ 9,560 | 2026-08-12 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openshift/release](../repos/openshift/release.md) | ⭐ 337 | 2026-08-04 | 13 |
+| [bioconda/bioconda-recipes](../repos/bioconda/bioconda-recipes.md) | ⭐ 1,892 | 2026-08-25 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,042 | 2026-08-04 | 17 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,980 | 2026-09-02 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,929 | 2026-08-04 | 19 |
+| [hq450/fancyss](../repos/hq450/fancyss.md) | ⭐ 13,866 | 2026-09-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,613 | 2026-08-07 | 13 |
+| [addyosmani/web-quality-skills](../repos/addyosmani/web-quality-skills.md) | ⭐ 3,263 | 2026-09-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | ⭐ 9,519 | 2026-08-12 | 30 |
+| [aquasecurity/trivy-action](../repos/aquasecurity/trivy-action.md) | ⭐ 1,493 | 2026-10-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,463 | 2026-08-20 | 17 |
+| [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,466 | 2026-08-29 | 21 |
+| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,150 | 2026-11-19 | 16 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [chefranov/mhi2-au37x-carplay](../repos/chefranov/mhi2-au37x-carplay.md) | ⭐ 141 | 2026-11-12 | CarPlay map, route guidance and album art on the Audi Virtual Cockpit, plus MMI touchpad D-pad. M... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [kinsamanka/OpenStick-Builder](../repos/kinsamanka/OpenStick-Builder.md) | ⭐ 102 | 2026-11-15 | Debian image builder for MSM8916 based 4G modem dongles |
@@ -64,7 +61,7 @@
 | [VIKINGYFY/OpenWRT-CI](../repos/VIKINGYFY/OpenWRT-CI.md) | ⭐ 1,197 | 2026-11-17 | 云编译OpenWRT开源固件 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,135 | 2026-11-19 |  |
+| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,150 | 2026-11-19 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [home-assistant/apps](../repos/home-assistant/apps.md) | ⭐ 2,281 | 2026-11-19 | :toolbox: The official Apps repository for Home Assistant |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../repos/Ryze-AI-Adgent/open-seo-mcp-claude-skills.md) | ⭐ 11,646 | 2026-12-06 | Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
 
 
 ---
@@ -89,7 +89,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
-| [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 110,960 | 2026-10-27 | 1 |
+| [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
 | [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,317 | 2026-08-01 | 78 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
@@ -100,7 +100,7 @@
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,463 | 2026-08-20 | 17 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | ⭐ 33,123 | 2026-08-02 | 22 |
-| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,961 | 2026-09-02 | 22 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,980 | 2026-09-02 | 23 |
 | [mbadolato/iTerm2-Color-Schemes](../repos/mbadolato/iTerm2-Color-Schemes.md) | ⭐ 27,102 | 2026-08-02 | 1 |
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,929 | 2026-08-04 | 19 |
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
@@ -117,11 +117,11 @@
 |------------|---------------|-------|------------|-----------|
 | [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 78 | ⭐ 96,317 | 2026-08-01 | 2026-12-11 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 31 | ⭐ 2,402 | 2026-08-01 | 2026-12-08 |
+| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 31 | ⭐ 9,560 | 2026-08-12 | 2026-12-12 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 30 | ⭐ 3,591 | 2026-08-05 | 2026-12-03 |
-| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 30 | ⭐ 9,519 | 2026-08-12 | 2026-12-11 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 28 | ⭐ 13,012 | 2026-08-04 | 2026-12-09 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | 23 | ⭐ 29,980 | 2026-09-02 | 2026-12-12 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
-| [233boy/v2ray](../repos/233boy/v2ray.md) | 22 | ⭐ 29,961 | 2026-09-02 | 2026-12-05 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | 21 | ⭐ 48,466 | 2026-08-29 | 2026-12-11 |
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | 19 | ⭐ 26,929 | 2026-08-04 | 2026-12-11 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:02.034Z*
+*Last updated: 2026-12-12T21:01:06.207Z*

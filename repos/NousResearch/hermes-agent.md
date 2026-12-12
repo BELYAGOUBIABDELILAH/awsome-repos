@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Other |
-| **Stars** | ⭐ 270,150 |
-| **Forks** | 🍴 61,692 |
-| **Trending Days** | 18 |
+| **Stars** | ⭐ 271,058 |
+| **Forks** | 🍴 62,171 |
+| **Trending Days** | 19 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 10, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -51,11 +51,12 @@
 **Sep 5, 2026** — Rank #4 (+573 ⭐)  
 **Sep 6, 2026** — Rank #4 (+520 ⭐)  
 **Dec 10, 2026** — Rank #5 (+376 ⭐)  
+**Dec 12, 2026** — Rank #9 (+336 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 18
+- **Trending Days**: 19
 - **Longest Streak**: 6 days
 
 ---
@@ -78,7 +79,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 270,150+ stars, strong contributor base |
+| **Community** | Very Active | 271,058+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -99,5 +100,5 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:03.854Z*  
-*Data from 18 trending reports*
+*Last updated: 2026-12-12T21:01:08.491Z*  
+*Data from 19 trending reports*

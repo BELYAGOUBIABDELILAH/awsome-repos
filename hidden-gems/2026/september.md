@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 124
+**Gems Found**: 113
 
 ---
 
@@ -59,7 +59,7 @@
 |---|---|
 | ⭐ **Stars** | 8,197 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 80/100 |
+| 🏆 **Gem Score** | 79/100 |
 | 📈 **Trending Days** | 8 |
 | 📅 **First Seen** | Aug 14, 2026 |
 
@@ -179,7 +179,7 @@
 |---|---|
 | ⭐ **Stars** | 4,884 |
 | 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 74/100 |
+| 🏆 **Gem Score** | 73/100 |
 | 📈 **Trending Days** | 3 |
 | 📅 **First Seen** | Sep 6, 2026 |
 
@@ -211,27 +211,7 @@
 
 ---
 
-### 11. [raine&#x2F;workmux](../../repos/raine/workmux.md)
-
-**git worktrees + tmux windows for zero-friction parallel dev**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,581 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 72/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Sep 1, 2026 |
-
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 4 times • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/raine/workmux.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;raine&#x2F;workmux)
-
----
-
-### 12. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 11. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
 
 **Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
 
@@ -248,6 +228,26 @@
 **Best for**: 
 
 [View Passport](../../repos/embabel/embabel-agent.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;embabel&#x2F;embabel-agent)
+
+---
+
+### 12. [raine&#x2F;workmux](../../repos/raine/workmux.md)
+
+**git worktrees + tmux windows for zero-friction parallel dev**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,581 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 71/100 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Sep 1, 2026 |
+
+**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 4 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/raine/workmux.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;raine&#x2F;workmux)
 
 ---
 
@@ -291,27 +291,7 @@
 
 ---
 
-### 15. [timhartmann7&#x2F;omnyssh](../../repos/timhartmann7/omnyssh.md)
-
-**Fast, open-source SSH client and server manager for macOS, Windows and Linux. Desktop GUI and terminal TUI with a live metrics dashboard, tabbed terminal, SFTP file manager, port forwarding, one-click SSH keys and snippets. Built in Rust.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,068 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 71/100 |
-| 📈 **Trending Days** | 1 |
-| 📅 **First Seen** | Sep 29, 2026 |
-
-**Why it's a gem**: High growth velocity (+114 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/timhartmann7/omnyssh.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;timhartmann7&#x2F;omnyssh)
-
----
-
-### 16. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
+### 15. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
 
 **洛雪音乐源**
 
@@ -331,6 +311,26 @@
 
 ---
 
+### 16. [timhartmann7&#x2F;omnyssh](../../repos/timhartmann7/omnyssh.md)
+
+**Fast, open-source SSH client and server manager for macOS, Windows and Linux. Desktop GUI and terminal TUI with a live metrics dashboard, tabbed terminal, SFTP file manager, port forwarding, one-click SSH keys and snippets. Built in Rust.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,068 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 70/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 29, 2026 |
+
+**Why it's a gem**: High growth velocity (+114 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/timhartmann7/omnyssh.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;timhartmann7&#x2F;omnyssh)
+
+---
+
 ### 17. [Tencent&#x2F;BrowserSkill](../../repos/Tencent/BrowserSkill.md)
 
 **Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.**
@@ -339,7 +339,7 @@
 |---|---|
 | ⭐ **Stars** | 6,026 |
 | 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 70/100 |
+| 🏆 **Gem Score** | 69/100 |
 | 📈 **Trending Days** | 3 |
 | 📅 **First Seen** | Aug 27, 2026 |
 
@@ -351,47 +351,7 @@
 
 ---
 
-### 18. [jihe520&#x2F;MathModelAgent](../../repos/jihe520/MathModelAgent.md)
-
-**🤖📐专为数学建模设计的 Agent &amp; skills ,自动完成数学建模，生成一份完整的可以直接提交的论文。 An Agent Designed for Mathematical Modeling ,Automatically complete mathmodel and generate a complete paper ready for submission.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,328 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 70/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 4, 2026 |
-
-**Why it's a gem**: High growth velocity (+370 stars&#x2F;day) • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/jihe520/MathModelAgent.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;jihe520&#x2F;MathModelAgent)
-
----
-
-### 19. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
-
-**HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 6,077 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 69/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 20, 2026 |
-
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/HelixDB/helix-db.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;HelixDB&#x2F;helix-db)
-
----
-
-### 20. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
+### 18. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
 
 **An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
 
@@ -411,6 +371,46 @@
 
 ---
 
+### 19. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
+
+**Achieve state of the art inference performance with modern accelerators on Kubernetes**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,651 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 68/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Aug 1, 2026 |
+
+**Why it's a gem**: Trending 14 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/llm-d/llm-d.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;llm-d&#x2F;llm-d)
+
+---
+
+### 20. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
+
+**HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 6,077 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 68/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 20, 2026 |
+
+**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/HelixDB/helix-db.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;HelixDB&#x2F;helix-db)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-11T21:01:09.822Z*  
+*Generated: 2026-12-12T21:01:13.859Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

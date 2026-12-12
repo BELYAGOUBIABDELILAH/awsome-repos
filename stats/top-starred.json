@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:01:10.020Z",
+  "generated_at": "2026-12-12T21:01:14.055Z",
   "total_count": 100,
   "repositories": [
     {
@@ -67,10 +67,10 @@
       "full_name": "NousResearch/hermes-agent",
       "owner": "NousResearch",
       "name": "hermes-agent",
-      "stars": 270150,
+      "stars": 271058,
       "language": "Python",
       "first_seen": "2026-08-01",
-      "trending_days": 18
+      "trending_days": 19
     },
     {
       "rank": 8,
@@ -134,6 +134,16 @@
     },
     {
       "rank": 14,
+      "full_name": "ossu/computer-science",
+      "owner": "ossu",
+      "name": "computer-science",
+      "stars": 213027,
+      "language": "HTML",
+      "first_seen": "2026-08-03",
+      "trending_days": 41
+    },
+    {
+      "rank": 15,
       "full_name": "vuejs/vue",
       "owner": "vuejs",
       "name": "vue",
@@ -141,16 +151,6 @@
       "language": "TypeScript",
       "first_seen": "2026-08-04",
       "trending_days": 2
-    },
-    {
-      "rank": 15,
-      "full_name": "ossu/computer-science",
-      "owner": "ossu",
-      "name": "computer-science",
-      "stars": 212193,
-      "language": "HTML",
-      "first_seen": "2026-08-03",
-      "trending_days": 40
     },
     {
       "rank": 16,
@@ -277,10 +277,10 @@
       "full_name": "anthropics/claude-code",
       "owner": "anthropics",
       "name": "claude-code",
-      "stars": 159000,
+      "stars": 159076,
       "language": "TypeScript",
       "first_seen": "2026-08-07",
-      "trending_days": 23
+      "trending_days": 24
     },
     {
       "rank": 29,
@@ -497,20 +497,20 @@
       "full_name": "addyosmani/agent-skills",
       "owner": "addyosmani",
       "name": "agent-skills",
-      "stars": 124199,
+      "stars": 124356,
       "language": "JavaScript",
       "first_seen": "2026-08-05",
-      "trending_days": 42
+      "trending_days": 43
     },
     {
       "rank": 51,
       "full_name": "electron/electron",
       "owner": "electron",
       "name": "electron",
-      "stars": 123622,
+      "stars": 124329,
       "language": "C++",
       "first_seen": "2026-08-01",
-      "trending_days": 7
+      "trending_days": 8
     },
     {
       "rank": 52,
@@ -614,6 +614,16 @@
     },
     {
       "rank": 62,
+      "full_name": "papers-we-love/papers-we-love",
+      "owner": "papers-we-love",
+      "name": "papers-we-love",
+      "stars": 112332,
+      "language": "Shell",
+      "first_seen": "2026-10-27",
+      "trending_days": 2
+    },
+    {
+      "rank": 63,
       "full_name": "pbakaus/impeccable",
       "owner": "pbakaus",
       "name": "impeccable",
@@ -623,7 +633,7 @@
       "trending_days": 30
     },
     {
-      "rank": 63,
+      "rank": 64,
       "full_name": "microsoft/TypeScript",
       "owner": "microsoft",
       "name": "TypeScript",
@@ -631,16 +641,6 @@
       "language": "Go",
       "first_seen": "2026-08-15",
       "trending_days": 14
-    },
-    {
-      "rank": 64,
-      "full_name": "papers-we-love/papers-we-love",
-      "owner": "papers-we-love",
-      "name": "papers-we-love",
-      "stars": 110960,
-      "language": "Shell",
-      "first_seen": "2026-10-27",
-      "trending_days": 1
     },
     {
       "rank": 65,
@@ -747,10 +747,10 @@
       "full_name": "localsend/localsend",
       "owner": "localsend",
       "name": "localsend",
-      "stars": 103364,
+      "stars": 103527,
       "language": "Dart",
       "first_seen": "2026-08-02",
-      "trending_days": 62
+      "trending_days": 63
     },
     {
       "rank": 76,
@@ -767,20 +767,20 @@
       "full_name": "NationalSecurityAgency/ghidra",
       "owner": "NationalSecurityAgency",
       "name": "ghidra",
-      "stars": 102317,
+      "stars": 102862,
       "language": "Java",
       "first_seen": "2026-08-03",
-      "trending_days": 34
+      "trending_days": 35
     },
     {
       "rank": 78,
       "full_name": "karpathy/autoresearch",
       "owner": "karpathy",
       "name": "autoresearch",
-      "stars": 101501,
+      "stars": 102107,
       "language": "Python",
       "first_seen": "2026-12-05",
-      "trending_days": 2
+      "trending_days": 3
     },
     {
       "rank": 79,
@@ -917,10 +917,10 @@
       "full_name": "koala73/worldmonitor",
       "owner": "koala73",
       "name": "worldmonitor",
-      "stars": 92862,
+      "stars": 93440,
       "language": "TypeScript",
       "first_seen": "2026-08-28",
-      "trending_days": 13
+      "trending_days": 14
     },
     {
       "rank": 93,

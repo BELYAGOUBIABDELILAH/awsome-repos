@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | BSD-2-Clause |
-| **Stars** | ⭐ 9,998 |
-| **Forks** | 🍴 350 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 10,870 |
+| **Forks** | 🍴 380 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 8, 2026 |
-| **Last Seen** | Nov 4, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Go or idp*
+*Similar: Check repositories in Go or authentication*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`idp`](../../topics/idp.md) [`oidc`](../../topics/oidc.md) [`passkeys`](../../topics/passkeys.md) [`self-hosted`](../../topics/self-hosted.md) 
+[`authentication`](../../topics/authentication.md) [`authorization`](../../topics/authorization.md) [`idp`](../../topics/idp.md) [`oauth2`](../../topics/oauth2.md) [`oidc`](../../topics/oidc.md) [`passkeys`](../../topics/passkeys.md) [`security`](../../topics/security.md) [`self-hosted`](../../topics/self-hosted.md) 
 
 ### Curated Categories
-`Systems Programming` 
+`Cybersecurity` `Systems Programming` 
 
 ---
 
@@ -69,10 +69,10 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
-| **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Growing | Emerging community |
+| **Maturity** | Stable | Mature with proven track record |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 65&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-11T21:01:05.579Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-12T21:01:10.120Z*  
+*Data from 5 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 206
+- **Total Repositories**: 208
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,37 +16,37 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frappe/crm](../repos/frappe/crm.md) | ⭐ 4,120 | 2026-08-01 | 72 |
+| [is-a-dev/register](../repos/is-a-dev/register.md) | ⭐ 12,111 | 2026-08-03 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [projectdiscovery/nuclei-templates](../repos/projectdiscovery/nuclei-templates.md) | ⭐ 13,536 | 2026-08-04 | 8 |
+| [projectdiscovery/nuclei-templates](../repos/projectdiscovery/nuclei-templates.md) | ⭐ 13,542 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 124,199 | 2026-08-05 | 42 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 124,356 | 2026-08-05 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [citrolabs/ego-lite](../repos/citrolabs/ego-lite.md) | ⭐ 27,468 | 2026-08-14 | 13 |
+| [github/awesome-copilot](../repos/github/awesome-copilot.md) | ⭐ 42,073 | 2026-08-14 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 85,027 | 2026-08-28 | 20 |
+| [liyupi/ai-guide](../repos/liyupi/ai-guide.md) | ⭐ 22,848 | 2026-08-19 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenWhispr/openwhispr](../repos/OpenWhispr/openwhispr.md) | ⭐ 13,104 | 2026-08-29 | 12 |
+| [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 86,190 | 2026-08-28 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tiagozip/cap](../repos/tiagozip/cap.md) | ⭐ 8,694 | 2026-09-29 | 4 |
+| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,279 | 2026-12-11 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,252 | 2026-12-11 | 1 |
+| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 585 | 2026-12-12 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [piotrmocko/mzd-v74-tweaks](../repos/piotrmocko/mzd-v74-tweaks.md) | ⭐ 53 | 2026-12-12 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [PavelDoGreat/WebGL-Fluid-Simulation](../repos/PavelDoGreat/WebGL-Fluid-Simulation.md) | ⭐ 16,835 | 2026-11-12 | Play with fluids in your browser (works even on mobile) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [GoogleChrome/lighthouse](../repos/GoogleChrome/lighthouse.md) | ⭐ 31,089 | 2026-11-14 | Automated auditing, performance metrics, and best practices for the web. |
@@ -74,6 +74,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [qqxpee/antigravity2-cn](../repos/qqxpee/antigravity2-cn.md) | ⭐ 2,467 | 2026-11-25 | 🚀 Antigravity 2.0 Chinese Localization Suite &amp; Injector. 专为 2.0 新版 Electron 架构量身定制的零依赖中文汉化包。基于 A... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Parcha-ai/agentrun](../repos/Parcha-ai/agentrun.md) | ⭐ 1,359 | 2026-12-04 | AgentRun is an open-source agent operating system that supercharges your agents. It adds self-imp... |
 
 
 ---
@@ -87,12 +90,12 @@
 | [Snailclimb/JavaGuide](../repos/Snailclimb/JavaGuide.md) | ⭐ 158,907 | 2026-08-06 | 4 |
 | [airbnb/javascript](../repos/airbnb/javascript.md) | ⭐ 148,139 | 2026-08-12 | 2 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 143,756 | 2026-07-30 | 15 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 124,199 | 2026-08-05 | 42 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 124,356 | 2026-08-05 | 43 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 106,818 | 2026-08-04 | 26 |
 | [react/create-react-app](../repos/react/create-react-app.md) | ⭐ 103,296 | 2026-08-06 | 1 |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft/Web-Dev-For-Beginners.md) | ⭐ 97,290 | 2026-08-06 | 4 |
 | [ryanmcdermott/clean-code-javascript](../repos/ryanmcdermott/clean-code-javascript.md) | ⭐ 94,755 | 2026-08-04 | 1 |
-| [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 85,027 | 2026-08-28 | 20 |
+| [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 86,190 | 2026-08-28 | 21 |
 | [FortAwesome/Font-Awesome](../repos/FortAwesome/Font-Awesome.md) | ⭐ 77,000 | 2026-08-09 | 2 |
 | [byoungd/up](../repos/byoungd/up.md) | ⭐ 70,623 | 2026-08-01 | 22 |
 | [expressjs/express](../repos/expressjs/express.md) | ⭐ 69,675 | 2026-08-04 | 5 |
@@ -110,15 +113,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [frappe/crm](../repos/frappe/crm.md) | 72 | ⭐ 4,120 | 2026-08-01 | 2026-12-11 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 42 | ⭐ 124,199 | 2026-08-05 | 2026-12-11 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 43 | ⭐ 124,356 | 2026-08-05 | 2026-12-12 |
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | 26 | ⭐ 106,818 | 2026-08-04 | 2026-12-09 |
 | [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | 25 | ⭐ 35,669 | 2026-08-02 | 2026-12-03 |
 | [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | 24 | ⭐ 35,413 | 2026-08-19 | 2026-12-03 |
 | [byoungd/up](../repos/byoungd/up.md) | 22 | ⭐ 70,623 | 2026-08-01 | 2026-11-16 |
+| [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | 21 | ⭐ 86,190 | 2026-08-28 | 2026-12-12 |
 | [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | 20 | ⭐ 38,103 | 2026-08-08 | 2026-12-07 |
-| [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | 20 | ⭐ 85,027 | 2026-08-28 | 2026-12-11 |
 
 ---
 
@@ -227,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.989Z*
+*Last updated: 2026-12-12T21:01:06.159Z*

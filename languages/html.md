@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 132
+- **Total Repositories**: 133
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-04
+- **Last Updated**: 2026-12-12
 
 ---
 
@@ -16,22 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,829 | 2026-08-01 | 40 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,027 | 2026-08-03 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | ⭐ 6,341 | 2026-08-05 | 22 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 10,282 | 2026-08-19 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [whatwg/html](../repos/whatwg/html.md) | ⭐ 9,479 | 2026-08-05 | 2 |
+| [CoolDude2349/Offline-HTML-Games-Pack](../repos/CoolDude2349/Offline-HTML-Games-Pack.md) | ⭐ 321 | 2026-09-29 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,329 | 2026-08-08 | 21 |
+| [dequelabs/axe-core](../repos/dequelabs/axe-core.md) | ⭐ 8,013 | 2026-10-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dequelabs/axe-core](../repos/dequelabs/axe-core.md) | ⭐ 8,008 | 2026-10-03 | 7 |
+| [EricTechPro/super-board](../repos/EricTechPro/super-board.md) | ⭐ 822 | 2026-10-09 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 165 | 2026-11-13 | 2 |
+| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 977 | 2026-10-25 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [alshedivat/al-folio](../repos/alshedivat/al-folio.md) | ⭐ 16,426 | 2026-11-04 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 165 | 2026-11-13 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 47 | 2026-12-04 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Vxtzq/CrowdGPT](../repos/Vxtzq/CrowdGPT.md) | ⭐ 641 | 2026-12-12 | 1 |
 
 
 ---
@@ -64,7 +76,7 @@
 | [jasonku09/grill-with-ui](../repos/jasonku09/grill-with-ui.md) | ⭐ 546 | 2026-12-04 | Agent-agnostic skill: run a grilling design interview on a local browser page instead of the term... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 43 | 2026-12-04 | Geometry Dash Webport. Play directly in your browser without installing the original game. Offlin... |
+| [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 47 | 2026-12-04 | Geometry Dash Webport. Play directly in your browser without installing the original game. Offlin... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,065 | 2026-12-06 | FOSSology is an open source license compliance software system and toolkit.  As a toolkit you can... |
@@ -76,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 212,193 | 2026-08-03 | 40 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,027 | 2026-08-03 | 41 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,329 | 2026-08-08 | 21 |
 | [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,982 | 2026-11-13 | 6 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 76,773 | 2026-08-19 | 10 |
@@ -103,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
+| [ossu/computer-science](../repos/ossu/computer-science.md) | 41 | ⭐ 213,027 | 2026-08-03 | 2026-12-12 |
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 40 | ⭐ 69,829 | 2026-08-01 | 2026-12-11 |
-| [ossu/computer-science](../repos/ossu/computer-science.md) | 40 | ⭐ 212,193 | 2026-08-03 | 2026-12-04 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 22 | ⭐ 6,341 | 2026-08-05 | 2026-12-11 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 21 | ⭐ 145,329 | 2026-08-08 | 2026-12-11 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | 21 | ⭐ 10,282 | 2026-08-19 | 2026-12-12 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | 20 | ⭐ 30,881 | 2026-08-04 | 2026-12-04 |
-| [MengTo/Skills](../repos/MengTo/Skills.md) | 20 | ⭐ 9,889 | 2026-08-19 | 2026-12-09 |
 | [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 18 | ⭐ 10,131 | 2026-08-01 | 2026-11-07 |
 
 ---
@@ -221,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:01.980Z*
+*Last updated: 2026-12-12T21:01:06.150Z*

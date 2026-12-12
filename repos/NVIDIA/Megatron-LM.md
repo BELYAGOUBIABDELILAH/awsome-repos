@@ -1,6 +1,6 @@
 # NVIDIA&#x2F;Megatron-LM
 
-> Ongoing research training transformer models at scale
+> Framework for distributed pre-training and post-training of generative AI models.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;NVIDIA&#x2F;Megatron-LM) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Other |
-| **Stars** | ⭐ 17,840 |
-| **Forks** | 🍴 4,488 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 18,706 |
+| **Forks** | 🍴 5,071 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 25, 2026 |
-| **Last Seen** | Sep 10, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Python or large-language-models*
+*Similar: Check repositories in Python or distributed-training*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`large-language-models`](../../topics/large-language-models.md) [`model-para`](../../topics/model-para.md) [`transformers`](../../topics/transformers.md) 
+[`distributed-training`](../../topics/distributed-training.md) [`generative-ai`](../../topics/generative-ai.md) [`large-language-models`](../../topics/large-language-models.md) [`mixture-of-experts`](../../topics/mixture-of-experts.md) [`model-parallelism`](../../topics/model-parallelism.md) [`multimodal`](../../topics/multimodal.md) [`reinforcement-learning`](../../topics/reinforcement-learning.md) [`transformers`](../../topics/transformers.md) [`vision-language-model`](../../topics/vision-language-model.md) 
 
 ### Curated Categories
-`Large Language Models` 
+`Artificial Intelligence` `Large Language Models` `Generative AI` `Systems Programming` `Education &amp; Learning` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-11T21:01:06.988Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-12T21:01:11.138Z*  
+*Data from 4 trending reports*

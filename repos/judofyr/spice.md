@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Zig |
 | **License** | 0BSD |
-| **Stars** | ⭐ 986 |
-| **Forks** | 🍴 26 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 991 |
+| **Forks** | 🍴 27 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 5, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-11T21:01:09.409Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-12T21:01:13.459Z*  
+*Data from 3 trending reports*

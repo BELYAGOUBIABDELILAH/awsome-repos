@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | Other |
-| **Stars** | ⭐ 79,488 |
-| **Forks** | 🍴 26,257 |
-| **Trending Days** | 33 |
+| **Stars** | ⭐ 79,489 |
+| **Forks** | 🍴 26,227 |
+| **Trending Days** | 34 |
 | **Peak Rank** | #9 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 11, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -50,8 +50,8 @@
 ### Highlights
 
 - **Peak Rank**: #9
-- **Trending Days**: 33
-- **Longest Streak**: 5 days
+- **Trending Days**: 34
+- **Longest Streak**: 6 days
 
 ---
 
@@ -73,7 +73,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Good | Well-maintained documentation |
-| **Community** | Very Active | 79,488+ stars, strong contributor base |
+| **Community** | Very Active | 79,489+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-11T21:01:04.411Z*  
-*Data from 33 trending reports*
+*Last updated: 2026-12-12T21:01:09.030Z*  
+*Data from 34 trending reports*

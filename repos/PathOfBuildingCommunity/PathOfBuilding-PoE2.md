@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Lua |
 | **License** | Other |
-| **Stars** | ⭐ 2,081 |
-| **Forks** | 🍴 595 |
-| **Trending Days** | 40 |
-| **Peak Rank** | #12 |
+| **Stars** | ⭐ 2,178 |
+| **Forks** | 🍴 903 |
+| **Trending Days** | 41 |
+| **Peak Rank** | #5 |
 
 | **First Seen** | Aug 20, 2026 |
-| **Last Seen** | Dec 11, 2026 |
+| **Last Seen** | Dec 12, 2026 |
 
 
 ---
@@ -44,11 +44,12 @@
 ## Trending Timeline
 
 **Dec 11, 2026** — Rank #12 (+47 ⭐)  
+**Dec 12, 2026** — Rank #5 (+108 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #12
-- **Trending Days**: 40
+- **Peak Rank**: #5
+- **Trending Days**: 41
 - **Longest Streak**: 13 days
 
 ---
@@ -71,7 +72,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Active | Regular contributions and discussions |
+| **Community** | Very Active | 2,178+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -87,10 +88,10 @@
 #### Metrics
 - **Hidden Gem**: ✓ Yes
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: Peak: #12
+- **Historical Rank**: Top 5 (Peak: #5)
 
 
 ---
 
-*Last updated: 2026-12-11T21:01:06.816Z*  
-*Data from 40 trending reports*
+*Last updated: 2026-12-12T21:01:10.983Z*  
+*Data from 41 trending reports*
