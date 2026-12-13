@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | Other |
-| **Stars** | ⭐ 39,809 |
-| **Forks** | 🍴 15,093 |
-| **Trending Days** | 48 |
+| **Stars** | ⭐ 39,822 |
+| **Forks** | 🍴 15,098 |
+| **Trending Days** | 49 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 48
+- **Trending Days**: 49
 - **Longest Streak**: 9 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 39,809+ stars, strong contributor base |
+| **Community** | Very Active | 39,822+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:08.667Z*  
-*Data from 48 trending reports*
+*Last updated: 2026-12-13T21:01:06.475Z*  
+*Data from 49 trending reports*

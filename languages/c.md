@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 253
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-11-16
+- **Last Updated**: 2026-12-13
 
 ---
 
@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tr4m0ryp/tr4mpass](../repos/tr4m0ryp/tr4mpass.md) | ⭐ 1,686 | 2026-08-02 | 12 |
+| [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | ⭐ 17,201 | 2026-08-01 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/mimalloc](../repos/microsoft/mimalloc.md) | ⭐ 13,624 | 2026-08-04 | 11 |
+| [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,405 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lz4/lz4](../repos/lz4/lz4.md) | ⭐ 13,036 | 2026-08-05 | 9 |
+| [brunodev85/winlator](../repos/brunodev85/winlator.md) | ⭐ 20,528 | 2026-08-02 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pgvector/pgvector](../repos/pgvector/pgvector.md) | ⭐ 24,013 | 2026-08-12 | 29 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,352 | 2026-08-07 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CTCaer/hekate](../repos/CTCaer/hekate.md) | ⭐ 9,122 | 2026-08-16 | 9 |
+| [CTCaer/hekate](../repos/CTCaer/hekate.md) | ⭐ 9,132 | 2026-08-16 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/nuttx](../repos/apache/nuttx.md) | ⭐ 4,167 | 2026-09-13 | 6 |
+| [FreeRDP/FreeRDP](../repos/FreeRDP/FreeRDP.md) | ⭐ 14,168 | 2026-08-20 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FareedKhan-dev/kimi-k3-in-c](../repos/FareedKhan-dev/kimi-k3-in-c.md) | ⭐ 13,262 | 2026-11-04 | 8 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,231 | 2026-09-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,053 | 2026-12-04 | 6 |
+| [FareedKhan-dev/kimi-k3-in-c](../repos/FareedKhan-dev/kimi-k3-in-c.md) | ⭐ 13,295 | 2026-11-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [isod89/sloop-fm1](../repos/isod89/sloop-fm1.md) | ⭐ 1,011 | 2026-12-12 | 1 |
+| [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,200 | 2026-12-04 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,215 | 2026-12-04 | 7 |
 
 
 ---
@@ -64,10 +67,10 @@
 | [ESPARGOS/esp-sdr](../repos/ESPARGOS/esp-sdr.md) | ⭐ 1,417 | 2026-11-28 | ESP-SDR uses the undocumented raw I&#x2F;Q capture functionality of ESP32 family chips to turn them in... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,145 | 2026-12-04 | Open source SDK to build Muse gadgets |
+| [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,200 | 2026-12-04 | Open source SDK to build Muse gadgets |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,053 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,215 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [OISF/suricata](../repos/OISF/suricata.md) | ⭐ 6,987 | 2026-12-05 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Securit... |
@@ -85,13 +88,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 154,980 | 2026-08-07 | 20 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,352 | 2026-08-07 | 21 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | ⭐ 140,879 | 2026-08-01 | 26 |
 | [ventoy/Ventoy](../repos/ventoy/Ventoy.md) | ⭐ 81,596 | 2026-08-24 | 7 |
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | 2026-08-02 | 22 |
 | [redis/redis](../repos/redis/redis.md) | ⭐ 78,057 | 2026-08-04 | 15 |
 | [git/git](../repos/git/git.md) | ⭐ 64,639 | 2026-08-05 | 11 |
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 55,636 | 2026-09-01 | 31 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,231 | 2026-09-01 | 32 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | ⭐ 49,861 | 2026-08-07 | 29 |
 | [php/php-src](../repos/php/php-src.md) | ⭐ 41,904 | 2026-08-01 | 30 |
 | [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,613 | 2026-08-08 | 6 |
@@ -103,7 +106,7 @@
 | [kingToolbox/WindTerm](../repos/kingToolbox/WindTerm.md) | ⭐ 32,509 | 2026-08-01 | 6 |
 | [lizongying/my-tv](../repos/lizongying/my-tv.md) | ⭐ 31,960 | 2026-08-17 | 2 |
 | [coolsnowwolf/lede](../repos/coolsnowwolf/lede.md) | ⭐ 31,611 | 2026-08-16 | 3 |
-| [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,028 | 2026-08-02 | 16 |
+| [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,405 | 2026-08-02 | 17 |
 | [openwrt/openwrt](../repos/openwrt/openwrt.md) | ⭐ 29,569 | 2026-08-09 | 17 |
 
 ---
@@ -114,13 +117,13 @@
 |------------|---------------|-------|------------|-----------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 | ⭐ 18,174 | 2026-08-01 | 2026-12-03 |
 | [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 49 | ⭐ 17,320 | 2026-08-06 | 2026-12-11 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | 32 | ⭐ 56,231 | 2026-09-01 | 2026-12-13 |
 | [madler/zlib](../repos/madler/zlib.md) | 31 | ⭐ 7,372 | 2026-08-07 | 2026-12-11 |
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | 31 | ⭐ 55,636 | 2026-09-01 | 2026-12-09 |
 | [php/php-src](../repos/php/php-src.md) | 30 | ⭐ 41,904 | 2026-08-01 | 2026-12-09 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | 29 | ⭐ 49,861 | 2026-08-07 | 2026-12-09 |
 | [pgvector/pgvector](../repos/pgvector/pgvector.md) | 29 | ⭐ 24,013 | 2026-08-12 | 2026-12-12 |
+| [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | 27 | ⭐ 17,201 | 2026-08-01 | 2026-12-13 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | 26 | ⭐ 140,879 | 2026-08-01 | 2026-11-11 |
-| [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | 26 | ⭐ 17,127 | 2026-08-01 | 2026-12-03 |
 | [espressif/esp-idf](../repos/espressif/esp-idf.md) | 25 | ⭐ 19,668 | 2026-08-12 | 2026-12-03 |
 
 ---
@@ -230,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.106Z*
+*Last updated: 2026-12-13T21:01:04.867Z*

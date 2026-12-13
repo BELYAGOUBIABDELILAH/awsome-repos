@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 361
+- **Total Repositories**: 363
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EveryInc/compound-engineering-plugin](../repos/EveryInc/compound-engineering-plugin.md) | ⭐ 26,433 | 2026-08-04 | 9 |
+| [KnockOutEZ/wigolo](../repos/KnockOutEZ/wigolo.md) | ⭐ 5,619 | 2026-08-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 159,076 | 2026-08-07 | 24 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 65,238 | 2026-08-07 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 93,440 | 2026-08-28 | 14 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 101,856 | 2026-08-08 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [awslabs/aidlc-workflows](../repos/awslabs/aidlc-workflows.md) | ⭐ 6,528 | 2026-09-03 | 6 |
+| [bookorbit/bookorbit](../repos/bookorbit/bookorbit.md) | ⭐ 7,856 | 2026-08-20 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenCTI-Platform/opencti](../repos/OpenCTI-Platform/opencti.md) | ⭐ 10,567 | 2026-09-29 | 3 |
+| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 94,070 | 2026-08-28 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [genspark-ai/genoffice](../repos/genspark-ai/genoffice.md) | ⭐ 14,606 | 2026-10-22 | 6 |
+| [KeygraphHQ/shannon](../repos/KeygraphHQ/shannon.md) | ⭐ 53,321 | 2026-09-02 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CopilotKit/OpenBot](../repos/CopilotKit/OpenBot.md) | ⭐ 15,474 | 2026-10-22 | 6 |
+| [Crosstalk-Solutions/project-nomad](../repos/Crosstalk-Solutions/project-nomad.md) | ⭐ 45,483 | 2026-09-14 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) | ⭐ 19,021 | 2026-11-13 | 3 |
+| [CopilotKit/OpenBot](../repos/CopilotKit/OpenBot.md) | ⭐ 15,704 | 2026-10-22 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BytePioneer-AI/codex-host](../repos/BytePioneer-AI/codex-host.md) | ⭐ 4,060 | 2026-12-09 | 2 |
+| [CNCKitchen/ScanRuler](../repos/CNCKitchen/ScanRuler.md) | ⭐ 1,375 | 2026-11-02 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MiniMax-AI/minimax-code](../repos/MiniMax-AI/minimax-code.md) | ⭐ 3,469 | 2026-12-10 | 3 |
+| [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) | ⭐ 19,037 | 2026-11-13 | 4 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) | ⭐ 19,021 | 2026-11-13 | Universal provider proxy for OpenAI Codex &amp; Claude Code — use any LLM (Claude, Gemini, Grok, Deep... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [totec448-spec/chat-on-steroids](../repos/totec448-spec/chat-on-steroids.md) | ⭐ 5,184 | 2026-11-14 | Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact &amp; Resume... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [bendlang/bend](../repos/bendlang/bend.md) | ⭐ 26,164 | 2026-11-19 | Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https:&#x2F;&#x2F;bend-lang.... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [visgl/deck.gl](../repos/visgl/deck.gl.md) | ⭐ 14,860 | 2026-11-19 | WebGL2 powered visualization framework |
 
 
 ---
@@ -104,10 +104,10 @@
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 118,331 | 2026-08-17 | 5 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 110,330 | 2026-08-02 | 11 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 101,856 | 2026-08-08 | 24 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,442 | 2026-08-04 | 9 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | 2026-10-15 | 2 |
 | [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) | ⭐ 98,649 | 2026-08-04 | 6 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 96,917 | 2026-08-01 | 22 |
 
 ---
 
@@ -122,9 +122,9 @@
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 24 | ⭐ 159,076 | 2026-08-07 | 2026-12-12 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 24 | ⭐ 101,856 | 2026-08-08 | 2026-12-13 |
 | [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 24 | ⭐ 84,028 | 2026-08-10 | 2026-12-10 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 23 | ⭐ 74,642 | 2026-08-08 | 2026-10-28 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 22 | ⭐ 96,917 | 2026-08-01 | 2026-12-11 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 23 | ⭐ 65,238 | 2026-08-07 | 2026-12-13 |
 
 ---
 
@@ -195,7 +195,7 @@
 - [earendil-works/pi](../repos/earendil-works/pi.md) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 - [deepcoldy/botmux](../repos/deepcoldy/botmux.md) - Bridge Feishu&#x2F;Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every...
 - [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) - TradingAgents: Towards Agentic Finance Research
-- [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) - Write HTML. Render video. Built for agents.
+- [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Co...
 - [remnawave/panel](../repos/remnawave/panel.md) - A powerful proxy management tool, built on top of Xray-core, with a focus on simplicity and ease ...
 - [jordanrendric/claude-video-vision](../repos/jordanrendric/claude-video-vision.md) - Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction...
 - [github/docs](../repos/github/docs.md) - The open-source repo for docs.github.com
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.215Z*
+*Last updated: 2026-12-13T21:01:04.942Z*

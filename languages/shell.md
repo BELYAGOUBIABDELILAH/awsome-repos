@@ -16,34 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jqssun/android-titanium-browser](../repos/jqssun/android-titanium-browser.md) | ⭐ 3,433 | 2026-08-02 | 15 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,323 | 2026-08-01 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [super-linter/super-linter](../repos/super-linter/super-linter.md) | ⭐ 10,701 | 2026-08-04 | 5 |
+| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,451 | 2026-08-02 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | ⭐ 9,560 | 2026-08-12 | 31 |
+| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | ⭐ 10,445 | 2026-08-03 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bioconda/bioconda-recipes](../repos/bioconda/bioconda-recipes.md) | ⭐ 1,892 | 2026-08-25 | 8 |
+| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,045 | 2026-08-04 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,980 | 2026-09-02 | 23 |
+| [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,675 | 2026-08-07 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hq450/fancyss](../repos/hq450/fancyss.md) | ⭐ 13,866 | 2026-09-06 | 4 |
+| [addyosmani/web-quality-skills](../repos/addyosmani/web-quality-skills.md) | ⭐ 3,275 | 2026-09-24 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [addyosmani/web-quality-skills](../repos/addyosmani/web-quality-skills.md) | ⭐ 3,263 | 2026-09-24 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [aquasecurity/trivy-action](../repos/aquasecurity/trivy-action.md) | ⭐ 1,493 | 2026-10-06 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,150 | 2026-11-19 | 16 |
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,161 | 2026-10-11 | 14 |
 
 
 ---
@@ -90,13 +81,13 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,317 | 2026-08-01 | 78 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,323 | 2026-08-01 | 79 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
 | [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,542 | 2026-08-06 | 17 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,466 | 2026-08-29 | 21 |
-| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,042 | 2026-08-04 | 17 |
+| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,045 | 2026-08-04 | 18 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,463 | 2026-08-20 | 17 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | ⭐ 33,123 | 2026-08-02 | 22 |
@@ -104,7 +95,7 @@
 | [mbadolato/iTerm2-Color-Schemes](../repos/mbadolato/iTerm2-Color-Schemes.md) | ⭐ 27,102 | 2026-08-02 | 1 |
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,929 | 2026-08-04 | 19 |
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
-| [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,613 | 2026-08-07 | 13 |
+| [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,675 | 2026-08-07 | 14 |
 | [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,085 | 2026-08-02 | 6 |
 | [lewagon/dotfiles](../repos/lewagon/dotfiles.md) | ⭐ 21,783 | 2026-08-25 | 1 |
 | [agarrharr/awesome-cli-apps](../repos/agarrharr/awesome-cli-apps.md) | ⭐ 20,681 | 2026-11-04 | 2 |
@@ -115,7 +106,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 78 | ⭐ 96,317 | 2026-08-01 | 2026-12-11 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 79 | ⭐ 96,323 | 2026-08-01 | 2026-12-13 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 31 | ⭐ 2,402 | 2026-08-01 | 2026-12-08 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 31 | ⭐ 9,560 | 2026-08-12 | 2026-12-12 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 30 | ⭐ 3,591 | 2026-08-05 | 2026-12-03 |
@@ -233,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.207Z*
+*Last updated: 2026-12-13T21:01:04.937Z*

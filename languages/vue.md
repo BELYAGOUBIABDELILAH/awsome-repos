@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,686 | 2026-08-01 | 54 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,699 | 2026-08-01 | 55 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 485 | 2026-08-02 | 59 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 488 | 2026-08-02 | 60 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cfw-guide/ios.cfw.guide](../repos/cfw-guide/ios.cfw.guide.md) | ⭐ 796 | 2026-08-02 | 7 |
+| [vuejs/docs](../repos/vuejs/docs.md) | ⭐ 3,245 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | ⭐ 6,054 | 2026-08-07 | 43 |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,248 | 2026-08-02 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yangzongzhuan/RuoYi-Vue3](../repos/yangzongzhuan/RuoYi-Vue3.md) | ⭐ 6,821 | 2026-08-12 | 12 |
+| [OpenListTeam/OpenList-Desktop](../repos/OpenListTeam/OpenList-Desktop.md) | ⭐ 1,627 | 2026-08-14 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hefengxian/my-ielts](../repos/hefengxian/my-ielts.md) | ⭐ 4,577 | 2026-08-19 | 37 |
+| [hefengxian/my-ielts](../repos/hefengxian/my-ielts.md) | ⭐ 4,585 | 2026-08-19 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tiny-craft/tiny-rdm](../repos/tiny-craft/tiny-rdm.md) | ⭐ 13,192 | 2026-08-20 | 7 |
+| [tiny-craft/tiny-rdm](../repos/tiny-craft/tiny-rdm.md) | ⭐ 13,193 | 2026-08-20 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wu529778790/panhub.shenzjd.com](../repos/wu529778790/panhub.shenzjd.com.md) | ⭐ 1,930 | 2026-09-12 | 17 |
+| [wrapper-offline/wrapper-offline](../repos/wrapper-offline/wrapper-offline.md) | ⭐ 317 | 2026-09-06 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,438 | 2026-10-06 | 45 |
+| [ruxailab/RUXAILAB](../repos/ruxailab/RUXAILAB.md) | ⭐ 199 | 2026-09-07 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DavidHDev/vue-bits](../repos/DavidHDev/vue-bits.md) | ⭐ 4,713 | 2026-12-10 | 2 |
+| [wu529778790/panhub.shenzjd.com](../repos/wu529778790/panhub.shenzjd.com.md) | ⭐ 1,937 | 2026-09-12 | 18 |
 
 
 ---
@@ -74,15 +74,15 @@
 | [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,972 | 2026-08-01 | 18 |
 | [vbenjs/vue-vben-admin](../repos/vbenjs/vue-vben-admin.md) | ⭐ 33,587 | 2026-08-01 | 35 |
 | [requarks/wiki](../repos/requarks/wiki.md) | ⭐ 29,058 | 2026-08-01 | 36 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,438 | 2026-10-06 | 45 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,454 | 2026-10-06 | 46 |
 | [iview/iview](../repos/iview/iview.md) | ⭐ 23,732 | 2026-08-22 | 3 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,686 | 2026-08-01 | 54 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,699 | 2026-08-01 | 55 |
 | [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,746 | 2026-08-02 | 24 |
 | [zxwk1998/vue-admin-better](../repos/zxwk1998/vue-admin-better.md) | ⭐ 18,922 | 2026-08-07 | 3 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | ⭐ 17,561 | 2026-08-02 | 48 |
-| [Hunlongyu/ZY-Player](../repos/Hunlongyu/ZY-Player.md) | ⭐ 14,519 | 2026-10-12 | 5 |
+| [Hunlongyu/ZY-Player](../repos/Hunlongyu/ZY-Player.md) | ⭐ 14,518 | 2026-10-12 | 6 |
 | [primefaces/primevue](../repos/primefaces/primevue.md) | ⭐ 14,450 | 2026-08-05 | 16 |
-| [tiny-craft/tiny-rdm](../repos/tiny-craft/tiny-rdm.md) | ⭐ 13,192 | 2026-08-20 | 7 |
+| [tiny-craft/tiny-rdm](../repos/tiny-craft/tiny-rdm.md) | ⭐ 13,193 | 2026-08-20 | 8 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | ⭐ 12,575 | 2026-08-04 | 52 |
 | [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,802 | 2026-08-12 | 22 |
 | [zyronon/douyin](../repos/zyronon/douyin.md) | ⭐ 11,550 | 2026-08-17 | 5 |
@@ -97,16 +97,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 59 | ⭐ 485 | 2026-08-02 | 2026-12-12 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 54 | ⭐ 22,686 | 2026-08-01 | 2026-12-12 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 60 | ⭐ 488 | 2026-08-02 | 2026-12-13 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 55 | ⭐ 22,699 | 2026-08-01 | 2026-12-13 |
 | [frappe/helpdesk](../repos/frappe/helpdesk.md) | 53 | ⭐ 3,541 | 2026-08-01 | 2026-12-11 |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 52 | ⭐ 2,248 | 2026-08-02 | 2026-12-13 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | 52 | ⭐ 12,575 | 2026-08-04 | 2026-12-11 |
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 51 | ⭐ 2,218 | 2026-08-02 | 2026-12-03 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | 48 | ⭐ 17,561 | 2026-08-02 | 2026-11-12 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 45 | ⭐ 25,438 | 2026-10-06 | 2026-12-12 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 46 | ⭐ 25,454 | 2026-10-06 | 2026-12-13 |
 | [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | 43 | ⭐ 6,054 | 2026-08-07 | 2026-12-12 |
 | [wux1an/wxapkg](../repos/wux1an/wxapkg.md) | 41 | ⭐ 4,472 | 2026-08-01 | 2026-12-11 |
-| [unovue/reka-ui](../repos/unovue/reka-ui.md) | 37 | ⭐ 6,951 | 2026-08-02 | 2026-11-11 |
+| [hefengxian/my-ielts](../repos/hefengxian/my-ielts.md) | 38 | ⭐ 4,585 | 2026-08-19 | 2026-12-13 |
 
 ---
 
@@ -133,7 +133,7 @@
 - [Virtual-Browser/VirtualBrowser](../repos/Virtual-Browser/VirtualBrowser.md) - Free anti fingerprint browser, 指纹浏览器, 隐私浏览器, 防识别浏览器, 反识别浏览器, 防关联浏览器, 免费的web3空投专用指纹浏览器 https:&#x2F;&#x2F;vir...
 - [xiaoshengxianjun/51mazi](../repos/xiaoshengxianjun/51mazi.md) - 我要码字，这可能会是最好用的小说写作软件。51mazi是一款基于 Electron + Vue 3 技术栈开发的桌面小说写作软件，专为小说创作者设计，它不仅集成了随机取名，小说地图设计、关系图谱...
 - [vuejs/docs](../repos/vuejs/docs.md) - 📄 Documentation for Vue 3
-- [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) - Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public se...
+- [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) - Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy int...
 - [julyx10/lap](../repos/julyx10/lap.md) - An offline-first photo manager for large local libraries
 - [unovue/reka-ui](../repos/unovue/reka-ui.md) - An open-source UI component library for building high-quality, accessible design systems and web ...
 - [cfw-guide/ios.cfw.guide](../repos/cfw-guide/ios.cfw.guide.md) - A complete iOS modding guide, from stock to jailbroken.
@@ -215,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.228Z*
+*Last updated: 2026-12-13T21:01:04.951Z*

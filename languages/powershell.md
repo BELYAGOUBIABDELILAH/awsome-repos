@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 72
+- **Total Repositories**: 73
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-21
 
@@ -16,28 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,678 | 2026-08-01 | 37 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,656 | 2026-08-01 | 86 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | ⭐ 961 | 2026-08-01 | 68 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,738 | 2026-08-01 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 25 |
+| [Euro-Office/DesktopEditors](../repos/Euro-Office/DesktopEditors.md) | ⭐ 1,123 | 2026-08-01 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoftgraph/microsoft-graph-docs-contrib](../repos/microsoftgraph/microsoft-graph-docs-contrib.md) | ⭐ 156 | 2026-08-05 | 16 |
+| [irzyxa/Volume2](../repos/irzyxa/Volume2.md) | ⭐ 1,467 | 2026-11-02 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [secretGeek/AwesomeCSV](../repos/secretGeek/AwesomeCSV.md) | ⭐ 962 | 2026-09-24 | 6 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,585 | 2026-11-05 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/MSRC-Microsoft-Security-Updates-API](../repos/microsoft/MSRC-Microsoft-Security-Updates-API.md) | ⭐ 540 | 2026-12-11 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [omerbsezer/Fast-Kubernetes](../repos/omerbsezer/Fast-Kubernetes.md) | ⭐ 3,884 | 2026-12-12 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Cloud-Architekt/EntraOps](../repos/Cloud-Architekt/EntraOps.md) | ⭐ 366 | 2026-12-12 | 1 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,614 | 2026-12-13 | 1 |
 
 
 ---
@@ -59,6 +53,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Cloud-Architekt/EntraOps](../repos/Cloud-Architekt/EntraOps.md) | ⭐ 366 | 2026-12-12 | Community project to classify, identify and protect your privileges based on Enterprise Access Mo... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,614 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
 
 
 ---
@@ -68,17 +65,18 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,525 | 2026-11-05 | 13 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,585 | 2026-11-05 | 14 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 25 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,651 | 2026-08-01 | 85 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,656 | 2026-08-01 | 86 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,614 | 2026-12-13 | 1 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
 | [samratashok/nishang](../repos/samratashok/nishang.md) | ⭐ 10,136 | 2026-08-03 | 11 |
 | [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,416 | 2026-08-06 | 25 |
 | [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,729 | 2026-08-01 | 51 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,738 | 2026-08-01 | 52 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
 | [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 23 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,178 | 2026-08-01 | 29 |
@@ -86,7 +84,6 @@
 | [omerbsezer/Fast-Kubernetes](../repos/omerbsezer/Fast-Kubernetes.md) | ⭐ 3,884 | 2026-12-12 | 1 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | ⭐ 3,576 | 2026-08-01 | 29 |
 | [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,391 | 2026-10-29 | 2 |
-| [dataplat/dbatools](../repos/dataplat/dbatools.md) | ⭐ 2,857 | 2026-08-04 | 4 |
 
 ---
 
@@ -94,9 +91,9 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 85 | ⭐ 13,651 | 2026-08-01 | 2026-12-11 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 86 | ⭐ 13,656 | 2026-08-01 | 2026-12-13 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 68 | ⭐ 961 | 2026-08-01 | 2026-12-12 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 51 | ⭐ 8,729 | 2026-08-01 | 2026-12-11 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 52 | ⭐ 8,738 | 2026-08-01 | 2026-12-13 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 40 | ⭐ 2,839 | 2026-08-11 | 2026-12-05 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
 | [microsoft/hve-core](../repos/microsoft/hve-core.md) | 37 | ⭐ 1,678 | 2026-08-01 | 2026-12-12 |
@@ -181,7 +178,8 @@
 - [microsoft/MSRC-Microsoft-Security-Updates-API](../repos/microsoft/MSRC-Microsoft-Security-Updates-API.md) - Repo with getting started projects for the Microsoft Security Updates API (msrc.microsoft.com&#x2F;upd...
 - [omerbsezer/Fast-Kubernetes](../repos/omerbsezer/Fast-Kubernetes.md) - This repo covers Kubernetes with LABs: Kubectl, Pod, Deployment, Service, PV, PVC, Rollout, Multi...
 - [Cloud-Architekt/EntraOps](../repos/Cloud-Architekt/EntraOps.md) - Community project to classify, identify and protect your privileges based on Enterprise Access Mo...
+- [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) - Force Remove Copilot, Recall and More in Windows 11
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.189Z*
+*Last updated: 2026-12-13T21:01:04.924Z*

@@ -16,10 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | ⭐ 927 | 2026-08-01 | 42 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,508 | 2026-08-10 | 50 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,688 | 2026-08-10 | 51 |
 
 
 ---
@@ -48,8 +45,8 @@
 | [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,711 | 2026-08-04 | 7 |
 | [picocss/pico](../repos/picocss/pico.md) | ⭐ 16,847 | 2026-08-08 | 2 |
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,688 | 2026-08-10 | 51 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,508 | 2026-08-10 | 50 |
 | [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,885 | 2026-08-04 | 10 |
 | [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,839 | 2026-08-06 | 32 |
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
@@ -69,7 +66,7 @@
 |------------|---------------|-------|------------|-----------|
 | [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 70 | ⭐ 1,504 | 2026-08-01 | 2026-12-11 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 64 | ⭐ 67,753 | 2026-08-02 | 2026-12-06 |
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 50 | ⭐ 12,508 | 2026-08-10 | 2026-12-12 |
+| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 51 | ⭐ 12,688 | 2026-08-10 | 2026-12-13 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 42 | ⭐ 927 | 2026-08-01 | 2026-12-12 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 37 | ⭐ 45,532 | 2026-08-04 | 2026-12-10 |
@@ -167,4 +164,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.118Z*
+*Last updated: 2026-12-13T21:01:04.874Z*

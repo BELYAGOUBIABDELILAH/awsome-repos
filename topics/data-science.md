@@ -8,8 +8,8 @@
 
 - **Total Repositories**: 146
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-11-16
-- **Average Stars**: 16038
+- **Last Updated**: 2026-12-13
+- **Average Stars**: 16059
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,707 | Scala |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,899 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,774 | Scala |  |
+| [apache/texera](../repos/apache/texera.md) | ⭐ 346 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,900 | Clojure |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,781 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,366 | Vim Script |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,923 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [super-linter/super-linter](../repos/super-linter/super-linter.md) | ⭐ 10,701 | Shell |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,368 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,090 | R |  |
+| [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,405 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,034 | R |  |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,248 | Vue |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [lz4/lz4](../repos/lz4/lz4.md) | ⭐ 13,036 | C |  |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,091 | R |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [z88dk/z88dk](../repos/z88dk/z88dk.md) | ⭐ 1,165 | Assembly |  |
+| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,045 | R |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,279 | JavaScript |  |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,352 | C |  |
 
 
 ---
@@ -53,7 +53,7 @@
 
 | Repository | Stars | Language | First Seen | Trending Days |
 |------------|-------|----------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 154,980 | C | 2026-08-07 | 20 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,352 | C | 2026-08-07 | 21 |
 | [pytorch/pytorch](../repos/pytorch/pytorch.md) | ⭐ 104,706 | Python | 2026-07-30 | 6 |
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | C | 2026-08-02 | 22 |
 | [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 80,166 | Python | 2026-08-01 | 27 |
@@ -70,7 +70,7 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,896 | Ruby | 1 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,899 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,707 | Scala | 11 |
@@ -79,25 +79,25 @@
 | [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,263 | Scala | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,774 | Scala | 11 |
+| [apache/texera](../repos/apache/texera.md) | ⭐ 346 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,900 | Clojure | 11 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,781 | Scala | 12 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,366 | Vim Script | 9 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,923 | Clojure | 12 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,368 | Vim Script | 10 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [fieldtrip/fieldtrip](../repos/fieldtrip/fieldtrip.md) | ⭐ 994 | MATLAB | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,028 | C | 1 |
+| [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,405 | C | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | C | 1 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,488 | C | 2 |
 
 ---
 
@@ -129,6 +129,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-13](../archive/2026/12/2026-12-13.md)
+- 12 repositories trending
+- Top: Genymobile&#x2F;scrcpy
+
 ### [2026-12-12](../archive/2026/12/2026-12-12.md)
 - 10 repositories trending
 - Top: serhii-londar&#x2F;open-source-mac-os-apps
@@ -153,10 +157,6 @@
 - 14 repositories trending
 - Top: obsproject&#x2F;obs-studio
 
-### [2026-12-06](../archive/2026/12/2026-12-06.md)
-- 13 repositories trending
-- Top: metabase&#x2F;metabase
-
 
 ---
 
@@ -166,16 +166,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 113 days | 2026-08-01 | 2026-12-12 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 110 days | 2026-08-01 | 2026-12-12 |
+| [apache/spark](../repos/apache/spark.md) | 114 days | 2026-08-01 | 2026-12-13 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 111 days | 2026-08-01 | 2026-12-13 |
 | [joernio/joern](../repos/joernio/joern.md) | 89 days | 2026-08-01 | 2026-12-12 |
-| [vim/vim](../repos/vim/vim.md) | 85 days | 2026-08-01 | 2026-12-12 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 68 days | 2026-08-01 | 2026-12-10 |
+| [vim/vim](../repos/vim/vim.md) | 86 days | 2026-08-01 | 2026-12-13 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 69 days | 2026-08-01 | 2026-12-13 |
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 days | 2026-08-01 | 2026-12-03 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 54 days | 2026-08-02 | 2026-12-10 |
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 52 days | 2026-08-04 | 2026-12-12 |
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 51 days | 2026-08-02 | 2026-12-03 |
-| [facebook/infer](../repos/facebook/infer.md) | 41 days | 2026-08-02 | 2026-10-25 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 53 days | 2026-08-04 | 2026-12-13 |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 52 days | 2026-08-02 | 2026-12-13 |
+| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 42 days | 2026-08-04 | 2026-12-13 |
 
 ---
 
@@ -224,7 +224,7 @@
 - [mpv-player/mpv](../repos/mpv-player/mpv.md) - 🎥 Command line media player
 - [rstudio/shiny](../repos/rstudio/shiny.md) - Easy interactive web applications with R
 - [facebook/infer](../repos/facebook/infer.md) - A static analyzer for Java, C, C++, and Objective-C
-- [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) - Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public se...
+- [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) - Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy int...
 - [Vexu/arocc](../repos/Vexu/arocc.md) - A modern fully featured C compiler.
 - [K-Dense-AI/scientific-agent-skills](../repos/K-Dense-AI/scientific-agent-skills.md) - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+...
 - [systemd/systemd](../repos/systemd/systemd.md) - The systemd System and Service Manager 
@@ -305,4 +305,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:05.823Z*
+*Last updated: 2026-12-13T21:01:04.647Z*

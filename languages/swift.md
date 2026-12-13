@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 167
+- **Total Repositories**: 168
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-05
+- **Last Updated**: 2026-12-13
 
 ---
 
@@ -16,19 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,959 | 2026-08-04 | 5 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,700 | 2026-08-05 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,329 | 2026-08-12 | 19 |
+| [mozilla-mobile/firefox-ios](../repos/mozilla-mobile/firefox-ios.md) | ⭐ 13,085 | 2026-08-05 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 17,772 | 2026-09-21 | 21 |
+| [github/CopilotForXcode](../repos/github/CopilotForXcode.md) | ⭐ 6,439 | 2026-08-11 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ARahim3/DigUp](../repos/ARahim3/DigUp.md) | ⭐ 6,865 | 2026-12-09 | 3 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,018 | 2026-09-21 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [coteditor/CotEditor](../repos/coteditor/CotEditor.md) | ⭐ 8,779 | 2026-12-11 | 2 |
+| [HD838A/remote-mic-app](../repos/HD838A/remote-mic-app.md) | ⭐ 3,314 | 2026-10-08 | 13 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [bobsupra/NuvioTVOS](../repos/bobsupra/NuvioTVOS.md) | ⭐ 530 | 2026-10-11 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Mak5er/AirCard-iOS](../repos/Mak5er/AirCard-iOS.md) | ⭐ 2,179 | 2026-12-13 | 1 |
 
 
 ---
@@ -73,7 +79,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,676 | 2026-08-05 | 20 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,700 | 2026-08-05 | 21 |
 | [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 54,214 | 2026-09-04 | 6 |
 | [apple/container](../repos/apple/container.md) | ⭐ 52,237 | 2026-08-01 | 26 |
 | [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,329 | 2026-08-12 | 19 |
@@ -86,7 +92,7 @@
 | [JohnCoates/Aerial](../repos/JohnCoates/Aerial.md) | ⭐ 21,122 | 2026-10-23 | 4 |
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,685 | 2026-08-01 | 4 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 17,772 | 2026-09-21 | 21 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,018 | 2026-09-21 | 22 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,719 | 2026-11-17 | 16 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,578 | 2026-08-24 | 14 |
@@ -107,8 +113,8 @@
 | [apple/container](../repos/apple/container.md) | 26 | ⭐ 52,237 | 2026-08-01 | 2026-12-04 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 23 | ⭐ 9,619 | 2026-08-02 | 2026-12-10 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 23 | ⭐ 15,048 | 2026-08-04 | 2026-12-04 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | 21 | ⭐ 17,772 | 2026-09-21 | 2026-12-12 |
-| [swiftlang/swift](../repos/swiftlang/swift.md) | 20 | ⭐ 70,676 | 2026-08-05 | 2026-12-05 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | 22 | ⭐ 18,018 | 2026-09-21 | 2026-12-13 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | 21 | ⭐ 70,700 | 2026-08-05 | 2026-12-13 |
 | [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | 19 | ⭐ 37,329 | 2026-08-12 | 2026-12-12 |
 
 ---
@@ -218,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.211Z*
+*Last updated: 2026-12-13T21:01:04.939Z*

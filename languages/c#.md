@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 220
+- **Total Repositories**: 222
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-10
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,988 | 2026-08-01 | 44 |
+| [openutau/OpenUtau](../repos/openutau/OpenUtau.md) | ⭐ 4,739 | 2026-08-01 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/mcp](../repos/microsoft/mcp.md) | ⭐ 3,936 | 2026-08-01 | 24 |
+| [Jackett/Jackett](../repos/Jackett/Jackett.md) | ⭐ 16,506 | 2026-08-02 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,569 | 2026-08-01 | 34 |
+| [BepInEx/BepInEx](../repos/BepInEx/BepInEx.md) | ⭐ 9,215 | 2026-08-09 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,553 | 2026-08-03 | 51 |
+| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,266 | 2026-08-10 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner](../repos/actions/runner.md) | ⭐ 6,458 | 2026-08-04 | 16 |
+| [Facepunch/sbox-public](../repos/Facepunch/sbox-public.md) | ⭐ 6,670 | 2026-08-23 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,494 | 2026-08-04 | 30 |
+| [PCL-Community/PCL-CE](../repos/PCL-Community/PCL-CE.md) | ⭐ 5,282 | 2026-09-14 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,503 | 2026-08-06 | 29 |
+| [Tianyu199509/DeskBox](../repos/Tianyu199509/DeskBox.md) | ⭐ 10,992 | 2026-09-27 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [builtbybel/FlyOOBE](../repos/builtbybel/FlyOOBE.md) | ⭐ 7,376 | 2026-08-11 | 5 |
+| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 11,952 | 2026-11-04 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Facepunch/sbox-public](../repos/Facepunch/sbox-public.md) | ⭐ 6,661 | 2026-08-23 | 8 |
+| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,294 | 2026-12-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 11,909 | 2026-11-04 | 6 |
+| [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,055 | 2026-12-06 | 3 |
 
 
 ---
@@ -70,10 +70,10 @@
 | [RixyPow/netzapret](../repos/RixyPow/netzapret.md) | ⭐ 326 | 2026-12-04 | Сетевой мультитул для обхода блокировок: гибкая настройка связки запрет + впн для каждого домена. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,272 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
+| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,294 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,052 | 2026-12-06 | Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related... |
+| [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,055 | 2026-12-06 | Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [clockworklabs/BitCraftPublic](../repos/clockworklabs/BitCraftPublic.md) | ⭐ 645 | 2026-12-06 | The open source server code for the BitCraft MMORPG |
@@ -101,7 +101,7 @@
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
 | [dnSpy/dnSpy](../repos/dnSpy/dnSpy.md) | ⭐ 29,693 | 2026-08-08 | 2 |
 | [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,851 | 2026-08-05 | 18 |
-| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,069 | 2026-08-10 | 12 |
+| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,266 | 2026-08-10 | 13 |
 | [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,687 | 2026-08-02 | 15 |
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,100 | 2026-08-01 | 14 |
 | [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,087 | 2026-08-27 | 13 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.112Z*
+*Last updated: 2026-12-13T21:01:04.869Z*

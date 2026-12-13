@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 327
+- **Total Repositories**: 329
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-18
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ROCm/rocm-systems](../repos/ROCm/rocm-systems.md) | ⭐ 592 | 2026-08-01 | 20 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,226 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/benchmark](../repos/google/benchmark.md) | ⭐ 10,567 | 2026-08-01 | 4 |
+| [optiscaler/OptiScaler](../repos/optiscaler/OptiScaler.md) | ⭐ 13,606 | 2026-08-02 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,329 | 2026-08-01 | 8 |
+| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 42,443 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 34,529 | 2026-08-03 | 20 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,559 | 2026-08-03 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,525 | 2026-08-03 | 15 |
+| [imputnet/helium](../repos/imputnet/helium.md) | ⭐ 23,747 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [imputnet/helium](../repos/imputnet/helium.md) | ⭐ 23,700 | 2026-08-03 | 6 |
+| [orailnoor/cross-platform-llm-client](../repos/orailnoor/cross-platform-llm-client.md) | ⭐ 2,942 | 2026-08-04 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/googletest](../repos/google/googletest.md) | ⭐ 39,871 | 2026-08-04 | 34 |
+| [ikawrakow/ik_llama.cpp](../repos/ikawrakow/ik_llama.cpp.md) | ⭐ 3,559 | 2026-08-17 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PX4/PX4-Autopilot](../repos/PX4/PX4-Autopilot.md) | ⭐ 13,204 | 2026-08-06 | 3 |
+| [hrydgard/ppsspp](../repos/hrydgard/ppsspp.md) | ⭐ 15,234 | 2026-08-17 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-ai-edge/LiteRT](../repos/google-ai-edge/LiteRT.md) | ⭐ 3,677 | 2026-08-08 | 3 |
+| [esphome/esphome](../repos/esphome/esphome.md) | ⭐ 12,278 | 2026-08-17 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hrydgard/ppsspp](../repos/hrydgard/ppsspp.md) | ⭐ 15,203 | 2026-08-17 | 6 |
+| [google-ai-edge/mediapipe](../repos/google-ai-edge/mediapipe.md) | ⭐ 38,142 | 2026-09-10 | 3 |
 
 
 ---
@@ -52,16 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Likely7/Veyra-NRVideo](../repos/Likely7/Veyra-NRVideo.md) | ⭐ 3,043 | 2026-11-13 | Bring PS5 GTA6 to 120FPS with DLSS 5. An advanced Windows video player and capture enhancement to... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [wszqkzqk/PvZ-Portable](../repos/wszqkzqk/PvZ-Portable.md) | ⭐ 903 | 2026-11-13 | A cross-platform reimplementation of Plants vs. Zombies by the community. Aiming to bring 100% au... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [redpanda-data/redpanda](../repos/redpanda-data/redpanda.md) | ⭐ 12,680 | 2026-11-13 | Redpanda is a streaming data platform for developers. Kafka API compatible. 10x faster. No ZooKee... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Helldez/BigMoeOnEdge](../repos/Helldez/BigMoeOnEdge.md) | ⭐ 1,429 | 2026-11-14 | Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on sto... |
+| [Helldez/BigMoeOnEdge](../repos/Helldez/BigMoeOnEdge.md) | ⭐ 1,613 | 2026-11-14 | Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on sto... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [canonical/multipass](../repos/canonical/multipass.md) | ⭐ 9,389 | 2026-11-14 | Multipass orchestrates virtual Ubuntu instances |
@@ -80,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [intrinsic-ai/intrinsic-core](../repos/intrinsic-ai/intrinsic-core.md) | ⭐ 827 | 2026-11-19 | Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control fr... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Jetsku/KytyPS5](../repos/Jetsku/KytyPS5.md) | ⭐ 657 | 2026-11-30 | Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history a... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [yuan278501381/Tools3000](../repos/yuan278501381/Tools3000.md) | ⭐ 850 | 2026-12-05 | Native C++20&#x2F;Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS &amp; content search... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [phforner0/Xendroid-Plus](../repos/phforner0/Xendroid-Plus.md) | ⭐ 349 | 2026-12-08 | Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It exp... |
 
 
 ---
@@ -97,17 +97,17 @@
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,443 | 2026-08-08 | 20 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,224 | 2026-08-01 | 25 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,226 | 2026-08-01 | 26 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,525 | 2026-08-03 | 15 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,559 | 2026-08-03 | 16 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,497 | 2026-08-02 | 11 |
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,780 | 2026-11-15 | 2 |
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,999 | 2026-08-19 | 16 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,696 | 2026-08-09 | 31 |
-| [facebookresearch/faiss](../repos/facebookresearch/faiss.md) | ⭐ 41,612 | 2026-08-06 | 7 |
+| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 42,443 | 2026-08-02 | 9 |
 
 ---
 
@@ -124,7 +124,7 @@
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 30 | ⭐ 29,901 | 2026-08-01 | 2026-12-03 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 25 | ⭐ 72,224 | 2026-08-01 | 2026-12-10 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 26 | ⭐ 72,226 | 2026-08-01 | 2026-12-13 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.115Z*
+*Last updated: 2026-12-13T21:01:04.872Z*

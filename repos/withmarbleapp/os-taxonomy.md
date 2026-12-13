@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | JavaScript |
+| **Language** | HTML |
 | **License** | ODbL-1.0 |
-| **Stars** | ⭐ 7,587 |
-| **Forks** | 🍴 1,236 |
-| **Trending Days** | 8 |
+| **Stars** | ⭐ 7,873 |
+| **Forks** | 🍴 1,278 |
+| **Trending Days** | 9 |
 | **Peak Rank** | #8 |
 
 | **First Seen** | Sep 12, 2026 |
-| **Last Seen** | Nov 4, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in JavaScript or similar-topics*
+*Similar: Check repositories in HTML or similar-topics*
 
 ---
 
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #8
-- **Trending Days**: 8
+- **Trending Days**: 9
 - **Longest Streak**: 6 days
 
 ---
@@ -73,7 +73,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -82,7 +82,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in JavaScript
+- Check similar projects in HTML
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:11.806Z*  
-*Data from 8 trending reports*
+*Last updated: 2026-12-13T21:01:09.068Z*  
+*Data from 9 trending reports*

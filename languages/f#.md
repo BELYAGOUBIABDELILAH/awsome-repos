@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,361 | 2026-08-01 | 60 |
 
+*No F# repositories trending today*
 
 ---
 
@@ -65,4 +63,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.141Z*
+*Last updated: 2026-12-13T21:01:04.890Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 26,822 |
-| **Forks** | 🍴 3,326 |
-| **Trending Days** | 6 |
+| **Stars** | ⭐ 27,168 |
+| **Forks** | 🍴 3,355 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 29, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 6
-- **Longest Streak**: 2 days
+- **Trending Days**: 7
+- **Longest Streak**: 3 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:12.804Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-13T21:01:09.769Z*  
+*Data from 7 trending reports*

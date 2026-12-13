@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 376
+- **Total Repositories**: 378
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-07
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,397 | 2026-08-01 | 25 |
+| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,496 | 2026-08-03 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 8,990 | 2026-08-02 | 42 |
+| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,371 | 2026-08-07 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 36,119 | 2026-08-06 | 34 |
+| [pocket-id/pocket-id](../repos/pocket-id/pocket-id.md) | ⭐ 10,901 | 2026-08-08 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pocket-id/pocket-id](../repos/pocket-id/pocket-id.md) | ⭐ 10,870 | 2026-08-08 | 5 |
+| [charmbracelet/crush](../repos/charmbracelet/crush.md) | ⭐ 29,659 | 2026-08-08 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 30,036 | 2026-08-12 | 14 |
+| [OpenListTeam/OpenList](../repos/OpenListTeam/OpenList.md) | ⭐ 26,187 | 2026-08-09 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opentofu/opentofu](../repos/opentofu/opentofu.md) | ⭐ 31,182 | 2026-08-15 | 7 |
+| [hatchet-dev/hatchet](../repos/hatchet-dev/hatchet.md) | ⭐ 8,454 | 2026-08-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Gaurav-Gosain/tuios](../repos/Gaurav-Gosain/tuios.md) | ⭐ 6,964 | 2026-08-19 | 8 |
+| [jaegertracing/jaeger](../repos/jaegertracing/jaeger.md) | ⭐ 23,509 | 2026-09-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kagent-dev/kagent](../repos/kagent-dev/kagent.md) | ⭐ 4,722 | 2026-08-20 | 6 |
+| [weave-os/router](../repos/weave-os/router.md) | ⭐ 6,442 | 2026-09-19 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grafana/alloy](../repos/grafana/alloy.md) | ⭐ 3,759 | 2026-08-25 | 6 |
+| [vshulcz/deja-vu](../repos/vshulcz/deja-vu.md) | ⭐ 1,833 | 2026-09-20 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [weave-os/router](../repos/weave-os/router.md) | ⭐ 6,248 | 2026-09-19 | 9 |
+| [openbkn-ai/bkn-foundry](../repos/openbkn-ai/bkn-foundry.md) | ⭐ 2,334 | 2026-09-22 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [modelcontextprotocol/go-sdk](../repos/modelcontextprotocol/go-sdk.md) | ⭐ 5,343 | 2026-11-13 | The official Go SDK for Model Context Protocol servers and clients. Maintained in collaboration w... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [vernette/warpscout](../repos/vernette/warpscout.md) | ⭐ 645 | 2026-11-13 | 🛰️ Cloudflare WARP endpoint scanner - find working endpoints over wg&#x2F;awg&#x2F;masque and see the exit... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [trustwallet/assets](../repos/trustwallet/assets.md) | ⭐ 5,416 | 2026-11-15 | A comprehensive, up-to-date collection of information about several thousands (!) of crypto tokens. |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 5,949 | 2026-12-03 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English de... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [grafana/agento11y](../repos/grafana/agento11y.md) | ⭐ 252 | 2026-12-05 | Actually Useful Agent Observability |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Velocidex/velociraptor](../repos/Velocidex/velociraptor.md) | ⭐ 4,562 | 2026-12-05 | Digging Deeper.... |
 
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.145Z*
+*Last updated: 2026-12-13T21:01:04.893Z*

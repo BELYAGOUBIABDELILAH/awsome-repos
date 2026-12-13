@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 1,429 |
-| **Forks** | 🍴 147 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 1,613 |
+| **Forks** | 🍴 162 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 14, 2026 |
-| **Last Seen** | Dec 6, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in C++ or android*
+*Similar: Check repositories in C++ or cpp*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`android`](../../topics/android.md) [`cpp`](../../topics/cpp.md) [`edge-ai`](../../topics/edge-ai.md) [`gemma`](../../topics/gemma.md) [`gguf`](../../topics/gguf.md) [`inference`](../../topics/inference.md) [`llama-cpp`](../../topics/llama-cpp.md) [`llm`](../../topics/llm.md) [`mixture-of-experts`](../../topics/mixture-of-experts.md) [`moe`](../../topics/moe.md) [`on-device-ai`](../../topics/on-device-ai.md) [`qwen`](../../topics/qwen.md) 
+[`cpp`](../../topics/cpp.md) [`edge-ai`](../../topics/edge-ai.md) [`gguf`](../../topics/gguf.md) [`inference`](../../topics/inference.md) [`llama-cpp`](../../topics/llama-cpp.md) [`llm`](../../topics/llm.md) [`mixture-of-experts`](../../topics/mixture-of-experts.md) [`moe`](../../topics/moe.md) [`on-device-ai`](../../topics/on-device-ai.md) [`qwen`](../../topics/qwen.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Mobile Development` `Systems Programming` 
+`Artificial Intelligence` `Large Language Models` `Systems Programming` 
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 85&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-12T21:01:13.269Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-13T21:01:09.981Z*  
+*Data from 6 trending reports*

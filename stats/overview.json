@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T21:01:14.046Z",
-  "total_repositories": 4920,
-  "trending_today": 360,
+  "generated_at": "2026-12-13T21:01:10.582Z",
+  "total_repositories": 4940,
+  "trending_today": 339,
   "new_this_month": 386,
   "first_collection": "2026-07-30",
-  "last_collection": "2026-12-12",
+  "last_collection": "2026-12-13",
   "most_starred": {
     "full_name": "codecrafters-io/build-your-own-x",
     "stars": 534798,
@@ -12,13 +12,13 @@
   },
   "most_frequent": {
     "full_name": "apache/spark",
-    "trending_days": 113,
+    "trending_days": 114,
     "first_seen": "2026-08-01"
   },
   "newest_discovery": {
-    "full_name": "twobirdsfly/Hentai-Park",
-    "stars": 9698,
-    "first_seen": "2026-12-12"
+    "full_name": "Wan-Video/Wan2.2",
+    "stars": 19752,
+    "first_seen": "2026-12-13"
   },
   "fastest_growing": {
     "full_name": "different-ai/openwork",
@@ -26,11 +26,11 @@
     "growth_rate": 100,
     "first_seen": "2026-08-01"
   },
-  "total_stars": 65045513,
-  "avg_stars": 13221,
+  "total_stars": 65316257,
+  "avg_stars": 13222,
   "avg_trending_days": 8.6,
   "language_count": 61,
-  "topic_count": 11871,
+  "topic_count": 11923,
   "collection_success_rate": 100,
   "data_quality_score": 99
 }

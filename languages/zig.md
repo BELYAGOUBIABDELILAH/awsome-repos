@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 47
+- **Total Repositories**: 48
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-12
+- **Last Updated**: 2026-12-13
 
 ---
 
@@ -16,31 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | ⭐ 65,169 | 2026-08-01 | 107 |
+| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | ⭐ 65,200 | 2026-08-01 | 108 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | ⭐ 17,686 | 2026-08-01 | 102 |
+| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | ⭐ 17,693 | 2026-08-01 | 103 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | ⭐ 43,146 | 2026-08-02 | 78 |
+| [PixelGuys/Cubyz](../repos/PixelGuys/Cubyz.md) | ⭐ 3,795 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel-labs/fx](../repos/vercel-labs/fx.md) | ⭐ 4,318 | 2026-10-11 | 52 |
+| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | ⭐ 43,164 | 2026-08-02 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [beamivalice/sushi](../repos/beamivalice/sushi.md) | ⭐ 673 | 2026-11-20 | 20 |
+| [vercel-labs/fx](../repos/vercel-labs/fx.md) | ⭐ 4,325 | 2026-10-11 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [judofyr/spice](../repos/judofyr/spice.md) | ⭐ 991 | 2026-12-05 | 3 |
+| [blackboardsh/electrobun](../repos/blackboardsh/electrobun.md) | ⭐ 13,147 | 2026-10-29 | 27 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [evmts/guillotine](../repos/evmts/guillotine.md) | ⭐ 179 | 2026-12-13 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [karlseguin/websocket.zig](../repos/karlseguin/websocket.zig.md) | ⭐ 529 | 2026-11-13 | A websocket implementation for zig |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [natecraddock/ziglua](../repos/natecraddock/ziglua.md) | ⭐ 554 | 2026-11-16 | Zig bindings for the Lua C API |
@@ -53,6 +53,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [judofyr/spice](../repos/judofyr/spice.md) | ⭐ 991 | 2026-12-05 | Fine-grained parallelism with sub-nanosecond overhead in Zig |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [evmts/guillotine](../repos/evmts/guillotine.md) | ⭐ 179 | 2026-12-13 | An ultra-high performance and flexible EVM. Written in zig |
 
 
 ---
@@ -61,16 +64,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | ⭐ 65,169 | 2026-08-01 | 107 |
-| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | ⭐ 43,146 | 2026-08-02 | 78 |
-| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | ⭐ 17,686 | 2026-08-01 | 102 |
-| [blackboardsh/electrobun](../repos/blackboardsh/electrobun.md) | ⭐ 13,144 | 2026-10-29 | 26 |
+| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | ⭐ 65,200 | 2026-08-01 | 108 |
+| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | ⭐ 43,164 | 2026-08-02 | 79 |
+| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | ⭐ 17,693 | 2026-08-01 | 103 |
+| [blackboardsh/electrobun](../repos/blackboardsh/electrobun.md) | ⭐ 13,147 | 2026-10-29 | 27 |
 | [nullclaw/nullclaw](../repos/nullclaw/nullclaw.md) | ⭐ 8,229 | 2026-08-04 | 44 |
 | [vercel-labs/native](../repos/vercel-labs/native.md) | ⭐ 7,879 | 2026-08-02 | 77 |
 | [zml/zml](../repos/zml/zml.md) | ⭐ 4,530 | 2026-08-01 | 43 |
+| [vercel-labs/fx](../repos/vercel-labs/fx.md) | ⭐ 4,325 | 2026-10-11 | 53 |
 | [riverwm/river](../repos/riverwm/river.md) | ⭐ 4,320 | 2026-08-01 | 15 |
-| [vercel-labs/fx](../repos/vercel-labs/fx.md) | ⭐ 4,318 | 2026-10-11 | 52 |
-| [PixelGuys/Cubyz](../repos/PixelGuys/Cubyz.md) | ⭐ 3,747 | 2026-08-01 | 23 |
+| [PixelGuys/Cubyz](../repos/PixelGuys/Cubyz.md) | ⭐ 3,795 | 2026-08-01 | 24 |
 | [mitchellh/libxev](../repos/mitchellh/libxev.md) | ⭐ 3,628 | 2026-08-23 | 26 |
 | [jstrieb/github-stats](../repos/jstrieb/github-stats.md) | ⭐ 3,559 | 2026-08-01 | 21 |
 | [Loongphy/codex-auth](../repos/Loongphy/codex-auth.md) | ⭐ 2,913 | 2026-08-01 | 54 |
@@ -88,15 +91,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | 107 | ⭐ 65,169 | 2026-08-01 | 2026-12-12 |
-| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | 102 | ⭐ 17,686 | 2026-08-01 | 2026-12-12 |
+| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | 108 | ⭐ 65,200 | 2026-08-01 | 2026-12-13 |
+| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | 103 | ⭐ 17,693 | 2026-08-01 | 2026-12-13 |
 | [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | 79 | ⭐ 1,321 | 2026-08-01 | 2026-12-11 |
-| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | 78 | ⭐ 43,146 | 2026-08-02 | 2026-12-12 |
+| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | 79 | ⭐ 43,164 | 2026-08-02 | 2026-12-13 |
 | [vercel-labs/native](../repos/vercel-labs/native.md) | 77 | ⭐ 7,879 | 2026-08-02 | 2026-12-10 |
 | [neurosnap/zmx](../repos/neurosnap/zmx.md) | 58 | ⭐ 2,322 | 2026-08-01 | 2026-12-05 |
 | [sleep3r/mtproto.zig](../repos/sleep3r/mtproto.zig.md) | 56 | ⭐ 2,014 | 2026-09-05 | 2026-12-04 |
 | [Loongphy/codex-auth](../repos/Loongphy/codex-auth.md) | 54 | ⭐ 2,913 | 2026-08-01 | 2026-12-11 |
-| [vercel-labs/fx](../repos/vercel-labs/fx.md) | 52 | ⭐ 4,318 | 2026-10-11 | 2026-12-12 |
+| [vercel-labs/fx](../repos/vercel-labs/fx.md) | 53 | ⭐ 4,325 | 2026-10-11 | 2026-12-13 |
 | [nullclaw/nullclaw](../repos/nullclaw/nullclaw.md) | 44 | ⭐ 8,229 | 2026-08-04 | 2026-11-16 |
 
 ---
@@ -150,7 +153,8 @@
 - [simoarpe/ziggity](../repos/simoarpe/ziggity.md) - ⚡️  Ziggity an ultra fast, keyboard driven terminal UI for Git, written in Zig. 
 - [beamivalice/sushi](../repos/beamivalice/sushi.md) - Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format ...
 - [judofyr/spice](../repos/judofyr/spice.md) - Fine-grained parallelism with sub-nanosecond overhead in Zig
+- [evmts/guillotine](../repos/evmts/guillotine.md) - An ultra-high performance and flexible EVM. Written in zig
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.230Z*
+*Last updated: 2026-12-13T21:01:04.952Z*

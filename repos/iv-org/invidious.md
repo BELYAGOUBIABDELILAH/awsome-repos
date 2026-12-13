@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Crystal |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 26,373 |
-| **Forks** | 🍴 2,955 |
-| **Trending Days** | 63 |
+| **Stars** | ⭐ 26,377 |
+| **Forks** | 🍴 2,954 |
+| **Trending Days** | 64 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 63
+- **Trending Days**: 64
 - **Longest Streak**: 8 days
 
 ---
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:08.919Z*  
-*Data from 63 trending reports*
+*Last updated: 2026-12-13T21:01:06.663Z*  
+*Data from 64 trending reports*

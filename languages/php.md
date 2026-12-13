@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 135
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-11
+- **Last Updated**: 2026-12-13
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [glpi-project/glpi](../repos/glpi-project/glpi.md) | ⭐ 6,743 | 2026-08-01 | 54 |
+| [pestphp/pest](../repos/pestphp/pest.md) | ⭐ 11,801 | 2026-08-01 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | ⭐ 3,529 | 2026-08-01 | 54 |
+| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,536 | 2026-08-01 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lizhipay/acg-faka](../repos/lizhipay/acg-faka.md) | ⭐ 6,087 | 2026-08-01 | 27 |
+| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,776 | 2026-08-02 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,463 | 2026-08-02 | 48 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,832 | 2026-08-02 | 50 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,772 | 2026-08-02 | 31 |
+| [ChurchCRM/CRM](../repos/ChurchCRM/CRM.md) | ⭐ 1,018 | 2026-08-03 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SuiteCRM/SuiteCRM](../repos/SuiteCRM/SuiteCRM.md) | ⭐ 5,911 | 2026-08-02 | 23 |
+| [RSS-Bridge/rss-bridge](../repos/RSS-Bridge/rss-bridge.md) | ⭐ 9,408 | 2026-08-03 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RSS-Bridge/rss-bridge](../repos/RSS-Bridge/rss-bridge.md) | ⭐ 9,408 | 2026-08-03 | 13 |
+| [Automattic/jetpack](../repos/Automattic/jetpack.md) | ⭐ 1,861 | 2026-08-04 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elementor/elementor](../repos/elementor/elementor.md) | ⭐ 7,116 | 2026-08-03 | 8 |
+| [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,580 | 2026-08-04 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [librenms/librenms](../repos/librenms/librenms.md) | ⭐ 5,063 | 2026-08-04 | 39 |
+| [invoiceninja/invoiceninja](../repos/invoiceninja/invoiceninja.md) | ⭐ 10,700 | 2026-08-06 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,582 | 2026-08-04 | 9 |
+| [WordPress/ai](../repos/WordPress/ai.md) | ⭐ 412 | 2026-08-17 | 5 |
 
 
 ---
@@ -67,7 +67,7 @@
 | [server-status-project/server-status](../repos/server-status-project/server-status.md) | ⭐ 406 | 2026-12-06 | Simple, modern looking server status page with administration and some nice features, that can ru... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [chamilo/chamilo-lms](../repos/chamilo/chamilo-lms.md) | ⭐ 1,034 | 2026-12-07 | Chamilo is a learning management system focused on ease of use and accessibility |
+| [chamilo/chamilo-lms](../repos/chamilo/chamilo-lms.md) | ⭐ 1,057 | 2026-12-07 | Chamilo is a learning management system focused on ease of use and accessibility |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [openspout/openspout](../repos/openspout/openspout.md) | ⭐ 1,292 | 2026-12-07 |  Read and write spreadsheet files (CSV, XLSX and ODS), in a fast and scalable way  |
@@ -85,11 +85,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,791 | 2026-08-02 | 49 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,832 | 2026-08-02 | 50 |
 | [laravel/framework](../repos/laravel/framework.md) | ⭐ 35,400 | 2026-08-01 | 58 |
 | [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,697 | 2026-08-02 | 36 |
 | [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,463 | 2026-08-02 | 48 |
-| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,487 | 2026-08-01 | 34 |
+| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,536 | 2026-08-01 | 35 |
 | [monicahq/monica](../repos/monicahq/monica.md) | ⭐ 25,791 | 2026-08-04 | 25 |
 | [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | ⭐ 24,341 | 2026-08-07 | 43 |
 | [guzzle/guzzle](../repos/guzzle/guzzle.md) | ⭐ 23,440 | 2026-10-20 | 3 |
@@ -97,11 +97,11 @@
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,088 | 2026-08-01 | 52 |
 | [koel/koel](../repos/koel/koel.md) | ⭐ 17,364 | 2026-09-28 | 5 |
 | [easychen/opc-methodology](../repos/easychen/opc-methodology.md) | ⭐ 17,034 | 2026-08-04 | 9 |
-| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,772 | 2026-08-02 | 31 |
+| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,776 | 2026-08-02 | 32 |
 | [getgrav/grav](../repos/getgrav/grav.md) | ⭐ 15,672 | 2026-08-12 | 7 |
 | [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,363 | 2026-08-01 | 56 |
 | [PHPOffice/PhpSpreadsheet](../repos/PHPOffice/PhpSpreadsheet.md) | ⭐ 14,012 | 2026-08-19 | 8 |
-| [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,582 | 2026-08-04 | 9 |
+| [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,580 | 2026-08-04 | 10 |
 | [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,085 | 2026-08-05 | 14 |
 | [SpartnerNL/Laravel-Excel](../repos/SpartnerNL/Laravel-Excel.md) | ⭐ 12,699 | 2026-08-09 | 1 |
 | [aureuserp/aureuserp](../repos/aureuserp/aureuserp.md) | ⭐ 12,434 | 2026-08-11 | 29 |
@@ -117,7 +117,7 @@
 | [glpi-project/glpi](../repos/glpi-project/glpi.md) | 54 | ⭐ 6,743 | 2026-08-01 | 2026-12-12 |
 | [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | 54 | ⭐ 3,529 | 2026-08-01 | 2026-12-12 |
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | 52 | ⭐ 22,088 | 2026-08-01 | 2026-12-07 |
-| [nextcloud/server](../repos/nextcloud/server.md) | 49 | ⭐ 37,791 | 2026-08-02 | 2026-12-11 |
+| [nextcloud/server](../repos/nextcloud/server.md) | 50 | ⭐ 37,832 | 2026-08-02 | 2026-12-13 |
 | [symfony/symfony](../repos/symfony/symfony.md) | 48 | ⭐ 31,463 | 2026-08-02 | 2026-12-12 |
 | [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | 48 | ⭐ 10,624 | 2026-08-06 | 2026-12-09 |
 | [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | 43 | ⭐ 24,341 | 2026-08-07 | 2026-12-12 |
@@ -215,7 +215,7 @@
 - [4jean/lav_sms](../repos/4jean/lav_sms.md) - Laravel School Management System (LAVSMS)
 - [symfony/ai](../repos/symfony/ai.md) - Symfony AI is a set of components that integrate AI capabilities into PHP applications
 - [danog/MadelineProto](../repos/danog/MadelineProto.md) - Async PHP client API for the telegram MTProto protocol
-- [metadist/synaplan](../repos/metadist/synaplan.md) - Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp...
+- [metadist/synaplan](../repos/metadist/synaplan.md) - Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the w...
 - [Submitty/Submitty](../repos/Submitty/Submitty.md) - Homework Submission, Automated Grading, and TA grading system.
 - [crivion/laranode](../repos/crivion/laranode.md) - Free Hosting Panel - Easily manage your VPS&#x2F;dedicated machine with Laranode (a cPanel&#x2F;Plesk alter...
 - [Euro-Office/eurooffice-nextcloud](../repos/Euro-Office/eurooffice-nextcloud.md) - 
@@ -230,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.183Z*
+*Last updated: 2026-12-13T21:01:04.920Z*

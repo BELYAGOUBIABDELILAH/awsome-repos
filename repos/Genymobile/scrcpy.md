@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 154,980 |
-| **Forks** | 🍴 14,229 |
-| **Trending Days** | 20 |
+| **Stars** | ⭐ 157,352 |
+| **Forks** | 🍴 14,407 |
+| **Trending Days** | 21 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Nov 16, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 20
+- **Trending Days**: 21
 - **Longest Streak**: 4 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`android`](../../topics/android.md) [`c`](../../topics/c.md) [`ffmpeg`](../../topics/ffmpeg.md) [`genyteam-system`](../../topics/genyteam-system.md) [`libav`](../../topics/libav.md) [`mirroring`](../../topics/mirroring.md) [`recording`](../../topics/recording.md) [`screen`](../../topics/screen.md) [`sdl2`](../../topics/sdl2.md) 
+[`android`](../../topics/android.md) [`c`](../../topics/c.md) [`camera`](../../topics/camera.md) [`ffmpeg`](../../topics/ffmpeg.md) [`libav`](../../topics/libav.md) [`mirroring`](../../topics/mirroring.md) [`recording`](../../topics/recording.md) [`screen`](../../topics/screen.md) [`sdl3`](../../topics/sdl3.md) [`virtualdisplay`](../../topics/virtualdisplay.md) 
 
 ### Curated Categories
 `Mobile Development` `Systems Programming` 
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 154,980+ stars, strong contributor base |
+| **Community** | Very Active | 157,352+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:10.045Z*  
-*Data from 20 trending reports*
+*Last updated: 2026-12-13T21:01:07.546Z*  
+*Data from 21 trending reports*

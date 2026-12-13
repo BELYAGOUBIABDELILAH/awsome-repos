@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Other |
-| **Stars** | ⭐ 5,346 |
-| **Forks** | 🍴 432 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 5,619 |
+| **Forks** | 🍴 484 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Sep 20, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`agent`](../../topics/agent.md) [`ai`](../../topics/ai.md) [`ai-agent`](../../topics/ai-agent.md) [`claude`](../../topics/claude.md) [`cli`](../../topics/cli.md) [`developer-tools`](../../topics/developer-tools.md) [`local-first`](../../topics/local-first.md) [`mcp`](../../topics/mcp.md) [`mcp-server`](../../topics/mcp-server.md) [`metasearch`](../../topics/metasearch.md) [`model-context-protocol`](../../topics/model-context-protocol.md) [`nodejs`](../../topics/nodejs.md) [`privacy`](../../topics/privacy.md) [`rag`](../../topics/rag.md) [`search`](../../topics/search.md) [`search-engine`](../../topics/search-engine.md) [`typescript`](../../topics/typescript.md) [`web-crawler`](../../topics/web-crawler.md) [`web-scraping`](../../topics/web-scraping.md) [`web-search`](../../topics/web-search.md) 
+[`agent`](../../topics/agent.md) [`ai`](../../topics/ai.md) [`ai-agent`](../../topics/ai-agent.md) [`claude`](../../topics/claude.md) [`developer-tools`](../../topics/developer-tools.md) [`exa-alternative`](../../topics/exa-alternative.md) [`firecrawl-alternative`](../../topics/firecrawl-alternative.md) [`local-first`](../../topics/local-first.md) [`mcp`](../../topics/mcp.md) [`mcp-server`](../../topics/mcp-server.md) [`metasearch`](../../topics/metasearch.md) [`model-context-protocol`](../../topics/model-context-protocol.md) [`privacy`](../../topics/privacy.md) [`rag`](../../topics/rag.md) [`search`](../../topics/search.md) [`search-engine`](../../topics/search-engine.md) [`tavily-alternative`](../../topics/tavily-alternative.md) [`web-crawler`](../../topics/web-crawler.md) [`web-scraping`](../../topics/web-scraping.md) [`web-search`](../../topics/web-search.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Large Language Models` `Web Development` `Backend Development` `Systems Programming` `Developer Tools` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 65&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-12T21:01:09.845Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-13T21:01:07.416Z*  
+*Data from 5 trending reports*

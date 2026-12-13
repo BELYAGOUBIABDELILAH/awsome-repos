@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 133
+- **Total Repositories**: 134
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-12
+- **Last Updated**: 2026-12-13
 
 ---
 
@@ -16,46 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,027 | 2026-08-03 | 41 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | ⭐ 10,369 | 2026-08-01 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 10,282 | 2026-08-19 | 21 |
+| [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,844 | 2026-08-01 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CoolDude2349/Offline-HTML-Games-Pack](../repos/CoolDude2349/Offline-HTML-Games-Pack.md) | ⭐ 321 | 2026-09-29 | 11 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,259 | 2026-08-03 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dequelabs/axe-core](../repos/dequelabs/axe-core.md) | ⭐ 8,013 | 2026-10-03 | 8 |
+| [Guyungy/damaihelper](../repos/Guyungy/damaihelper.md) | ⭐ 6,101 | 2026-09-09 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EricTechPro/super-board](../repos/EricTechPro/super-board.md) | ⭐ 822 | 2026-10-09 | 9 |
+| [withmarbleapp/os-taxonomy](../repos/withmarbleapp/os-taxonomy.md) | ⭐ 7,873 | 2026-09-12 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 977 | 2026-10-25 | 5 |
+| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 981 | 2026-10-25 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alshedivat/al-folio](../repos/alshedivat/al-folio.md) | ⭐ 16,426 | 2026-11-04 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 165 | 2026-11-13 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 47 | 2026-12-04 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Vxtzq/CrowdGPT](../repos/Vxtzq/CrowdGPT.md) | ⭐ 641 | 2026-12-12 | 1 |
+| [chen-006/meow-ai-arena](../repos/chen-006/meow-ai-arena.md) | ⭐ 859 | 2026-12-07 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,982 | 2026-11-13 | 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每条写明成本、收益、证据等级和原始出处，只引期刊论文与官方文件。 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 165 | 2026-11-13 | GUST is a powerful, modern web proxy designed by the Nautilus Labs dev team. It&#39;s a fully static,... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [jephersonRD/PC-Free](../repos/jephersonRD/PC-Free.md) | ⭐ 291 | 2026-11-14 | ☁️ Free Windows 10 Cloud Desktop - Run Windows in your browser without installation | Self-hosted... |
@@ -80,6 +65,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,065 | 2026-12-06 | FOSSology is an open source license compliance software system and toolkit.  As a toolkit you can... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [chen-006/meow-ai-arena](../repos/chen-006/meow-ai-arena.md) | ⭐ 859 | 2026-12-07 | AI 算法对抗大赛 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [frank890417/taiwan-md](../repos/frank890417/taiwan-md.md) | ⭐ 1,293 | 2026-12-07 | 🇹🇼 讓全世界完整認識台灣 | An open-source, AI-friendly knowledge base about Taiwan |
 
 
 ---
@@ -88,12 +79,12 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,027 | 2026-08-03 | 41 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,259 | 2026-08-03 | 42 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,329 | 2026-08-08 | 21 |
 | [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,982 | 2026-11-13 | 6 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 76,773 | 2026-08-19 | 10 |
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,829 | 2026-08-01 | 40 |
-| [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,685 | 2026-08-01 | 11 |
+| [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,844 | 2026-08-01 | 12 |
 | [cathrynlavery/diagram-design](../repos/cathrynlavery/diagram-design.md) | ⭐ 43,224 | 2026-08-12 | 13 |
 | [QSCTech/zju-icicles](../repos/QSCTech/zju-icicles.md) | ⭐ 41,365 | 2026-09-03 | 5 |
 | [google/styleguide](../repos/google/styleguide.md) | ⭐ 39,722 | 2026-08-07 | 7 |
@@ -115,7 +106,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | 41 | ⭐ 213,027 | 2026-08-03 | 2026-12-12 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | 42 | ⭐ 213,259 | 2026-08-03 | 2026-12-13 |
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 40 | ⭐ 69,829 | 2026-08-01 | 2026-12-11 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
@@ -124,7 +115,7 @@
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 21 | ⭐ 145,329 | 2026-08-08 | 2026-12-11 |
 | [MengTo/Skills](../repos/MengTo/Skills.md) | 21 | ⭐ 10,282 | 2026-08-19 | 2026-12-12 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | 20 | ⭐ 30,881 | 2026-08-04 | 2026-12-04 |
-| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 18 | ⭐ 10,131 | 2026-08-01 | 2026-11-07 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 19 | ⭐ 10,369 | 2026-08-01 | 2026-12-13 |
 
 ---
 
@@ -206,6 +197,7 @@
 - [omacom/omarchy-site](../repos/omacom/omarchy-site.md) - Beautiful, Modern &amp; Opinionated Linux by DHH
 - [wdndev/llm_interview_note](../repos/wdndev/llm_interview_note.md) - 主要记录大语言大模型（LLMs） 算法（应用）工程师相关的知识及面试题
 - [Guyungy/damaihelper](../repos/Guyungy/damaihelper.md) - 支持大麦网，淘票票、缤玩岛等多个平台，演唱会演出抢票脚本
+- [withmarbleapp/os-taxonomy](../repos/withmarbleapp/os-taxonomy.md) - 
 - [horilla/horilla-hr](../repos/horilla/horilla-hr.md) - Horilla is a free and open source HR software.
 - [comfyanonymous/ComfyUI_examples](../repos/comfyanonymous/ComfyUI_examples.md) - Examples of ComfyUI workflows
 - [tinkerhub/useless_project_temp](../repos/tinkerhub/useless_project_temp.md) - 
@@ -229,8 +221,7 @@
 - [pedrohcgs/claude-code-my-workflow](../repos/pedrohcgs/claude-code-my-workflow.md) - A ready-to-fork Claude Code template for academics using LaTeX&#x2F;Beamer + R. Multi-agent review, qu...
 - [alchaincyf/darwin-skill](../repos/alchaincyf/darwin-skill.md) - 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimizati...
 - [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) - Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 &#x2F; App 原型 &#x2F; 可编辑 PPTX &#x2F; 动画 &#x2F; 信息图 · 六个候选挑三个方向 · 84 种带样...
-- [EricTechPro/super-board](../repos/EricTechPro/super-board.md) - Autonomous GitHub Project build → QA → review loop for Claude Code. One-line install.
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.150Z*
+*Last updated: 2026-12-13T21:01:04.897Z*

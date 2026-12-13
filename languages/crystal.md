@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 5
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-12
+- **Last Updated**: 2026-12-13
 
 ---
 
@@ -16,17 +16,18 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,373 | 2026-08-01 | 63 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,377 | 2026-08-01 | 64 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,629 | 2026-08-06 | 15 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 131 | 2026-11-13 | A friendly, fast programming language for people and their agents. |
 
+*No new Crystal repositories in the last 30 days*
 
 ---
 
@@ -34,9 +35,9 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,373 | 2026-08-01 | 63 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,377 | 2026-08-01 | 64 |
 | [amberframework/amber](../repos/amberframework/amber.md) | ⭐ 2,607 | 2026-10-19 | 1 |
-| [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,528 | 2026-08-06 | 14 |
+| [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,629 | 2026-08-06 | 15 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | ⭐ 1,030 | 2026-10-02 | 8 |
 | [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 131 | 2026-11-13 | 3 |
 
@@ -46,8 +47,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | 63 | ⭐ 26,373 | 2026-08-01 | 2026-12-12 |
-| [owasp-noir/noir](../repos/owasp-noir/noir.md) | 14 | ⭐ 1,528 | 2026-08-06 | 2026-12-07 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | 64 | ⭐ 26,377 | 2026-08-01 | 2026-12-13 |
+| [owasp-noir/noir](../repos/owasp-noir/noir.md) | 15 | ⭐ 1,629 | 2026-08-06 | 2026-12-13 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | 8 | ⭐ 1,030 | 2026-10-02 | 2026-10-13 |
 | [iyilang/iyi](../repos/iyilang/iyi.md) | 3 | ⭐ 131 | 2026-11-13 | 2026-11-18 |
 | [amberframework/amber](../repos/amberframework/amber.md) | 1 | ⭐ 2,607 | 2026-10-19 | 2026-10-19 |
@@ -64,4 +65,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.125Z*
+*Last updated: 2026-12-13T21:01:04.879Z*

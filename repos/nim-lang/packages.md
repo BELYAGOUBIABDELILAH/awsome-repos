@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Nim |
 | **License** | CC-BY-4.0 |
-| **Stars** | ⭐ 502 |
-| **Forks** | 🍴 799 |
-| **Trending Days** | 16 |
+| **Stars** | ⭐ 503 |
+| **Forks** | 🍴 812 |
+| **Trending Days** | 17 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Oct 12, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 16
+- **Trending Days**: 17
 - **Longest Streak**: 4 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 502+ stars, strong contributor base |
+| **Community** | Very Active | 503+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:08.917Z*  
-*Data from 16 trending reports*
+*Last updated: 2026-12-13T21:01:06.661Z*  
+*Data from 17 trending reports*

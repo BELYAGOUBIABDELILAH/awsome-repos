@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 199
+- **Total Repositories**: 200
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-06
 
@@ -16,37 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitwarden/android](../repos/bitwarden/android.md) | ⭐ 9,780 | 2026-08-05 | 12 |
+| [bmax121/APatch](../repos/bmax121/APatch.md) | ⭐ 8,343 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,364 | 2026-08-08 | 27 |
+| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | ⭐ 3,754 | 2026-08-02 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,523 | 2026-08-11 | 22 |
+| [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aquamarine5/ChaoxingSignFaker](../repos/aquamarine5/ChaoxingSignFaker.md) | ⭐ 1,778 | 2026-09-24 | 7 |
+| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 5,713 | 2026-08-03 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 6,857 | 2026-10-28 | 17 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,507 | 2026-08-08 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 3,085 | 2026-12-04 | 8 |
+| [Kyant0/AndroidLiquidGlass](../repos/Kyant0/AndroidLiquidGlass.md) | ⭐ 5,087 | 2026-08-08 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 11,512 | 2026-12-05 | 3 |
+| [Mygod/VPNHotspot](../repos/Mygod/VPNHotspot.md) | ⭐ 6,878 | 2026-09-07 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Cyletix/CyIME](../repos/Cyletix/CyIME.md) | ⭐ 2,987 | 2026-12-11 | 2 |
+| [Mahmud0808/TeleDrive](../repos/Mahmud0808/TeleDrive.md) | ⭐ 815 | 2026-10-25 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,590 | 2026-11-21 | 13 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 3,302 | 2026-12-04 | 9 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [fcitx5-android/fcitx5-android](../repos/fcitx5-android/fcitx5-android.md) | ⭐ 5,901 | 2026-11-13 | Fcitx5 input method framework and engines ported to Android |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [sk2andy/candy-browser](../repos/sk2andy/candy-browser.md) | ⭐ 664 | 2026-11-14 | Gesture-first Android browser with Material 3 Expressive design and local privacy tools |
@@ -64,7 +67,7 @@
 | [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 888 | 2026-11-18 | A free, open-source Android music app with no ads, synced lyrics, background playback, and custom... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,177 | 2026-11-21 | 安卓 TV 红果短剧客户端 |
+| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,590 | 2026-11-21 | 安卓 TV 红果短剧客户端 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,768 | 2026-12-04 | 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client |
@@ -73,7 +76,10 @@
 | [freestylefly/WeChatBridge](../repos/freestylefly/WeChatBridge.md) | ⭐ 2,649 | 2026-12-04 | 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 3,085 | 2026-12-04 | Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcodin... |
+| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 3,302 | 2026-12-04 | Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcodin... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,471 | 2026-12-04 | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. |
 
 
 ---
@@ -83,12 +89,12 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 67,242 | 2026-08-02 | 27 |
-| [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,065 | 2026-08-03 | 19 |
+| [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,561 | 2026-08-04 | 15 |
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,184 | 2026-08-03 | 19 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,364 | 2026-08-08 | 27 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,507 | 2026-08-08 | 28 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,537 | 2026-08-05 | 8 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,523 | 2026-08-11 | 22 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,966 | 2026-08-01 | 21 |
@@ -111,10 +117,10 @@
 |------------|---------------|-------|------------|-----------|
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 37 | ⭐ 58,959 | 2026-08-06 | 2026-12-11 |
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 28 | ⭐ 36,507 | 2026-08-08 | 2026-12-13 |
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 27 | ⭐ 67,242 | 2026-08-02 | 2026-12-06 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 27 | ⭐ 36,364 | 2026-08-08 | 2026-12-12 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
-| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 23 | ⭐ 3,636 | 2026-08-02 | 2026-12-05 |
+| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 24 | ⭐ 3,754 | 2026-08-02 | 2026-12-13 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 22 | ⭐ 3,121 | 2026-08-09 | 2026-12-08 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 22 | ⭐ 29,523 | 2026-08-11 | 2026-12-12 |
@@ -227,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.165Z*
+*Last updated: 2026-12-13T21:01:04.908Z*

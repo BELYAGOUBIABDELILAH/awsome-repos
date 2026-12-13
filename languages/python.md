@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 386
+- **Total Repositories**: 389
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,49 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 271,058 | 2026-08-01 | 19 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 271,582 | 2026-08-01 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ComposioHQ/awesome-claude-skills](../repos/ComposioHQ/awesome-claude-skills.md) | ⭐ 81,531 | 2026-08-06 | 13 |
+| [shiyu-coder/Kronos](../repos/shiyu-coder/Kronos.md) | ⭐ 49,026 | 2026-08-03 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/skills](../repos/google/skills.md) | ⭐ 25,998 | 2026-08-07 | 14 |
+| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 147,979 | 2026-08-04 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) | ⭐ 10,130 | 2026-08-09 | 3 |
+| [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) | ⭐ 10,248 | 2026-08-09 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [forcedotcom/sf-skills](../repos/forcedotcom/sf-skills.md) | ⭐ 1,581 | 2026-08-22 | 4 |
+| [google-research/timesfm](../repos/google-research/timesfm.md) | ⭐ 36,306 | 2026-08-16 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-quickstarts](../repos/anthropics/claude-quickstarts.md) | ⭐ 22,442 | 2026-08-22 | 9 |
+| [openai/skills](../repos/openai/skills.md) | ⭐ 29,580 | 2026-09-06 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elder-plinius/OBLITERATUS](../repos/elder-plinius/OBLITERATUS.md) | ⭐ 10,507 | 2026-08-23 | 6 |
+| [antoniaci/blackbird](../repos/antoniaci/blackbird.md) | ⭐ 10,778 | 2026-11-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/Megatron-LM](../repos/NVIDIA/Megatron-LM.md) | ⭐ 18,706 | 2026-08-25 | 4 |
+| [langbot-app/LangBot](../repos/langbot-app/LangBot.md) | ⭐ 24,386 | 2026-12-07 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [karpathy/autoresearch](../repos/karpathy/autoresearch.md) | ⭐ 102,107 | 2026-12-05 | 3 |
+| [hindsightai/hindsight](../repos/hindsightai/hindsight.md) | ⭐ 72,523 | 2026-12-09 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langbot-app/LangBot](../repos/langbot-app/LangBot.md) | ⭐ 23,835 | 2026-12-07 | 6 |
+| [Wan-Video/Wan2.2](../repos/Wan-Video/Wan2.2.md) | ⭐ 19,752 | 2026-12-13 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [tradermonty/claude-trading-skills](../repos/tradermonty/claude-trading-skills.md) | ⭐ 6,830 | 2026-11-13 | Claude Code skills for equity investors and traders — market analysis, technical charting, econom... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [avenoxai/avenoxbeyin](../repos/avenoxai/avenoxbeyin.md) | ⭐ 453 | 2026-11-13 | Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent c... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [langchain-ai/langgraph](../repos/langchain-ai/langgraph.md) | ⭐ 46,196 | 2026-11-13 | Build resilient agents. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [andrewyng/openworker](../repos/andrewyng/openworker.md) | ⭐ 22,125 | 2026-11-14 |  |
@@ -80,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [PrefectHQ/fastmcp](../repos/PrefectHQ/fastmcp.md) | ⭐ 28,519 | 2026-11-15 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [fqscfqj/Y2A-Auto](../repos/fqscfqj/Y2A-Auto.md) | ⭐ 5,010 | 2026-11-15 | YouTube到AcFun和bilibili自动化搬运工具，支持AI翻译、字幕生成、内容审核、智能监控 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ManimCommunity/manim](../repos/ManimCommunity/manim.md) | ⭐ 43,685 | 2026-11-15 | A community-maintained Python framework for creating mathematical animations.  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Canner/WrenAI](../repos/Canner/WrenAI.md) | ⭐ 18,263 | 2026-11-15 | GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context... |
 
 
 ---
@@ -92,7 +92,7 @@
 | [donnemartin/system-design-primer](../repos/donnemartin/system-design-primer.md) | ⭐ 377,251 | 2026-08-03 | 7 |
 | [vinta/awesome-python](../repos/vinta/awesome-python.md) | ⭐ 338,836 | 2026-09-07 | 2 |
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | 2026-08-08 | 4 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 271,058 | 2026-08-01 | 19 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 271,582 | 2026-08-01 | 20 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | 1 |
 | [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 213,661 | 2026-08-02 | 9 |
 | [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 200,603 | 2026-09-07 | 18 |
@@ -102,7 +102,7 @@
 | [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | 3 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 159,487 | 2026-08-03 | 13 |
 | [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 154,791 | 2026-08-14 | 28 |
-| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 147,559 | 2026-08-04 | 10 |
+| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 147,979 | 2026-08-04 | 11 |
 | [Comfy-Org/ComfyUI](../repos/Comfy-Org/ComfyUI.md) | ⭐ 141,991 | 2026-08-05 | 13 |
 | [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | ⭐ 139,731 | 2026-08-01 | 19 |
 | [krahets/hello-algo](../repos/krahets/hello-algo.md) | ⭐ 132,217 | 2026-08-04 | 17 |
@@ -124,7 +124,7 @@
 | [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 23 | ⭐ 60,374 | 2026-09-01 | 2026-12-10 |
 | [superdesigndev/treg](../repos/superdesigndev/treg.md) | 22 | ⭐ 10,181 | 2026-09-22 | 2026-12-03 |
 | [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 21 | ⭐ 77,771 | 2026-08-03 | 2026-12-06 |
-| [jingyaogong/minimind](../repos/jingyaogong/minimind.md) | 20 | ⭐ 75,251 | 2026-09-01 | 2026-12-03 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 20 | ⭐ 271,582 | 2026-08-01 | 2026-12-13 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.193Z*
+*Last updated: 2026-12-13T21:01:04.927Z*

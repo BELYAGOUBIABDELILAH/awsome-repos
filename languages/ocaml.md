@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,495 | 2026-08-01 | 97 |
+| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,499 | 2026-08-01 | 98 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,709 | 2026-08-01 | 49 |
+| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,709 | 2026-08-01 | 50 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,952 | 2026-08-01 | 54 |
+| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,952 | 2026-08-01 | 55 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | ⭐ 1,450 | 2026-08-01 | 63 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,682 | 2026-08-01 | 89 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,675 | 2026-08-01 | 88 |
+| [CatalaLang/catala](../repos/CatalaLang/catala.md) | ⭐ 2,494 | 2026-08-02 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CatalaLang/catala](../repos/CatalaLang/catala.md) | ⭐ 2,494 | 2026-08-02 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [semgrep/semgrep-interfaces](../repos/semgrep/semgrep-interfaces.md) | ⭐ 21 | 2026-10-27 | 23 |
+| [oxcaml/oxcaml](../repos/oxcaml/oxcaml.md) | ⭐ 968 | 2026-08-03 | 23 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [janestreet/core](../repos/janestreet/core.md) | ⭐ 1,416 | 2026-11-13 | Jane Street Capital&#39;s standard library overlay |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [janestreet/hardcaml](../repos/janestreet/hardcaml.md) | ⭐ 1,222 | 2026-11-18 | Hardcaml is an OCaml library for designing hardware. |
@@ -59,15 +53,15 @@
 | [facebook/infer](../repos/facebook/infer.md) | ⭐ 15,728 | 2026-08-02 | 41 |
 | [rescript-lang/rescript](../repos/rescript-lang/rescript.md) | ⭐ 7,494 | 2026-10-03 | 11 |
 | [facebook/pyre-check](../repos/facebook/pyre-check.md) | ⭐ 7,177 | 2026-09-02 | 3 |
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,675 | 2026-08-01 | 88 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,682 | 2026-08-01 | 89 |
 | [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | ⭐ 6,509 | 2026-08-05 | 35 |
-| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,709 | 2026-08-01 | 49 |
+| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,709 | 2026-08-01 | 50 |
 | [bcpierce00/unison](../repos/bcpierce00/unison.md) | ⭐ 5,560 | 2026-08-07 | 29 |
-| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,495 | 2026-08-01 | 97 |
+| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,499 | 2026-08-01 | 98 |
 | [mirage/mirage](../repos/mirage/mirage.md) | ⭐ 3,006 | 2026-10-07 | 1 |
-| [CatalaLang/catala](../repos/CatalaLang/catala.md) | ⭐ 2,494 | 2026-08-02 | 5 |
+| [CatalaLang/catala](../repos/CatalaLang/catala.md) | ⭐ 2,494 | 2026-08-02 | 6 |
 | [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,129 | 2026-08-01 | 53 |
-| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,952 | 2026-08-01 | 54 |
+| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,952 | 2026-08-01 | 55 |
 | [savonet/liquidsoap](../repos/savonet/liquidsoap.md) | ⭐ 1,755 | 2026-08-10 | 6 |
 | [janestreet/bonsai](../repos/janestreet/bonsai.md) | ⭐ 1,465 | 2026-08-05 | 19 |
 | [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | ⭐ 1,450 | 2026-08-01 | 63 |
@@ -82,12 +76,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [opengrep/opengrep](../repos/opengrep/opengrep.md) | 97 | ⭐ 3,495 | 2026-08-01 | 2026-12-12 |
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 88 | ⭐ 6,675 | 2026-08-01 | 2026-12-12 |
+| [opengrep/opengrep](../repos/opengrep/opengrep.md) | 98 | ⭐ 3,499 | 2026-08-01 | 2026-12-13 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 89 | ⭐ 6,682 | 2026-08-01 | 2026-12-13 |
 | [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | 63 | ⭐ 1,450 | 2026-08-01 | 2026-12-12 |
-| [ocaml/dune](../repos/ocaml/dune.md) | 54 | ⭐ 1,952 | 2026-08-01 | 2026-12-12 |
+| [ocaml/dune](../repos/ocaml/dune.md) | 55 | ⭐ 1,952 | 2026-08-01 | 2026-12-13 |
 | [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | 53 | ⭐ 2,129 | 2026-08-01 | 2026-12-10 |
-| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | 49 | ⭐ 5,709 | 2026-08-01 | 2026-12-12 |
+| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | 50 | ⭐ 5,709 | 2026-08-01 | 2026-12-13 |
 | [facebook/infer](../repos/facebook/infer.md) | 41 | ⭐ 15,728 | 2026-08-02 | 2026-10-25 |
 | [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | 35 | ⭐ 6,509 | 2026-08-05 | 2026-12-09 |
 | [bcpierce00/unison](../repos/bcpierce00/unison.md) | 29 | ⭐ 5,560 | 2026-08-07 | 2026-10-29 |
@@ -128,4 +122,4 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:06.179Z*
+*Last updated: 2026-12-13T21:01:04.917Z*

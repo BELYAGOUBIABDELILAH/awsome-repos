@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | JavaScript |
 | **License** | MIT |
-| **Stars** | ⭐ 86,190 |
-| **Forks** | 🍴 6,240 |
-| **Trending Days** | 21 |
+| **Stars** | ⭐ 86,919 |
+| **Forks** | 🍴 6,332 |
+| **Trending Days** | 22 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 28, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -43,7 +43,6 @@
 
 ## Trending Timeline
 
-**Oct 7, 2026** — Rank #11 (+617 ⭐)  
 **Oct 20, 2026** — Rank #2 (+1680 ⭐)  
 **Oct 21, 2026** — Rank #1 (+1997 ⭐)  
 **Oct 22, 2026** — Rank #4 (+2979 ⭐)  
@@ -53,11 +52,12 @@
 **Nov 7, 2026** — Rank #2 (+2088 ⭐)  
 **Dec 11, 2026** — Rank #2 (+453 ⭐)  
 **Dec 12, 2026** — Rank #6 (+1418 ⭐)  
+**Dec 13, 2026** — Rank #3 (+835 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 21
+- **Trending Days**: 22
 - **Longest Streak**: 6 days
 
 ---
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:11.276Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-12-13T21:01:08.675Z*  
+*Data from 22 trending reports*

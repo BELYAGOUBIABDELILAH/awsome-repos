@@ -1,6 +1,6 @@
 # yuhonas&#x2F;free-exercise-db
 
-> Open Public Domain Exercise Dataset in JSON format, over 800 exercises with a browsable public searchable frontend
+> Open public JSON dataset of 800+ exercises, schema validated, linted, and structured for easy integration, complete with a demo explorable web frontend
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;yuhonas&#x2F;free-exercise-db) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Vue |
 | **License** | Unlicense |
-| **Stars** | ⭐ 2,218 |
-| **Forks** | 🍴 547 |
-| **Trending Days** | 51 |
+| **Stars** | ⭐ 2,248 |
+| **Forks** | 🍴 549 |
+| **Trending Days** | 52 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 51
+- **Trending Days**: 52
 - **Longest Streak**: 12 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:09.202Z*  
-*Data from 51 trending reports*
+*Last updated: 2026-12-13T21:01:06.876Z*  
+*Data from 52 trending reports*

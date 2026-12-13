@@ -1,6 +1,6 @@
 # metadist&#x2F;synaplan
 
-> Own the flow: one open-source AI platform for your knowledge, models and channels – web, WhatsApp, email, Outlook, Nextcloud &amp; ownCloud. Local and cloud models side by side, with the cost on every answer.
+> Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud &amp; ownCloud. Local and cloud models side by side.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;metadist&#x2F;synaplan) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PHP |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 1,797 |
+| **Stars** | ⭐ 1,796 |
 | **Forks** | 🍴 182 |
-| **Trending Days** | 24 |
+| **Trending Days** | 25 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 9, 2026 |
-| **Last Seen** | Dec 8, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 24
+- **Trending Days**: 25
 - **Longest Streak**: 6 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:11.735Z*  
-*Data from 24 trending reports*
+*Last updated: 2026-12-13T21:01:09.016Z*  
+*Data from 25 trending reports*

@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 113
+**Gems Found**: 103
 
 ---
 
@@ -79,7 +79,7 @@
 |---|---|
 | ⭐ **Stars** | 1,709 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 78/100 |
+| 🏆 **Gem Score** | 77/100 |
 | 📈 **Trending Days** | 3 |
 | 📅 **First Seen** | Sep 10, 2026 |
 
@@ -91,27 +91,7 @@
 
 ---
 
-### 5. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
-
-**The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0&#x2F;query. Public beta.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,346 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 77/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Aug 6, 2026 |
-
-**Why it's a gem**: High growth velocity (+63 stars&#x2F;day) • Trending 4 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/KnockOutEZ/wigolo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;KnockOutEZ&#x2F;wigolo)
-
----
-
-### 6. [yyjeqhc&#x2F;webcodex](../../repos/yyjeqhc/webcodex.md)
+### 5. [yyjeqhc&#x2F;webcodex](../../repos/yyjeqhc/webcodex.md)
 
 **Give cloud AI agents a real development environment on your own machines.**
 
@@ -131,7 +111,7 @@
 
 ---
 
-### 7. [TNT-Likely&#x2F;PanWatch](../../repos/TNT-Likely/PanWatch.md)
+### 6. [TNT-Likely&#x2F;PanWatch](../../repos/TNT-Likely/PanWatch.md)
 
 **盯盘侠 PanWatch · 自托管 AI 盯盘助手，集成 TradingAgents 多 Agent 投资决策 | A股&#x2F;港股&#x2F;美股实时监控、持仓管理、智能分析、全渠道推送**
 
@@ -151,7 +131,7 @@
 
 ---
 
-### 8. [cactus-compute&#x2F;needle](../../repos/cactus-compute/needle.md)
+### 7. [cactus-compute&#x2F;needle](../../repos/cactus-compute/needle.md)
 
 **Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.**
 
@@ -171,7 +151,7 @@
 
 ---
 
-### 9. [aipoch&#x2F;open-science](../../repos/aipoch/open-science.md)
+### 8. [aipoch&#x2F;open-science](../../repos/aipoch/open-science.md)
 
 **The open-source AI research workbench for scientific research and agent workflows. Local-first, model-agnostic desktop app with extensible skills, MCP tools and connectors, Python&#x2F;R execution and traceable artifacts for reproducible research on macOS, Windows and Linux.**
 
@@ -191,7 +171,7 @@
 
 ---
 
-### 10. [crivion&#x2F;laranode](../../repos/crivion/laranode.md)
+### 9. [crivion&#x2F;laranode](../../repos/crivion/laranode.md)
 
 **Free Hosting Panel - Easily manage your VPS&#x2F;dedicated machine with Laranode (a cPanel&#x2F;Plesk alternative) **
 
@@ -211,7 +191,7 @@
 
 ---
 
-### 11. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 10. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
 
 **Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
 
@@ -231,47 +211,7 @@
 
 ---
 
-### 12. [raine&#x2F;workmux](../../repos/raine/workmux.md)
-
-**git worktrees + tmux windows for zero-friction parallel dev**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,581 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 71/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Sep 1, 2026 |
-
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 4 times • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/raine/workmux.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;raine&#x2F;workmux)
-
----
-
-### 13. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
-
-**Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 275 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 71/100 |
-| 📈 **Trending Days** | 1 |
-| 📅 **First Seen** | Sep 24, 2026 |
-
-**Why it's a gem**: High growth velocity (+79 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/aayushch/laya.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aayushch&#x2F;laya)
-
----
-
-### 14. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
+### 11. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
 
 **Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
 
@@ -291,7 +231,7 @@
 
 ---
 
-### 15. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
+### 12. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
 
 **洛雪音乐源**
 
@@ -311,7 +251,27 @@
 
 ---
 
-### 16. [timhartmann7&#x2F;omnyssh](../../repos/timhartmann7/omnyssh.md)
+### 13. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
+
+**Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 275 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 70/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 24, 2026 |
+
+**Why it's a gem**: High growth velocity (+79 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/aayushch/laya.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aayushch&#x2F;laya)
+
+---
+
+### 14. [timhartmann7&#x2F;omnyssh](../../repos/timhartmann7/omnyssh.md)
 
 **Fast, open-source SSH client and server manager for macOS, Windows and Linux. Desktop GUI and terminal TUI with a live metrics dashboard, tabbed terminal, SFTP file manager, port forwarding, one-click SSH keys and snippets. Built in Rust.**
 
@@ -331,7 +291,7 @@
 
 ---
 
-### 17. [Tencent&#x2F;BrowserSkill](../../repos/Tencent/BrowserSkill.md)
+### 15. [Tencent&#x2F;BrowserSkill](../../repos/Tencent/BrowserSkill.md)
 
 **Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.**
 
@@ -351,27 +311,7 @@
 
 ---
 
-### 18. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
-
-**An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,745 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 69/100 |
-| 📈 **Trending Days** | 1 |
-| 📅 **First Seen** | Sep 28, 2026 |
-
-**Why it's a gem**: High growth velocity (+97 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/samugit83/redamon.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;samugit83&#x2F;redamon)
-
----
-
-### 19. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
+### 16. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
 
 **Achieve state of the art inference performance with modern accelerators on Kubernetes**
 
@@ -391,7 +331,7 @@
 
 ---
 
-### 20. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
+### 17. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
 
 **HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.**
 
@@ -411,6 +351,66 @@
 
 ---
 
+### 18. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
+
+**An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,745 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 68/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 28, 2026 |
+
+**Why it's a gem**: High growth velocity (+97 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/samugit83/redamon.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;samugit83&#x2F;redamon)
+
+---
+
+### 19. [Arrow-air&#x2F;project-quiver](../../repos/Arrow-air/project-quiver.md)
+
+**Project Quiver documentation, designs, and project artifacts.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 501 |
+| 💻 **Language** | HTML |
+| 🏆 **Gem Score** | 67/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Aug 15, 2026 |
+
+**Why it's a gem**: Trending 6 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/Arrow-air/project-quiver.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Arrow-air&#x2F;project-quiver)
+
+---
+
+### 20. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
+
+**Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python &amp; TypeScript - any model, any cloud.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 8,414 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 66/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 24, 2026 |
+
+**Why it's a gem**: High growth velocity (+618 stars&#x2F;day) • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/strands-agents/harness-sdk.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;strands-agents&#x2F;harness-sdk)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-12T21:01:13.859Z*  
+*Generated: 2026-12-13T21:01:10.437Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

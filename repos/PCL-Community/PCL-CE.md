@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 5,153 |
-| **Forks** | 🍴 489 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 5,282 |
+| **Forks** | 🍴 513 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 14, 2026 |
-| **Last Seen** | Nov 16, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 2 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`community-edition`](../../topics/community-edition.md) [`csharp`](../../topics/csharp.md) [`csharp-app`](../../topics/csharp-app.md) [`dotnet`](../../topics/dotnet.md) [`dotnet-core`](../../topics/dotnet-core.md) [`game-launcher`](../../topics/game-launcher.md) [`java`](../../topics/java.md) [`launcher`](../../topics/launcher.md) [`minecraft`](../../topics/minecraft.md) [`minecraft-java-edition`](../../topics/minecraft-java-edition.md) [`minecraft-launcher`](../../topics/minecraft-launcher.md) [`pcl2`](../../topics/pcl2.md) [`plain-craft-launcher`](../../topics/plain-craft-launcher.md) 
+[`community-edition`](../../topics/community-edition.md) [`csharp`](../../topics/csharp.md) [`csharp-app`](../../topics/csharp-app.md) [`dotnet`](../../topics/dotnet.md) [`dotnet-core`](../../topics/dotnet-core.md) [`game-launcher`](../../topics/game-launcher.md) [`java`](../../topics/java.md) [`launcher`](../../topics/launcher.md) [`minecraft`](../../topics/minecraft.md) [`minecraft-java-edition`](../../topics/minecraft-java-edition.md) [`minecraft-launcher`](../../topics/minecraft-launcher.md) [`plain-craft-launcher`](../../topics/plain-craft-launcher.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Game Development` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 80&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-12T21:01:11.901Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-13T21:01:09.130Z*  
+*Data from 6 trending reports*

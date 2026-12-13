@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | BSL-1.0 |
-| **Stars** | ⭐ 3,218 |
-| **Forks** | 🍴 639 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 3,466 |
+| **Forks** | 🍴 678 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 28, 2026 |
-| **Last Seen** | Nov 3, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 4 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:12.197Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-13T21:01:09.328Z*  
+*Data from 8 trending reports*

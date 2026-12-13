@@ -1,6 +1,6 @@
 # heygen-com&#x2F;hyperframes
 
-> Write HTML. Render video. Built for agents.
+> Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;heygen-com&#x2F;hyperframes) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 74,642 |
-| **Forks** | 🍴 6,786 |
-| **Trending Days** | 23 |
+| **Stars** | ⭐ 101,856 |
+| **Forks** | 🍴 9,665 |
+| **Trending Days** | 24 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 8, 2026 |
-| **Last Seen** | Oct 28, 2026 |
+| **Last Seen** | Dec 13, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or ai*
+*Similar: Check repositories in TypeScript or agent-skills*
 
 ---
 
@@ -51,7 +51,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 23
+- **Trending Days**: 24
 - **Longest Streak**: 5 days
 
 ---
@@ -59,7 +59,7 @@
 ## Categories
 
 ### Topics
-[`ai`](../../topics/ai.md) [`ai-agents`](../../topics/ai-agents.md) [`animation`](../../topics/animation.md) [`claude-code`](../../topics/claude-code.md) [`ffmpeg`](../../topics/ffmpeg.md) [`framework`](../../topics/framework.md) [`gsap`](../../topics/gsap.md) [`html`](../../topics/html.md) [`html-to-video`](../../topics/html-to-video.md) [`mcp`](../../topics/mcp.md) [`motion-graphics`](../../topics/motion-graphics.md) [`puppeteer`](../../topics/puppeteer.md) [`rendering`](../../topics/rendering.md) [`typescript`](../../topics/typescript.md) [`video-editor`](../../topics/video-editor.md) 
+[`agent-skills`](../../topics/agent-skills.md) [`ai`](../../topics/ai.md) [`ai-agents`](../../topics/ai-agents.md) [`ai-video`](../../topics/ai-video.md) [`ai-video-editor`](../../topics/ai-video-editor.md) [`animation`](../../topics/animation.md) [`claude-code`](../../topics/claude-code.md) [`ffmpeg`](../../topics/ffmpeg.md) [`gsap`](../../topics/gsap.md) [`html`](../../topics/html.md) [`html-to-video`](../../topics/html-to-video.md) [`mcp`](../../topics/mcp.md) [`motion-graphics`](../../topics/motion-graphics.md) [`puppeteer`](../../topics/puppeteer.md) [`remotion-alternative`](../../topics/remotion-alternative.md) [`rendering`](../../topics/rendering.md) [`typescript`](../../topics/typescript.md) [`video-editing`](../../topics/video-editing.md) [`video-editor`](../../topics/video-editor.md) [`video-generation`](../../topics/video-generation.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Large Language Models` `Frontend Development` `Game Development` `Systems Programming` `Developer Tools` 
@@ -73,10 +73,10 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
-| **Documentation** | Good | Well-maintained documentation |
-| **Community** | Active | Regular contributions and discussions |
+| **Documentation** | Excellent | Comprehensive guides and examples |
+| **Community** | Very Active | 101,856+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -95,5 +95,5 @@
 
 ---
 
-*Last updated: 2026-12-12T21:01:10.112Z*  
-*Data from 23 trending reports*
+*Last updated: 2026-12-13T21:01:07.617Z*  
+*Data from 24 trending reports*
