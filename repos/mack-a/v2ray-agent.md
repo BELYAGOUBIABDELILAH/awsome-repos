@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 22,675 |
-| **Forks** | 🍴 5,559 |
-| **Trending Days** | 14 |
+| **Stars** | ⭐ 22,684 |
+| **Forks** | 🍴 5,561 |
+| **Trending Days** | 15 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 14
+- **Trending Days**: 15
 - **Longest Streak**: 3 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:07.564Z*  
-*Data from 14 trending reports*
+*Last updated: 2026-12-14T21:01:04.899Z*  
+*Data from 15 trending reports*

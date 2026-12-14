@@ -7,7 +7,7 @@
 ## November 2026
 
 **Period**: 2026-11-01 to 2026-11-28  
-**Gems Found**: 289
+**Gems Found**: 283
 
 ---
 
@@ -19,7 +19,7 @@
 |---|---|
 | ⭐ **Stars** | 2,252 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 94/100 |
+| 🏆 **Gem Score** | 93/100 |
 | 📈 **Trending Days** | 5 |
 | 📅 **First Seen** | Oct 19, 2026 |
 
@@ -31,27 +31,7 @@
 
 ---
 
-### 2. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
-
-**Object-storage native graph database with branching and typed ontology**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,819 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 93/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Oct 20, 2026 |
-
-**Why it's a gem**: High growth velocity (+161 stars&#x2F;day) • Trending 6 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/ModernRelay/omnigraph.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ModernRelay&#x2F;omnigraph)
-
----
-
-### 3. [dsx-ai-factory&#x2F;nvke](../../repos/dsx-ai-factory/nvke.md)
+### 2. [dsx-ai-factory&#x2F;nvke](../../repos/dsx-ai-factory/nvke.md)
 
 **NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.**
 
@@ -71,27 +51,27 @@
 
 ---
 
-### 4. [zzet&#x2F;gortex](../../repos/zzet/gortex.md)
+### 3. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
 
-**High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https:&#x2F;&#x2F;discord.gg&#x2F;39MFHu3J5d**
+**Object-storage native graph database with branching and typed ontology**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,003 |
-| 💻 **Language** | Go |
+| ⭐ **Stars** | 2,819 |
+| 💻 **Language** | Rust |
 | 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Aug 4, 2026 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Oct 20, 2026 |
 
-**Why it's a gem**: High growth velocity (+50 stars&#x2F;day) • Trending 7 times • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+161 stars&#x2F;day) • Trending 6 times • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/zzet/gortex.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;zzet&#x2F;gortex)
+[View Passport](../../repos/ModernRelay/omnigraph.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ModernRelay&#x2F;omnigraph)
 
 ---
 
-### 5. [NVIDIA&#x2F;SkillEvaluator](../../repos/NVIDIA/SkillEvaluator.md)
+### 4. [NVIDIA&#x2F;SkillEvaluator](../../repos/NVIDIA/SkillEvaluator.md)
 
 **Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.**
 
@@ -108,6 +88,26 @@
 **Best for**: 
 
 [View Passport](../../repos/NVIDIA/SkillEvaluator.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;NVIDIA&#x2F;SkillEvaluator)
+
+---
+
+### 5. [zzet&#x2F;gortex](../../repos/zzet/gortex.md)
+
+**High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https:&#x2F;&#x2F;discord.gg&#x2F;39MFHu3J5d**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,003 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 91/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Aug 4, 2026 |
+
+**Why it's a gem**: High growth velocity (+50 stars&#x2F;day) • Trending 7 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/zzet/gortex.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;zzet&#x2F;gortex)
 
 ---
 
@@ -139,7 +139,7 @@
 |---|---|
 | ⭐ **Stars** | 1,529 |
 | 💻 **Language** | JavaScript |
-| 🏆 **Gem Score** | 90/100 |
+| 🏆 **Gem Score** | 89/100 |
 | 📈 **Trending Days** | 4 |
 | 📅 **First Seen** | Oct 27, 2026 |
 
@@ -171,27 +171,7 @@
 
 ---
 
-### 9. [AdventDevInc&#x2F;kudu](../../repos/AdventDevInc/kudu.md)
-
-**Free Windows, Mac and Linux cleaner, scanner, and more.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,336 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 87/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Aug 6, 2026 |
-
-**Why it's a gem**: High growth velocity (+147 stars&#x2F;day) • Trending 4 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/AdventDevInc/kudu.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;AdventDevInc&#x2F;kudu)
-
----
-
-### 10. [darkzOGx&#x2F;youtube-automation-agent](../../repos/darkzOGx/youtube-automation-agent.md)
+### 9. [darkzOGx&#x2F;youtube-automation-agent](../../repos/darkzOGx/youtube-automation-agent.md)
 
 **🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from analytics. Works with Gemini, OpenAI, OpenRouter, DeepSeek and more.**
 
@@ -211,7 +191,7 @@
 
 ---
 
-### 11. [shy3130&#x2F;tick-stock-panel](../../repos/shy3130/tick-stock-panel.md)
+### 10. [shy3130&#x2F;tick-stock-panel](../../repos/shy3130/tick-stock-panel.md)
 
 **TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台  | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 个人开源**
 
@@ -231,27 +211,7 @@
 
 ---
 
-### 12. [elie222&#x2F;rakazo](../../repos/elie222/rakazo.md)
-
-**Open-source Grok Bot alternative. Choose your own model and sandbox.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 9,012 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 87/100 |
-| 📈 **Trending Days** | 9 |
-| 📅 **First Seen** | Oct 17, 2026 |
-
-**Why it's a gem**: High growth velocity (+164 stars&#x2F;day) • Trending 9 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/elie222/rakazo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;elie222&#x2F;rakazo)
-
----
-
-### 13. [frs0n&#x2F;GestaltEdit](../../repos/frs0n/GestaltEdit.md)
+### 11. [frs0n&#x2F;GestaltEdit](../../repos/frs0n/GestaltEdit.md)
 
 **iOS 27 MobileGestalt editor**
 
@@ -271,7 +231,27 @@
 
 ---
 
-### 14. [rorkai&#x2F;App-Store-Connect-CLI](../../repos/rorkai/App-Store-Connect-CLI.md)
+### 12. [AdventDevInc&#x2F;kudu](../../repos/AdventDevInc/kudu.md)
+
+**Free Windows, Mac and Linux cleaner, scanner, and more.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,336 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 86/100 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Aug 6, 2026 |
+
+**Why it's a gem**: High growth velocity (+147 stars&#x2F;day) • Trending 4 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/AdventDevInc/kudu.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;AdventDevInc&#x2F;kudu)
+
+---
+
+### 13. [rorkai&#x2F;App-Store-Connect-CLI](../../repos/rorkai/App-Store-Connect-CLI.md)
 
 **Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more**
 
@@ -291,27 +271,27 @@
 
 ---
 
-### 15. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
+### 14. [elie222&#x2F;rakazo](../../repos/elie222/rakazo.md)
 
-**内容聚合 Android 客户端：小说&#x2F;短剧&#x2F;漫剧&#x2F;听书&#x2F;漫画，Flutter UI + 进程内 Rust 核心，无自建服务器、无需 root**
+**Open-source Grok Bot alternative. Choose your own model and sandbox.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1,321 |
-| 💻 **Language** | Dart |
+| ⭐ **Stars** | 9,012 |
+| 💻 **Language** | TypeScript |
 | 🏆 **Gem Score** | 86/100 |
-| 📈 **Trending Days** | 8 |
-| 📅 **First Seen** | Nov 2, 2026 |
+| 📈 **Trending Days** | 9 |
+| 📅 **First Seen** | Oct 17, 2026 |
 
-**Why it's a gem**: High growth velocity (+36 stars&#x2F;day) • Trending 8 times • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+164 stars&#x2F;day) • Trending 9 times • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/ch6vip/fqapp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ch6vip&#x2F;fqapp)
+[View Passport](../../repos/elie222/rakazo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;elie222&#x2F;rakazo)
 
 ---
 
-### 16. [pookjw&#x2F;HermesEnabler](../../repos/pookjw/HermesEnabler.md)
+### 15. [pookjw&#x2F;HermesEnabler](../../repos/pookjw/HermesEnabler.md)
 
 **Enable Hermès Watch Faces on any Apple Watch devices**
 
@@ -331,7 +311,7 @@
 
 ---
 
-### 17. [AAswordman&#x2F;Operit](../../repos/AAswordman/Operit.md)
+### 16. [AAswordman&#x2F;Operit](../../repos/AAswordman/Operit.md)
 
 **The most powerful AI agent and AI chat software on Android&#x2F;Operit是一款Android上能力最为强大、发展最久的AI Agent**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
+### 17. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
 
 **⚚ The ultrawork agent with AI coworkers wired into you**
 
@@ -368,6 +348,26 @@
 **Best for**: 
 
 [View Passport](../../repos/rlaope/oh-my-hermes.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rlaope&#x2F;oh-my-hermes)
+
+---
+
+### 18. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
+
+**内容聚合 Android 客户端：小说&#x2F;短剧&#x2F;漫剧&#x2F;听书&#x2F;漫画，Flutter UI + 进程内 Rust 核心，无自建服务器、无需 root**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,321 |
+| 💻 **Language** | Dart |
+| 🏆 **Gem Score** | 85/100 |
+| 📈 **Trending Days** | 8 |
+| 📅 **First Seen** | Nov 2, 2026 |
+
+**Why it's a gem**: High growth velocity (+36 stars&#x2F;day) • Trending 8 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/ch6vip/fqapp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ch6vip&#x2F;fqapp)
 
 ---
 
@@ -391,23 +391,23 @@
 
 ---
 
-### 20. [aws&#x2F;agent-toolkit-for-aws](../../repos/aws/agent-toolkit-for-aws.md)
+### 20. [PenglongHuang&#x2F;chinese-novelist-skill](../../repos/PenglongHuang/chinese-novelist-skill.md)
 
-**Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS**
+**🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 coding agent｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 3,426 |
-| 💻 **Language** | Python |
+| ⭐ **Stars** | 4,922 |
+| 💻 **Language** | JavaScript |
 | 🏆 **Gem Score** | 84/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Aug 6, 2026 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Sep 19, 2026 |
 
-**Why it's a gem**: High growth velocity (+72 stars&#x2F;day) • Trending 5 times • Underrated project
+**Why it's a gem**: High growth velocity (+45 stars&#x2F;day) • Trending 4 times • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/aws/agent-toolkit-for-aws.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aws&#x2F;agent-toolkit-for-aws)
+[View Passport](../../repos/PenglongHuang/chinese-novelist-skill.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;PenglongHuang&#x2F;chinese-novelist-skill)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-13T21:01:10.434Z*  
+*Generated: 2026-12-14T21:01:08.876Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

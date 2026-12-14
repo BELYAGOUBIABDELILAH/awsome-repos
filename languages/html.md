@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 134
+- **Total Repositories**: 135
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-13
+- **Last Updated**: 2026-12-14
 
 ---
 
@@ -16,37 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | ⭐ 10,369 | 2026-08-01 | 19 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | ⭐ 10,376 | 2026-08-01 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,844 | 2026-08-01 | 12 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,373 | 2026-08-03 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,259 | 2026-08-03 | 42 |
+| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 15,939 | 2026-08-05 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Guyungy/damaihelper](../repos/Guyungy/damaihelper.md) | ⭐ 6,101 | 2026-09-09 | 5 |
+| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,564 | 2026-08-08 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [withmarbleapp/os-taxonomy](../repos/withmarbleapp/os-taxonomy.md) | ⭐ 7,873 | 2026-09-12 | 9 |
+| [Sushegaad/Claude-Skills-Governance-Risk-and-Compliance](../repos/Sushegaad/Claude-Skills-Governance-Risk-and-Compliance.md) | ⭐ 1,175 | 2026-09-01 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 981 | 2026-10-25 | 6 |
+| [yvoronoy/awesome-english](../repos/yvoronoy/awesome-english.md) | ⭐ 5,136 | 2026-10-14 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [chen-006/meow-ai-arena](../repos/chen-006/meow-ai-arena.md) | ⭐ 859 | 2026-12-07 | 2 |
+| [UnderleveledBuilder/awesome-short-drama-skills](../repos/UnderleveledBuilder/awesome-short-drama-skills.md) | ⭐ 3,459 | 2026-12-14 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [jephersonRD/PC-Free](../repos/jephersonRD/PC-Free.md) | ⭐ 291 | 2026-11-14 | ☁️ Free Windows 10 Cloud Desktop - Run Windows in your browser without installation | Self-hosted... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [wdcpclover/ai4paper](../repos/wdcpclover/ai4paper.md) | ⭐ 5,095 | 2026-11-14 | PDF 全文翻译，保留排版双语对照 · 2.4 亿文献检索一键入库 · 文库知识库问答 · AI 精读论文、综述与思维导图 · 列表直显期刊分区 &#x2F; 中科院 &#x2F; JCR &#x2F; 影响因子 · 免插件... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [microsoft/zerotrustassessment](../repos/microsoft/zerotrustassessment.md) | ⭐ 499 | 2026-11-15 | Repository for the Zero Trust Assessment project |
@@ -71,6 +65,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [frank890417/taiwan-md](../repos/frank890417/taiwan-md.md) | ⭐ 1,293 | 2026-12-07 | 🇹🇼 讓全世界完整認識台灣 | An open-source, AI-friendly knowledge base about Taiwan |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ZWD11/house-plan-designer](../repos/ZWD11/house-plan-designer.md) | ⭐ 1,121 | 2026-12-08 | 一张户型图，一句话，Agent 就把它还原成可 2D&#x2F;3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Vincentwei1021/video-talkcraft](../repos/Vincentwei1021/video-talkcraft.md) | ⭐ 2,737 | 2026-12-08 | Agent skill that turns Claude Code &#x2F; Codex into a motion-design studio for voiceover-driven expla... |
 
 
 ---
@@ -79,8 +79,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,259 | 2026-08-03 | 42 |
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,329 | 2026-08-08 | 21 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,373 | 2026-08-03 | 43 |
+| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,564 | 2026-08-08 | 22 |
 | [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,982 | 2026-11-13 | 6 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 76,773 | 2026-08-19 | 10 |
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 69,829 | 2026-08-01 | 40 |
@@ -106,16 +106,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | 42 | ⭐ 213,259 | 2026-08-03 | 2026-12-13 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | 43 | ⭐ 213,373 | 2026-08-03 | 2026-12-14 |
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 40 | ⭐ 69,829 | 2026-08-01 | 2026-12-11 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 22 | ⭐ 6,341 | 2026-08-05 | 2026-12-11 |
+| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 22 | ⭐ 145,564 | 2026-08-08 | 2026-12-14 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 21 | ⭐ 145,329 | 2026-08-08 | 2026-12-11 |
 | [MengTo/Skills](../repos/MengTo/Skills.md) | 21 | ⭐ 10,282 | 2026-08-19 | 2026-12-12 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 20 | ⭐ 10,376 | 2026-08-01 | 2026-12-14 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | 20 | ⭐ 30,881 | 2026-08-04 | 2026-12-04 |
-| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 19 | ⭐ 10,369 | 2026-08-01 | 2026-12-13 |
 
 ---
 
@@ -224,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.897Z*
+*Last updated: 2026-12-14T21:01:00.737Z*

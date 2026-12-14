@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 145
+- **Total Repositories**: 146
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-12
 
@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | ⭐ 5,371 | 2026-08-01 | 43 |
+| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,818 | 2026-08-01 | 69 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [id577/FS25_AdvancedDamageSystem](../repos/id577/FS25_AdvancedDamageSystem.md) | ⭐ 363 | 2026-08-02 | 30 |
+| [stevearc/conform.nvim](../repos/stevearc/conform.nvim.md) | ⭐ 5,526 | 2026-08-01 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Courseplay/Courseplay_FS25](../repos/Courseplay/Courseplay_FS25.md) | ⭐ 948 | 2026-08-02 | 13 |
+| [id577/FS25_AdvancedDamageSystem](../repos/id577/FS25_AdvancedDamageSystem.md) | ⭐ 365 | 2026-08-02 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EllesmereGaming/EllesmereUI](../repos/EllesmereGaming/EllesmereUI.md) | ⭐ 302 | 2026-08-03 | 20 |
+| [Courseplay/Courseplay_FS25](../repos/Courseplay/Courseplay_FS25.md) | ⭐ 949 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | ⭐ 4,384 | 2026-08-03 | 41 |
+| [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,696 | 2026-08-03 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PathOfBuildingCommunity/PathOfBuilding](../repos/PathOfBuildingCommunity/PathOfBuilding.md) | ⭐ 5,600 | 2026-08-09 | 38 |
+| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,363 | 2026-08-05 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | ⭐ 2,254 | 2026-08-20 | 42 |
+| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,977 | 2026-08-11 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PortsMaster/PortMaster-New](../repos/PortsMaster/PortMaster-New.md) | ⭐ 453 | 2026-08-29 | 13 |
+| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | ⭐ 2,272 | 2026-08-20 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,042 | 2026-09-12 | 11 |
+| [PortsMaster/PortMaster-New](../repos/PortsMaster/PortMaster-New.md) | ⭐ 454 | 2026-08-29 | 14 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [rittermod/FS25_RealisticLivestockRM](../repos/rittermod/FS25_RealisticLivestockRM.md) | ⭐ 238 | 2026-09-09 | 16 |
 
 
 ---
@@ -68,6 +71,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [yesrab/openUF](../repos/yesrab/openUF.md) | ⭐ 48 | 2026-12-12 | Ubiquiti UniFi device emulator for OpenWRT access points |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [DeadlyBossMods/DeadlyBossMods](../repos/DeadlyBossMods/DeadlyBossMods.md) | ⭐ 284 | 2026-12-14 | The ultimate encounter helper to give you fight info that&#39;s easy to process at a glance. DBM aims... |
 
 
 ---
@@ -77,15 +83,15 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,477 | 2026-08-01 | 58 |
-| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,042 | 2026-09-12 | 11 |
+| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,091 | 2026-09-12 | 12 |
+| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,818 | 2026-08-01 | 69 |
 | [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,744 | 2026-08-04 | 61 |
-| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,741 | 2026-08-01 | 68 |
 | [NvChad/NvChad](../repos/NvChad/NvChad.md) | ⭐ 28,507 | 2026-10-01 | 2 |
 | [nagadomi/waifu2x](../repos/nagadomi/waifu2x.md) | ⭐ 28,218 | 2026-08-01 | 2 |
 | [LazyVim/LazyVim](../repos/LazyVim/LazyVim.md) | ⭐ 27,980 | 2026-08-04 | 36 |
 | [folke/lazy.nvim](../repos/folke/lazy.nvim.md) | ⭐ 21,888 | 2026-08-06 | 29 |
-| [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,649 | 2026-08-03 | 34 |
-| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 20,048 | 2026-08-11 | 37 |
+| [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,696 | 2026-08-03 | 35 |
+| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,977 | 2026-08-11 | 38 |
 | [LunarVim/LunarVim](../repos/LunarVim/LunarVim.md) | ⭐ 19,254 | 2026-10-23 | 1 |
 | [yetone/avante.nvim](../repos/yetone/avante.nvim.md) | ⭐ 18,120 | 2026-08-03 | 5 |
 | [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,428 | 2026-08-01 | 47 |
@@ -94,8 +100,8 @@
 | [mason-org/mason.nvim](../repos/mason-org/mason.nvim.md) | ⭐ 10,682 | 2026-08-04 | 10 |
 | [nvim-mini/mini.nvim](../repos/nvim-mini/mini.nvim.md) | ⭐ 9,704 | 2026-08-26 | 19 |
 | [nvim-tree/nvim-tree.lua](../repos/nvim-tree/nvim-tree.lua.md) | ⭐ 8,666 | 2026-08-05 | 8 |
-| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,417 | 2026-08-05 | 8 |
 | [ntop/ntopng](../repos/ntop/ntopng.md) | ⭐ 8,397 | 2026-08-02 | 17 |
+| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,363 | 2026-08-05 | 9 |
 
 ---
 
@@ -104,13 +110,13 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | 73 | ⭐ 315 | 2026-08-01 | 2026-12-12 |
-| [koreader/koreader](../repos/koreader/koreader.md) | 68 | ⭐ 31,741 | 2026-08-01 | 2026-12-10 |
+| [koreader/koreader](../repos/koreader/koreader.md) | 69 | ⭐ 31,818 | 2026-08-01 | 2026-12-14 |
 | [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | 61 | ⭐ 31,744 | 2026-08-04 | 2026-12-12 |
 | [Kong/kong](../repos/Kong/kong.md) | 58 | ⭐ 44,477 | 2026-08-01 | 2026-12-12 |
 | [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | 48 | ⭐ 8,274 | 2026-08-08 | 2026-12-12 |
 | [apache/apisix](../repos/apache/apisix.md) | 47 | ⭐ 17,428 | 2026-08-01 | 2026-12-12 |
 | [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | 43 | ⭐ 5,371 | 2026-08-01 | 2026-12-13 |
-| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | 42 | ⭐ 2,254 | 2026-08-20 | 2026-12-13 |
+| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | 43 | ⭐ 2,272 | 2026-08-20 | 2026-12-14 |
 | [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | 41 | ⭐ 4,384 | 2026-08-03 | 2026-12-13 |
 | [PathOfBuildingCommunity/PathOfBuilding](../repos/PathOfBuildingCommunity/PathOfBuilding.md) | 38 | ⭐ 5,600 | 2026-08-09 | 2026-12-13 |
 
@@ -221,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.909Z*
+*Last updated: 2026-12-14T21:01:00.756Z*

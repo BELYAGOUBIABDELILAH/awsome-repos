@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 157,352 |
-| **Forks** | 🍴 14,407 |
-| **Trending Days** | 21 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 157,712 |
+| **Forks** | 🍴 14,492 |
+| **Trending Days** | 22 |
+| **Peak Rank** | #13 |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 14, 2026** — Rank #13 (+310 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 21
+- **Peak Rank**: #13
+- **Trending Days**: 22
 - **Longest Streak**: 4 days
 
 ---
@@ -70,7 +71,7 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 157,352+ stars, strong contributor base |
+| **Community** | Very Active | 157,712+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -86,10 +87,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: No ranking data
+- **Historical Rank**: Peak: #13
 
 
 ---
 
-*Last updated: 2026-12-13T21:01:07.546Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-12-14T21:01:04.873Z*  
+*Data from 22 trending reports*

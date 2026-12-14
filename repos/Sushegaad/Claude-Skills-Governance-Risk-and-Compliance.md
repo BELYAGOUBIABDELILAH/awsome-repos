@@ -1,6 +1,6 @@
 # Sushegaad&#x2F;Claude-Skills-Governance-Risk-and-Compliance
 
-> Claude Skills for Governance, Risk, &amp; Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India&#39;s DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA&#x2F;CPRA, and others. Benchmark 93% (with skills) vs 74% (without skills). Updated Monthly.
+> Claude Skills for Governance, Risk, &amp; Compliance (GRC): Expert-level compliance guidance for ISO 27001, SOC 2, FedRAMP, GDPR, HIPAA, NIST CSF, PCI DSS, EU AI Act, ISO 42001, ISO 27701, DORA, CSRD, India&#39;s DPDPA, CMMC 2.0, NIST AI Risk, SWIFT, CCPA&#x2F;CPRA, and others. Benchmark 94% (with skills) vs 51% (without skills). Updated Monthly.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;Sushegaad&#x2F;Claude-Skills-Governance-Risk-and-Compliance) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | MIT |
-| **Stars** | ⭐ 867 |
-| **Forks** | 🍴 179 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 1,175 |
+| **Forks** | 🍴 218 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 1, 2026 |
-| **Last Seen** | Sep 1, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Active | Regular contributions and discussions |
+| **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-13T21:01:08.764Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-14T21:01:06.351Z*  
+*Data from 2 trending reports*

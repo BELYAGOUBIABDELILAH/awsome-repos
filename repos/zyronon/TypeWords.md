@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Vue |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 12,575 |
-| **Forks** | 🍴 1,520 |
-| **Trending Days** | 52 |
+| **Stars** | ⭐ 12,615 |
+| **Forks** | 🍴 1,532 |
+| **Trending Days** | 53 |
 | **Peak Rank** | #10 |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 11, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #10
-- **Trending Days**: 52
+- **Trending Days**: 53
 - **Longest Streak**: 15 days
 
 ---
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:07.241Z*  
-*Data from 52 trending reports*
+*Last updated: 2026-12-14T21:01:04.450Z*  
+*Data from 53 trending reports*

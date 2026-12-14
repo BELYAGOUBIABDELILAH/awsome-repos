@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 15
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-13
+- **Last Updated**: 2026-12-14
 
 ---
 
@@ -16,13 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,978 | 2026-08-01 | 107 |
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,980 | 2026-08-01 | 108 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,505 | 2026-09-13 | 43 |
+| [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,938 | 2026-08-03 | 58 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/bigtop](../repos/apache/bigtop.md) | ⭐ 684 | 2026-10-03 | 32 |
+| [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,507 | 2026-09-13 | 44 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [apache/bigtop](../repos/apache/bigtop.md) | ⭐ 684 | 2026-10-03 | 33 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [jenkinsci/job-dsl-plugin](../repos/jenkinsci/job-dsl-plugin.md) | ⭐ 1,922 | 2026-11-02 | 6 |
 
 
 ---
@@ -38,15 +44,15 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,978 | 2026-08-01 | 107 |
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,980 | 2026-08-01 | 108 |
 | [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,392 | 2026-08-02 | 74 |
-| [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,505 | 2026-09-13 | 43 |
+| [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,507 | 2026-09-13 | 44 |
 | [ben-manes/gradle-versions-plugin](../repos/ben-manes/gradle-versions-plugin.md) | ⭐ 4,078 | 2026-08-10 | 1 |
 | [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | ⭐ 3,553 | 2026-08-02 | 61 |
-| [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,939 | 2026-08-03 | 57 |
-| [jenkinsci/job-dsl-plugin](../repos/jenkinsci/job-dsl-plugin.md) | ⭐ 1,924 | 2026-11-02 | 5 |
+| [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,938 | 2026-08-03 | 58 |
+| [jenkinsci/job-dsl-plugin](../repos/jenkinsci/job-dsl-plugin.md) | ⭐ 1,922 | 2026-11-02 | 6 |
 | [openboxes/openboxes](../repos/openboxes/openboxes.md) | ⭐ 923 | 2026-08-01 | 12 |
-| [apache/bigtop](../repos/apache/bigtop.md) | ⭐ 684 | 2026-10-03 | 32 |
+| [apache/bigtop](../repos/apache/bigtop.md) | ⭐ 684 | 2026-10-03 | 33 |
 | [NationalSecurityAgency/skills-service](../repos/NationalSecurityAgency/skills-service.md) | ⭐ 682 | 2026-08-27 | 2 |
 | [okta/okta-jwt-verifier-java](../repos/okta/okta-jwt-verifier-java.md) | ⭐ 96 | 2026-08-06 | 1 |
 | [gravitee-io/issues](../repos/gravitee-io/issues.md) | ⭐ 69 | 2026-08-01 | 24 |
@@ -60,15 +66,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [gradle/gradle](../repos/gradle/gradle.md) | 107 | ⭐ 18,978 | 2026-08-01 | 2026-12-13 |
+| [gradle/gradle](../repos/gradle/gradle.md) | 108 | ⭐ 18,980 | 2026-08-01 | 2026-12-14 |
 | [rundeck/rundeck](../repos/rundeck/rundeck.md) | 74 | ⭐ 6,392 | 2026-08-02 | 2026-12-11 |
 | [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | 61 | ⭐ 3,553 | 2026-08-02 | 2026-12-12 |
-| [apache/grails-core](../repos/apache/grails-core.md) | 57 | ⭐ 2,939 | 2026-08-03 | 2026-12-10 |
-| [apache/groovy](../repos/apache/groovy.md) | 43 | ⭐ 5,505 | 2026-09-13 | 2026-12-13 |
-| [apache/bigtop](../repos/apache/bigtop.md) | 32 | ⭐ 684 | 2026-10-03 | 2026-12-13 |
+| [apache/grails-core](../repos/apache/grails-core.md) | 58 | ⭐ 2,938 | 2026-08-03 | 2026-12-14 |
+| [apache/groovy](../repos/apache/groovy.md) | 44 | ⭐ 5,507 | 2026-09-13 | 2026-12-14 |
+| [apache/bigtop](../repos/apache/bigtop.md) | 33 | ⭐ 684 | 2026-10-03 | 2026-12-14 |
 | [gravitee-io/issues](../repos/gravitee-io/issues.md) | 24 | ⭐ 69 | 2026-08-01 | 2026-12-10 |
 | [openboxes/openboxes](../repos/openboxes/openboxes.md) | 12 | ⭐ 923 | 2026-08-01 | 2026-11-10 |
-| [jenkinsci/job-dsl-plugin](../repos/jenkinsci/job-dsl-plugin.md) | 5 | ⭐ 1,924 | 2026-11-02 | 2026-12-12 |
+| [jenkinsci/job-dsl-plugin](../repos/jenkinsci/job-dsl-plugin.md) | 6 | ⭐ 1,922 | 2026-11-02 | 2026-12-14 |
 | [openshift-eng/aos-cd-jobs](../repos/openshift-eng/aos-cd-jobs.md) | 3 | ⭐ 50 | 2026-10-11 | 2026-10-17 |
 
 ---
@@ -93,4 +99,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.895Z*
+*Last updated: 2026-12-14T21:01:00.733Z*

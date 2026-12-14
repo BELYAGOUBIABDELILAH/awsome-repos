@@ -16,22 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 454 | 2026-08-01 | 99 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 454 | 2026-08-01 | 100 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,256 | 2026-08-01 | 88 |
+| [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 930 | 2026-08-01 | 70 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NGEET/fates](../repos/NGEET/fates.md) | ⭐ 131 | 2026-08-02 | 72 |
+| [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,259 | 2026-08-01 | 89 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [NGEET/fates](../repos/NGEET/fates.md) | ⭐ 131 | 2026-08-02 | 73 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 410 | 2026-08-03 | 44 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,092 | 2026-12-11 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [NOAA-EMC/WW3](../repos/NOAA-EMC/WW3.md) | ⭐ 361 | 2026-11-14 | WAVEWATCH III |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Starlink/starlink](../repos/Starlink/starlink.md) | ⭐ 215 | 2026-11-16 | Starlink Software Collection |
@@ -53,15 +59,15 @@
 | [wrf-model/WRF](../repos/wrf-model/WRF.md) | ⭐ 1,824 | 2026-08-04 | 82 |
 | [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | ⭐ 1,818 | 2026-08-04 | 66 |
 | [fortran-lang/stdlib](../repos/fortran-lang/stdlib.md) | ⭐ 1,349 | 2026-09-08 | 1 |
-| [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,256 | 2026-08-01 | 88 |
-| [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,092 | 2026-12-11 | 1 |
+| [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,259 | 2026-08-01 | 89 |
+| [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,092 | 2026-12-11 | 2 |
 | [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | ⭐ 1,001 | 2026-08-01 | 72 |
-| [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 930 | 2026-08-01 | 69 |
+| [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 930 | 2026-08-01 | 70 |
 | [grimme-lab/xtb](../repos/grimme-lab/xtb.md) | ⭐ 895 | 2026-09-20 | 27 |
 | [OpenRadioss/OpenRadioss](../repos/OpenRadioss/OpenRadioss.md) | ⭐ 874 | 2026-09-04 | 6 |
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 454 | 2026-08-01 | 99 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 454 | 2026-08-01 | 100 |
 | [MFlowCode/MFC](../repos/MFlowCode/MFC.md) | ⭐ 434 | 2026-08-19 | 10 |
-| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 411 | 2026-08-03 | 43 |
+| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 410 | 2026-08-03 | 44 |
 | [MODFLOW-ORG/modflow6](../repos/MODFLOW-ORG/modflow6.md) | ⭐ 366 | 2026-08-20 | 3 |
 | [NOAA-EMC/WW3](../repos/NOAA-EMC/WW3.md) | ⭐ 361 | 2026-11-14 | 1 |
 | [ESCOMP/CTSM](../repos/ESCOMP/CTSM.md) | ⭐ 360 | 2026-08-09 | 10 |
@@ -76,12 +82,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 99 | ⭐ 454 | 2026-08-01 | 2026-12-13 |
-| [cp2k/cp2k](../repos/cp2k/cp2k.md) | 88 | ⭐ 1,256 | 2026-08-01 | 2026-12-13 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 100 | ⭐ 454 | 2026-08-01 | 2026-12-14 |
+| [cp2k/cp2k](../repos/cp2k/cp2k.md) | 89 | ⭐ 1,259 | 2026-08-01 | 2026-12-14 |
 | [wrf-model/WRF](../repos/wrf-model/WRF.md) | 82 | ⭐ 1,824 | 2026-08-04 | 2026-12-08 |
+| [NGEET/fates](../repos/NGEET/fates.md) | 73 | ⭐ 131 | 2026-08-02 | 2026-12-14 |
 | [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | 72 | ⭐ 1,001 | 2026-08-01 | 2026-12-12 |
-| [NGEET/fates](../repos/NGEET/fates.md) | 72 | ⭐ 131 | 2026-08-02 | 2026-12-13 |
-| [firemodels/fds](../repos/firemodels/fds.md) | 69 | ⭐ 930 | 2026-08-01 | 2026-12-12 |
+| [firemodels/fds](../repos/firemodels/fds.md) | 70 | ⭐ 930 | 2026-08-01 | 2026-12-14 |
 | [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | 66 | ⭐ 1,818 | 2026-08-04 | 2026-12-11 |
 | [MetOffice/lfric_core](../repos/MetOffice/lfric_core.md) | 64 | ⭐ 29 | 2026-08-01 | 2026-12-12 |
 | [MetOffice/jules](../repos/MetOffice/jules.md) | 63 | ⭐ 30 | 2026-08-11 | 2026-12-12 |
@@ -129,4 +135,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.891Z*
+*Last updated: 2026-12-14T21:01:00.728Z*

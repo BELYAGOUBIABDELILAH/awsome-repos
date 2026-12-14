@@ -21,10 +21,8 @@
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | ⭐ 1,899 | 2026-11-14 | Inochi2D SDK - Bring your characters to life |
 
+*No new D repositories in the last 30 days*
 
 ---
 
@@ -53,4 +51,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.885Z*
+*Last updated: 2026-12-14T21:01:00.717Z*

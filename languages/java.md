@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 246
+- **Total Repositories**: 247
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-13
+- **Last Updated**: 2026-12-14
 
 ---
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Anuken/Mindustry](../repos/Anuken/Mindustry.md) | ⭐ 30,126 | 2026-08-02 | 18 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,053 | 2026-08-03 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,394 | 2026-08-02 | 18 |
+| [TGX-Android/Telegram-X](../repos/TGX-Android/Telegram-X.md) | ⭐ 6,342 | 2026-08-03 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MojoLauncher/MojoLauncher](../repos/MojoLauncher/MojoLauncher.md) | ⭐ 1,129 | 2026-08-02 | 13 |
+| [trinodb/trino](../repos/trinodb/trino.md) | ⭐ 13,600 | 2026-08-04 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 102,963 | 2026-08-03 | 36 |
+| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,221 | 2026-08-04 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TGX-Android/Telegram-X](../repos/TGX-Android/Telegram-X.md) | ⭐ 6,339 | 2026-08-03 | 8 |
+| [microg/GmsCore](../repos/microg/GmsCore.md) | ⭐ 15,746 | 2026-08-06 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/cassandra](../repos/apache/cassandra.md) | ⭐ 10,179 | 2026-08-04 | 10 |
+| [PojavLauncherTeam/PojavLauncher](../repos/PojavLauncherTeam/PojavLauncher.md) | ⭐ 9,583 | 2026-08-16 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/flink](../repos/apache/flink.md) | ⭐ 26,522 | 2026-08-04 | 18 |
+| [FCL-Team/FoldCraftLauncher](../repos/FCL-Team/FoldCraftLauncher.md) | ⭐ 5,394 | 2026-08-17 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,347 | 2026-08-05 | 34 |
+| [AndreyPavlenko/Fermata](../repos/AndreyPavlenko/Fermata.md) | ⭐ 1,619 | 2026-08-23 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microg/GmsCore](../repos/microg/GmsCore.md) | ⭐ 15,727 | 2026-08-06 | 24 |
+| [aleixrodriala/newtube](../repos/aleixrodriala/newtube.md) | ⭐ 1,213 | 2026-10-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PojavLauncherTeam/PojavLauncher](../repos/PojavLauncherTeam/PojavLauncher.md) | ⭐ 9,580 | 2026-08-16 | 11 |
+| [MorpheApp/morphe-patches](../repos/MorpheApp/morphe-patches.md) | ⭐ 5,621 | 2026-12-05 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [gsantner/markor](../repos/gsantner/markor.md) | ⭐ 6,521 | 2026-11-14 | Text editor - Notes, ToDo &amp; Filemanager (for Android) - Markdown, todo.txt, plaintext, math, .. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [GrimAnticheat/Grim](../repos/GrimAnticheat/Grim.md) | ⭐ 1,809 | 2026-11-14 | Fully async, multithreaded, predictive, open source, 3.01 reach, 1.005 timer, 0.01% speed, 99.99%... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [LiteLDev/LeviLauncher-Android](../repos/LiteLDev/LeviLauncher-Android.md) | ⭐ 790 | 2026-11-16 | The launcher for Minecraft: Bedrock Edition on Android |
@@ -79,7 +73,13 @@
 | [strimzi/strimzi-kafka-operator](../repos/strimzi/strimzi-kafka-operator.md) | ⭐ 5,994 | 2026-11-19 | Apache Kafka® running on Kubernetes |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 1,962 | 2026-11-19 | Unlock Google 11&#39;s Gemini &quot;Rambler&quot; Natural Voice Dictation &amp; AI Writing Tools on ANY Android pho... |
+| [MorpheApp/morphe-patches](../repos/MorpheApp/morphe-patches.md) | ⭐ 5,621 | 2026-12-05 | Morphe Patches |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [SysAdminDoc/HushGram](../repos/SysAdminDoc/HushGram.md) | ⭐ 591 | 2026-12-05 | HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Leviidev/Husk](../repos/Leviidev/Husk.md) | ⭐ 3,779 | 2026-12-08 | Run Android on iOS. Natively or Emulated. |
 
 
 ---
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 102,963 | 2026-08-03 | 36 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,053 | 2026-08-03 | 37 |
 | [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,005 | 2026-08-04 | 27 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,489 | 2026-08-02 | 34 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
@@ -106,7 +106,7 @@
 | [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,622 | 2026-08-22 | 8 |
 | [PhilJay/MPAndroidChart](../repos/PhilJay/MPAndroidChart.md) | ⭐ 38,169 | 2026-09-21 | 1 |
 | [alibaba/arthas](../repos/alibaba/arthas.md) | ⭐ 37,526 | 2026-08-28 | 2 |
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,010 | 2026-08-04 | 28 |
+| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,221 | 2026-08-04 | 29 |
 | [doocs/leetcode](../repos/doocs/leetcode.md) | ⭐ 36,511 | 2026-08-08 | 5 |
 
 ---
@@ -117,14 +117,14 @@
 |------------|---------------|-------|------------|-----------|
 | [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 46 | ⭐ 9,694 | 2026-08-05 | 2026-12-03 |
 | [kestra-io/kestra](../repos/kestra-io/kestra.md) | 41 | ⭐ 30,455 | 2026-08-04 | 2026-12-04 |
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 36 | ⭐ 102,963 | 2026-08-03 | 2026-12-13 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 37 | ⭐ 103,053 | 2026-08-03 | 2026-12-14 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 34 | ⭐ 79,489 | 2026-08-02 | 2026-12-12 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
 | [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 34 | ⭐ 12,347 | 2026-08-05 | 2026-12-13 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 32 | ⭐ 4,614 | 2026-08-01 | 2026-12-12 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 30 | ⭐ 52,631 | 2026-08-04 | 2026-12-05 |
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | 28 | ⭐ 37,010 | 2026-08-04 | 2026-12-07 |
+| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | 29 | ⭐ 37,221 | 2026-08-04 | 2026-12-14 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.901Z*
+*Last updated: 2026-12-14T21:01:00.743Z*

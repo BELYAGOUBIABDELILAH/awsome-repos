@@ -16,7 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,688 | 2026-08-10 | 51 |
+| [ZoranPandovski/awesome-testing-tools](../repos/ZoranPandovski/awesome-testing-tools.md) | ⭐ 390 | 2026-08-02 | 7 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [jerrykuku/luci-theme-argon](../repos/jerrykuku/luci-theme-argon.md) | ⭐ 5,714 | 2026-10-17 | 9 |
 
 
 ---
@@ -164,4 +167,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.874Z*
+*Last updated: 2026-12-14T21:01:00.700Z*

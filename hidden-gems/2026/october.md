@@ -7,7 +7,7 @@
 ## October 2026
 
 **Period**: 2026-10-01 to 2026-10-28  
-**Gems Found**: 295
+**Gems Found**: 292
 
 ---
 
@@ -111,27 +111,7 @@
 
 ---
 
-### 6. [JetBrains&#x2F;thinkrail](../../repos/JetBrains/thinkrail.md)
-
-**Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,934 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 87/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Oct 25, 2026 |
-
-**Why it's a gem**: High growth velocity (+1844 stars&#x2F;day) • Trending 5 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/JetBrains/thinkrail.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;JetBrains&#x2F;thinkrail)
-
----
-
-### 7. [androoAGI&#x2F;starnet](../../repos/androoAGI/starnet.md)
+### 6. [androoAGI&#x2F;starnet](../../repos/androoAGI/starnet.md)
 
 **A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run.**
 
@@ -151,27 +131,27 @@
 
 ---
 
-### 8. [apache&#x2F;maka](../../repos/apache/maka.md)
+### 7. [JetBrains&#x2F;thinkrail](../../repos/JetBrains/thinkrail.md)
 
-**Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.**
+**Vibe code with pi in a lightweight, real IDE that customises itself around the way you work — The Vibe You Need**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 5,811 |
+| ⭐ **Stars** | 5,934 |
 | 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 85/100 |
-| 📈 **Trending Days** | 9 |
-| 📅 **First Seen** | Aug 20, 2026 |
+| 🏆 **Gem Score** | 86/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Oct 25, 2026 |
 
-**Why it's a gem**: High growth velocity (+363 stars&#x2F;day) • Trending 9 times • Strong community engagement
+**Why it's a gem**: High growth velocity (+1844 stars&#x2F;day) • Trending 5 times • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/apache/maka.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;maka)
+[View Passport](../../repos/JetBrains/thinkrail.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;JetBrains&#x2F;thinkrail)
 
 ---
 
-### 9. [alsk1992&#x2F;CloddsBot](../../repos/alsk1992/CloddsBot.md)
+### 8. [alsk1992&#x2F;CloddsBot](../../repos/alsk1992/CloddsBot.md)
 
 **Open Source AI trading agent that operates autonomously across 1000+ markets - Polymarket, Kalshi, Binance, Hyperliquid, Solana DEXs, 5 EVM chains. Scans    for edge, executes instantly, manages risk while you sleep. Agent commerce protocol for machine-to-machine payments. Self-hosted. Built on Claude.**
 
@@ -191,7 +171,7 @@
 
 ---
 
-### 10. [mg-chao&#x2F;snow-apps](../../repos/mg-chao/snow-apps.md)
+### 9. [mg-chao&#x2F;snow-apps](../../repos/mg-chao/snow-apps.md)
 
 **Snow Apps repository, providing source code for Snow Shot and Snow Image Viewer.**
 
@@ -211,27 +191,27 @@
 
 ---
 
-### 11. [mvschwarz&#x2F;openrig](../../repos/mvschwarz/openrig.md)
+### 10. [apache&#x2F;maka](../../repos/apache/maka.md)
 
-**Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.**
+**Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4,646 |
+| ⭐ **Stars** | 5,811 |
 | 💻 **Language** | TypeScript |
 | 🏆 **Gem Score** | 84/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Sep 25, 2026 |
+| 📈 **Trending Days** | 9 |
+| 📅 **First Seen** | Aug 20, 2026 |
 
-**Why it's a gem**: High growth velocity (+943 stars&#x2F;day) • Trending 7 times • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+363 stars&#x2F;day) • Trending 9 times • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/mvschwarz/openrig.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;mvschwarz&#x2F;openrig)
+[View Passport](../../repos/apache/maka.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;maka)
 
 ---
 
-### 12. [makecindy&#x2F;cindy](../../repos/makecindy/cindy.md)
+### 11. [makecindy&#x2F;cindy](../../repos/makecindy/cindy.md)
 
 **Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。**
 
@@ -251,7 +231,7 @@
 
 ---
 
-### 13. [uber&#x2F;ADR](../../repos/uber/ADR.md)
+### 12. [uber&#x2F;ADR](../../repos/uber/ADR.md)
 
 **ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.**
 
@@ -271,7 +251,7 @@
 
 ---
 
-### 14. [chenyme&#x2F;grok2api](../../repos/chenyme/grok2api.md)
+### 13. [chenyme&#x2F;grok2api](../../repos/chenyme/grok2api.md)
 
 **Multi-account API gateway for Grok Build, Grok Web, and Grok Console**
 
@@ -291,7 +271,7 @@
 
 ---
 
-### 15. [tbphp&#x2F;gpt-load](../../repos/tbphp/gpt-load.md)
+### 14. [tbphp&#x2F;gpt-load](../../repos/tbphp/gpt-load.md)
 
 **Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。**
 
@@ -311,7 +291,7 @@
 
 ---
 
-### 16. [BuilderIO&#x2F;agent-native](../../repos/BuilderIO/agent-native.md)
+### 15. [BuilderIO&#x2F;agent-native](../../repos/BuilderIO/agent-native.md)
 
 **A framework for building agentic apps**
 
@@ -328,6 +308,26 @@
 **Best for**: 
 
 [View Passport](../../repos/BuilderIO/agent-native.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;BuilderIO&#x2F;agent-native)
+
+---
+
+### 16. [mvschwarz&#x2F;openrig](../../repos/mvschwarz/openrig.md)
+
+**Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,646 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 83/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Sep 25, 2026 |
+
+**Why it's a gem**: High growth velocity (+943 stars&#x2F;day) • Trending 7 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/mvschwarz/openrig.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;mvschwarz&#x2F;openrig)
 
 ---
 
@@ -391,23 +391,23 @@
 
 ---
 
-### 20. [chthollyphile&#x2F;folia-major](../../repos/chthollyphile/folia-major.md)
+### 20. [1lck&#x2F;Lithe-IDEA](../../repos/1lck/Lithe-IDEA.md)
 
-**专注于绚丽的歌词动画效果的本地音乐&#x2F;navidrome&#x2F;第三方多平台在线音乐播放器**
+**A lightweight, cross-platform IDE for the AI era, with on-demand tools and services.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 10,204 |
-| 💻 **Language** | TypeScript |
+| ⭐ **Stars** | 2,357 |
+| 💻 **Language** | Swift |
 | 🏆 **Gem Score** | 82/100 |
 | 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Oct 11, 2026 |
+| 📅 **First Seen** | Oct 16, 2026 |
 
-**Why it's a gem**: High growth velocity (+451 stars&#x2F;day) • Trending 5 times • Strong community engagement
+**Why it's a gem**: High growth velocity (+49 stars&#x2F;day) • Trending 5 times • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/chthollyphile/folia-major.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;chthollyphile&#x2F;folia-major)
+[View Passport](../../repos/1lck/Lithe-IDEA.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;1lck&#x2F;Lithe-IDEA)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-13T21:01:10.435Z*  
+*Generated: 2026-12-14T21:01:08.878Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

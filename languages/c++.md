@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 329
+- **Total Repositories**: 333
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-18
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,226 | 2026-08-01 | 26 |
+| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 42,567 | 2026-08-02 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [optiscaler/OptiScaler](../repos/optiscaler/OptiScaler.md) | ⭐ 13,606 | 2026-08-02 | 18 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,527 | 2026-08-03 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 42,443 | 2026-08-02 | 9 |
+| [google/or-tools](../repos/google/or-tools.md) | ⭐ 14,661 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,559 | 2026-08-03 | 16 |
+| [RPCS3/rpcs3](../repos/RPCS3/rpcs3.md) | ⭐ 20,634 | 2026-08-09 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [imputnet/helium](../repos/imputnet/helium.md) | ⭐ 23,747 | 2026-08-03 | 7 |
+| [hrydgard/ppsspp](../repos/hrydgard/ppsspp.md) | ⭐ 15,268 | 2026-08-17 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [orailnoor/cross-platform-llm-client](../repos/orailnoor/cross-platform-llm-client.md) | ⭐ 2,942 | 2026-08-04 | 11 |
+| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,881 | 2026-11-15 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ikawrakow/ik_llama.cpp](../repos/ikawrakow/ik_llama.cpp.md) | ⭐ 3,559 | 2026-08-17 | 5 |
+| [AaronFeng753/Waifu2x-Extension-GUI](../repos/AaronFeng753/Waifu2x-Extension-GUI.md) | ⭐ 17,359 | 2026-12-14 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hrydgard/ppsspp](../repos/hrydgard/ppsspp.md) | ⭐ 15,234 | 2026-08-17 | 7 |
+| [NuoRan/GameScrcpy](../repos/NuoRan/GameScrcpy.md) | ⭐ 833 | 2026-12-14 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [esphome/esphome](../repos/esphome/esphome.md) | ⭐ 12,278 | 2026-08-17 | 11 |
+| [nyosegawa/speech.cpp](../repos/nyosegawa/speech.cpp.md) | ⭐ 770 | 2026-12-14 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-ai-edge/mediapipe](../repos/google-ai-edge/mediapipe.md) | ⭐ 38,142 | 2026-09-10 | 3 |
+| [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
 
 
 ---
@@ -52,16 +52,10 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Helldez/BigMoeOnEdge](../repos/Helldez/BigMoeOnEdge.md) | ⭐ 1,613 | 2026-11-14 | Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on sto... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [canonical/multipass](../repos/canonical/multipass.md) | ⭐ 9,389 | 2026-11-14 | Multipass orchestrates virtual Ubuntu instances |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [sonicnext-dev/MarathonRecomp](../repos/sonicnext-dev/MarathonRecomp.md) | ⭐ 942 | 2026-11-15 | An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the pr... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,780 | 2026-11-15 | Self-hosted game stream host for Moonlight. |
+| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,881 | 2026-11-15 | Self-hosted game stream host for Moonlight. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [clice-io/clice](../repos/clice-io/clice.md) | ⭐ 1,772 | 2026-11-17 | A C&#x2F;C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C+... |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [phforner0/Xendroid-Plus](../repos/phforner0/Xendroid-Plus.md) | ⭐ 349 | 2026-12-08 | Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It exp... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [recastnavigation/recastnavigation](../repos/recastnavigation/recastnavigation.md) | ⭐ 8,551 | 2026-12-08 | Industry-standard navigation-mesh toolset for games |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [handy-computer/transcribe.cpp](../repos/handy-computer/transcribe.cpp.md) | ⭐ 2,266 | 2026-12-09 |  ggml speech-to-text inference for 16+ model families |
 
 
 ---
@@ -100,14 +100,14 @@
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,226 | 2026-08-01 | 26 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,559 | 2026-08-03 | 16 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,527 | 2026-08-03 | 17 |
+| [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,497 | 2026-08-02 | 11 |
-| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,780 | 2026-11-15 | 2 |
+| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,881 | 2026-11-15 | 3 |
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,999 | 2026-08-19 | 16 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,696 | 2026-08-09 | 31 |
-| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 42,443 | 2026-08-02 | 9 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.872Z*
+*Last updated: 2026-12-14T21:01:00.698Z*

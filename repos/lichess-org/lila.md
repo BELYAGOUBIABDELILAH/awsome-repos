@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Scala |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 19,118 |
-| **Forks** | 🍴 2,848 |
-| **Trending Days** | 97 |
+| **Stars** | ⭐ 19,128 |
+| **Forks** | 🍴 2,850 |
+| **Trending Days** | 98 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 97
+- **Trending Days**: 98
 - **Longest Streak**: 15 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:06.816Z*  
-*Data from 97 trending reports*
+*Last updated: 2026-12-14T21:01:03.899Z*  
+*Data from 98 trending reports*

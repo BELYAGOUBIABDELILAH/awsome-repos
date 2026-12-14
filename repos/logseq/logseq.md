@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Clojure |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 45,873 |
-| **Forks** | 🍴 2,903 |
-| **Trending Days** | 108 |
+| **Stars** | ⭐ 45,885 |
+| **Forks** | 🍴 2,904 |
+| **Trending Days** | 109 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 108
+- **Trending Days**: 109
 - **Longest Streak**: 19 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`clojure`](../../topics/clojure.md) [`clojurescript`](../../topics/clojurescript.md) [`git`](../../topics/git.md) [`graph`](../../topics/graph.md) [`knowledge-base`](../../topics/knowledge-base.md) [`knowledge-graph`](../../topics/knowledge-graph.md) [`local-first`](../../topics/local-first.md) [`markdown`](../../topics/markdown.md) [`note-taking`](../../topics/note-taking.md) [`org-mode`](../../topics/org-mode.md) [`pkm`](../../topics/pkm.md) 
+[`clojure`](../../topics/clojure.md) [`git`](../../topics/git.md) [`graph`](../../topics/graph.md) [`knowledge-base`](../../topics/knowledge-base.md) [`knowledge-graph`](../../topics/knowledge-graph.md) [`local-first`](../../topics/local-first.md) [`markdown`](../../topics/markdown.md) [`note-taking`](../../topics/note-taking.md) [`ocaml`](../../topics/ocaml.md) [`org-mode`](../../topics/org-mode.md) [`pkm`](../../topics/pkm.md) 
 
 ### Curated Categories
-`Systems Programming` `Documentation` 
+`Artificial Intelligence` `Systems Programming` `Documentation` 
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:06.554Z*  
-*Data from 108 trending reports*
+*Last updated: 2026-12-14T21:01:03.500Z*  
+*Data from 109 trending reports*

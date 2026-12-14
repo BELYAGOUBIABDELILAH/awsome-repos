@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Other |
-| **Stars** | ⭐ 42,443 |
-| **Forks** | 🍴 5,067 |
-| **Trending Days** | 9 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 42,567 |
+| **Forks** | 🍴 5,149 |
+| **Trending Days** | 10 |
+| **Peak Rank** | #11 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 14, 2026** — Rank #11 (+110 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 9
+- **Peak Rank**: #11
+- **Trending Days**: 10
 - **Longest Streak**: 2 days
 
 ---
@@ -86,10 +87,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: No ranking data
+- **Historical Rank**: Peak: #11
 
 
 ---
 
-*Last updated: 2026-12-13T21:01:06.754Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-14T21:01:03.820Z*  
+*Data from 10 trending reports*

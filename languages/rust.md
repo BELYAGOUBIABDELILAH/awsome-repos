@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 259
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-13
+- **Last Updated**: 2026-12-14
 
 ---
 
@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex](../repos/openai/codex.md) | ⭐ 138,255 | 2026-08-01 | 20 |
+| [openai/codex](../repos/openai/codex.md) | ⭐ 138,477 | 2026-08-01 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 107,289 | 2026-08-09 | 27 |
+| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,402 | 2026-08-01 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 27,168 | 2026-10-29 | 7 |
+| [nautechsystems/nautilus_trader](../repos/nautechsystems/nautilus_trader.md) | ⭐ 32,324 | 2026-08-03 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [verus-lang/verus](../repos/verus-lang/verus.md) | ⭐ 4,182 | 2026-11-14 | 2 |
+| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 1,548 | 2026-12-07 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 1,429 | 2026-12-07 | 5 |
+| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 12,760 | 2026-12-12 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 12,181 | 2026-12-12 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Ray-lea/Argus](../repos/Ray-lea/Argus.md) | ⭐ 17,901 | 2026-12-12 | 2 |
+| [Ray-lea/Argus](../repos/Ray-lea/Argus.md) | ⭐ 19,699 | 2026-12-12 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [verus-lang/verus](../repos/verus-lang/verus.md) | ⭐ 4,182 | 2026-11-14 | Verified Rust for low-level systems code |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [antithesishq/bombadil](../repos/antithesishq/bombadil.md) | ⭐ 2,696 | 2026-11-15 | Property-based testing for web and terminal UIs |
@@ -71,6 +65,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [donutbrowser/donutbrowser](../repos/donutbrowser/donutbrowser.md) | ⭐ 4,873 | 2026-12-05 | The Most Private Anti-Detect Browser 🍩 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 1,548 | 2026-12-07 | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS... |
 
 
 ---
@@ -79,7 +76,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex](../repos/openai/codex.md) | ⭐ 138,255 | 2026-08-01 | 20 |
+| [openai/codex](../repos/openai/codex.md) | ⭐ 138,477 | 2026-08-01 | 21 |
 | [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 122,566 | 2026-07-30 | 17 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 112,097 | 2026-08-05 | 30 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
@@ -112,8 +109,8 @@
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 27 | ⭐ 107,289 | 2026-08-09 | 2026-12-13 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
+| [openai/codex](../repos/openai/codex.md) | 21 | ⭐ 138,477 | 2026-08-01 | 2026-12-14 |
 | [pola-rs/polars](../repos/pola-rs/polars.md) | 21 | ⭐ 40,692 | 2026-08-05 | 2026-12-03 |
-| [openai/codex](../repos/openai/codex.md) | 20 | ⭐ 138,255 | 2026-08-01 | 2026-12-13 |
 | [malisper/pgrust](../repos/malisper/pgrust.md) | 20 | ⭐ 6,388 | 2026-08-08 | 2026-12-03 |
 | [louis-e/arnis](../repos/louis-e/arnis.md) | 20 | ⭐ 18,991 | 2026-08-09 | 2026-12-03 |
 
@@ -224,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.933Z*
+*Last updated: 2026-12-14T21:01:00.793Z*

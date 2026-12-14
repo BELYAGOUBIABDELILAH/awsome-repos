@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 222
+- **Total Repositories**: 224
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-10
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openutau/OpenUtau](../repos/openutau/OpenUtau.md) | ⭐ 4,739 | 2026-08-01 | 9 |
+| [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,807 | 2026-08-01 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jackett/Jackett](../repos/Jackett/Jackett.md) | ⭐ 16,506 | 2026-08-02 | 11 |
+| [Jackett/Jackett](../repos/Jackett/Jackett.md) | ⭐ 16,511 | 2026-08-02 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BepInEx/BepInEx](../repos/BepInEx/BepInEx.md) | ⭐ 9,215 | 2026-08-09 | 12 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 8,267 | 2026-08-02 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,266 | 2026-08-10 | 13 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,502 | 2026-08-04 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Facepunch/sbox-public](../repos/Facepunch/sbox-public.md) | ⭐ 6,670 | 2026-08-23 | 9 |
+| [BepInEx/BepInEx](../repos/BepInEx/BepInEx.md) | ⭐ 9,222 | 2026-08-09 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PCL-Community/PCL-CE](../repos/PCL-Community/PCL-CE.md) | ⭐ 5,282 | 2026-09-14 | 6 |
+| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,314 | 2026-08-10 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tianyu199509/DeskBox](../repos/Tianyu199509/DeskBox.md) | ⭐ 10,992 | 2026-09-27 | 12 |
+| [Tianyu199509/DeskBox](../repos/Tianyu199509/DeskBox.md) | ⭐ 11,113 | 2026-09-27 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 11,952 | 2026-11-04 | 7 |
+| [HeyOkay/HaloBattery](../repos/HeyOkay/HaloBattery.md) | ⭐ 1,015 | 2026-12-13 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,294 | 2026-12-06 | 2 |
+| [MrJackSpade/SuperMetroidDecomp](../repos/MrJackSpade/SuperMetroidDecomp.md) | ⭐ 193 | 2026-12-14 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,055 | 2026-12-06 | 3 |
+| [TelegramMessenger/Unigram](../repos/TelegramMessenger/Unigram.md) | ⭐ 5,621 | 2026-12-14 | 1 |
 
 
 ---
@@ -101,7 +101,7 @@
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
 | [dnSpy/dnSpy](../repos/dnSpy/dnSpy.md) | ⭐ 29,693 | 2026-08-08 | 2 |
 | [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,851 | 2026-08-05 | 18 |
-| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,266 | 2026-08-10 | 13 |
+| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,314 | 2026-08-10 | 14 |
 | [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,687 | 2026-08-02 | 15 |
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,100 | 2026-08-01 | 14 |
 | [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,087 | 2026-08-27 | 13 |
@@ -121,10 +121,10 @@
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 44 | ⭐ 33,988 | 2026-08-01 | 2026-12-12 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 34 | ⭐ 38,569 | 2026-08-01 | 2026-12-12 |
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 33 | ⭐ 8,057 | 2026-08-02 | 2026-12-06 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 34 | ⭐ 8,267 | 2026-08-02 | 2026-12-14 |
 | [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 31 | ⭐ 13,874 | 2026-08-04 | 2026-12-03 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | 31 | ⭐ 18,502 | 2026-08-04 | 2026-12-14 |
 | [bitwarden/server](../repos/bitwarden/server.md) | 30 | ⭐ 20,812 | 2026-08-01 | 2026-12-08 |
-| [dotnet/runtime](../repos/dotnet/runtime.md) | 30 | ⭐ 18,494 | 2026-08-04 | 2026-12-12 |
 
 ---
 
@@ -149,7 +149,7 @@
 - [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) - Advanced UX and interoperability extension for Wand (WeMod) app
 - [Jackett/Jackett](../repos/Jackett/Jackett.md) - API Support for your favorite torrent trackers
 - [tModLoader/tModLoader](../repos/tModLoader/tModLoader.md) - A mod to make and play Terraria mods. Supports Terraria 1.4 (and earlier) installations 
-- [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) - FluentCleaner is the transparent, community-powered CCleaner alternative for Windows.
+- [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) - A fast, beautiful CCleaner alternative for Windows. Native WinUI 3, 4,000+ open rules, see everyt...
 - [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) - The Free Software Media System - Server Backend &amp; API
 - [LavaGang/MelonLoader](../repos/LavaGang/MelonLoader.md) - The World&#39;s First Universal Mod Loader for Unity Games compatible with both Il2Cpp and Mono
 - [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) - UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a pac...
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.869Z*
+*Last updated: 2026-12-14T21:01:00.693Z*

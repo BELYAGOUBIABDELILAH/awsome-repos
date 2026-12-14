@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | CSS |
 | **License** | CC0-1.0 |
-| **Stars** | ⭐ 384 |
-| **Forks** | 🍴 201 |
-| **Trending Days** | 6 |
+| **Stars** | ⭐ 390 |
+| **Forks** | 🍴 253 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Nov 13, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 6
+- **Trending Days**: 7
 - **Longest Streak**: 1 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 384+ stars, strong contributor base |
+| **Community** | Very Active | 390+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Slow | Occasional updates |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 95&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-13T21:01:06.868Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-14T21:01:03.975Z*  
+*Data from 7 trending reports*

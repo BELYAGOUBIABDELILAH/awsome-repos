@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Not specified |
-| **Stars** | ⭐ 29,580 |
-| **Forks** | 🍴 2,106 |
-| **Trending Days** | 6 |
+| **Stars** | ⭐ 29,801 |
+| **Forks** | 🍴 2,212 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Sep 6, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -45,11 +45,12 @@
 
 **Sep 7, 2026** — Rank #11 (+372 ⭐)  
 **Sep 8, 2026** — Rank #3 (+490 ⭐)  
+**Dec 14, 2026** — Rank #5 (+185 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 6
+- **Trending Days**: 7
 - **Longest Streak**: 5 days
 
 ---
@@ -87,11 +88,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 95&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #3)
 
 
 ---
 
-*Last updated: 2026-12-13T21:01:08.898Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-14T21:01:06.534Z*  
+*Data from 7 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 378
+- **Total Repositories**: 381
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-07
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,496 | 2026-08-03 | 3 |
+| [restic/restic](../repos/restic/restic.md) | ⭐ 37,872 | 2026-08-03 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,371 | 2026-08-07 | 23 |
+| [OpenListTeam/OpenList](../repos/OpenListTeam/OpenList.md) | ⭐ 26,206 | 2026-08-09 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pocket-id/pocket-id](../repos/pocket-id/pocket-id.md) | ⭐ 10,901 | 2026-08-08 | 6 |
+| [weave-os/router](../repos/weave-os/router.md) | ⭐ 6,473 | 2026-09-19 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [charmbracelet/crush](../repos/charmbracelet/crush.md) | ⭐ 29,659 | 2026-08-08 | 9 |
+| [vshulcz/deja-vu](../repos/vshulcz/deja-vu.md) | ⭐ 1,886 | 2026-09-20 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenListTeam/OpenList](../repos/OpenListTeam/OpenList.md) | ⭐ 26,187 | 2026-08-09 | 4 |
+| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 1,122 | 2026-11-15 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hatchet-dev/hatchet](../repos/hatchet-dev/hatchet.md) | ⭐ 8,454 | 2026-08-19 | 4 |
+| [gotify/server](../repos/gotify/server.md) | ⭐ 16,417 | 2026-12-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jaegertracing/jaeger](../repos/jaegertracing/jaeger.md) | ⭐ 23,509 | 2026-09-03 | 5 |
+| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 41,445 | 2026-12-11 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [weave-os/router](../repos/weave-os/router.md) | ⭐ 6,442 | 2026-09-19 | 10 |
+| [moonD4rk/HackBrowserData](../repos/moonD4rk/HackBrowserData.md) | ⭐ 15,042 | 2026-12-13 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vshulcz/deja-vu](../repos/vshulcz/deja-vu.md) | ⭐ 1,833 | 2026-09-20 | 4 |
+| [d2lang/d2](../repos/d2lang/d2.md) | ⭐ 26,174 | 2026-12-13 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openbkn-ai/bkn-foundry](../repos/openbkn-ai/bkn-foundry.md) | ⭐ 2,334 | 2026-09-22 | 3 |
+| [sqlc-dev/sqlc](../repos/sqlc-dev/sqlc.md) | ⭐ 18,622 | 2026-12-14 | 1 |
 
 
 ---
@@ -55,7 +55,7 @@
 | [trustwallet/assets](../repos/trustwallet/assets.md) | ⭐ 5,416 | 2026-11-15 | A comprehensive, up-to-date collection of information about several thousands (!) of crypto tokens. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 721 | 2026-11-15 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A ... |
+| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 1,122 | 2026-11-15 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [gravitational/teleport](../repos/gravitational/teleport.md) | ⭐ 21,099 | 2026-11-15 | The easiest, and most secure way to access and protect all of your infrastructure. |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.893Z*
+*Last updated: 2026-12-14T21:01:00.731Z*

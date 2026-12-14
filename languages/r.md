@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 39
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-13
+- **Last Updated**: 2026-12-14
 
 ---
 
@@ -16,16 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,091 | 2026-08-04 | 53 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,093 | 2026-08-04 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,045 | 2026-08-04 | 42 |
+| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,933 | 2026-08-04 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 257 | 2026-09-08 | 3 |
+| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,045 | 2026-08-04 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nschiett/fishualize](../repos/nschiett/fishualize.md) | ⭐ 254 | 2026-12-12 | 2 |
+| [nschiett/fishualize](../repos/nschiett/fishualize.md) | ⭐ 261 | 2026-12-12 | 3 |
 
 
 ---
@@ -34,7 +34,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [nschiett/fishualize](../repos/nschiett/fishualize.md) | ⭐ 254 | 2026-12-12 | The fishualize package provides color scales and silhouettes for plotting in R based on nature’s ... |
+| [nschiett/fishualize](../repos/nschiett/fishualize.md) | ⭐ 261 | 2026-12-12 | The fishualize package provides color scales and silhouettes for plotting in R based on nature’s ... |
 
 
 ---
@@ -43,13 +43,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,045 | 2026-08-04 | 42 |
+| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,045 | 2026-08-04 | 43 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | 2026-08-02 | 54 |
 | [hadley/r4ds](../repos/hadley/r4ds.md) | ⭐ 5,187 | 2026-08-04 | 23 |
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,091 | 2026-08-04 | 53 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,093 | 2026-08-04 | 54 |
 | [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,630 | 2026-08-01 | 75 |
 | [briatte/awesome-network-analysis](../repos/briatte/awesome-network-analysis.md) | ⭐ 4,134 | 2026-10-18 | 2 |
-| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,930 | 2026-08-04 | 40 |
+| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,933 | 2026-08-04 | 41 |
 | [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,072 | 2026-08-08 | 28 |
 | [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,827 | 2026-08-01 | 68 |
 | [r-lib/devtools](../repos/r-lib/devtools.md) | ⭐ 2,525 | 2026-11-06 | 1 |
@@ -76,9 +76,9 @@
 | [satijalab/seurat](../repos/satijalab/seurat.md) | 68 | ⭐ 2,827 | 2026-08-01 | 2026-12-07 |
 | [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 59 | ⭐ 900 | 2026-08-01 | 2026-12-12 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 54 | ⭐ 5,709 | 2026-08-02 | 2026-12-10 |
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 53 | ⭐ 5,091 | 2026-08-04 | 2026-12-13 |
-| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 42 | ⭐ 7,045 | 2026-08-04 | 2026-12-13 |
-| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 40 | ⭐ 3,930 | 2026-08-04 | 2026-12-10 |
+| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 54 | ⭐ 5,093 | 2026-08-04 | 2026-12-14 |
+| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 43 | ⭐ 7,045 | 2026-08-04 | 2026-12-14 |
+| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 41 | ⭐ 3,933 | 2026-08-04 | 2026-12-14 |
 | [r-spatial/sf](../repos/r-spatial/sf.md) | 37 | ⭐ 1,461 | 2026-08-04 | 2026-12-06 |
 
 ---
@@ -127,4 +127,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.929Z*
+*Last updated: 2026-12-14T21:01:00.787Z*

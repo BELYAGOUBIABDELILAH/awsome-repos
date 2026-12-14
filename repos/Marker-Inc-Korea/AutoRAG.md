@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 5,400 |
-| **Forks** | 🍴 486 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 7,003 |
+| **Forks** | 🍴 607 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 7, 2026 |
-| **Last Seen** | Nov 7, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or agent*
+*Similar: Check repositories in TypeScript or agentic-rag*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`agent`](../../topics/agent.md) [`document-parser`](../../topics/document-parser.md) [`embeddings`](../../topics/embeddings.md) [`librarian`](../../topics/librarian.md) [`llm`](../../topics/llm.md) [`open-source`](../../topics/open-source.md) [`pipeline`](../../topics/pipeline.md) [`qa`](../../topics/qa.md) [`rag`](../../topics/rag.md) [`retrieval-augmented-generation`](../../topics/retrieval-augmented-generation.md) 
+[`agentic-rag`](../../topics/agentic-rag.md) [`ai-agents`](../../topics/ai-agents.md) [`document-parser`](../../topics/document-parser.md) [`embeddings`](../../topics/embeddings.md) [`hybrid-search`](../../topics/hybrid-search.md) [`knowledge-base`](../../topics/knowledge-base.md) [`librarian`](../../topics/librarian.md) [`llm`](../../topics/llm.md) [`local-first`](../../topics/local-first.md) [`mcp`](../../topics/mcp.md) [`mcp-server`](../../topics/mcp-server.md) [`memory`](../../topics/memory.md) [`open-source`](../../topics/open-source.md) [`rag`](../../topics/rag.md) [`retrieval-augmented-generation`](../../topics/retrieval-augmented-generation.md) [`second-brain`](../../topics/second-brain.md) [`semantic-search`](../../topics/semantic-search.md) 
 
 ### Curated Categories
-`Large Language Models` `Systems Programming` `Testing &amp; QA` 
+`Artificial Intelligence` `Large Language Models` `Backend Development` `Systems Programming` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-13T21:01:09.884Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-14T21:01:07.997Z*  
+*Data from 2 trending reports*

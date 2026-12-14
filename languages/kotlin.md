@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 200
+- **Total Repositories**: 201
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-06
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bmax121/APatch](../repos/bmax121/APatch.md) | ⭐ 8,343 | 2026-08-02 | 9 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,635 | 2026-08-08 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | ⭐ 3,754 | 2026-08-02 | 24 |
+| [d4rken-org/sdmaid-se](../repos/d4rken-org/sdmaid-se.md) | ⭐ 8,579 | 2026-08-28 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
+| [agupta07505/SmartIsland](../repos/agupta07505/SmartIsland.md) | ⭐ 671 | 2026-10-02 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 5,713 | 2026-08-03 | 9 |
+| [kushagrasinghx/BitChord](../repos/kushagrasinghx/BitChord.md) | ⭐ 8,640 | 2026-10-12 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,507 | 2026-08-08 | 28 |
+| [Ackites/Nrfr](../repos/Ackites/Nrfr.md) | ⭐ 10,021 | 2026-10-13 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Kyant0/AndroidLiquidGlass](../repos/Kyant0/AndroidLiquidGlass.md) | ⭐ 5,087 | 2026-08-08 | 8 |
+| [Mahmud0808/TeleDrive](../repos/Mahmud0808/TeleDrive.md) | ⭐ 836 | 2026-10-25 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mygod/VPNHotspot](../repos/Mygod/VPNHotspot.md) | ⭐ 6,878 | 2026-09-07 | 2 |
+| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 7,623 | 2026-10-28 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mahmud0808/TeleDrive](../repos/Mahmud0808/TeleDrive.md) | ⭐ 815 | 2026-10-25 | 6 |
+| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,147 | 2026-11-19 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,590 | 2026-11-21 | 13 |
+| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 11,600 | 2026-12-05 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 3,302 | 2026-12-04 | 9 |
+| [Mangi-11/Eta](../repos/Mangi-11/Eta.md) | ⭐ 3,634 | 2026-12-08 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [sk2andy/candy-browser](../repos/sk2andy/candy-browser.md) | ⭐ 664 | 2026-11-14 | Gesture-first Android browser with Material 3 Expressive design and local privacy tools |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 7,703 | 2026-11-16 | Kernel-based Android Root Solution &amp; KPM |
@@ -65,6 +62,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 888 | 2026-11-18 | A free, open-source Android music app with no ads, synced lyrics, background playback, and custom... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,147 | 2026-11-19 | Unlock Google 11&#39;s Gemini &quot;Rambler&quot; Natural Voice Dictation &amp; AI Writing Tools on ANY Android pho... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,590 | 2026-11-21 | 安卓 TV 红果短剧客户端 |
@@ -94,7 +94,7 @@
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,561 | 2026-08-04 | 15 |
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,184 | 2026-08-03 | 19 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,507 | 2026-08-08 | 28 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,635 | 2026-08-08 | 29 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,537 | 2026-08-05 | 8 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,523 | 2026-08-11 | 22 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,966 | 2026-08-01 | 21 |
@@ -117,7 +117,7 @@
 |------------|---------------|-------|------------|-----------|
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 37 | ⭐ 58,959 | 2026-08-06 | 2026-12-11 |
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 28 | ⭐ 36,507 | 2026-08-08 | 2026-12-13 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 29 | ⭐ 36,635 | 2026-08-08 | 2026-12-14 |
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 27 | ⭐ 67,242 | 2026-08-02 | 2026-12-06 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 24 | ⭐ 3,754 | 2026-08-02 | 2026-12-13 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.908Z*
+*Last updated: 2026-12-14T21:01:00.754Z*

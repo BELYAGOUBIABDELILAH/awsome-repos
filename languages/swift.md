@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 168
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-13
+- **Last Updated**: 2026-12-14
 
 ---
 
@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,700 | 2026-08-05 | 21 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,499 | 2026-08-01 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mozilla-mobile/firefox-ios](../repos/mozilla-mobile/firefox-ios.md) | ⭐ 13,085 | 2026-08-05 | 4 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,704 | 2026-08-05 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [github/CopilotForXcode](../repos/github/CopilotForXcode.md) | ⭐ 6,439 | 2026-08-11 | 15 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,352 | 2026-08-12 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,018 | 2026-09-21 | 22 |
+| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,241 | 2026-08-17 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HD838A/remote-mic-app](../repos/HD838A/remote-mic-app.md) | ⭐ 3,314 | 2026-10-08 | 13 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bobsupra/NuvioTVOS](../repos/bobsupra/NuvioTVOS.md) | ⭐ 530 | 2026-10-11 | 6 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Mak5er/AirCard-iOS](../repos/Mak5er/AirCard-iOS.md) | ⭐ 2,179 | 2026-12-13 | 1 |
+| [Mak5er/AirCard](../repos/Mak5er/AirCard.md) | ⭐ 7,348 | 2026-12-11 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [chocoford/ExcalidrawZ](../repos/chocoford/ExcalidrawZ.md) | ⭐ 1,898 | 2026-11-14 | Excalidraw app for mac. Powered by pure SwiftUI. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [suversal/WrapPin](../repos/suversal/WrapPin.md) | ⭐ 1,439 | 2026-11-15 | iOS 27+ 本机虚拟定位与步行路线测试工具 |
@@ -71,6 +65,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [jo32/tvbox-silicon](../repos/jo32/tvbox-silicon.md) | ⭐ 725 | 2026-12-04 | Yingxia: a native SwiftUI TVBox player for Apple TV, iPhone, iPad and Mac. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [crest-browser/Crest](../repos/crest-browser/Crest.md) | ⭐ 1,535 | 2026-12-04 | An open source browser for Mac, iPhone, and iPad. |
 
 
 ---
@@ -79,10 +76,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,700 | 2026-08-05 | 21 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,704 | 2026-08-05 | 22 |
 | [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 54,214 | 2026-09-04 | 6 |
 | [apple/container](../repos/apple/container.md) | ⭐ 52,237 | 2026-08-01 | 26 |
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,329 | 2026-08-12 | 19 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,352 | 2026-08-12 | 20 |
 | [MonitorControl/MonitorControl](../repos/MonitorControl/MonitorControl.md) | ⭐ 34,763 | 2026-09-01 | 6 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 29,148 | 2026-08-01 | 30 |
 | [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,959 | 2026-08-04 | 5 |
@@ -92,13 +89,13 @@
 | [JohnCoates/Aerial](../repos/JohnCoates/Aerial.md) | ⭐ 21,122 | 2026-10-23 | 4 |
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,685 | 2026-08-01 | 4 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,018 | 2026-09-21 | 22 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,719 | 2026-11-17 | 16 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,578 | 2026-08-24 | 14 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,499 | 2026-08-01 | 36 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,217 | 2026-08-01 | 35 |
-| [Whisky-App/Whisky](../repos/Whisky-App/Whisky.md) | ⭐ 15,107 | 2026-09-06 | 2 |
+| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,241 | 2026-08-17 | 16 |
 
 ---
 
@@ -106,16 +103,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 35 | ⭐ 15,217 | 2026-08-01 | 2026-12-07 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 36 | ⭐ 15,499 | 2026-08-01 | 2026-12-14 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 30 | ⭐ 29,148 | 2026-08-01 | 2026-12-10 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
 | [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 28 | ⭐ 2,763 | 2026-09-13 | 2026-12-11 |
 | [apple/container](../repos/apple/container.md) | 26 | ⭐ 52,237 | 2026-08-01 | 2026-12-04 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 23 | ⭐ 9,619 | 2026-08-02 | 2026-12-10 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 23 | ⭐ 15,048 | 2026-08-04 | 2026-12-04 |
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | 22 | ⭐ 18,018 | 2026-09-21 | 2026-12-13 |
-| [swiftlang/swift](../repos/swiftlang/swift.md) | 21 | ⭐ 70,700 | 2026-08-05 | 2026-12-13 |
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | 19 | ⭐ 37,329 | 2026-08-12 | 2026-12-12 |
+| [xtool-org/xtool](../repos/xtool-org/xtool.md) | 23 | ⭐ 18,214 | 2026-09-21 | 2026-12-14 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | 22 | ⭐ 70,704 | 2026-08-05 | 2026-12-14 |
+| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | 20 | ⭐ 37,352 | 2026-08-12 | 2026-12-14 |
 
 ---
 
@@ -224,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.939Z*
+*Last updated: 2026-12-14T21:01:00.804Z*

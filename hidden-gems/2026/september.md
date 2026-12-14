@@ -91,27 +91,7 @@
 
 ---
 
-### 5. [yyjeqhc&#x2F;webcodex](../../repos/yyjeqhc/webcodex.md)
-
-**Give cloud AI agents a real development environment on your own machines.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,627 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 77/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+137 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/yyjeqhc/webcodex.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;yyjeqhc&#x2F;webcodex)
-
----
-
-### 6. [TNT-Likely&#x2F;PanWatch](../../repos/TNT-Likely/PanWatch.md)
+### 5. [TNT-Likely&#x2F;PanWatch](../../repos/TNT-Likely/PanWatch.md)
 
 **盯盘侠 PanWatch · 自托管 AI 盯盘助手，集成 TradingAgents 多 Agent 投资决策 | A股&#x2F;港股&#x2F;美股实时监控、持仓管理、智能分析、全渠道推送**
 
@@ -128,6 +108,26 @@
 **Best for**: 
 
 [View Passport](../../repos/TNT-Likely/PanWatch.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;TNT-Likely&#x2F;PanWatch)
+
+---
+
+### 6. [yyjeqhc&#x2F;webcodex](../../repos/yyjeqhc/webcodex.md)
+
+**Give cloud AI agents a real development environment on your own machines.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,627 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 76/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+137 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/yyjeqhc/webcodex.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;yyjeqhc&#x2F;webcodex)
 
 ---
 
@@ -179,7 +179,7 @@
 |---|---|
 | ⭐ **Stars** | 1,493 |
 | 💻 **Language** | PHP |
-| 🏆 **Gem Score** | 73/100 |
+| 🏆 **Gem Score** | 72/100 |
 | 📈 **Trending Days** | 2 |
 | 📅 **First Seen** | Sep 20, 2026 |
 
@@ -311,27 +311,7 @@
 
 ---
 
-### 16. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
-
-**Achieve state of the art inference performance with modern accelerators on Kubernetes**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,651 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 68/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Aug 1, 2026 |
-
-**Why it's a gem**: Trending 14 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/llm-d/llm-d.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;llm-d&#x2F;llm-d)
-
----
-
-### 17. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
+### 16. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
 
 **HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
+### 17. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
 
 **An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
 
@@ -368,6 +348,26 @@
 **Best for**: 
 
 [View Passport](../../repos/samugit83/redamon.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;samugit83&#x2F;redamon)
+
+---
+
+### 18. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
+
+**Achieve state of the art inference performance with modern accelerators on Kubernetes**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,651 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 67/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Aug 1, 2026 |
+
+**Why it's a gem**: Trending 14 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/llm-d/llm-d.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;llm-d&#x2F;llm-d)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-13T21:01:10.437Z*  
+*Generated: 2026-12-14T21:01:08.881Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

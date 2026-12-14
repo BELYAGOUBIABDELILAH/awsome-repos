@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Other |
-| **Stars** | ⭐ 271,582 |
-| **Forks** | 🍴 62,371 |
-| **Trending Days** | 20 |
+| **Stars** | ⭐ 272,227 |
+| **Forks** | 🍴 62,488 |
+| **Trending Days** | 21 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -43,7 +43,6 @@
 
 ## Trending Timeline
 
-**Aug 23, 2026** — Rank #18 (+519 ⭐)  
 **Aug 24, 2026** — Rank #6 (+899 ⭐)  
 **Sep 2, 2026** — Rank #7 (+529 ⭐)  
 **Sep 3, 2026** — Rank #3 (+778 ⭐)  
@@ -53,11 +52,12 @@
 **Dec 10, 2026** — Rank #5 (+376 ⭐)  
 **Dec 12, 2026** — Rank #9 (+336 ⭐)  
 **Dec 13, 2026** — Rank #8 (+579 ⭐)  
+**Dec 14, 2026** — Rank #10 (+676 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 20
+- **Trending Days**: 21
 - **Longest Streak**: 6 days
 
 ---
@@ -80,7 +80,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 271,582+ stars, strong contributor base |
+| **Community** | Very Active | 272,227+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:06.344Z*  
-*Data from 20 trending reports*
+*Last updated: 2026-12-14T21:01:03.194Z*  
+*Data from 21 trending reports*

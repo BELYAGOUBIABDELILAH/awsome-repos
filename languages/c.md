@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 253
+- **Total Repositories**: 256
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-13
+- **Last Updated**: 2026-12-14
 
 ---
 
@@ -16,43 +16,37 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | ⭐ 17,201 | 2026-08-01 | 27 |
+| [brunodev85/winlator](../repos/brunodev85/winlator.md) | ⭐ 20,546 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,405 | 2026-08-02 | 17 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,712 | 2026-08-07 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brunodev85/winlator](../repos/brunodev85/winlator.md) | ⭐ 20,528 | 2026-08-02 | 16 |
+| [FreeRDP/FreeRDP](../repos/FreeRDP/FreeRDP.md) | ⭐ 14,172 | 2026-08-20 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,352 | 2026-08-07 | 21 |
+| [ish-app/ish](../repos/ish-app/ish.md) | ⭐ 20,894 | 2026-09-07 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CTCaer/hekate](../repos/CTCaer/hekate.md) | ⭐ 9,132 | 2026-08-16 | 10 |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,364 | 2026-12-04 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreeRDP/FreeRDP](../repos/FreeRDP/FreeRDP.md) | ⭐ 14,168 | 2026-08-20 | 11 |
+| [espressif/esp-drone](../repos/espressif/esp-drone.md) | ⭐ 2,603 | 2026-12-13 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,231 | 2026-09-01 | 32 |
+| [iDroid-Project/openiBoot](../repos/iDroid-Project/openiBoot.md) | ⭐ 479 | 2026-12-14 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FareedKhan-dev/kimi-k3-in-c](../repos/FareedKhan-dev/kimi-k3-in-c.md) | ⭐ 13,295 | 2026-11-04 | 9 |
+| [henrypp/memreduct](../repos/henrypp/memreduct.md) | ⭐ 11,601 | 2026-12-14 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,200 | 2026-12-04 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,215 | 2026-12-04 | 7 |
+| [X-F1REBALL-X/HearBridge-PS5](../repos/X-F1REBALL-X/HearBridge-PS5.md) | ⭐ 280 | 2026-12-14 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Cisco-Talos/clamav](../repos/Cisco-Talos/clamav.md) | ⭐ 7,667 | 2026-11-14 | ClamAV - Documentation is here: https:&#x2F;&#x2F;docs.clamav.net |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [surge-synthesizer/surge](../repos/surge-synthesizer/surge.md) | ⭐ 4,138 | 2026-11-15 | Free and open source hybrid synthesizer as a virtual instrument (previously released by Vember Au... |
@@ -70,7 +64,7 @@
 | [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,200 | 2026-12-04 | Open source SDK to build Muse gadgets |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,215 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,364 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [OISF/suricata](../repos/OISF/suricata.md) | ⭐ 6,987 | 2026-12-05 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Securit... |
@@ -80,6 +74,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ROCm/hrx-system](../repos/ROCm/hrx-system.md) | ⭐ 189 | 2026-12-05 | HRX: Hip Runtime Extended, and Loom |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [memtest86plus/memtest86plus](../repos/memtest86plus/memtest86plus.md) | ⭐ 1,928 | 2026-12-05 | Official repo for Memtest86+ |
 
 
 ---
@@ -88,7 +85,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,352 | 2026-08-07 | 21 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,712 | 2026-08-07 | 22 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | ⭐ 140,879 | 2026-08-01 | 26 |
 | [ventoy/Ventoy](../repos/ventoy/Ventoy.md) | ⭐ 81,596 | 2026-08-24 | 7 |
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | 2026-08-02 | 22 |
@@ -233,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.867Z*
+*Last updated: 2026-12-14T21:01:00.687Z*

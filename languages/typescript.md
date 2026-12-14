@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 363
+- **Total Repositories**: 366
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KnockOutEZ/wigolo](../repos/KnockOutEZ/wigolo.md) | ⭐ 5,619 | 2026-08-06 | 5 |
+| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 121,910 | 2026-08-02 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 65,238 | 2026-08-07 | 23 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 65,556 | 2026-08-07 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 101,856 | 2026-08-08 | 24 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 103,870 | 2026-08-08 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bookorbit/bookorbit](../repos/bookorbit/bookorbit.md) | ⭐ 7,856 | 2026-08-20 | 6 |
+| [nexmoe/VidBee](../repos/nexmoe/VidBee.md) | ⭐ 11,332 | 2026-08-15 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 94,070 | 2026-08-28 | 15 |
+| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 121,444 | 2026-08-17 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KeygraphHQ/shannon](../repos/KeygraphHQ/shannon.md) | ⭐ 53,321 | 2026-09-02 | 4 |
+| [bookorbit/bookorbit](../repos/bookorbit/bookorbit.md) | ⭐ 8,015 | 2026-08-20 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Crosstalk-Solutions/project-nomad](../repos/Crosstalk-Solutions/project-nomad.md) | ⭐ 45,483 | 2026-09-14 | 11 |
+| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 94,737 | 2026-08-28 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CopilotKit/OpenBot](../repos/CopilotKit/OpenBot.md) | ⭐ 15,704 | 2026-10-22 | 7 |
+| [KeygraphHQ/shannon](../repos/KeygraphHQ/shannon.md) | ⭐ 53,991 | 2026-09-02 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CNCKitchen/ScanRuler](../repos/CNCKitchen/ScanRuler.md) | ⭐ 1,375 | 2026-11-02 | 3 |
+| [chthollyphile/folia-major](../repos/chthollyphile/folia-major.md) | ⭐ 14,567 | 2026-10-11 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lidge-jun/opencodex](../repos/lidge-jun/opencodex.md) | ⭐ 19,037 | 2026-11-13 | 4 |
+| [CopilotKit/OpenBot](../repos/CopilotKit/OpenBot.md) | ⭐ 15,766 | 2026-10-22 | 8 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [totec448-spec/chat-on-steroids](../repos/totec448-spec/chat-on-steroids.md) | ⭐ 5,184 | 2026-11-14 | Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact &amp; Resume... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [LodyAI/Lody](../repos/LodyAI/Lody.md) | ⭐ 1,762 | 2026-11-14 | Share coding agents with your team on phone and desktop |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [motiondivision/motion](../repos/motiondivision/motion.md) | ⭐ 35,232 | 2026-11-15 | A modern animation library for React and JavaScript |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [visgl/deck.gl](../repos/visgl/deck.gl.md) | ⭐ 14,860 | 2026-11-19 | WebGL2 powered visualization framework |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [NYLLON-SOFTWARE/SignuDoc](../repos/NYLLON-SOFTWARE/SignuDoc.md) | ⭐ 4,000 | 2026-11-28 | Open-source document signature platform. Not affiliated with DocuSign.  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [chrisryugj/kordoc](../repos/chrisryugj/kordoc.md) | ⭐ 3,222 | 2026-12-03 | 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대... |
 
 
 ---
@@ -101,10 +101,10 @@
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,603 | 2026-08-08 | 19 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
-| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 118,331 | 2026-08-17 | 5 |
-| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 110,330 | 2026-08-02 | 11 |
+| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 121,910 | 2026-08-02 | 12 |
+| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 121,444 | 2026-08-17 | 6 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 101,856 | 2026-08-08 | 24 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 103,870 | 2026-08-08 | 25 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,442 | 2026-08-04 | 9 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | 2026-10-15 | 2 |
 | [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) | ⭐ 98,649 | 2026-08-04 | 6 |
@@ -121,10 +121,10 @@
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 25 | ⭐ 103,870 | 2026-08-08 | 2026-12-14 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 24 | ⭐ 159,076 | 2026-08-07 | 2026-12-12 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 24 | ⭐ 101,856 | 2026-08-08 | 2026-12-13 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 24 | ⭐ 65,556 | 2026-08-07 | 2026-12-14 |
 | [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 24 | ⭐ 84,028 | 2026-08-10 | 2026-12-10 |
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 23 | ⭐ 65,238 | 2026-08-07 | 2026-12-13 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-13T21:01:04.942Z*
+*Last updated: 2026-12-14T21:01:00.809Z*

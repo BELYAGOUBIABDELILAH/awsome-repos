@@ -1,6 +1,6 @@
 # nexmoe&#x2F;VidBee
 
-> Download videos from almost any website worldwide
+> Download video and audio from 1000+ sites, transcribe locally with speaker labels, and summarize, translate, or chat with your media using your preferred AI provider.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;nexmoe&#x2F;VidBee) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 10,218 |
-| **Forks** | 🍴 782 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 11,332 |
+| **Forks** | 🍴 881 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 15, 2026 |
-| **Last Seen** | Aug 15, 2026 |
+| **Last Seen** | Dec 14, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or downloader*
+*Similar: Check repositories in TypeScript or ai-summary*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`downloader`](../../topics/downloader.md) [`facebook`](../../topics/facebook.md) [`tiktok`](../../topics/tiktok.md) [`twitter`](../../topics/twitter.md) [`youtube`](../../topics/youtube.md) 
+[`ai-summary`](../../topics/ai-summary.md) [`audio-downloader`](../../topics/audio-downloader.md) [`audio-transcription`](../../topics/audio-transcription.md) [`cross-platform`](../../topics/cross-platform.md) [`downloader`](../../topics/downloader.md) [`electron`](../../topics/electron.md) [`facebook`](../../topics/facebook.md) [`media-library`](../../topics/media-library.md) [`rss`](../../topics/rss.md) [`speaker-diarization`](../../topics/speaker-diarization.md) [`speech-to-text`](../../topics/speech-to-text.md) [`subtitles`](../../topics/subtitles.md) [`tiktok`](../../topics/tiktok.md) [`transcription`](../../topics/transcription.md) [`twitter`](../../topics/twitter.md) [`video-downloader`](../../topics/video-downloader.md) [`video-transcription`](../../topics/video-transcription.md) [`whisper`](../../topics/whisper.md) [`youtube`](../../topics/youtube.md) [`yt-dlp`](../../topics/yt-dlp.md) 
 
 ### Curated Categories
-`Systems Programming` 
+`Artificial Intelligence` `Systems Programming` `Developer Tools` `Robotics` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-13T21:01:08.217Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-14T21:01:05.547Z*  
+*Data from 2 trending reports*
