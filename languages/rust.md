@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 259
+- **Total Repositories**: 260
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-14
+- **Last Updated**: 2026-12-15
 
 ---
 
@@ -16,31 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex](../repos/openai/codex.md) | ⭐ 138,477 | 2026-08-01 | 21 |
+| [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,402 | 2026-08-01 | 3 |
+| [openai/codex](../repos/openai/codex.md) | ⭐ 138,651 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nautechsystems/nautilus_trader](../repos/nautechsystems/nautilus_trader.md) | ⭐ 32,324 | 2026-08-03 | 16 |
+| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,685 | 2026-08-08 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 1,548 | 2026-12-07 | 6 |
+| [longbridge/gpui-kit](../repos/longbridge/gpui-kit.md) | ⭐ 22,964 | 2026-09-04 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 12,760 | 2026-12-12 | 3 |
+| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 13,860 | 2026-12-12 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ray-lea/Argus](../repos/Ray-lea/Argus.md) | ⭐ 19,699 | 2026-12-12 | 3 |
+| [danieldaeschle/rusty-teams](../repos/danieldaeschle/rusty-teams.md) | ⭐ 1,751 | 2026-12-15 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [NextAgentX/qoder-trae-workbuddy-switch](../repos/NextAgentX/qoder-trae-workbuddy-switch.md) | ⭐ 626 | 2026-12-15 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [antithesishq/bombadil](../repos/antithesishq/bombadil.md) | ⭐ 2,696 | 2026-11-15 | Property-based testing for web and terminal UIs |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [lapce/lapce](../repos/lapce/lapce.md) | ⭐ 39,068 | 2026-11-16 | Lightning-fast and Powerful Code Editor written in Rust |
@@ -50,9 +50,6 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [microsoft/edit](../repos/microsoft/edit.md) | ⭐ 14,786 | 2026-11-18 | We all edit. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,740 | 2026-11-18 | Multi-platform SDK for integrating GitHub Copilot Agent into apps and services |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [perspective-dev/perspective](../repos/perspective-dev/perspective.md) | ⭐ 12,002 | 2026-11-19 | A data visualization and analytics component, especially well-suited for large and&#x2F;or streaming d... |
@@ -68,6 +65,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [GeorgeXie2333/usque-app](../repos/GeorgeXie2333/usque-app.md) | ⭐ 1,548 | 2026-12-07 | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [storytold/photocraft](../repos/storytold/photocraft.md) | ⭐ 83,532 | 2026-12-07 | PhotoCraft: An open-source photo editor written from scratch in pure Rust |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [matthart1983/netwatch](../repos/matthart1983/netwatch.md) | ⭐ 4,127 | 2026-12-08 | Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built w... |
 
 
 ---
@@ -76,8 +79,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex](../repos/openai/codex.md) | ⭐ 138,477 | 2026-08-01 | 21 |
-| [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 122,566 | 2026-07-30 | 17 |
+| [openai/codex](../repos/openai/codex.md) | ⭐ 138,651 | 2026-08-01 | 22 |
+| [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 112,097 | 2026-08-05 | 30 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 107,289 | 2026-08-09 | 27 |
@@ -108,10 +111,10 @@
 | [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 27 | ⭐ 107,289 | 2026-08-09 | 2026-12-13 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
+| [openai/codex](../repos/openai/codex.md) | 22 | ⭐ 138,651 | 2026-08-01 | 2026-12-15 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
-| [openai/codex](../repos/openai/codex.md) | 21 | ⭐ 138,477 | 2026-08-01 | 2026-12-14 |
 | [pola-rs/polars](../repos/pola-rs/polars.md) | 21 | ⭐ 40,692 | 2026-08-05 | 2026-12-03 |
-| [malisper/pgrust](../repos/malisper/pgrust.md) | 20 | ⭐ 6,388 | 2026-08-08 | 2026-12-03 |
+| [malisper/pgrust](../repos/malisper/pgrust.md) | 21 | ⭐ 6,685 | 2026-08-08 | 2026-12-15 |
 | [louis-e/arnis](../repos/louis-e/arnis.md) | 20 | ⭐ 18,991 | 2026-08-09 | 2026-12-03 |
 
 ---
@@ -125,7 +128,7 @@
 - [1jehuang/jcode](../repos/1jehuang/jcode.md) - The most RAM efficient harness
 - [modelcontextprotocol/rust-sdk](../repos/modelcontextprotocol/rust-sdk.md) - The official Rust SDK for the Model Context Protocol
 - [longbridge/gpui-component](../repos/longbridge/gpui-component.md) - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-- [openai/codex](../repos/openai/codex.md) - Lightweight coding agent that runs in your terminal
+- [openai/codex](../repos/openai/codex.md) - Coding agent that runs in your terminal
 - [clockworklabs/SpacetimeDB](../repos/clockworklabs/SpacetimeDB.md) - Development at the speed of light
 - [paritytech/polkadot-sdk](../repos/paritytech/polkadot-sdk.md) - The Parity Polkadot Blockchain SDK
 - [bruits/satteri](../repos/bruits/satteri.md) - High-performance Markdown and MDX processing for the JavaScript ecosystem
@@ -221,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.793Z*
+*Last updated: 2026-12-15T21:01:25.899Z*

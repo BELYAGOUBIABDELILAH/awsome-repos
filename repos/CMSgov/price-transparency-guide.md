@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | Not specified |
-| **Stars** | ⭐ 468 |
+| **Stars** | ⭐ 469 |
 | **Forks** | 🍴 142 |
-| **Trending Days** | 4 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 4, 2026 |
-| **Last Seen** | Dec 11, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 3 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 468+ stars, strong contributor base |
+| **Community** | Very Active | 469+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 75&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-14T21:01:07.909Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-15T21:01:30.102Z*  
+*Data from 5 trending reports*

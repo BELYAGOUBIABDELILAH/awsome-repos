@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 247
+- **Total Repositories**: 251
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,053 | 2026-08-03 | 37 |
+| [debezium/debezium](../repos/debezium/debezium.md) | ⭐ 13,437 | 2026-08-01 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TGX-Android/Telegram-X](../repos/TGX-Android/Telegram-X.md) | ⭐ 6,342 | 2026-08-03 | 9 |
+| [comet-ml/opik](../repos/comet-ml/opik.md) | ⭐ 23,633 | 2026-08-03 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [trinodb/trino](../repos/trinodb/trino.md) | ⭐ 13,600 | 2026-08-04 | 15 |
+| [ashishps1/awesome-leetcode-resources](../repos/ashishps1/awesome-leetcode-resources.md) | ⭐ 18,192 | 2026-08-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,221 | 2026-08-04 | 29 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,711 | 2026-08-04 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microg/GmsCore](../repos/microg/GmsCore.md) | ⭐ 15,746 | 2026-08-06 | 25 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,919 | 2026-08-04 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PojavLauncherTeam/PojavLauncher](../repos/PojavLauncherTeam/PojavLauncher.md) | ⭐ 9,583 | 2026-08-16 | 12 |
+| [camunda/camunda](../repos/camunda/camunda.md) | ⭐ 4,387 | 2026-08-04 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FCL-Team/FoldCraftLauncher](../repos/FCL-Team/FoldCraftLauncher.md) | ⭐ 5,394 | 2026-08-17 | 15 |
+| [apache/doris](../repos/apache/doris.md) | ⭐ 16,319 | 2026-08-05 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AndreyPavlenko/Fermata](../repos/AndreyPavlenko/Fermata.md) | ⭐ 1,619 | 2026-08-23 | 9 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,350 | 2026-08-05 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aleixrodriala/newtube](../repos/aleixrodriala/newtube.md) | ⭐ 1,213 | 2026-10-03 | 5 |
+| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,361 | 2026-08-08 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MorpheApp/morphe-patches](../repos/MorpheApp/morphe-patches.md) | ⭐ 5,621 | 2026-12-05 | 2 |
+| [zaproxy/zaproxy](../repos/zaproxy/zaproxy.md) | ⭐ 16,485 | 2026-08-12 | 6 |
 
 
 ---
@@ -56,6 +56,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [TelegramMessenger/Telegram-Android](../repos/TelegramMessenger/Telegram-Android.md) | ⭐ 30,529 | 2026-11-16 | Telegram for Android source |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,789 | 2026-11-18 | Multi-platform SDK for integrating GitHub Copilot Agent into apps and services |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Aizistral-Studios/No-Chat-Reports](../repos/Aizistral-Studios/No-Chat-Reports.md) | ⭐ 1,294 | 2026-11-18 | Disable Player Chat Reporting and make user messages untrackable. |
@@ -73,13 +76,10 @@
 | [strimzi/strimzi-kafka-operator](../repos/strimzi/strimzi-kafka-operator.md) | ⭐ 5,994 | 2026-11-19 | Apache Kafka® running on Kubernetes |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [MorpheApp/morphe-patches](../repos/MorpheApp/morphe-patches.md) | ⭐ 5,621 | 2026-12-05 | Morphe Patches |
+| [MorpheApp/morphe-patches](../repos/MorpheApp/morphe-patches.md) | ⭐ 5,637 | 2026-12-05 | Morphe Patches |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [SysAdminDoc/HushGram](../repos/SysAdminDoc/HushGram.md) | ⭐ 591 | 2026-12-05 | HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Leviidev/Husk](../repos/Leviidev/Husk.md) | ⭐ 3,779 | 2026-12-08 | Run Android on iOS. Natively or Emulated. |
 
 
 ---
@@ -89,13 +89,13 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,053 | 2026-08-03 | 37 |
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,005 | 2026-08-04 | 27 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,919 | 2026-08-04 | 28 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,489 | 2026-08-02 | 34 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,448 | 2026-08-04 | 16 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
-| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,351 | 2026-08-08 | 13 |
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,631 | 2026-08-04 | 30 |
+| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,361 | 2026-08-08 | 14 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,711 | 2026-08-04 | 31 |
 | [google/guava](../repos/google/guava.md) | ⭐ 51,912 | 2026-08-02 | 12 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
 | [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,734 | 2026-08-07 | 15 |
@@ -118,12 +118,12 @@
 | [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 46 | ⭐ 9,694 | 2026-08-05 | 2026-12-03 |
 | [kestra-io/kestra](../repos/kestra-io/kestra.md) | 41 | ⭐ 30,455 | 2026-08-04 | 2026-12-04 |
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 37 | ⭐ 103,053 | 2026-08-03 | 2026-12-14 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 35 | ⭐ 12,350 | 2026-08-05 | 2026-12-15 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 34 | ⭐ 79,489 | 2026-08-02 | 2026-12-12 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 34 | ⭐ 12,347 | 2026-08-05 | 2026-12-13 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 32 | ⭐ 4,614 | 2026-08-01 | 2026-12-12 |
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 30 | ⭐ 52,631 | 2026-08-04 | 2026-12-05 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 31 | ⭐ 52,711 | 2026-08-04 | 2026-12-15 |
 | [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | 29 | ⭐ 37,221 | 2026-08-04 | 2026-12-14 |
 
 ---
@@ -161,6 +161,7 @@
 - [LiteLDev/LeviLaunchroid](../repos/LiteLDev/LeviLaunchroid.md) - A launcher designed for Minecraft Bedrock Edition on Android
 - [RikkaApps/Shizuku-API](../repos/RikkaApps/Shizuku-API.md) - The API and the developer guide for Shizuku and Sui.
 - [google/guava](../repos/google/guava.md) - Google core libraries for Java
+- [comet-ml/opik](../repos/comet-ml/opik.md) - Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with compr...
 - [ashishps1/awesome-leetcode-resources](../repos/ashishps1/awesome-leetcode-resources.md) - Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Intervi...
 - [opendataloader-project/opendataloader-pdf](../repos/opendataloader-project/opendataloader-pdf.md) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
 - [adityatandon15/Low-Level-Design-Course](../repos/adityatandon15/Low-Level-Design-Course.md) - All Code of LLD Playlist
@@ -229,8 +230,7 @@
 - [checkstyle/checkstyle](../repos/checkstyle/checkstyle.md) - Checkstyle is a development tool to help programmers write Java code that adheres to a coding sta...
 - [conductor-oss/conductor](../repos/conductor-oss/conductor.md) - Conductor is an event driven agentic workflow engine providing durable and highly resilient execu...
 - [languagetool-org/languagetool](../repos/languagetool-org/languagetool.md) - Style and Grammar Checker for 25+ Languages
-- [navinreddy20/Javacode](../repos/navinreddy20/Javacode.md) - 
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.743Z*
+*Last updated: 2026-12-15T21:01:25.863Z*

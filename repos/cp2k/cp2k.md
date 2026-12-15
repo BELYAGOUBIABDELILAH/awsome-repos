@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Fortran |
 | **License** | GPL-2.0 |
-| **Stars** | ⭐ 1,259 |
+| **Stars** | ⭐ 1,260 |
 | **Forks** | 🍴 535 |
-| **Trending Days** | 89 |
+| **Trending Days** | 90 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 14, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 89
+- **Trending Days**: 90
 - **Longest Streak**: 14 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 1,259+ stars, strong contributor base |
+| **Community** | Very Active | 1,260+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:03.675Z*  
-*Data from 89 trending reports*
+*Last updated: 2026-12-15T21:01:27.629Z*  
+*Data from 90 trending reports*

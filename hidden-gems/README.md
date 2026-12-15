@@ -7,7 +7,7 @@
 ## All Time
 
 **Period**: Beginning to Present  
-**Gems Found**: 1139
+**Gems Found**: 1146
 
 ---
 
@@ -71,39 +71,19 @@
 
 ---
 
-### 4. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
-
-**A free Windows-compatible Operating System**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,857 |
-| 💻 **Language** | C |
-| 🏆 **Gem Score** | 97/100 |
-| 📈 **Trending Days** | 17 |
-| 📅 **First Seen** | Nov 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+85 stars&#x2F;day) • Trending 17 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/LiberNT/LiberNT.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;LiberNT&#x2F;LiberNT)
-
----
-
-### 5. [Gamer92000&#x2F;echo-dot-assist](../../repos/Gamer92000/echo-dot-assist.md)
+### 4. [Gamer92000&#x2F;echo-dot-assist](../../repos/Gamer92000/echo-dot-assist.md)
 
 **Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#39;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,364 |
+| ⭐ **Stars** | 2,426 |
 | 💻 **Language** | C |
 | 🏆 **Gem Score** | 97/100 |
-| 📈 **Trending Days** | 8 |
+| 📈 **Trending Days** | 9 |
 | 📅 **First Seen** | Dec 4, 2026 |
 
-**Why it's a gem**: High growth velocity (+74 stars&#x2F;day) • Trending 8 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+74 stars&#x2F;day) • Trending 9 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -111,27 +91,7 @@
 
 ---
 
-### 6. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
-
-**Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,302 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 97/100 |
-| 📈 **Trending Days** | 9 |
-| 📅 **First Seen** | Dec 4, 2026 |
-
-**Why it's a gem**: High growth velocity (+252 stars&#x2F;day) • Trending 9 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/sudiptacmd/homedroid.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;sudiptacmd&#x2F;homedroid)
-
----
-
-### 7. [PimpinPumpkin&#x2F;Vela](../../repos/PimpinPumpkin/Vela.md)
+### 5. [PimpinPumpkin&#x2F;Vela](../../repos/PimpinPumpkin/Vela.md)
 
 **Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras**
 
@@ -151,27 +111,47 @@
 
 ---
 
-### 8. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
+### 6. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
 
-**Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
+**A free Windows-compatible Operating System**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4,362 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Aug 2, 2026 |
+| ⭐ **Stars** | 2,857 |
+| 💻 **Language** | C |
+| 🏆 **Gem Score** | 96/100 |
+| 📈 **Trending Days** | 17 |
+| 📅 **First Seen** | Nov 19, 2026 |
 
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+85 stars&#x2F;day) • Trending 17 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/vivizzz007/vivi-music.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;vivizzz007&#x2F;vivi-music)
+[View Passport](../../repos/LiberNT/LiberNT.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;LiberNT&#x2F;LiberNT)
 
 ---
 
-### 9. [ArnasDon&#x2F;wacrm](../../repos/ArnasDon/wacrm.md)
+### 7. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
+
+**Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 3,302 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 96/100 |
+| 📈 **Trending Days** | 9 |
+| 📅 **First Seen** | Dec 4, 2026 |
+
+**Why it's a gem**: High growth velocity (+252 stars&#x2F;day) • Trending 9 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/sudiptacmd/homedroid.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;sudiptacmd&#x2F;homedroid)
+
+---
+
+### 8. [ArnasDon&#x2F;wacrm](../../repos/ArnasDon/wacrm.md)
 
 **Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.**
 
@@ -191,7 +171,7 @@
 
 ---
 
-### 10. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
+### 9. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
 
 **Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud &amp; ownCloud. Local and cloud models side by side.**
 
@@ -211,7 +191,7 @@
 
 ---
 
-### 11. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
+### 10. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
 
 **An an app that installs Sidestore on iOS 27, fully on-device **
 
@@ -231,7 +211,7 @@
 
 ---
 
-### 12. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
+### 11. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
 
 **⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.**
 
@@ -251,7 +231,7 @@
 
 ---
 
-### 13. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
+### 12. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
 
 **A high-performance inference engine for AI models**
 
@@ -271,7 +251,7 @@
 
 ---
 
-### 14. [incoai&#x2F;splash](../../repos/incoai/splash.md)
+### 13. [incoai&#x2F;splash](../../repos/incoai/splash.md)
 
 **A local inference engine for Apple silicon, built around the model.**
 
@@ -288,6 +268,26 @@
 **Best for**: 
 
 [View Passport](../../repos/incoai/splash.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;incoai&#x2F;splash)
+
+---
+
+### 14. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
+
+**Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,362 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 94/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Aug 2, 2026 |
+
+**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/vivizzz007/vivi-music.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;vivizzz007&#x2F;vivi-music)
 
 ---
 
@@ -331,27 +331,7 @@
 
 ---
 
-### 17. [weave-os&#x2F;router](../../repos/weave-os/router.md)
-
-**Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 6,473 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 94/100 |
-| 📈 **Trending Days** | 11 |
-| 📅 **First Seen** | Sep 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+145 stars&#x2F;day) • Trending 11 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/weave-os/router.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;weave-os&#x2F;router)
-
----
-
-### 18. [Helldez&#x2F;BigMoeOnEdge](../../repos/Helldez/BigMoeOnEdge.md)
+### 17. [Helldez&#x2F;BigMoeOnEdge](../../repos/Helldez/BigMoeOnEdge.md)
 
 **Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.**
 
@@ -371,7 +351,7 @@
 
 ---
 
-### 19. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
+### 18. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
 
 **A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X&#x2F;Twitter account.**
 
@@ -388,6 +368,26 @@
 **Best for**: 
 
 [View Passport](../../repos/Gaurav-Gosain/tuios.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gaurav-Gosain&#x2F;tuios)
+
+---
+
+### 19. [weave-os&#x2F;router](../../repos/weave-os/router.md)
+
+**Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 6,473 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 93/100 |
+| 📈 **Trending Days** | 11 |
+| 📅 **First Seen** | Sep 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+145 stars&#x2F;day) • Trending 11 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/weave-os/router.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;weave-os&#x2F;router)
 
 ---
 
@@ -627,5 +627,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-14T21:01:08.906Z*  
+*Generated: 2026-12-15T21:01:30.676Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

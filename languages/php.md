@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 136
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-14
+- **Last Updated**: 2026-12-15
 
 ---
 
@@ -16,49 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,098 | 2026-08-01 | 53 |
+| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,385 | 2026-08-01 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opensourcepos/opensourcepos](../repos/opensourcepos/opensourcepos.md) | ⭐ 4,554 | 2026-08-02 | 15 |
+| [laravel/framework](../repos/laravel/framework.md) | ⭐ 35,418 | 2026-08-01 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,856 | 2026-08-02 | 51 |
+| [glpi-project/glpi](../repos/glpi-project/glpi.md) | ⭐ 6,755 | 2026-08-01 | 55 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ChurchCRM/CRM](../repos/ChurchCRM/CRM.md) | ⭐ 1,020 | 2026-08-03 | 12 |
+| [pestphp/pest](../repos/pestphp/pest.md) | ⭐ 11,800 | 2026-08-01 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [librenms/librenms](../repos/librenms/librenms.md) | ⭐ 5,065 | 2026-08-04 | 40 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,100 | 2026-08-01 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [roundcube/roundcubemail](../repos/roundcube/roundcubemail.md) | ⭐ 7,338 | 2026-08-04 | 23 |
+| [PrestaShop/PrestaShop](../repos/PrestaShop/PrestaShop.md) | ⭐ 9,284 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,095 | 2026-08-05 | 15 |
+| [cedar2025/Xboard](../repos/cedar2025/Xboard.md) | ⭐ 4,957 | 2026-08-02 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [invoiceninja/invoiceninja](../repos/invoiceninja/invoiceninja.md) | ⭐ 10,706 | 2026-08-06 | 23 |
+| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,728 | 2026-08-02 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [espocrm/espocrm](../repos/espocrm/espocrm.md) | ⭐ 3,728 | 2026-08-06 | 30 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,863 | 2026-08-02 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/all-in-one](../repos/nextcloud/all-in-one.md) | ⭐ 10,965 | 2026-08-09 | 42 |
+| [SuiteCRM/SuiteCRM](../repos/SuiteCRM/SuiteCRM.md) | ⭐ 5,918 | 2026-08-02 | 24 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [googleapis/google-api-php-client-services](../repos/googleapis/google-api-php-client-services.md) | ⭐ 1,278 | 2026-11-15 |  |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Kunena/Kunena-Forum](../repos/Kunena/Kunena-Forum.md) | ⭐ 1,731 | 2026-11-15 | Kunena Forum - Forum &#x2F; Bulletin Board &#x2F; Discussions component for Joomla - This is the 6.x&#x2F;5.x ma... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [the-benchmarker/web-frameworks](../repos/the-benchmarker/web-frameworks.md) | ⭐ 7,096 | 2026-11-15 | Which is the fastest web framework? |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [matomo-org/device-detector](../repos/matomo-org/device-detector.md) | ⭐ 3,558 | 2026-11-17 | The Universal Device Detection library will parse any User Agent and detect the browser, operatin... |
@@ -88,22 +79,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,856 | 2026-08-02 | 51 |
-| [laravel/framework](../repos/laravel/framework.md) | ⭐ 35,400 | 2026-08-01 | 58 |
-| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,697 | 2026-08-02 | 36 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,863 | 2026-08-02 | 52 |
+| [laravel/framework](../repos/laravel/framework.md) | ⭐ 35,418 | 2026-08-01 | 59 |
+| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,728 | 2026-08-02 | 37 |
 | [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,463 | 2026-08-02 | 48 |
 | [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,536 | 2026-08-01 | 35 |
 | [monicahq/monica](../repos/monicahq/monica.md) | ⭐ 25,791 | 2026-08-04 | 25 |
 | [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | ⭐ 24,341 | 2026-08-07 | 43 |
 | [guzzle/guzzle](../repos/guzzle/guzzle.md) | ⭐ 23,440 | 2026-10-20 | 3 |
 | [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,361 | 2026-08-01 | 17 |
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,098 | 2026-08-01 | 53 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,100 | 2026-08-01 | 54 |
 | [koel/koel](../repos/koel/koel.md) | ⭐ 17,364 | 2026-09-28 | 5 |
 | [easychen/opc-methodology](../repos/easychen/opc-methodology.md) | ⭐ 17,034 | 2026-08-04 | 9 |
 | [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,776 | 2026-08-02 | 32 |
 | [getgrav/grav](../repos/getgrav/grav.md) | ⭐ 15,672 | 2026-08-12 | 7 |
-| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,363 | 2026-08-01 | 56 |
-| [PHPOffice/PhpSpreadsheet](../repos/PHPOffice/PhpSpreadsheet.md) | ⭐ 14,012 | 2026-08-19 | 8 |
+| [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,385 | 2026-08-01 | 57 |
+| [PHPOffice/PhpSpreadsheet](../repos/PHPOffice/PhpSpreadsheet.md) | ⭐ 14,009 | 2026-08-19 | 9 |
 | [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,580 | 2026-08-04 | 10 |
 | [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,095 | 2026-08-05 | 15 |
 | [SpartnerNL/Laravel-Excel](../repos/SpartnerNL/Laravel-Excel.md) | ⭐ 12,699 | 2026-08-09 | 1 |
@@ -115,16 +106,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [laravel/framework](../repos/laravel/framework.md) | 58 | ⭐ 35,400 | 2026-08-01 | 2026-12-04 |
-| [grokability/snipe-it](../repos/grokability/snipe-it.md) | 56 | ⭐ 15,363 | 2026-08-01 | 2026-12-10 |
-| [glpi-project/glpi](../repos/glpi-project/glpi.md) | 54 | ⭐ 6,743 | 2026-08-01 | 2026-12-12 |
+| [laravel/framework](../repos/laravel/framework.md) | 59 | ⭐ 35,418 | 2026-08-01 | 2026-12-15 |
+| [grokability/snipe-it](../repos/grokability/snipe-it.md) | 57 | ⭐ 15,385 | 2026-08-01 | 2026-12-15 |
+| [glpi-project/glpi](../repos/glpi-project/glpi.md) | 55 | ⭐ 6,755 | 2026-08-01 | 2026-12-15 |
 | [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | 54 | ⭐ 3,529 | 2026-08-01 | 2026-12-12 |
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | 53 | ⭐ 22,098 | 2026-08-01 | 2026-12-14 |
-| [nextcloud/server](../repos/nextcloud/server.md) | 51 | ⭐ 37,856 | 2026-08-02 | 2026-12-14 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | 54 | ⭐ 22,100 | 2026-08-01 | 2026-12-15 |
+| [nextcloud/server](../repos/nextcloud/server.md) | 52 | ⭐ 37,863 | 2026-08-02 | 2026-12-15 |
 | [symfony/symfony](../repos/symfony/symfony.md) | 48 | ⭐ 31,463 | 2026-08-02 | 2026-12-12 |
 | [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | 48 | ⭐ 10,624 | 2026-08-06 | 2026-12-09 |
 | [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | 43 | ⭐ 24,341 | 2026-08-07 | 2026-12-12 |
-| [nextcloud/all-in-one](../repos/nextcloud/all-in-one.md) | 42 | ⭐ 10,965 | 2026-08-09 | 2026-12-14 |
+| [cedar2025/Xboard](../repos/cedar2025/Xboard.md) | 42 | ⭐ 4,957 | 2026-08-02 | 2026-12-15 |
 
 ---
 
@@ -233,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.772Z*
+*Last updated: 2026-12-15T21:01:25.885Z*

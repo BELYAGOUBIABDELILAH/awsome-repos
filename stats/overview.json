@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-14T21:01:09.109Z",
-  "total_repositories": 4969,
-  "trending_today": 338,
-  "new_this_month": 395,
+  "generated_at": "2026-12-15T21:01:30.823Z",
+  "total_repositories": 4985,
+  "trending_today": 357,
+  "new_this_month": 379,
   "first_collection": "2026-07-30",
-  "last_collection": "2026-12-14",
+  "last_collection": "2026-12-15",
   "most_starred": {
     "full_name": "codecrafters-io/build-your-own-x",
     "stars": 534798,
@@ -12,13 +12,13 @@
   },
   "most_frequent": {
     "full_name": "apache/spark",
-    "trending_days": 115,
+    "trending_days": 116,
     "first_seen": "2026-08-01"
   },
   "newest_discovery": {
-    "full_name": "openai/openai-cookbook",
-    "stars": 78072,
-    "first_seen": "2026-12-14"
+    "full_name": "danieldaeschle/rusty-teams",
+    "stars": 1751,
+    "first_seen": "2026-12-15"
   },
   "fastest_growing": {
     "full_name": "different-ai/openwork",
@@ -26,11 +26,11 @@
     "growth_rate": 100,
     "first_seen": "2026-08-01"
   },
-  "total_stars": 65620824,
-  "avg_stars": 13206,
-  "avg_trending_days": 8.6,
+  "total_stars": 65706103,
+  "avg_stars": 13181,
+  "avg_trending_days": 8.7,
   "language_count": 61,
-  "topic_count": 11998,
+  "topic_count": 12031,
   "collection_success_rate": 100,
   "data_quality_score": 99
 }

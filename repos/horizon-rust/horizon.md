@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | Other |
-| **Stars** | ⭐ 12,760 |
-| **Forks** | 🍴 2,497 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 13,860 |
+| **Forks** | 🍴 2,547 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Dec 12, 2026 |
-| **Last Seen** | Dec 14, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -44,12 +44,13 @@
 ## Trending Timeline
 
 **Dec 14, 2026** — Rank #4 (+131 ⭐)  
+**Dec 15, 2026** — Rank #4 (+1215 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 3
-- **Longest Streak**: 3 days
+- **Trending Days**: 4
+- **Longest Streak**: 4 days
 
 ---
 
@@ -86,11 +87,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 60&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #4)
 
 
 ---
 
-*Last updated: 2026-12-14T21:01:08.506Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-15T21:01:30.383Z*  
+*Data from 4 trending reports*

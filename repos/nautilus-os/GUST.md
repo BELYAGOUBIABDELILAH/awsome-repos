@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 165 |
-| **Forks** | 🍴 356 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 169 |
+| **Forks** | 🍴 363 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 13, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 2 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 165+ stars, strong contributor base |
+| **Community** | Very Active | 169+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 55&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-14T21:01:08.130Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-15T21:01:30.210Z*  
+*Data from 4 trending reports*

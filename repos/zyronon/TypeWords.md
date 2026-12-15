@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Vue |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 12,615 |
-| **Forks** | 🍴 1,532 |
-| **Trending Days** | 53 |
+| **Stars** | ⭐ 12,628 |
+| **Forks** | 🍴 1,535 |
+| **Trending Days** | 54 |
 | **Peak Rank** | #10 |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 14, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #10
-- **Trending Days**: 53
+- **Trending Days**: 54
 - **Longest Streak**: 15 days
 
 ---
@@ -73,7 +73,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:04.450Z*  
-*Data from 53 trending reports*
+*Last updated: 2026-12-15T21:01:28.128Z*  
+*Data from 54 trending reports*

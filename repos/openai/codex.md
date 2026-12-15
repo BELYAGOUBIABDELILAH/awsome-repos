@@ -1,6 +1,6 @@
 # openai&#x2F;codex
 
-> Lightweight coding agent that runs in your terminal
+> Coding agent that runs in your terminal
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;openai&#x2F;codex) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 138,477 |
-| **Forks** | 🍴 21,923 |
-| **Trending Days** | 21 |
+| **Stars** | ⭐ 138,651 |
+| **Forks** | 🍴 21,949 |
+| **Trending Days** | 22 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 14, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -51,7 +51,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 21
+- **Trending Days**: 22
 - **Longest Streak**: 4 days
 
 ---
@@ -74,7 +74,7 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 138,477+ stars, strong contributor base |
+| **Community** | Very Active | 138,651+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
@@ -95,5 +95,5 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:03.227Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-12-15T21:01:27.358Z*  
+*Data from 22 trending reports*

@@ -7,7 +7,7 @@
 ## October 2026
 
 **Period**: 2026-10-01 to 2026-10-28  
-**Gems Found**: 292
+**Gems Found**: 290
 
 ---
 
@@ -331,27 +331,7 @@
 
 ---
 
-### 17. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
-
-**给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 863 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 83/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Oct 12, 2026 |
-
-**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wuwangzhang1216&#x2F;ChinaTextbookStudyFree)
-
----
-
-### 18. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
+### 17. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
 
 **Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT**
 
@@ -371,7 +351,7 @@
 
 ---
 
-### 19. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
+### 18. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
 
 **LLM Inference Engine for Metal, CUDA and Vulkan.**
 
@@ -388,6 +368,26 @@
 **Best for**: 
 
 [View Passport](../../repos/ashhart/TensorFold.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ashhart&#x2F;TensorFold)
+
+---
+
+### 19. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
+
+**给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 863 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 82/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Oct 12, 2026 |
+
+**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wuwangzhang1216&#x2F;ChinaTextbookStudyFree)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-14T21:01:08.878Z*  
+*Generated: 2026-12-15T21:01:30.653Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

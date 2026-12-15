@@ -16,10 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ZoranPandovski/awesome-testing-tools](../repos/ZoranPandovski/awesome-testing-tools.md) | ⭐ 390 | 2026-08-02 | 7 |
+| [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | ⭐ 1,442 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jerrykuku/luci-theme-argon](../repos/jerrykuku/luci-theme-argon.md) | ⭐ 5,714 | 2026-10-17 | 9 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,510 | 2026-08-01 | 71 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [mingw-w64/mingw-w64.github.io](../repos/mingw-w64/mingw-w64.github.io.md) | ⭐ 1,064 | 2026-08-22 | 10 |
 
 
 ---
@@ -67,14 +70,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 70 | ⭐ 1,504 | 2026-08-01 | 2026-12-11 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 71 | ⭐ 1,510 | 2026-08-01 | 2026-12-15 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 64 | ⭐ 67,753 | 2026-08-02 | 2026-12-06 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 51 | ⭐ 12,688 | 2026-08-10 | 2026-12-13 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 42 | ⭐ 927 | 2026-08-01 | 2026-12-12 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 37 | ⭐ 45,532 | 2026-08-04 | 2026-12-10 |
 | [IBM/plex](../repos/IBM/plex.md) | 32 | ⭐ 11,839 | 2026-08-06 | 2026-12-10 |
-| [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 30 | ⭐ 1,440 | 2026-08-01 | 2026-12-05 |
+| [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 31 | ⭐ 1,442 | 2026-08-01 | 2026-12-15 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | 23 | ⭐ 12,511 | 2026-08-01 | 2026-10-09 |
 | [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | 22 | ⭐ 9,587 | 2026-09-02 | 2026-12-10 |
 
@@ -167,4 +170,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.700Z*
+*Last updated: 2026-12-15T21:01:25.830Z*

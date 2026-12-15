@@ -16,43 +16,37 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,818 | 2026-08-01 | 69 |
+| [stevearc/conform.nvim](../repos/stevearc/conform.nvim.md) | ⭐ 5,511 | 2026-08-01 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stevearc/conform.nvim](../repos/stevearc/conform.nvim.md) | ⭐ 5,526 | 2026-08-01 | 10 |
+| [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | ⭐ 5,372 | 2026-08-01 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [id577/FS25_AdvancedDamageSystem](../repos/id577/FS25_AdvancedDamageSystem.md) | ⭐ 365 | 2026-08-02 | 31 |
+| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,356 | 2026-08-05 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Courseplay/Courseplay_FS25](../repos/Courseplay/Courseplay_FS25.md) | ⭐ 949 | 2026-08-02 | 14 |
+| [nvim-tree/nvim-tree.lua](../repos/nvim-tree/nvim-tree.lua.md) | ⭐ 8,703 | 2026-08-05 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,696 | 2026-08-03 | 35 |
+| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | ⭐ 8,275 | 2026-08-08 | 49 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,363 | 2026-08-05 | 9 |
+| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | ⭐ 2,293 | 2026-08-20 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,977 | 2026-08-11 | 38 |
+| [nvim-neo-tree/neo-tree.nvim](../repos/nvim-neo-tree/neo-tree.nvim.md) | ⭐ 5,671 | 2026-09-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | ⭐ 2,272 | 2026-08-20 | 43 |
+| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,126 | 2026-09-12 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PortsMaster/PortMaster-New](../repos/PortsMaster/PortMaster-New.md) | ⭐ 454 | 2026-08-29 | 14 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rittermod/FS25_RealisticLivestockRM](../repos/rittermod/FS25_RealisticLivestockRM.md) | ⭐ 238 | 2026-09-09 | 16 |
+| [nvim-tree/nvim-web-devicons](../repos/nvim-tree/nvim-web-devicons.md) | ⭐ 2,743 | 2026-09-19 | 7 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ac-custom-shaders-patch/acc-extension-config](../repos/ac-custom-shaders-patch/acc-extension-config.md) | ⭐ 305 | 2026-11-15 | Configuration files for Assetto Corsa Custom Shaders Patch |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Questie/QuestieDB](../repos/Questie/QuestieDB.md) | ⭐ 28 | 2026-11-19 |  |
@@ -83,7 +77,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,477 | 2026-08-01 | 58 |
-| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,091 | 2026-09-12 | 12 |
+| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,126 | 2026-09-12 | 13 |
 | [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,818 | 2026-08-01 | 69 |
 | [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,744 | 2026-08-04 | 61 |
 | [NvChad/NvChad](../repos/NvChad/NvChad.md) | ⭐ 28,507 | 2026-10-01 | 2 |
@@ -99,9 +93,9 @@
 | [Sjj1024/PakePlus-Android](../repos/Sjj1024/PakePlus-Android.md) | ⭐ 11,531 | 2026-12-04 | 2 |
 | [mason-org/mason.nvim](../repos/mason-org/mason.nvim.md) | ⭐ 10,682 | 2026-08-04 | 10 |
 | [nvim-mini/mini.nvim](../repos/nvim-mini/mini.nvim.md) | ⭐ 9,704 | 2026-08-26 | 19 |
-| [nvim-tree/nvim-tree.lua](../repos/nvim-tree/nvim-tree.lua.md) | ⭐ 8,666 | 2026-08-05 | 8 |
+| [nvim-tree/nvim-tree.lua](../repos/nvim-tree/nvim-tree.lua.md) | ⭐ 8,703 | 2026-08-05 | 9 |
 | [ntop/ntopng](../repos/ntop/ntopng.md) | ⭐ 8,397 | 2026-08-02 | 17 |
-| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,363 | 2026-08-05 | 9 |
+| [folke/tokyonight.nvim](../repos/folke/tokyonight.nvim.md) | ⭐ 8,356 | 2026-08-05 | 10 |
 
 ---
 
@@ -113,10 +107,10 @@
 | [koreader/koreader](../repos/koreader/koreader.md) | 69 | ⭐ 31,818 | 2026-08-01 | 2026-12-14 |
 | [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | 61 | ⭐ 31,744 | 2026-08-04 | 2026-12-12 |
 | [Kong/kong](../repos/Kong/kong.md) | 58 | ⭐ 44,477 | 2026-08-01 | 2026-12-12 |
-| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | 48 | ⭐ 8,274 | 2026-08-08 | 2026-12-12 |
+| [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | 49 | ⭐ 8,275 | 2026-08-08 | 2026-12-15 |
 | [apache/apisix](../repos/apache/apisix.md) | 47 | ⭐ 17,428 | 2026-08-01 | 2026-12-12 |
-| [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | 43 | ⭐ 5,371 | 2026-08-01 | 2026-12-13 |
-| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | 43 | ⭐ 2,272 | 2026-08-20 | 2026-12-14 |
+| [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | 44 | ⭐ 5,372 | 2026-08-01 | 2026-12-15 |
+| [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | 44 | ⭐ 2,293 | 2026-08-20 | 2026-12-15 |
 | [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | 41 | ⭐ 4,384 | 2026-08-03 | 2026-12-13 |
 | [PathOfBuildingCommunity/PathOfBuilding](../repos/PathOfBuildingCommunity/PathOfBuilding.md) | 38 | ⭐ 5,600 | 2026-08-09 | 2026-12-13 |
 
@@ -227,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.756Z*
+*Last updated: 2026-12-15T21:01:25.873Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | MIT |
-| **Stars** | ⭐ 36,119 |
-| **Forks** | 🍴 5,939 |
-| **Trending Days** | 34 |
+| **Stars** | ⭐ 36,267 |
+| **Forks** | 🍴 5,977 |
+| **Trending Days** | 35 |
 | **Peak Rank** | #8 |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #8
-- **Trending Days**: 34
+- **Trending Days**: 35
 - **Longest Streak**: 13 days
 
 ---
@@ -75,7 +75,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Very Active | Updated within last week |
+| **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:04.697Z*  
-*Data from 34 trending reports*
+*Last updated: 2026-12-15T21:01:28.279Z*  
+*Data from 35 trending reports*

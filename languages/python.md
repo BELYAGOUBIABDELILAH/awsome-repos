@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 391
+- **Total Repositories**: 390
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,58 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 272,227 | 2026-08-01 | 21 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 272,930 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shiyu-coder/Kronos](../repos/shiyu-coder/Kronos.md) | ⭐ 49,263 | 2026-08-03 | 14 |
+| [shiyu-coder/Kronos](../repos/shiyu-coder/Kronos.md) | ⭐ 49,415 | 2026-08-03 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | ⭐ 79,930 | 2026-08-03 | 22 |
+| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | ⭐ 80,438 | 2026-08-03 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 148,088 | 2026-08-04 | 12 |
+| [anthropics/claude-plugins-official](../repos/anthropics/claude-plugins-official.md) | ⭐ 49,946 | 2026-08-07 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) | ⭐ 10,471 | 2026-08-09 | 5 |
+| [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) | ⭐ 10,493 | 2026-08-09 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [k2-fsa/OmniVoice](../repos/k2-fsa/OmniVoice.md) | ⭐ 18,411 | 2026-09-05 | 7 |
+| [openai/skills](../repos/openai/skills.md) | ⭐ 30,198 | 2026-09-06 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/skills](../repos/openai/skills.md) | ⭐ 29,801 | 2026-09-06 | 7 |
+| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 202,104 | 2026-09-07 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [baidu/Unlimited-OCR](../repos/baidu/Unlimited-OCR.md) | ⭐ 33,601 | 2026-10-13 | 5 |
+| [beenuar/AiSOC](../repos/beenuar/AiSOC.md) | ⭐ 9,005 | 2026-10-28 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [antoniaci/blackbird](../repos/antoniaci/blackbird.md) | ⭐ 11,180 | 2026-11-06 | 3 |
+| [antoniaci/blackbird](../repos/antoniaci/blackbird.md) | ⭐ 11,248 | 2026-11-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-research/harness2](../repos/google-research/harness2.md) | ⭐ 28,788 | 2026-12-11 | 2 |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 15,710 | 2026-12-06 | 7 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [bojieli/ai-infra-book](../repos/bojieli/ai-infra-book.md) | ⭐ 7,818 | 2026-11-15 | 《深入理解 AI Infra：量化分析与系统设计》（李博杰 著）开源书稿：从硬件约束和模型架构出发，量化推导 LLM 推理与训练系统设计。含全书正文、PDF、配套计算工具与实验 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [PrefectHQ/fastmcp](../repos/PrefectHQ/fastmcp.md) | ⭐ 28,519 | 2026-11-15 | 🚀 The fast, Pythonic way to build MCP servers and clients. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [fqscfqj/Y2A-Auto](../repos/fqscfqj/Y2A-Auto.md) | ⭐ 5,010 | 2026-11-15 | YouTube到AcFun和bilibili自动化搬运工具，支持AI翻译、字幕生成、内容审核、智能监控 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ManimCommunity/manim](../repos/ManimCommunity/manim.md) | ⭐ 43,685 | 2026-11-15 | A community-maintained Python framework for creating mathematical animations.  |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Canner/WrenAI](../repos/Canner/WrenAI.md) | ⭐ 18,263 | 2026-11-15 | GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [internetarchive/openlibrary](../repos/internetarchive/openlibrary.md) | ⭐ 6,908 | 2026-11-15 | One webpage for every book ever published! |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [google-research/paper-orchestra](../repos/google-research/paper-orchestra.md) | ⭐ 7,226 | 2026-11-16 | PaperOrchestra is a multi-agent framework for automated AI research paper writing. |
@@ -80,6 +62,24 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [HKUDS/RAG-Anything](../repos/HKUDS/RAG-Anything.md) | ⭐ 24,593 | 2026-11-17 | &quot;RAG-Anything: All-in-One RAG Framework&quot; |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [3441293738/creatorhub](../repos/3441293738/creatorhub.md) | ⭐ 3,632 | 2026-11-17 | 多平台内容监控·采集·搬运 一个 Web 面板管起抖音 &#x2F; 小红书 &#x2F; 快手 &#x2F; 视频号 &#x2F; TikTok |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [pytorch/torchtitan](../repos/pytorch/torchtitan.md) | ⭐ 6,048 | 2026-11-19 | A PyTorch native platform for training generative AI models |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [awslabs/cli-agent-orchestrator](../repos/awslabs/cli-agent-orchestrator.md) | ⭐ 1,859 | 2026-11-19 | Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [FlashML-org/FreeVideo](../repos/FlashML-org/FreeVideo.md) | ⭐ 5,773 | 2026-11-19 | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VR... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [phone-harness/phone-harness](../repos/phone-harness/phone-harness.md) | ⭐ 6,694 | 2026-11-19 | let your agent control your phone |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [agentscope-ai/agentscope](../repos/agentscope-ai/agentscope.md) | ⭐ 37,128 | 2026-11-19 | Build and run agents you can see, understand and trust. |
 
 
 ---
@@ -92,10 +92,10 @@
 | [donnemartin/system-design-primer](../repos/donnemartin/system-design-primer.md) | ⭐ 377,251 | 2026-08-03 | 7 |
 | [vinta/awesome-python](../repos/vinta/awesome-python.md) | ⭐ 338,836 | 2026-09-07 | 2 |
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | 2026-08-08 | 4 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 272,227 | 2026-08-01 | 21 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 272,930 | 2026-08-01 | 22 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | 1 |
 | [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 213,661 | 2026-08-02 | 9 |
-| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 200,603 | 2026-09-07 | 18 |
+| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 202,104 | 2026-09-07 | 19 |
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 193,049 | 2026-08-11 | 13 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
@@ -121,10 +121,10 @@
 | [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | 27 | ⭐ 80,166 | 2026-08-01 | 2026-12-03 |
 | [github/copilot-cli](../repos/github/copilot-cli.md) | 26 | ⭐ 11,544 | 2026-08-04 | 2026-12-09 |
 | [p-e-w/heretic](../repos/p-e-w/heretic.md) | 24 | ⭐ 45,269 | 2026-08-29 | 2026-12-03 |
+| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 23 | ⭐ 80,438 | 2026-08-03 | 2026-12-15 |
 | [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 23 | ⭐ 60,374 | 2026-09-01 | 2026-12-10 |
-| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 22 | ⭐ 79,930 | 2026-08-03 | 2026-12-14 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 22 | ⭐ 272,930 | 2026-08-01 | 2026-12-15 |
 | [superdesigndev/treg](../repos/superdesigndev/treg.md) | 22 | ⭐ 10,181 | 2026-09-22 | 2026-12-03 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 21 | ⭐ 272,227 | 2026-08-01 | 2026-12-14 |
 
 ---
 
@@ -167,7 +167,6 @@
 - [shiyu-coder/Kronos](../repos/shiyu-coder/Kronos.md) - Kronos: A Foundation Model for the Language of Financial Markets
 - [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) - Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1...
 - [livekit/agents](../repos/livekit/agents.md) - A framework for building realtime voice AI agents 🤖🎙️📹 
-- [comet-ml/opik](../repos/comet-ml/opik.md) - Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with compr...
 - [jamwithai/production-agentic-rag-course](../repos/jamwithai/production-agentic-rag-course.md) - 
 - [K-Dense-AI/scientific-agent-skills](../repos/K-Dense-AI/scientific-agent-skills.md) - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+...
 - [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge grap...
@@ -218,7 +217,7 @@
 - [Universal-Commerce-Protocol/ucp](../repos/Universal-Commerce-Protocol/ucp.md) - Specification and documentation for the Universal Commerce Protocol (UCP)
 - [ZhuLinsen/daily_stock_analysis](../repos/ZhuLinsen/daily_stock_analysis.md) - LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system...
 - [funstory-ai/BabelDOC](../repos/funstory-ai/BabelDOC.md) - Yet Another Document Translator
-- [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) - Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. ...
+- [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) - Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp...
 - [vectorize-io/hindsight](../repos/vectorize-io/hindsight.md) - Hindsight: Agent Memory That Learns
 - [stanfordnlp/dspy](../repos/stanfordnlp/dspy.md) - DSPy: The framework for programming—not prompting—language models
 - [3b1b/manim](../repos/3b1b/manim.md) - Animation engine for explanatory math videos
@@ -230,7 +229,8 @@
 - [HKUDS/DeepTutor](../repos/HKUDS/DeepTutor.md) - DeepTutor: Lifelong Personalized Tutoring. https:&#x2F;&#x2F;deeptutor.info&#x2F;.
 - [LLMQuant/quant-mind](../repos/LLMQuant/quant-mind.md) - QuantMind is an agent-native knowledge extraction and retrieval framework for quantitative finance.
 - [AWeirdDev/flights](../repos/AWeirdDev/flights.md) - Fast, robust Google Flights scraper (API) for Python. (Probably)
+- [cactus-compute/needle](../repos/cactus-compute/needle.md) - Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, structured extraction a...
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.783Z*
+*Last updated: 2026-12-15T21:01:25.892Z*

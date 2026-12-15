@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Lua |
 | **License** | Other |
-| **Stars** | ⭐ 2,272 |
-| **Forks** | 🍴 721 |
-| **Trending Days** | 43 |
+| **Stars** | ⭐ 2,293 |
+| **Forks** | 🍴 658 |
+| **Trending Days** | 44 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 20, 2026 |
-| **Last Seen** | Dec 14, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 43
+- **Trending Days**: 44
 - **Longest Streak**: 13 days
 
 ---
@@ -72,7 +72,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 2,272+ stars, strong contributor base |
+| **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:05.905Z*  
-*Data from 43 trending reports*
+*Last updated: 2026-12-15T21:01:29.067Z*  
+*Data from 44 trending reports*

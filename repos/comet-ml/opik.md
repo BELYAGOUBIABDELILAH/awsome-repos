@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Python |
+| **Language** | Java |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 21,086 |
-| **Forks** | 🍴 1,668 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 23,633 |
+| **Forks** | 🍴 2,041 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Aug 3, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Python or evaluation*
+*Similar: Check repositories in Java or evaluation*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`evaluation`](../../topics/evaluation.md) [`hacktoberfest`](../../topics/hacktoberfest.md) [`hacktoberfest2025`](../../topics/hacktoberfest2025.md) [`langchain`](../../topics/langchain.md) [`llama-index`](../../topics/llama-index.md) [`llm`](../../topics/llm.md) [`llm-evaluation`](../../topics/llm-evaluation.md) [`llm-observability`](../../topics/llm-observability.md) [`llmops`](../../topics/llmops.md) [`open-source`](../../topics/open-source.md) [`openai`](../../topics/openai.md) [`playground`](../../topics/playground.md) [`prompt-engineering`](../../topics/prompt-engineering.md) 
+[`evaluation`](../../topics/evaluation.md) [`langchain`](../../topics/langchain.md) [`llama-index`](../../topics/llama-index.md) [`llm`](../../topics/llm.md) [`llm-evaluation`](../../topics/llm-evaluation.md) [`llm-observability`](../../topics/llm-observability.md) [`llmops`](../../topics/llmops.md) [`open-source`](../../topics/open-source.md) [`openai`](../../topics/openai.md) [`playground`](../../topics/playground.md) [`prompt-engineering`](../../topics/prompt-engineering.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Large Language Models` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,15 +81,15 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Python
+- Check similar projects in Java
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-14T21:01:04.048Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-15T21:01:27.868Z*  
+*Data from 2 trending reports*

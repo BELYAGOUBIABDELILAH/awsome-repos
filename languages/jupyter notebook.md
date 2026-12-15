@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [openai/openai-cookbook](../repos/openai/openai-cookbook.md) | ⭐ 78,072 | 2026-12-14 | 1 |
 
+*No Jupyter Notebook repositories trending today*
 
 ---
 
@@ -64,4 +62,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.751Z*
+*Last updated: 2026-12-15T21:01:25.868Z*

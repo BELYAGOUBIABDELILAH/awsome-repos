@@ -16,7 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,695 | 2026-08-03 | 65 |
+| [lem-project/lem](../repos/lem-project/lem.md) | ⭐ 3,098 | 2026-08-01 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,695 | 2026-08-03 | 66 |
 
 
 ---
@@ -33,8 +36,8 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,094 | 2026-08-04 | 4 |
-| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,695 | 2026-08-03 | 65 |
-| [lem-project/lem](../repos/lem-project/lem.md) | ⭐ 3,098 | 2026-08-01 | 5 |
+| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,695 | 2026-08-03 | 66 |
+| [lem-project/lem](../repos/lem-project/lem.md) | ⭐ 3,098 | 2026-08-01 | 6 |
 | [sbcl/sbcl](../repos/sbcl/sbcl.md) | ⭐ 2,143 | 2026-08-24 | 4 |
 | [coalton-lang/coalton](../repos/coalton-lang/coalton.md) | ⭐ 1,734 | 2026-08-04 | 1 |
 | [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md) | ⭐ 270 | 2026-10-26 | 9 |
@@ -46,9 +49,9 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [open-goal/jak-project](../repos/open-goal/jak-project.md) | 65 | ⭐ 3,695 | 2026-08-03 | 2026-12-14 |
+| [open-goal/jak-project](../repos/open-goal/jak-project.md) | 66 | ⭐ 3,695 | 2026-08-03 | 2026-12-15 |
 | [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md) | 9 | ⭐ 270 | 2026-10-26 | 2026-11-11 |
-| [lem-project/lem](../repos/lem-project/lem.md) | 5 | ⭐ 3,098 | 2026-08-01 | 2026-12-13 |
+| [lem-project/lem](../repos/lem-project/lem.md) | 6 | ⭐ 3,098 | 2026-08-01 | 2026-12-15 |
 | [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | 4 | ⭐ 11,094 | 2026-08-04 | 2026-12-06 |
 | [sbcl/sbcl](../repos/sbcl/sbcl.md) | 4 | ⭐ 2,143 | 2026-08-24 | 2026-09-09 |
 | [jsk-enshu/robot-programming](../repos/jsk-enshu/robot-programming.md) | 2 | ⭐ 42 | 2026-10-28 | 2026-11-02 |
@@ -68,4 +71,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.707Z*
+*Last updated: 2026-12-15T21:01:25.835Z*

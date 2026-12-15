@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 333
+- **Total Repositories**: 334
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-18
 
@@ -16,46 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 42,567 | 2026-08-02 | 10 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,923 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,527 | 2026-08-03 | 17 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,540 | 2026-08-03 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/or-tools](../repos/google/or-tools.md) | ⭐ 14,661 | 2026-08-05 | 6 |
+| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,772 | 2026-08-05 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RPCS3/rpcs3](../repos/RPCS3/rpcs3.md) | ⭐ 20,634 | 2026-08-09 | 6 |
+| [microsoft/microsoft-ui-xaml](../repos/microsoft/microsoft-ui-xaml.md) | ⭐ 8,705 | 2026-08-12 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hrydgard/ppsspp](../repos/hrydgard/ppsspp.md) | ⭐ 15,268 | 2026-08-17 | 8 |
+| [project-chip/connectedhomeip](../repos/project-chip/connectedhomeip.md) | ⭐ 9,026 | 2026-08-25 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,881 | 2026-11-15 | 3 |
+| [openxla/xla](../repos/openxla/xla.md) | ⭐ 4,720 | 2026-09-24 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AaronFeng753/Waifu2x-Extension-GUI](../repos/AaronFeng753/Waifu2x-Extension-GUI.md) | ⭐ 17,359 | 2026-12-14 | 1 |
+| [MAZHARMIK/Interview_DS_Algo](../repos/MAZHARMIK/Interview_DS_Algo.md) | ⭐ 5,424 | 2026-10-07 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NuoRan/GameScrcpy](../repos/NuoRan/GameScrcpy.md) | ⭐ 833 | 2026-12-14 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [nyosegawa/speech.cpp](../repos/nyosegawa/speech.cpp.md) | ⭐ 770 | 2026-12-14 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
+| [vpinball/vpinball](../repos/vpinball/vpinball.md) | ⭐ 1,152 | 2026-12-15 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [sonicnext-dev/MarathonRecomp](../repos/sonicnext-dev/MarathonRecomp.md) | ⭐ 942 | 2026-11-15 | An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the pr... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,881 | 2026-11-15 | Self-hosted game stream host for Moonlight. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [clice-io/clice](../repos/clice-io/clice.md) | ⭐ 1,772 | 2026-11-17 | A C&#x2F;C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C+... |
@@ -80,6 +68,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [handy-computer/transcribe.cpp](../repos/handy-computer/transcribe.cpp.md) | ⭐ 2,266 | 2026-12-09 |  ggml speech-to-text inference for 16+ model families |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [man-group/ArcticDB](../repos/man-group/ArcticDB.md) | ⭐ 2,925 | 2026-12-10 | ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science e... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [simplefoc/Arduino-FOC](../repos/simplefoc/Arduino-FOC.md) | ⭐ 3,209 | 2026-12-10 | Arduino FOC for BLDC and Stepper motors - Arduino Based Field Oriented Control Algorithm Library |
 
 
 ---
@@ -100,7 +94,7 @@
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,226 | 2026-08-01 | 26 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,527 | 2026-08-03 | 17 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,540 | 2026-08-03 | 18 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,497 | 2026-08-02 | 11 |
@@ -121,9 +115,9 @@
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 44 | ⭐ 138,411 | 2026-08-01 | 2026-12-09 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
 | [google/googletest](../repos/google/googletest.md) | 34 | ⭐ 39,871 | 2026-08-04 | 2026-12-12 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | 31 | ⭐ 29,923 | 2026-08-01 | 2026-12-15 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
-| [gabime/spdlog](../repos/gabime/spdlog.md) | 30 | ⭐ 29,901 | 2026-08-01 | 2026-12-03 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 26 | ⭐ 72,226 | 2026-08-01 | 2026-12-13 |
 
 ---
@@ -233,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.698Z*
+*Last updated: 2026-12-15T21:01:25.828Z*

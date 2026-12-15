@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T21:01:09.170Z",
+  "generated_at": "2026-12-15T21:01:30.877Z",
   "total_topics": 100,
   "topics": [
     {
@@ -14,7 +14,7 @@
     },
     {
       "topic": "android",
-      "repository_count": 246,
+      "repository_count": 249,
       "percentage": 5
     },
     {
@@ -24,7 +24,7 @@
     },
     {
       "topic": "rust",
-      "repository_count": 193,
+      "repository_count": 194,
       "percentage": 3.9
     },
     {
@@ -49,8 +49,8 @@
     },
     {
       "topic": "macos",
-      "repository_count": 171,
-      "percentage": 3.4
+      "repository_count": 172,
+      "percentage": 3.5
     },
     {
       "topic": "windows",
@@ -59,7 +59,12 @@
     },
     {
       "topic": "typescript",
-      "repository_count": 146,
+      "repository_count": 147,
+      "percentage": 2.9
+    },
+    {
+      "topic": "javascript",
+      "repository_count": 145,
       "percentage": 2.9
     },
     {
@@ -68,18 +73,13 @@
       "percentage": 2.9
     },
     {
-      "topic": "javascript",
-      "repository_count": 144,
+      "topic": "ios",
+      "repository_count": 143,
       "percentage": 2.9
     },
     {
       "topic": "open-source",
-      "repository_count": 141,
-      "percentage": 2.8
-    },
-    {
-      "topic": "ios",
-      "repository_count": 141,
+      "repository_count": 142,
       "percentage": 2.8
     },
     {
@@ -104,7 +104,7 @@
     },
     {
       "topic": "security",
-      "repository_count": 113,
+      "repository_count": 115,
       "percentage": 2.3
     },
     {
@@ -133,13 +133,13 @@
       "percentage": 1.9
     },
     {
-      "topic": "agents",
+      "topic": "swift",
       "repository_count": 90,
       "percentage": 1.8
     },
     {
-      "topic": "swift",
-      "repository_count": 89,
+      "topic": "agents",
+      "repository_count": 90,
       "percentage": 1.8
     },
     {
@@ -248,17 +248,17 @@
       "percentage": 1.2
     },
     {
+      "topic": "privacy",
+      "repository_count": 57,
+      "percentage": 1.1
+    },
+    {
       "topic": "terminal",
       "repository_count": 57,
       "percentage": 1.1
     },
     {
       "topic": "vue",
-      "repository_count": 56,
-      "percentage": 1.1
-    },
-    {
-      "topic": "privacy",
       "repository_count": 56,
       "percentage": 1.1
     },
@@ -289,7 +289,7 @@
     },
     {
       "topic": "nodejs",
-      "repository_count": 48,
+      "repository_count": 49,
       "percentage": 1
     },
     {
@@ -333,12 +333,12 @@
       "percentage": 0.9
     },
     {
-      "topic": "game",
-      "repository_count": 41,
+      "topic": "electron",
+      "repository_count": 42,
       "percentage": 0.8
     },
     {
-      "topic": "electron",
+      "topic": "game",
       "repository_count": 41,
       "percentage": 0.8
     },
@@ -418,6 +418,11 @@
       "percentage": 0.8
     },
     {
+      "topic": "swiftui",
+      "repository_count": 38,
+      "percentage": 0.8
+    },
+    {
       "topic": "c-plus-plus",
       "repository_count": 38,
       "percentage": 0.8
@@ -429,11 +434,6 @@
     },
     {
       "topic": "opencode",
-      "repository_count": 37,
-      "percentage": 0.7
-    },
-    {
-      "topic": "swiftui",
       "repository_count": 37,
       "percentage": 0.7
     },
@@ -473,7 +473,17 @@
       "percentage": 0.7
     },
     {
+      "topic": "vpn",
+      "repository_count": 34,
+      "percentage": 0.7
+    },
+    {
       "topic": "artificial-intelligence",
+      "repository_count": 34,
+      "percentage": 0.7
+    },
+    {
+      "topic": "proxy",
       "repository_count": 34,
       "percentage": 0.7
     },
@@ -488,17 +498,7 @@
       "percentage": 0.7
     },
     {
-      "topic": "vpn",
-      "repository_count": 33,
-      "percentage": 0.7
-    },
-    {
-      "topic": "proxy",
-      "repository_count": 33,
-      "percentage": 0.7
-    },
-    {
-      "topic": "openclaw",
+      "topic": "observability",
       "repository_count": 33,
       "percentage": 0.7
     }

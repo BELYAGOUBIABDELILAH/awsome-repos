@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 116
+- **Total Repositories**: 117
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-08-12
 
@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,055 | 2026-08-01 | 40 |
+| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,062 | 2026-08-01 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,917 | 2026-08-02 | 50 |
+| [google/promises](../repos/google/promises.md) | ⭐ 3,829 | 2026-08-01 | 81 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) | ⭐ 802 | 2026-08-02 | 37 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 81 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PojavLauncherTeam/PojavLauncher_iOS](../repos/PojavLauncherTeam/PojavLauncher_iOS.md) | ⭐ 3,301 | 2026-08-02 | 29 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 82 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,028 | 2026-08-03 | 40 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 81 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,557 | 2026-08-04 | 26 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,609 | 2026-08-01 | 68 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NeoFreeBird/app](../repos/NeoFreeBird/app.md) | ⭐ 2,240 | 2026-10-13 | 11 |
+| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,457 | 2026-08-02 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [skopevoj/spoti.pw](../repos/skopevoj/spoti.pw.md) | ⭐ 1,047 | 2026-11-08 | 10 |
+| [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,609 | 2026-08-04 | 56 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,711 | 2026-12-13 | 2 |
+| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | ⭐ 679 | 2026-08-04 | 44 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [skopevoj/spoti.pw](../repos/skopevoj/spoti.pw.md) | ⭐ 1,048 | 2026-11-08 | 11 |
 
 
 ---
@@ -49,16 +52,16 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Alinto/sogo](../repos/Alinto/sogo.md) | ⭐ 2,187 | 2026-11-15 | SOGo is a very fast and scalable modern collaboration suite (groupware). It offers calendaring, a... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [facebookarchive/WebDriverAgent](../repos/facebookarchive/WebDriverAgent.md) | ⭐ 4,262 | 2026-12-05 | A WebDriver server for iOS that runs inside the Simulator. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [moonlight-stream/moonlight-ios](../repos/moonlight-stream/moonlight-ios.md) | ⭐ 1,751 | 2026-12-11 | GameStream client for iOS&#x2F;tvOS |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,711 | 2026-12-13 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO... |
+| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,746 | 2026-12-13 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Thijs2004/CyPort](../repos/Thijs2004/CyPort.md) | ⭐ 152 | 2026-12-15 | Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included) |
 
 
 ---
@@ -69,11 +72,11 @@
 |------------|-------|------------|---------------|
 | [dcloudio/uni-app](../repos/dcloudio/uni-app.md) | ⭐ 41,600 | 2026-08-12 | 1 |
 | [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) | ⭐ 33,371 | 2026-08-02 | 7 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | 2026-08-01 | 67 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,609 | 2026-08-01 | 68 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,917 | 2026-08-02 | 50 |
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
-| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,711 | 2026-12-13 | 2 |
-| [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,608 | 2026-08-04 | 55 |
+| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,746 | 2026-12-13 | 3 |
+| [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,609 | 2026-08-04 | 56 |
 | [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,557 | 2026-08-04 | 26 |
 | [jdg/MBProgressHUD](../repos/jdg/MBProgressHUD.md) | ⭐ 15,889 | 2026-08-04 | 17 |
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
@@ -94,16 +97,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 81 | ⭐ 62 | 2026-08-01 | 2026-12-12 |
-| [google/promises](../repos/google/promises.md) | 80 | ⭐ 3,829 | 2026-08-01 | 2026-12-12 |
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 80 | ⭐ 136 | 2026-08-01 | 2026-12-12 |
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 80 | ⭐ 293 | 2026-08-01 | 2026-12-12 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 67 | ⭐ 25,610 | 2026-08-01 | 2026-12-12 |
-| [realm/realm-swift](../repos/realm/realm-swift.md) | 55 | ⭐ 16,608 | 2026-08-04 | 2026-12-05 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 82 | ⭐ 62 | 2026-08-01 | 2026-12-15 |
+| [google/promises](../repos/google/promises.md) | 81 | ⭐ 3,829 | 2026-08-01 | 2026-12-15 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 81 | ⭐ 136 | 2026-08-01 | 2026-12-15 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 81 | ⭐ 293 | 2026-08-01 | 2026-12-15 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 68 | ⭐ 25,609 | 2026-08-01 | 2026-12-15 |
+| [realm/realm-swift](../repos/realm/realm-swift.md) | 56 | ⭐ 16,609 | 2026-08-04 | 2026-12-15 |
 | [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 52 | ⭐ 2,052 | 2026-08-08 | 2026-12-11 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | 50 | ⭐ 22,917 | 2026-08-02 | 2026-12-14 |
 | [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 46 | ⭐ 4,517 | 2026-08-05 | 2026-12-12 |
-| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 43 | ⭐ 679 | 2026-08-04 | 2026-12-12 |
+| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 44 | ⭐ 679 | 2026-08-04 | 2026-12-15 |
 
 ---
 
@@ -212,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.770Z*
+*Last updated: 2026-12-15T21:01:25.883Z*

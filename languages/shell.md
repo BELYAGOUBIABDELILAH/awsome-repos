@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 168
+- **Total Repositories**: 169
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,46 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,465 | 2026-08-02 | 17 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,356 | 2026-08-01 | 80 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jqssun/android-titanium-browser](../repos/jqssun/android-titanium-browser.md) | ⭐ 3,475 | 2026-08-02 | 16 |
+| [openshift/release](../repos/openshift/release.md) | ⭐ 337 | 2026-08-04 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | ⭐ 10,454 | 2026-08-03 | 19 |
+| [nyldn/claude-octopus](../repos/nyldn/claude-octopus.md) | ⭐ 4,581 | 2026-08-06 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hestiacp/hestiacp](../repos/hestiacp/hestiacp.md) | ⭐ 4,629 | 2026-08-06 | 7 |
+| [aditya-shri/VPN](../repos/aditya-shri/VPN.md) | ⭐ 2,556 | 2026-09-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nyldn/claude-octopus](../repos/nyldn/claude-octopus.md) | ⭐ 4,574 | 2026-08-06 | 10 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,684 | 2026-08-07 | 15 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | ⭐ 9,647 | 2026-08-12 | 32 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [omacom/omarchy-pkgs](../repos/omacom/omarchy-pkgs.md) | ⭐ 181 | 2026-09-02 | 10 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [hq450/fancyss](../repos/hq450/fancyss.md) | ⭐ 13,875 | 2026-09-06 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [kejilion/sh](../repos/kejilion/sh.md) | ⭐ 3,616 | 2026-09-22 | 5 |
+| [linuxkid473/gbos-x86](../repos/linuxkid473/gbos-x86.md) | ⭐ 334 | 2026-12-15 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [kinsamanka/OpenStick-Builder](../repos/kinsamanka/OpenStick-Builder.md) | ⭐ 102 | 2026-11-15 | Debian image builder for MSM8916 based 4G modem dongles |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [233boy/Xray](../repos/233boy/Xray.md) | ⭐ 2,828 | 2026-11-15 | 最好用的 Xray 一键安装脚本 &amp; 管理脚本 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [VIKINGYFY/OpenWRT-CI](../repos/VIKINGYFY/OpenWRT-CI.md) | ⭐ 1,197 | 2026-11-17 | 云编译OpenWRT开源固件 |
@@ -80,6 +59,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [llnut/dnf](../repos/llnut/dnf.md) | ⭐ 897 | 2026-12-10 |  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [lewisdoesstuff/lifesgoodwithoutspying](../repos/lewisdoesstuff/lifesgoodwithoutspying.md) | ⭐ 166 | 2026-12-11 | A webOS homebrew app to reduce surveillance on rooted LG TVs |
 
 
 ---
@@ -90,7 +75,7 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,323 | 2026-08-01 | 79 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,356 | 2026-08-01 | 80 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
@@ -115,7 +100,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 79 | ⭐ 96,323 | 2026-08-01 | 2026-12-13 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 80 | ⭐ 96,356 | 2026-08-01 | 2026-12-15 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 32 | ⭐ 9,647 | 2026-08-12 | 2026-12-14 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 31 | ⭐ 2,402 | 2026-08-01 | 2026-12-08 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 30 | ⭐ 3,591 | 2026-08-05 | 2026-12-03 |
@@ -233,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.799Z*
+*Last updated: 2026-12-15T21:01:25.904Z*

@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,064 | 2026-08-01 | 62 |
+| [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,064 | 2026-08-01 | 63 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | ⭐ 498 | 2026-08-01 | 99 |
+| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | ⭐ 500 | 2026-08-01 | 100 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aws/aws-lc](../repos/aws/aws-lc.md) | ⭐ 899 | 2026-08-01 | 90 |
+| [aws/aws-lc](../repos/aws/aws-lc.md) | ⭐ 901 | 2026-08-01 | 91 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [riscv-software-src/riscv-tests](../repos/riscv-software-src/riscv-tests.md) | ⭐ 1,277 | 2026-08-01 | 53 |
+| [briansmith/ring](../repos/briansmith/ring.md) | ⭐ 4,216 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [boostorg/context](../repos/boostorg/context.md) | ⭐ 375 | 2026-08-01 | 59 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,752 | 2026-08-01 | 69 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxunderground/MalwareSourceCode](../repos/vxunderground/MalwareSourceCode.md) | ⭐ 19,012 | 2026-08-01 | 81 |
+| [riscv-software-src/riscv-tests](../repos/riscv-software-src/riscv-tests.md) | ⭐ 1,278 | 2026-08-01 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,710 | 2026-08-01 | 81 |
+| [boostorg/context](../repos/boostorg/context.md) | ⭐ 375 | 2026-08-01 | 60 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,576 | 2026-08-01 | 67 |
+| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,710 | 2026-08-01 | 82 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,187 | 2026-08-04 | 67 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,578 | 2026-08-01 | 68 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pq-code-package/mldsa-native](../repos/pq-code-package/mldsa-native.md) | ⭐ 153 | 2026-08-05 | 6 |
+| [riscv/riscv-arch-test](../repos/riscv/riscv-arch-test.md) | ⭐ 827 | 2026-08-02 | 55 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [VitorVilela7/SA1-Root](../repos/VitorVilela7/SA1-Root.md) | ⭐ 576 | 2026-11-15 | Project for accelerating SNES games using the SA-1 chip. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Project-Silicium/Mu-Silicium](../repos/Project-Silicium/Mu-Silicium.md) | ⭐ 626 | 2026-11-16 | Project Mu UEFI Ports for ARM64-Based Devices |
@@ -74,22 +71,22 @@
 | [leachim6/hello-world](../repos/leachim6/hello-world.md) | ⭐ 12,065 | 2026-08-02 | 44 |
 | [kanaka/mal](../repos/kanaka/mal.md) | ⭐ 10,761 | 2026-08-11 | 22 |
 | [jmechner/Prince-of-Persia-Apple-II](../repos/jmechner/Prince-of-Persia-Apple-II.md) | ⭐ 6,906 | 2026-09-28 | 3 |
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,576 | 2026-08-01 | 67 |
-| [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,064 | 2026-08-01 | 62 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,578 | 2026-08-01 | 68 |
+| [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,064 | 2026-08-01 | 63 |
 | [below/HelloSilicon](../repos/below/HelloSilicon.md) | ⭐ 4,994 | 2026-09-02 | 2 |
-| [briansmith/ring](../repos/briansmith/ring.md) | ⭐ 4,295 | 2026-08-01 | 21 |
-| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,187 | 2026-08-04 | 67 |
+| [briansmith/ring](../repos/briansmith/ring.md) | ⭐ 4,216 | 2026-08-01 | 22 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,192 | 2026-08-04 | 68 |
 | [virtualagc/virtualagc](../repos/virtualagc/virtualagc.md) | ⭐ 3,407 | 2026-08-01 | 13 |
 | [netwide-assembler/nasm](../repos/netwide-assembler/nasm.md) | ⭐ 3,322 | 2026-09-01 | 8 |
 | [SpinalHDL/VexRiscv](../repos/SpinalHDL/VexRiscv.md) | ⭐ 3,265 | 2026-09-19 | 1 |
-| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,249 | 2026-09-19 | 59 |
+| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,249 | 2026-09-19 | 60 |
 | [openhwgroup/cva6](../repos/openhwgroup/cva6.md) | ⭐ 3,111 | 2026-08-01 | 34 |
 | [SheerSt/pokewilds](../repos/SheerSt/pokewilds.md) | ⭐ 2,921 | 2026-08-03 | 17 |
 | [pret/pokecrystal](../repos/pret/pokecrystal.md) | ⭐ 2,573 | 2026-08-01 | 47 |
 | [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | ⭐ 2,244 | 2026-08-01 | 63 |
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,751 | 2026-08-01 | 68 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,752 | 2026-08-01 | 69 |
 | [PlummersSoftwareLLC/TinyRetroPad](../repos/PlummersSoftwareLLC/TinyRetroPad.md) | ⭐ 1,750 | 2026-08-04 | 15 |
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,710 | 2026-08-01 | 81 |
+| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,710 | 2026-08-01 | 82 |
 
 ---
 
@@ -97,16 +94,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | 99 | ⭐ 498 | 2026-08-01 | 2026-12-14 |
-| [aws/aws-lc](../repos/aws/aws-lc.md) | 90 | ⭐ 899 | 2026-08-01 | 2026-12-14 |
+| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | 100 | ⭐ 500 | 2026-08-01 | 2026-12-15 |
+| [aws/aws-lc](../repos/aws/aws-lc.md) | 91 | ⭐ 901 | 2026-08-01 | 2026-12-15 |
+| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 82 | ⭐ 1,710 | 2026-08-01 | 2026-12-15 |
 | [vxunderground/MalwareSourceCode](../repos/vxunderground/MalwareSourceCode.md) | 81 | ⭐ 19,012 | 2026-08-01 | 2026-12-14 |
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 81 | ⭐ 1,710 | 2026-08-01 | 2026-12-14 |
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 68 | ⭐ 1,751 | 2026-08-01 | 2026-12-13 |
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | 67 | ⭐ 6,576 | 2026-08-01 | 2026-12-14 |
-| [ebitengine/purego](../repos/ebitengine/purego.md) | 67 | ⭐ 4,187 | 2026-08-04 | 2026-12-14 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 69 | ⭐ 1,752 | 2026-08-01 | 2026-12-15 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | 68 | ⭐ 6,578 | 2026-08-01 | 2026-12-15 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | 68 | ⭐ 4,192 | 2026-08-04 | 2026-12-15 |
+| [pret/pokered](../repos/pret/pokered.md) | 63 | ⭐ 5,064 | 2026-08-01 | 2026-12-15 |
 | [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | 63 | ⭐ 2,244 | 2026-08-01 | 2026-12-10 |
-| [pret/pokered](../repos/pret/pokered.md) | 62 | ⭐ 5,064 | 2026-08-01 | 2026-12-14 |
-| [boostorg/context](../repos/boostorg/context.md) | 59 | ⭐ 375 | 2026-08-01 | 2026-12-14 |
+| [boostorg/context](../repos/boostorg/context.md) | 60 | ⭐ 375 | 2026-08-01 | 2026-12-15 |
 
 ---
 
@@ -170,4 +167,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.680Z*
+*Last updated: 2026-12-15T21:01:25.817Z*

@@ -16,25 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,659 | 2026-08-01 | 87 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,659 | 2026-08-01 | 88 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dataplat/dbatools](../repos/dataplat/dbatools.md) | ⭐ 2,866 | 2026-08-04 | 5 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,846 | 2026-08-01 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,430 | 2026-08-06 | 26 |
+| [actions/python-versions](../repos/actions/python-versions.md) | ⭐ 243 | 2026-08-03 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [secretGeek/AwesomeCSV](../repos/secretGeek/AwesomeCSV.md) | ⭐ 962 | 2026-09-24 | 7 |
+| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,434 | 2026-08-06 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [irzyxa/Volume2](../repos/irzyxa/Volume2.md) | ⭐ 1,466 | 2026-11-02 | 6 |
+| [secretGeek/AwesomeCSV](../repos/secretGeek/AwesomeCSV.md) | ⭐ 962 | 2026-09-24 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,100 | 2026-12-07 | 2 |
+| [irzyxa/Volume2](../repos/irzyxa/Volume2.md) | ⭐ 1,470 | 2026-11-02 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,618 | 2026-12-13 | 2 |
+| [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,103 | 2026-12-07 | 3 |
 
 
 ---
@@ -46,7 +46,7 @@
 | [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) | ⭐ 51 | 2026-11-22 | Windows-friendly Zapret 2 bundle with familiar batch launchers |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,100 | 2026-12-07 | EhTagTranslation 项目的翻译数据。 |
+| [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,103 | 2026-12-07 | EhTagTranslation 项目的翻译数据。 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [microsoft/MSRC-Microsoft-Security-Updates-API](../repos/microsoft/MSRC-Microsoft-Security-Updates-API.md) | ⭐ 540 | 2026-12-11 | Repo with getting started projects for the Microsoft Security Updates API (msrc.microsoft.com&#x2F;upd... |
@@ -71,15 +71,15 @@
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,585 | 2026-11-05 | 14 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 25 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,659 | 2026-08-01 | 87 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,659 | 2026-08-01 | 88 |
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,618 | 2026-12-13 | 2 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
 | [samratashok/nishang](../repos/samratashok/nishang.md) | ⭐ 10,136 | 2026-08-03 | 11 |
-| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,430 | 2026-08-06 | 26 |
+| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,434 | 2026-08-06 | 27 |
 | [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,738 | 2026-08-01 | 52 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,846 | 2026-08-01 | 53 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
 | [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 23 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,178 | 2026-08-01 | 29 |
@@ -94,9 +94,9 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 87 | ⭐ 13,659 | 2026-08-01 | 2026-12-14 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 88 | ⭐ 13,659 | 2026-08-01 | 2026-12-15 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 68 | ⭐ 961 | 2026-08-01 | 2026-12-12 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 52 | ⭐ 8,738 | 2026-08-01 | 2026-12-13 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 53 | ⭐ 8,846 | 2026-08-01 | 2026-12-15 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 40 | ⭐ 2,839 | 2026-08-11 | 2026-12-05 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
 | [microsoft/hve-core](../repos/microsoft/hve-core.md) | 37 | ⭐ 1,678 | 2026-08-01 | 2026-12-12 |
@@ -185,4 +185,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.779Z*
+*Last updated: 2026-12-15T21:01:25.890Z*

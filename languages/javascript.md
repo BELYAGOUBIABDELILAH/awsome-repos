@@ -16,31 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 110,265 | 2026-08-04 | 28 |
+| [openwrt/luci](../repos/openwrt/luci.md) | ⭐ 8,069 | 2026-08-24 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 124,754 | 2026-08-05 | 44 |
+| [openai/plugins](../repos/openai/plugins.md) | ⭐ 9,106 | 2026-08-27 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openwrt/luci](../repos/openwrt/luci.md) | ⭐ 8,071 | 2026-08-24 | 2 |
+| [amElnagdy/delegate-skills](../repos/amElnagdy/delegate-skills.md) | ⭐ 2,805 | 2026-09-01 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/plugins](../repos/openai/plugins.md) | ⭐ 8,782 | 2026-08-27 | 13 |
+| [DeanChensj/jiangshan-map](../repos/DeanChensj/jiangshan-map.md) | ⭐ 10,715 | 2026-11-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 87,609 | 2026-08-28 | 23 |
+| [airbnb/lottie-web](../repos/airbnb/lottie-web.md) | ⭐ 33,026 | 2026-11-16 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [maillab/cloud-mail](../repos/maillab/cloud-mail.md) | ⭐ 16,954 | 2026-09-06 | 4 |
+| [S4YN3X/F_ckCensor](../repos/S4YN3X/F_ckCensor.md) | ⭐ 549 | 2026-12-14 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [S4YN3X/F_ckCensor](../repos/S4YN3X/F_ckCensor.md) | ⭐ 509 | 2026-12-14 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [pacocartones/free-llm-api-hub](../repos/pacocartones/free-llm-api-hub.md) | ⭐ 192 | 2026-12-14 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [T-Auto/dsh-ops](../repos/T-Auto/dsh-ops.md) | ⭐ 6,330 | 2026-12-14 | 1 |
+| [T-Auto/dsh-ops](../repos/T-Auto/dsh-ops.md) | ⭐ 6,365 | 2026-12-14 | 2 |
 
 
 ---
@@ -49,7 +43,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [airbnb/lottie-web](../repos/airbnb/lottie-web.md) | ⭐ 32,476 | 2026-11-16 | Render After Effects animations natively on Web, Android and iOS, and React Native. http:&#x2F;&#x2F;airbnb... |
+| [airbnb/lottie-web](../repos/airbnb/lottie-web.md) | ⭐ 33,026 | 2026-11-16 | Render After Effects animations natively on Web, Android and iOS, and React Native. http:&#x2F;&#x2F;airbnb... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Jeffallan/claude-skills](../repos/Jeffallan/claude-skills.md) | ⭐ 12,425 | 2026-11-17 | 67 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair prog... |
@@ -230,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.746Z*
+*Last updated: 2026-12-15T21:01:25.865Z*

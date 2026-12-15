@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 381
+- **Total Repositories**: 382
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-07
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [restic/restic](../repos/restic/restic.md) | ⭐ 37,872 | 2026-08-03 | 6 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,267 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenListTeam/OpenList](../repos/OpenListTeam/OpenList.md) | ⭐ 26,206 | 2026-08-09 | 5 |
+| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 9,070 | 2026-08-02 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [weave-os/router](../repos/weave-os/router.md) | ⭐ 6,473 | 2026-09-19 | 11 |
+| [restic/restic](../repos/restic/restic.md) | ⭐ 37,886 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vshulcz/deja-vu](../repos/vshulcz/deja-vu.md) | ⭐ 1,886 | 2026-09-20 | 5 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 36,267 | 2026-08-06 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 1,122 | 2026-11-15 | 3 |
+| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,517 | 2026-08-07 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gotify/server](../repos/gotify/server.md) | ⭐ 16,417 | 2026-12-06 | 2 |
+| [safing/portmaster](../repos/safing/portmaster.md) | ⭐ 14,461 | 2026-08-11 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 41,445 | 2026-12-11 | 4 |
+| [milvus-io/milvus](../repos/milvus-io/milvus.md) | ⭐ 46,880 | 2026-08-19 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [moonD4rk/HackBrowserData](../repos/moonD4rk/HackBrowserData.md) | ⭐ 15,042 | 2026-12-13 | 2 |
+| [vshulcz/deja-vu](../repos/vshulcz/deja-vu.md) | ⭐ 1,909 | 2026-09-20 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [d2lang/d2](../repos/d2lang/d2.md) | ⭐ 26,174 | 2026-12-13 | 2 |
+| [google/ax](../repos/google/ax.md) | ⭐ 15,342 | 2026-09-22 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sqlc-dev/sqlc](../repos/sqlc-dev/sqlc.md) | ⭐ 18,622 | 2026-12-14 | 1 |
+| [Autumn-27/ScopeSentry](../repos/Autumn-27/ScopeSentry.md) | ⭐ 2,961 | 2026-10-11 | 19 |
 
 
 ---
@@ -52,34 +52,34 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [trustwallet/assets](../repos/trustwallet/assets.md) | ⭐ 5,416 | 2026-11-15 | A comprehensive, up-to-date collection of information about several thousands (!) of crypto tokens. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 1,122 | 2026-11-15 | Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [gravitational/teleport](../repos/gravitational/teleport.md) | ⭐ 21,099 | 2026-11-15 | The easiest, and most secure way to access and protect all of your infrastructure. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [erigontech/erigon](../repos/erigontech/erigon.md) | ⭐ 3,637 | 2026-11-15 | Ethereum implementation on the efficiency frontier  |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [black-ant/Ant-Browser](../repos/black-ant/Ant-Browser.md) | ⭐ 2,188 | 2026-11-15 | 指纹浏览器 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [basketikun/chatgpt2api](../repos/basketikun/chatgpt2api.md) | ⭐ 6,936 | 2026-11-17 | ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图&#x2F;改图、GIF 动图、文本模型与语音合成&#x2F;转写，兼容 Ope... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [datazip-inc/olake-go](../repos/datazip-inc/olake-go.md) | ⭐ 2,575 | 2026-11-19 | OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sou... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 5,949 | 2026-12-03 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English de... |
+| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 6,522 | 2026-12-03 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English de... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [grafana/agento11y](../repos/grafana/agento11y.md) | ⭐ 252 | 2026-12-05 | Actually Useful Agent Observability |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Velocidex/velociraptor](../repos/Velocidex/velociraptor.md) | ⭐ 4,562 | 2026-12-05 | Digging Deeper.... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [misakano7545/workbuddy2api-panel](../repos/misakano7545/workbuddy2api-panel.md) | ⭐ 1,727 | 2026-12-05 | 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 &#x2F; 积分任务 &#x2F; 配置热更新）。基于 Sliverk... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [linguo2625469/workbuddy2api-panel](../repos/linguo2625469/workbuddy2api-panel.md) | ⭐ 5,077 | 2026-12-05 | 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 &#x2F; 积分任务 &#x2F; 配置热更新）。基于 Sliverk... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [WireGuard/wireguard-go](../repos/WireGuard/wireguard-go.md) | ⭐ 4,686 | 2026-12-06 | Mirror only. Official repository is at https:&#x2F;&#x2F;git.zx2c4.com&#x2F;wireguard-go |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [kubeflow/trainer](../repos/kubeflow/trainer.md) | ⭐ 2,301 | 2026-12-06 | Distributed AI Model Training and LLM Fine-Tuning on Kubernetes |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [micro-editor/micro](../repos/micro-editor/micro.md) | ⭐ 30,111 | 2026-12-06 | A modern and intuitive terminal-based text editor |
 
 
 ---
@@ -116,12 +116,12 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [multica-ai/multica](../repos/multica-ai/multica.md) | 47 | ⭐ 60,164 | 2026-08-01 | 2026-12-11 |
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 42 | ⭐ 8,990 | 2026-08-02 | 2026-12-12 |
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 34 | ⭐ 36,119 | 2026-08-06 | 2026-12-12 |
+| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 43 | ⭐ 9,070 | 2026-08-02 | 2026-12-15 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 35 | ⭐ 36,267 | 2026-08-06 | 2026-12-15 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 32 | ⭐ 29,582 | 2026-08-04 | 2026-12-11 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 28 | ⭐ 39,511 | 2026-08-01 | 2026-11-18 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 29 | ⭐ 40,267 | 2026-08-01 | 2026-12-15 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 27 | ⭐ 59,070 | 2026-08-20 | 2026-12-09 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
 | [GopeedLab/gopeed](../repos/GopeedLab/gopeed.md) | 26 | ⭐ 29,493 | 2026-09-06 | 2026-12-09 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.731Z*
+*Last updated: 2026-12-15T21:01:25.853Z*

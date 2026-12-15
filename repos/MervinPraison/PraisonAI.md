@@ -1,6 +1,6 @@
 # MervinPraison&#x2F;PraisonAI
 
-> Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.
+> Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;MervinPraison&#x2F;PraisonAI) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 10,471 |
-| **Forks** | 🍴 1,923 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 10,493 |
+| **Forks** | 🍴 1,894 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #9 |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Dec 14, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -49,8 +49,8 @@
 ### Highlights
 
 - **Peak Rank**: #9
-- **Trending Days**: 5
-- **Longest Streak**: 4 days
+- **Trending Days**: 6
+- **Longest Streak**: 5 days
 
 ---
 
@@ -87,11 +87,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 95&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: Top 10 (Peak: #9)
 
 
 ---
 
-*Last updated: 2026-12-14T21:01:05.052Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-15T21:01:28.511Z*  
+*Data from 6 trending reports*

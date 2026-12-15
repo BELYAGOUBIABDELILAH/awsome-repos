@@ -1,6 +1,6 @@
 # miniforge-ai&#x2F;miniforge
 
-> miniforge is an autonomous software development system designed to behave like a factory, not a chatbot
+> Open source runtime that governs AI coding agents: what each agent can reach, what a change must pass, and what may be merged or deployed
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;miniforge-ai&#x2F;miniforge) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Clojure |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 60 |
+| **Stars** | ⭐ 61 |
 | **Forks** | 🍴 3 |
-| **Trending Days** | 3 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 1, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 2 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-14T21:01:07.267Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-15T21:01:29.746Z*  
+*Data from 4 trending reports*

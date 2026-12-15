@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Other |
-| **Stars** | ⭐ 29,901 |
-| **Forks** | 🍴 5,335 |
-| **Trending Days** | 30 |
+| **Stars** | ⭐ 29,923 |
+| **Forks** | 🍴 5,306 |
+| **Trending Days** | 31 |
 | **Peak Rank** | #10 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #10
-- **Trending Days**: 30
+- **Trending Days**: 31
 - **Longest Streak**: 14 days
 
 ---
@@ -73,7 +73,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:03.295Z*  
-*Data from 30 trending reports*
+*Last updated: 2026-12-15T21:01:27.405Z*  
+*Data from 31 trending reports*

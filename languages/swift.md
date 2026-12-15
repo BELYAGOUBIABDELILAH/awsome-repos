@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 168
+- **Total Repositories**: 169
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,37 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,499 | 2026-08-01 | 36 |
+| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | ⭐ 9,649 | 2026-08-02 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,704 | 2026-08-05 | 22 |
+| [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,957 | 2026-08-04 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,352 | 2026-08-12 | 20 |
+| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,643 | 2026-08-24 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,241 | 2026-08-17 | 16 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Mak5er/AirCard](../repos/Mak5er/AirCard.md) | ⭐ 7,348 | 2026-12-11 | 2 |
+| [lingyired/status-trio](../repos/lingyired/status-trio.md) | ⭐ 2,421 | 2026-12-15 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [suversal/WrapPin](../repos/suversal/WrapPin.md) | ⭐ 1,439 | 2026-11-15 | iOS 27+ 本机虚拟定位与步行路线测试工具 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [drumih/turbo-fieldfare](../repos/drumih/turbo-fieldfare.md) | ⭐ 7,424 | 2026-11-15 | Gemma 4 26B-A4B inference in ~2 GB of RAM on any M-series MacBook |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ResistanceTo/MiniWatts](../repos/ResistanceTo/MiniWatts.md) | ⭐ 509 | 2026-11-15 | An iPhone battery, charging and thermal instrument built on private iOS APIs — real charger watts... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Xplo8E/Liter8](../repos/Xplo8E/Liter8.md) | ⭐ 235 | 2026-11-16 | Tethered iOS 27 jailbreak  |
@@ -68,6 +53,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [crest-browser/Crest](../repos/crest-browser/Crest.md) | ⭐ 1,535 | 2026-12-04 | An open source browser for Mac, iPhone, and iPad. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Clipy/Clipy](../repos/Clipy/Clipy.md) | ⭐ 9,003 | 2026-12-04 | Clipboard extension app for macOS. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [DataDog/dd-sdk-ios](../repos/DataDog/dd-sdk-ios.md) | ⭐ 291 | 2026-12-05 | Datadog SDK for iOS - Swift and Objective-C. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 580 | 2026-12-08 | Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way y... |
 
 
 ---
@@ -82,7 +76,7 @@
 | [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,352 | 2026-08-12 | 20 |
 | [MonitorControl/MonitorControl](../repos/MonitorControl/MonitorControl.md) | ⭐ 34,763 | 2026-09-01 | 6 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 29,148 | 2026-08-01 | 30 |
-| [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,959 | 2026-08-04 | 5 |
+| [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,957 | 2026-08-04 | 6 |
 | [airbnb/lottie-ios](../repos/airbnb/lottie-ios.md) | ⭐ 26,944 | 2026-08-04 | 17 |
 | [ReactiveX/RxSwift](../repos/ReactiveX/RxSwift.md) | ⭐ 24,646 | 2026-08-15 | 1 |
 | [p0deje/Maccy](../repos/p0deje/Maccy.md) | ⭐ 22,281 | 2026-08-12 | 11 |
@@ -92,7 +86,7 @@
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,719 | 2026-11-17 | 16 |
-| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,578 | 2026-08-24 | 14 |
+| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,643 | 2026-08-24 | 15 |
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,499 | 2026-08-01 | 36 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
 | [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,241 | 2026-08-17 | 16 |
@@ -108,7 +102,7 @@
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
 | [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 28 | ⭐ 2,763 | 2026-09-13 | 2026-12-11 |
 | [apple/container](../repos/apple/container.md) | 26 | ⭐ 52,237 | 2026-08-01 | 2026-12-04 |
-| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 23 | ⭐ 9,619 | 2026-08-02 | 2026-12-10 |
+| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 24 | ⭐ 9,649 | 2026-08-02 | 2026-12-15 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 23 | ⭐ 15,048 | 2026-08-04 | 2026-12-04 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | 23 | ⭐ 18,214 | 2026-09-21 | 2026-12-14 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 22 | ⭐ 70,704 | 2026-08-05 | 2026-12-14 |
@@ -202,7 +196,7 @@
 - [ronitsingh10/FineTune](../repos/ronitsingh10/FineTune.md) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, an...
 - [ob-f/OpenBot](../repos/ob-f/OpenBot.md) - OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric ve...
 - [Meeep1/EeveeSpotifyRevivedPublic](../repos/Meeep1/EeveeSpotifyRevivedPublic.md) - 
-- [tisfeng/Easydict](../repos/tisfeng/Easydict.md) - 一个简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing...
+- [tisfeng/Easydict](../repos/tisfeng/Easydict.md) - 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing...
 - [awaseem/foqos](../repos/awaseem/foqos.md) - Foqos allows you to lock apps behind the tap of a NFC tag or scan of a QR code. Free and open sou...
 - [kitknox/rootshell](../repos/kitknox/rootshell.md) - rootshell - The terminal, reimagined for Apple platforms
 - [Nanako0129/TokenBar](../repos/Nanako0129/TokenBar.md) - AI token usage &amp; quota monitor for the macOS menu bar — native Swift, Liquid Glass, 3D contributi...
@@ -221,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.804Z*
+*Last updated: 2026-12-15T21:01:25.907Z*

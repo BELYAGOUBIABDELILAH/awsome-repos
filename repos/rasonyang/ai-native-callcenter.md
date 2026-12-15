@@ -1,6 +1,6 @@
 # rasonyang&#x2F;ai-native-callcenter
 
-> Self-hosted, API-first AI call center. Realtime voice bots answer every call, human agents take over without a drop. Full REST + SSE API with OpenAPI spec to embed in your product. FreeSWITCH + OpenAI Realtime &#x2F; Qwen, one Go binary.
+> Open-source, self-hosted API-first AI call center: AI talks, code controls the call. AI agents answer every call; humans take over without dropping it. Runs on FreeSWITCH with your SIP trunk and realtime model (OpenAI, Gemini Live, Grok, Qwen, Doubao, or any compatible gateway). 
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;rasonyang&#x2F;ai-native-callcenter) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 243 |
-| **Forks** | 🍴 51 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 977 |
+| **Forks** | 🍴 213 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 13, 2026 |
-| **Last Seen** | Oct 13, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Go or call-center*
+*Similar: Check repositories in Go or ai-call-center*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`call-center`](../../topics/call-center.md) [`callcenter`](../../topics/callcenter.md) [`contact-center`](../../topics/contact-center.md) [`freeswitch`](../../topics/freeswitch.md) [`golang`](../../topics/golang.md) [`ivr`](../../topics/ivr.md) [`openai-realtime`](../../topics/openai-realtime.md) [`openapi`](../../topics/openapi.md) [`postgresql`](../../topics/postgresql.md) [`qwen`](../../topics/qwen.md) [`self-hosted`](../../topics/self-hosted.md) [`sip`](../../topics/sip.md) [`speech-to-speech`](../../topics/speech-to-speech.md) [`telephony`](../../topics/telephony.md) [`voice-agent`](../../topics/voice-agent.md) [`voice-ai`](../../topics/voice-ai.md) [`voip`](../../topics/voip.md) [`webrtc`](../../topics/webrtc.md) 
+[`ai-call-center`](../../topics/ai-call-center.md) [`call-center`](../../topics/call-center.md) [`callcenter`](../../topics/callcenter.md) [`contact-center`](../../topics/contact-center.md) [`freeswitch`](../../topics/freeswitch.md) [`golang`](../../topics/golang.md) [`ivr`](../../topics/ivr.md) [`open-source`](../../topics/open-source.md) [`openai-realtime`](../../topics/openai-realtime.md) [`openapi`](../../topics/openapi.md) [`postgresql`](../../topics/postgresql.md) [`qwen`](../../topics/qwen.md) [`self-hosted`](../../topics/self-hosted.md) [`sip`](../../topics/sip.md) [`speech-to-speech`](../../topics/speech-to-speech.md) [`telephony`](../../topics/telephony.md) [`voice-agent`](../../topics/voice-agent.md) [`voice-ai`](../../topics/voice-ai.md) [`voip`](../../topics/voip.md) [`webrtc`](../../topics/webrtc.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Web Development` `Backend Development` `Databases` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-14T21:01:07.522Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-15T21:01:29.891Z*  
+*Data from 2 trending reports*

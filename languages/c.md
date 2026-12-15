@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 256
+- **Total Repositories**: 258
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-14
+- **Last Updated**: 2026-12-15
 
 ---
 
@@ -16,40 +16,37 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brunodev85/winlator](../repos/brunodev85/winlator.md) | ⭐ 20,546 | 2026-08-02 | 17 |
+| [tr4m0ryp/tr4mpass](../repos/tr4m0ryp/tr4mpass.md) | ⭐ 1,724 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,712 | 2026-08-07 | 22 |
+| [Mbed-TLS/mbedtls](../repos/Mbed-TLS/mbedtls.md) | ⭐ 7,128 | 2026-08-04 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreeRDP/FreeRDP](../repos/FreeRDP/FreeRDP.md) | ⭐ 14,172 | 2026-08-20 | 12 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,185 | 2026-08-07 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ish-app/ish](../repos/ish-app/ish.md) | ⭐ 20,894 | 2026-09-07 | 2 |
+| [meta/zstd](../repos/meta/zstd.md) | ⭐ 28,505 | 2026-11-07 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,364 | 2026-12-04 | 8 |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,426 | 2026-12-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [espressif/esp-drone](../repos/espressif/esp-drone.md) | ⭐ 2,603 | 2026-12-13 | 2 |
+| [espressif/esp-drone](../repos/espressif/esp-drone.md) | ⭐ 2,627 | 2026-12-13 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iDroid-Project/openiBoot](../repos/iDroid-Project/openiBoot.md) | ⭐ 479 | 2026-12-14 | 1 |
+| [X-F1REBALL-X/HearBridge-PS5](../repos/X-F1REBALL-X/HearBridge-PS5.md) | ⭐ 298 | 2026-12-14 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [henrypp/memreduct](../repos/henrypp/memreduct.md) | ⭐ 11,601 | 2026-12-14 | 1 |
+| [shirudo-dev/shirudo](../repos/shirudo-dev/shirudo.md) | ⭐ 2,875 | 2026-12-15 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [X-F1REBALL-X/HearBridge-PS5](../repos/X-F1REBALL-X/HearBridge-PS5.md) | ⭐ 280 | 2026-12-14 | 1 |
+| [PureDarwin/PureDarwin](../repos/PureDarwin/PureDarwin.md) | ⭐ 3,218 | 2026-12-15 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [surge-synthesizer/surge](../repos/surge-synthesizer/surge.md) | ⭐ 4,138 | 2026-11-15 | Free and open source hybrid synthesizer as a virtual instrument (previously released by Vember Au... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [aircrack-ng/aircrack-ng](../repos/aircrack-ng/aircrack-ng.md) | ⭐ 7,928 | 2026-11-17 | WiFi security auditing tools suite |
@@ -64,7 +61,7 @@
 | [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,200 | 2026-12-04 | Open source SDK to build Muse gadgets |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,364 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,426 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [OISF/suricata](../repos/OISF/suricata.md) | ⭐ 6,987 | 2026-12-05 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Securit... |
@@ -77,6 +74,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [memtest86plus/memtest86plus](../repos/memtest86plus/memtest86plus.md) | ⭐ 1,928 | 2026-12-05 | Official repo for Memtest86+ |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [bmdhacks/malisx2](../repos/bmdhacks/malisx2.md) | ⭐ 288 | 2026-12-06 | Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 ... |
 
 
 ---
@@ -85,7 +85,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 157,712 | 2026-08-07 | 22 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,185 | 2026-08-07 | 23 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | ⭐ 140,879 | 2026-08-01 | 26 |
 | [ventoy/Ventoy](../repos/ventoy/Ventoy.md) | ⭐ 81,596 | 2026-08-24 | 7 |
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | 2026-08-02 | 22 |
@@ -230,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.687Z*
+*Last updated: 2026-12-15T21:01:25.821Z*

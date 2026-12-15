@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 366
+- **Total Repositories**: 368
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,52 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 121,910 | 2026-08-02 | 12 |
+| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 25,278 | 2026-08-01 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 65,556 | 2026-08-07 | 24 |
+| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 103,870 | 2026-08-08 | 25 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 106,482 | 2026-08-08 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nexmoe/VidBee](../repos/nexmoe/VidBee.md) | ⭐ 11,332 | 2026-08-15 | 2 |
+| [KeygraphHQ/shannon](../repos/KeygraphHQ/shannon.md) | ⭐ 54,414 | 2026-09-02 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 121,444 | 2026-08-17 | 6 |
+| [google/brotli](../repos/google/brotli.md) | ⭐ 15,241 | 2026-10-25 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bookorbit/bookorbit](../repos/bookorbit/bookorbit.md) | ⭐ 8,015 | 2026-08-20 | 7 |
+| [motiondivision/motion](../repos/motiondivision/motion.md) | ⭐ 36,664 | 2026-11-15 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 94,737 | 2026-08-28 | 16 |
+| [motion-canvas/motion-canvas](../repos/motion-canvas/motion-canvas.md) | ⭐ 21,115 | 2026-11-15 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KeygraphHQ/shannon](../repos/KeygraphHQ/shannon.md) | ⭐ 53,991 | 2026-09-02 | 5 |
+| [twobirdsfly/Hentai-Park](../repos/twobirdsfly/Hentai-Park.md) | ⭐ 17,230 | 2026-12-12 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [chthollyphile/folia-major](../repos/chthollyphile/folia-major.md) | ⭐ 14,567 | 2026-10-11 | 6 |
+| [AgnesAI-Labs/agnes-harness](../repos/AgnesAI-Labs/agnes-harness.md) | ⭐ 4,583 | 2026-12-13 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CopilotKit/OpenBot](../repos/CopilotKit/OpenBot.md) | ⭐ 15,766 | 2026-10-22 | 8 |
+| [konvajs/konva](../repos/konvajs/konva.md) | ⭐ 15,241 | 2026-12-15 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [motiondivision/motion](../repos/motiondivision/motion.md) | ⭐ 35,232 | 2026-11-15 | A modern animation library for React and JavaScript |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [assistant-ui/assistant-ui](../repos/assistant-ui/assistant-ui.md) | ⭐ 13,237 | 2026-11-15 | Typescript&#x2F;React Library for AI Chat 💬🚀 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [nolly-studio/cult-ui](../repos/nolly-studio/cult-ui.md) | ⭐ 7,457 | 2026-11-15 | Animated components for design engineers. 150+ free shadcn&#x2F;ui components, built with Tailwind CSS... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [motion-canvas/motion-canvas](../repos/motion-canvas/motion-canvas.md) | ⭐ 19,979 | 2026-11-15 | Visualize Your Ideas With Code |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [s0ld13rr/pentestcode](../repos/s0ld13rr/pentestcode.md) | ⭐ 1,086 | 2026-11-16 | PentestCode - Multi-agent AI penetration testing system with persistent engagement state, strateg... |
@@ -80,6 +68,18 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [chrisryugj/kordoc](../repos/chrisryugj/kordoc.md) | ⭐ 3,222 | 2026-12-03 | 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [margelo/nitro-ui](../repos/margelo/nitro-ui.md) | ⭐ 1,601 | 2026-12-04 | Build native iOS and Android apps with React and TypeScript. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [e2e-inc/e2e](../repos/e2e-inc/e2e.md) | ⭐ 14,760 | 2026-12-04 | Next generation e2e testing framework for web and mobile apps. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 940 | 2026-12-04 | 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Hao0321/Editkin](../repos/Hao0321/Editkin.md) | ⭐ 1,224 | 2026-12-04 | Community source for Editkin, a local-first video editor with an editable timeline and structured... |
 
 
 ---
@@ -101,10 +101,10 @@
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,603 | 2026-08-08 | 19 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
-| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 121,910 | 2026-08-02 | 12 |
+| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 121,444 | 2026-08-17 | 6 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 103,870 | 2026-08-08 | 25 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 106,482 | 2026-08-08 | 26 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,442 | 2026-08-04 | 9 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | 2026-10-15 | 2 |
 | [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) | ⭐ 98,649 | 2026-08-04 | 6 |
@@ -115,13 +115,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [cursor/plugins](../repos/cursor/plugins.md) | 43 | ⭐ 22,085 | 2026-08-01 | 2026-12-06 |
+| [cursor/plugins](../repos/cursor/plugins.md) | 44 | ⭐ 25,278 | 2026-08-01 | 2026-12-15 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 31 | ⭐ 175,597 | 2026-08-11 | 2026-12-11 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 26 | ⭐ 106,482 | 2026-08-08 | 2026-12-15 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 25 | ⭐ 103,870 | 2026-08-08 | 2026-12-14 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 24 | ⭐ 159,076 | 2026-08-07 | 2026-12-12 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 24 | ⭐ 65,556 | 2026-08-07 | 2026-12-14 |
 | [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 24 | ⭐ 84,028 | 2026-08-10 | 2026-12-10 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-14T21:01:00.809Z*
+*Last updated: 2026-12-15T21:01:25.911Z*

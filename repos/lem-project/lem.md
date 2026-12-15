@@ -13,12 +13,12 @@
 | **Language** | Common Lisp |
 | **License** | MIT |
 | **Stars** | ⭐ 3,098 |
-| **Forks** | 🍴 277 |
-| **Trending Days** | 5 |
+| **Forks** | 🍴 278 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 15, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 3 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 80&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-14T21:01:03.685Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-15T21:01:27.645Z*  
+*Data from 6 trending reports*

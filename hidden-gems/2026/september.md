@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 103
+**Gems Found**: 102
 
 ---
 
@@ -19,7 +19,7 @@
 |---|---|
 | ⭐ **Stars** | 1,024 |
 | 💻 **Language** | C++ |
-| 🏆 **Gem Score** | 86/100 |
+| 🏆 **Gem Score** | 85/100 |
 | 📈 **Trending Days** | 5 |
 | 📅 **First Seen** | Sep 3, 2026 |
 
@@ -191,27 +191,7 @@
 
 ---
 
-### 10. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
-
-**Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,477 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 71/100 |
-| 📈 **Trending Days** | 11 |
-| 📅 **First Seen** | Aug 2, 2026 |
-
-**Why it's a gem**: Trending 11 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/embabel/embabel-agent.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;embabel&#x2F;embabel-agent)
-
----
-
-### 11. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
+### 10. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
 
 **Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
 
@@ -231,7 +211,7 @@
 
 ---
 
-### 12. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
+### 11. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
 
 **洛雪音乐源**
 
@@ -248,6 +228,26 @@
 **Best for**: 
 
 [View Passport](../../repos/pdone/lx-music-source.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;pdone&#x2F;lx-music-source)
+
+---
+
+### 12. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+
+**Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,477 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 70/100 |
+| 📈 **Trending Days** | 11 |
+| 📅 **First Seen** | Aug 2, 2026 |
+
+**Why it's a gem**: Trending 11 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/embabel/embabel-agent.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;embabel&#x2F;embabel-agent)
 
 ---
 
@@ -379,7 +379,7 @@
 |---|---|
 | ⭐ **Stars** | 501 |
 | 💻 **Language** | HTML |
-| 🏆 **Gem Score** | 67/100 |
+| 🏆 **Gem Score** | 66/100 |
 | 📈 **Trending Days** | 6 |
 | 📅 **First Seen** | Aug 15, 2026 |
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-14T21:01:08.881Z*  
+*Generated: 2026-12-15T21:01:30.655Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

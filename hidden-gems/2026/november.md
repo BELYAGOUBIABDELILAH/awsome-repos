@@ -7,7 +7,7 @@
 ## November 2026
 
 **Period**: 2026-11-01 to 2026-11-28  
-**Gems Found**: 283
+**Gems Found**: 280
 
 ---
 
@@ -159,7 +159,7 @@
 |---|---|
 | ⭐ **Stars** | 6,316 |
 | 💻 **Language** | HTML |
-| 🏆 **Gem Score** | 88/100 |
+| 🏆 **Gem Score** | 87/100 |
 | 📈 **Trending Days** | 18 |
 | 📅 **First Seen** | Aug 11, 2026 |
 
@@ -311,27 +311,7 @@
 
 ---
 
-### 16. [AAswordman&#x2F;Operit](../../repos/AAswordman/Operit.md)
-
-**The most powerful AI agent and AI chat software on Android&#x2F;Operit是一款Android上能力最为强大、发展最久的AI Agent**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 9,462 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 85/100 |
-| 📈 **Trending Days** | 10 |
-| 📅 **First Seen** | Aug 3, 2026 |
-
-**Why it's a gem**: High growth velocity (+50 stars&#x2F;day) • Trending 10 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/AAswordman/Operit.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;AAswordman&#x2F;Operit)
-
----
-
-### 17. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
+### 16. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
 
 **⚚ The ultrawork agent with AI coworkers wired into you**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
+### 17. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
 
 **内容聚合 Android 客户端：小说&#x2F;短剧&#x2F;漫剧&#x2F;听书&#x2F;漫画，Flutter UI + 进程内 Rust 核心，无自建服务器、无需 root**
 
@@ -371,7 +351,7 @@
 
 ---
 
-### 19. [antithesishq&#x2F;bombadil](../../repos/antithesishq/bombadil.md)
+### 18. [antithesishq&#x2F;bombadil](../../repos/antithesishq/bombadil.md)
 
 **Property-based testing for web and terminal UIs**
 
@@ -391,23 +371,43 @@
 
 ---
 
-### 20. [PenglongHuang&#x2F;chinese-novelist-skill](../../repos/PenglongHuang/chinese-novelist-skill.md)
+### 19. [YuKongA&#x2F;ghostlock-app](../../repos/YuKongA/ghostlock-app.md)
 
-**🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 coding agent｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill**
+**GhostLock One-Tap Execution App (CVE-2026-43499)**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4,922 |
-| 💻 **Language** | JavaScript |
+| ⭐ **Stars** | 2,815 |
+| 💻 **Language** | Kotlin |
 | 🏆 **Gem Score** | 84/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Sep 19, 2026 |
+| 📈 **Trending Days** | 10 |
+| 📅 **First Seen** | Oct 1, 2026 |
 
-**Why it's a gem**: High growth velocity (+45 stars&#x2F;day) • Trending 4 times • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+56 stars&#x2F;day) • Trending 10 times • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/PenglongHuang/chinese-novelist-skill.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;PenglongHuang&#x2F;chinese-novelist-skill)
+[View Passport](../../repos/YuKongA/ghostlock-app.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;YuKongA&#x2F;ghostlock-app)
+
+---
+
+### 20. [aws&#x2F;agent-toolkit-for-aws](../../repos/aws/agent-toolkit-for-aws.md)
+
+**Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 3,426 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 83/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Aug 6, 2026 |
+
+**Why it's a gem**: High growth velocity (+72 stars&#x2F;day) • Trending 5 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/aws/agent-toolkit-for-aws.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aws&#x2F;agent-toolkit-for-aws)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-14T21:01:08.876Z*  
+*Generated: 2026-12-15T21:01:30.651Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*
