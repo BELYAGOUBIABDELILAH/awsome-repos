@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Scala |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 44,792 |
-| **Forks** | 🍴 29,568 |
-| **Trending Days** | 116 |
+| **Stars** | ⭐ 44,798 |
+| **Forks** | 🍴 29,573 |
+| **Trending Days** | 117 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 116
+- **Trending Days**: 117
 - **Longest Streak**: 29 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 44,792+ stars, strong contributor base |
+| **Community** | Very Active | 44,798+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:27.488Z*  
-*Data from 116 trending reports*
+*Last updated: 2026-12-16T21:01:23.215Z*  
+*Data from 117 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | MIT |
-| **Stars** | ⭐ 70,340 |
-| **Forks** | 🍴 6,962 |
-| **Trending Days** | 41 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 71,140 |
+| **Forks** | 🍴 7,015 |
+| **Trending Days** | 42 |
+| **Peak Rank** | #4 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 16, 2026** — Rank #4 (+899 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 41
+- **Peak Rank**: #4
+- **Trending Days**: 42
 - **Longest Streak**: 13 days
 
 ---
@@ -86,10 +87,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: No ranking data
+- **Historical Rank**: Top 5 (Peak: #4)
 
 
 ---
 
-*Last updated: 2026-12-15T21:01:27.557Z*  
-*Data from 41 trending reports*
+*Last updated: 2026-12-16T21:01:23.321Z*  
+*Data from 42 trending reports*

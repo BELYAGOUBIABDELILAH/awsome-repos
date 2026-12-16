@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 260
+- **Total Repositories**: 261
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 33,563 | 2026-08-01 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex](../repos/openai/codex.md) | ⭐ 138,651 | 2026-08-01 | 22 |
+| [surrealdb/surrealdb](../repos/surrealdb/surrealdb.md) | ⭐ 33,434 | 2026-08-09 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [malisper/pgrust](../repos/malisper/pgrust.md) | ⭐ 6,685 | 2026-08-08 | 21 |
+| [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | ⭐ 13,052 | 2026-08-26 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [longbridge/gpui-kit](../repos/longbridge/gpui-kit.md) | ⭐ 22,964 | 2026-09-04 | 17 |
+| [serde-rs/serde](../repos/serde-rs/serde.md) | ⭐ 11,160 | 2026-11-07 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 13,860 | 2026-12-12 | 4 |
+| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 14,746 | 2026-12-12 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [danieldaeschle/rusty-teams](../repos/danieldaeschle/rusty-teams.md) | ⭐ 1,751 | 2026-12-15 | 1 |
+| [NextAgentX/qoder-trae-workbuddy-switch](../repos/NextAgentX/qoder-trae-workbuddy-switch.md) | ⭐ 644 | 2026-12-15 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NextAgentX/qoder-trae-workbuddy-switch](../repos/NextAgentX/qoder-trae-workbuddy-switch.md) | ⭐ 626 | 2026-12-15 | 1 |
+| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 4,446 | 2026-12-16 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [lapce/lapce](../repos/lapce/lapce.md) | ⭐ 39,068 | 2026-11-16 | Lightning-fast and Powerful Code Editor written in Rust |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [SaladDay/cc-switch-cli](../repos/SaladDay/cc-switch-cli.md) | ⭐ 5,659 | 2026-11-18 | ⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex &amp; Gemini CLI. |
@@ -71,6 +68,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [matthart1983/netwatch](../repos/matthart1983/netwatch.md) | ⭐ 4,127 | 2026-12-08 | Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built w... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 14,746 | 2026-12-12 | Minecraft 26.3 rewritten in Rust. |
 
 
 ---
@@ -106,7 +106,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | 32 | ⭐ 32,335 | 2026-08-01 | 2026-12-03 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | 33 | ⭐ 33,563 | 2026-08-01 | 2026-12-16 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 30 | ⭐ 112,097 | 2026-08-05 | 2026-11-17 |
 | [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 27 | ⭐ 107,289 | 2026-08-09 | 2026-12-13 |
@@ -115,7 +115,7 @@
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
 | [pola-rs/polars](../repos/pola-rs/polars.md) | 21 | ⭐ 40,692 | 2026-08-05 | 2026-12-03 |
 | [malisper/pgrust](../repos/malisper/pgrust.md) | 21 | ⭐ 6,685 | 2026-08-08 | 2026-12-15 |
-| [louis-e/arnis](../repos/louis-e/arnis.md) | 20 | ⭐ 18,991 | 2026-08-09 | 2026-12-03 |
+| [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | 21 | ⭐ 13,052 | 2026-08-26 | 2026-12-16 |
 
 ---
 
@@ -224,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.899Z*
+*Last updated: 2026-12-16T21:01:20.557Z*

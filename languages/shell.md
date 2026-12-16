@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 169
+- **Total Repositories**: 168
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,19 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,356 | 2026-08-01 | 80 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,375 | 2026-08-01 | 81 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openshift/release](../repos/openshift/release.md) | ⭐ 337 | 2026-08-04 | 14 |
+| [void-linux/void-packages](../repos/void-linux/void-packages.md) | ⭐ 3,537 | 2026-08-01 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nyldn/claude-octopus](../repos/nyldn/claude-octopus.md) | ⭐ 4,581 | 2026-08-06 | 11 |
+| [bats-core/bats-core](../repos/bats-core/bats-core.md) | ⭐ 6,395 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aditya-shri/VPN](../repos/aditya-shri/VPN.md) | ⭐ 2,556 | 2026-09-06 | 4 |
+| [openshift/release](../repos/openshift/release.md) | ⭐ 337 | 2026-08-04 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [linuxkid473/gbos-x86](../repos/linuxkid473/gbos-x86.md) | ⭐ 334 | 2026-12-15 | 1 |
+| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,982 | 2026-08-04 | 20 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [quickemu-project/quickemu](../repos/quickemu-project/quickemu.md) | ⭐ 16,908 | 2026-08-11 | 10 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [CISOfy/lynis](../repos/CISOfy/lynis.md) | ⭐ 16,939 | 2026-08-24 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [aquasecurity/trivy-action](../repos/aquasecurity/trivy-action.md) | ⭐ 1,497 | 2026-10-06 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ClickHouse/ClickBench](../repos/ClickHouse/ClickBench.md) | ⭐ 1,186 | 2026-10-08 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,182 | 2026-10-11 | 15 |
 
 
 ---
@@ -75,7 +90,7 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,356 | 2026-08-01 | 80 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,375 | 2026-08-01 | 81 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
@@ -87,7 +102,7 @@
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | ⭐ 33,123 | 2026-08-02 | 22 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,980 | 2026-09-02 | 23 |
 | [mbadolato/iTerm2-Color-Schemes](../repos/mbadolato/iTerm2-Color-Schemes.md) | ⭐ 27,102 | 2026-08-02 | 1 |
-| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,929 | 2026-08-04 | 19 |
+| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,982 | 2026-08-04 | 20 |
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
 | [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,684 | 2026-08-07 | 15 |
 | [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,085 | 2026-08-02 | 6 |
@@ -100,7 +115,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 80 | ⭐ 96,356 | 2026-08-01 | 2026-12-15 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 81 | ⭐ 96,375 | 2026-08-01 | 2026-12-16 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 32 | ⭐ 9,647 | 2026-08-12 | 2026-12-14 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 31 | ⭐ 2,402 | 2026-08-01 | 2026-12-08 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 30 | ⭐ 3,591 | 2026-08-05 | 2026-12-03 |
@@ -109,7 +124,7 @@
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | 21 | ⭐ 48,466 | 2026-08-29 | 2026-12-11 |
-| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | 19 | ⭐ 10,454 | 2026-08-03 | 2026-12-14 |
+| [a2aproject/A2A](../repos/a2aproject/A2A.md) | 20 | ⭐ 26,982 | 2026-08-04 | 2026-12-16 |
 
 ---
 
@@ -118,7 +133,6 @@
 - [HQarroum/docker-android](../repos/HQarroum/docker-android.md) - 🤖 A minimal and customizable Docker image running the Android emulator as a service.
 - [nvm-sh/nvm](../repos/nvm-sh/nvm.md) - Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.
 - [The01Geek/prflow](../repos/The01Geek/prflow.md) - Turn feature requests into review-ready pull requests: issue, implementation, tests, a review-and...
-- [deanpeters/Product-Manager-Skills](../repos/deanpeters/Product-Manager-Skills.md) - Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex...
 - [xiv3r/Burpsuite-Professional](../repos/xiv3r/Burpsuite-Professional.md) - Burpsuite Professional Latest Version 2026
 - [Chachamaru127/claude-code-harness](../repos/Chachamaru127/claude-code-harness.md) - Claude Code Dedicated Development Harness - Achieving High-Quality Development Through an Autonom...
 - [void-linux/void-packages](../repos/void-linux/void-packages.md) - The Void source packages collection
@@ -215,7 +229,8 @@
 - [bitol-io/open-data-contract-standard](../repos/bitol-io/open-data-contract-standard.md) - Home of the Open Data Contract Standard (ODCS).
 - [CachyOS/CachyOS-PKGBUILDS](../repos/CachyOS/CachyOS-PKGBUILDS.md) - PKGBUILDs for CachyOS
 - [gnzsnz/ib-gateway-docker](../repos/gnzsnz/ib-gateway-docker.md) - Docker image with IB Gateway&#x2F;TWS and IBC 
+- [FiorenMas/Revanced-And-Revanced-Extended-Non-Root](../repos/FiorenMas/Revanced-And-Revanced-Extended-Non-Root.md) - Real-time repository build Morphe, Revanced and Revanced Extended about 10 minutes after patch re...
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.904Z*
+*Last updated: 2026-12-16T21:01:20.566Z*

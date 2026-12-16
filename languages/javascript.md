@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 211
+- **Total Repositories**: 213
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,34 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openwrt/luci](../repos/openwrt/luci.md) | ⭐ 8,069 | 2026-08-24 | 3 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 125,281 | 2026-08-05 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/plugins](../repos/openai/plugins.md) | ⭐ 9,106 | 2026-08-27 | 14 |
+| [openai/plugins](../repos/openai/plugins.md) | ⭐ 9,960 | 2026-08-27 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [amElnagdy/delegate-skills](../repos/amElnagdy/delegate-skills.md) | ⭐ 2,805 | 2026-09-01 | 3 |
+| [maboloshi/github-chinese](../repos/maboloshi/github-chinese.md) | ⭐ 41,067 | 2026-10-25 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DeanChensj/jiangshan-map](../repos/DeanChensj/jiangshan-map.md) | ⭐ 10,715 | 2026-11-02 | 8 |
+| [mattdesl/gifenc](../repos/mattdesl/gifenc.md) | ⭐ 579 | 2026-12-16 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [airbnb/lottie-web](../repos/airbnb/lottie-web.md) | ⭐ 33,026 | 2026-11-16 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [S4YN3X/F_ckCensor](../repos/S4YN3X/F_ckCensor.md) | ⭐ 549 | 2026-12-14 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [T-Auto/dsh-ops](../repos/T-Auto/dsh-ops.md) | ⭐ 6,365 | 2026-12-14 | 2 |
+| [DefiLlama/DefiLlama-Adapters](../repos/DefiLlama/DefiLlama-Adapters.md) | ⭐ 1,285 | 2026-12-16 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [airbnb/lottie-web](../repos/airbnb/lottie-web.md) | ⭐ 33,026 | 2026-11-16 | Render After Effects animations natively on Web, Android and iOS, and React Native. http:&#x2F;&#x2F;airbnb... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Jeffallan/claude-skills](../repos/Jeffallan/claude-skills.md) | ⭐ 12,425 | 2026-11-17 | 67 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair prog... |
@@ -71,6 +62,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [CesiumGS/cesium](../repos/CesiumGS/cesium.md) | ⭐ 16,017 | 2026-12-05 | An open-source JavaScript library for world-class 3D globes and maps :earth_americas: |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,871 | 2026-12-08 | Simple HTML5 Charts using the &lt;canvas&gt; tag |
 
 
 ---
@@ -84,7 +78,7 @@
 | [Snailclimb/JavaGuide](../repos/Snailclimb/JavaGuide.md) | ⭐ 158,907 | 2026-08-06 | 4 |
 | [airbnb/javascript](../repos/airbnb/javascript.md) | ⭐ 148,139 | 2026-08-12 | 2 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 143,756 | 2026-07-30 | 15 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 124,754 | 2026-08-05 | 44 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 125,281 | 2026-08-05 | 45 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 110,265 | 2026-08-04 | 28 |
 | [react/create-react-app](../repos/react/create-react-app.md) | ⭐ 103,296 | 2026-08-06 | 1 |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft/Web-Dev-For-Beginners.md) | ⭐ 97,290 | 2026-08-06 | 4 |
@@ -107,7 +101,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [frappe/crm](../repos/frappe/crm.md) | 72 | ⭐ 4,120 | 2026-08-01 | 2026-12-11 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 44 | ⭐ 124,754 | 2026-08-05 | 2026-12-14 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 45 | ⭐ 125,281 | 2026-08-05 | 2026-12-16 |
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | 28 | ⭐ 110,265 | 2026-08-04 | 2026-12-14 |
@@ -224,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.865Z*
+*Last updated: 2026-12-16T21:01:20.487Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 40,267 |
-| **Forks** | 🍴 1,045 |
-| **Trending Days** | 29 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 40,428 |
+| **Forks** | 🍴 1,059 |
+| **Trending Days** | 30 |
+| **Peak Rank** | #11 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 16, 2026** — Rank #11 (+77 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 29
+- **Peak Rank**: #11
+- **Trending Days**: 30
 - **Longest Streak**: 3 days
 
 ---
@@ -86,10 +87,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: No ranking data
+- **Historical Rank**: Peak: #11
 
 
 ---
 
-*Last updated: 2026-12-15T21:01:27.375Z*  
-*Data from 29 trending reports*
+*Last updated: 2026-12-16T21:01:23.041Z*  
+*Data from 30 trending reports*

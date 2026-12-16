@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Lua |
 | **License** | Other |
-| **Stars** | ⭐ 38,126 |
-| **Forks** | 🍴 2,854 |
-| **Trending Days** | 13 |
+| **Stars** | ⭐ 38,169 |
+| **Forks** | 🍴 2,855 |
+| **Trending Days** | 14 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Sep 12, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 13
-- **Longest Streak**: 12 days
+- **Trending Days**: 14
+- **Longest Streak**: 13 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:29.487Z*  
-*Data from 13 trending reports*
+*Last updated: 2026-12-16T21:01:26.443Z*  
+*Data from 14 trending reports*

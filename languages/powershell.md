@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 73
+- **Total Repositories**: 74
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-21
 
@@ -16,25 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,659 | 2026-08-01 | 88 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,659 | 2026-08-01 | 89 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,846 | 2026-08-01 | 53 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,858 | 2026-08-01 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/python-versions](../repos/actions/python-versions.md) | ⭐ 243 | 2026-08-03 | 18 |
+| [microsoft/work-iq](../repos/microsoft/work-iq.md) | ⭐ 1,084 | 2026-08-01 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,434 | 2026-08-06 | 27 |
+| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | ⭐ 962 | 2026-08-01 | 69 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [secretGeek/AwesomeCSV](../repos/secretGeek/AwesomeCSV.md) | ⭐ 962 | 2026-09-24 | 8 |
+| [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | ⭐ 1,601 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [irzyxa/Volume2](../repos/irzyxa/Volume2.md) | ⭐ 1,470 | 2026-11-02 | 7 |
+| [Micke-K/IntuneManagement](../repos/Micke-K/IntuneManagement.md) | ⭐ 2,161 | 2026-08-07 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,103 | 2026-12-07 | 3 |
+| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,863 | 2026-08-11 | 41 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [CyberDrain/CIPP](../repos/CyberDrain/CIPP.md) | ⭐ 132 | 2026-09-22 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Azure/Azure-Functions](../repos/Azure/Azure-Functions.md) | ⭐ 1,126 | 2026-10-23 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | 3 |
 
 
 ---
@@ -58,7 +67,10 @@
 | [Cloud-Architekt/EntraOps](../repos/Cloud-Architekt/EntraOps.md) | ⭐ 366 | 2026-12-12 | Community project to classify, identify and protect your privileges based on Enterprise Access Mo... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,618 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 20 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
 
 
 ---
@@ -71,15 +83,15 @@
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,585 | 2026-11-05 | 14 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 25 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,659 | 2026-08-01 | 88 |
-| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,618 | 2026-12-13 | 2 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,659 | 2026-08-01 | 89 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | 3 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
 | [samratashok/nishang](../repos/samratashok/nishang.md) | ⭐ 10,136 | 2026-08-03 | 11 |
 | [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,434 | 2026-08-06 | 27 |
 | [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,846 | 2026-08-01 | 53 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,858 | 2026-08-01 | 54 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
 | [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 23 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,178 | 2026-08-01 | 29 |
@@ -94,16 +106,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 88 | ⭐ 13,659 | 2026-08-01 | 2026-12-15 |
-| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 68 | ⭐ 961 | 2026-08-01 | 2026-12-12 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 53 | ⭐ 8,846 | 2026-08-01 | 2026-12-15 |
-| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 40 | ⭐ 2,839 | 2026-08-11 | 2026-12-05 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 89 | ⭐ 13,659 | 2026-08-01 | 2026-12-16 |
+| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 69 | ⭐ 962 | 2026-08-01 | 2026-12-16 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 54 | ⭐ 8,858 | 2026-08-01 | 2026-12-16 |
+| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 41 | ⭐ 2,863 | 2026-08-11 | 2026-12-16 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
 | [microsoft/hve-core](../repos/microsoft/hve-core.md) | 37 | ⭐ 1,678 | 2026-08-01 | 2026-12-12 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 35 | ⭐ 11,331 | 2026-09-02 | 2026-12-09 |
+| [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 30 | ⭐ 1,601 | 2026-08-01 | 2026-12-16 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | 29 | ⭐ 3,576 | 2026-08-01 | 2026-11-12 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | 29 | ⭐ 6,178 | 2026-08-01 | 2026-11-11 |
-| [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 29 | ⭐ 1,596 | 2026-08-01 | 2026-12-08 |
 
 ---
 
@@ -182,7 +194,8 @@
 - [omerbsezer/Fast-Kubernetes](../repos/omerbsezer/Fast-Kubernetes.md) - This repo covers Kubernetes with LABs: Kubectl, Pod, Deployment, Service, PV, PVC, Rollout, Multi...
 - [Cloud-Architekt/EntraOps](../repos/Cloud-Architekt/EntraOps.md) - Community project to classify, identify and protect your privileges based on Enterprise Access Mo...
 - [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) - Force Remove Copilot, Recall and More in Windows 11
+- [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) - Package Registry for Nuclear Option Mod Manager Applications
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.890Z*
+*Last updated: 2026-12-16T21:01:20.537Z*

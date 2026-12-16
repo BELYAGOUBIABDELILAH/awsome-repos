@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | Not specified |
-| **Stars** | ⭐ 236 |
-| **Forks** | 🍴 15 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 247 |
+| **Forks** | 🍴 19 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 14, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
-- **Longest Streak**: 2 days
+- **Trending Days**: 3
+- **Longest Streak**: 3 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 60&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-15T21:01:30.413Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-16T21:01:28.168Z*  
+*Data from 3 trending reports*

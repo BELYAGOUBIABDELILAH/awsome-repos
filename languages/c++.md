@@ -16,28 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,923 | 2026-08-01 | 31 |
+| [google/googletest](../repos/google/googletest.md) | ⭐ 39,886 | 2026-08-04 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,540 | 2026-08-03 | 18 |
+| [react/react-native](../repos/react/react-native.md) | ⭐ 127,141 | 2026-08-04 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,772 | 2026-08-05 | 8 |
+| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,777 | 2026-08-05 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/microsoft-ui-xaml](../repos/microsoft/microsoft-ui-xaml.md) | ⭐ 8,705 | 2026-08-12 | 4 |
+| [envoyproxy/envoy](../repos/envoyproxy/envoy.md) | ⭐ 29,392 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [project-chip/connectedhomeip](../repos/project-chip/connectedhomeip.md) | ⭐ 9,026 | 2026-08-25 | 4 |
+| [microsoft/WSL](../repos/microsoft/WSL.md) | ⭐ 34,640 | 2026-08-08 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openxla/xla](../repos/openxla/xla.md) | ⭐ 4,720 | 2026-09-24 | 3 |
+| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,029 | 2026-08-19 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MAZHARMIK/Interview_DS_Algo](../repos/MAZHARMIK/Interview_DS_Algo.md) | ⭐ 5,424 | 2026-10-07 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [vpinball/vpinball](../repos/vpinball/vpinball.md) | ⭐ 1,152 | 2026-12-15 | 1 |
+| [vpinball/vpinball](../repos/vpinball/vpinball.md) | ⭐ 1,166 | 2026-12-15 | 2 |
 
 
 ---
@@ -84,7 +81,7 @@
 |------------|-------|------------|---------------|
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 201,616 | 2026-07-30 | 34 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,411 | 2026-08-01 | 44 |
-| [react/react-native](../repos/react/react-native.md) | ⭐ 126,803 | 2026-08-04 | 7 |
+| [react/react-native](../repos/react/react-native.md) | ⭐ 127,141 | 2026-08-04 | 8 |
 | [electron/electron](../repos/electron/electron.md) | ⭐ 124,329 | 2026-08-01 | 8 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | 2026-08-01 | 14 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
@@ -99,7 +96,7 @@
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,497 | 2026-08-02 | 11 |
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,881 | 2026-11-15 | 3 |
-| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 43,999 | 2026-08-19 | 16 |
+| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,029 | 2026-08-19 | 17 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,696 | 2026-08-09 | 31 |
 
@@ -113,8 +110,8 @@
 | [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | 54 | ⭐ 2,472 | 2026-08-04 | 2026-12-07 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 44 | ⭐ 138,411 | 2026-08-01 | 2026-12-09 |
+| [google/googletest](../repos/google/googletest.md) | 35 | ⭐ 39,886 | 2026-08-04 | 2026-12-16 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
-| [google/googletest](../repos/google/googletest.md) | 34 | ⭐ 39,871 | 2026-08-04 | 2026-12-12 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 31 | ⭐ 29,923 | 2026-08-01 | 2026-12-15 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
@@ -227,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.828Z*
+*Last updated: 2026-12-16T21:01:20.420Z*

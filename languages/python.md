@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 390
+- **Total Repositories**: 392
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 272,930 | 2026-08-01 | 22 |
+| [jamwithai/production-agentic-rag-course](../repos/jamwithai/production-agentic-rag-course.md) | ⭐ 10,845 | 2026-08-03 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shiyu-coder/Kronos](../repos/shiyu-coder/Kronos.md) | ⭐ 49,415 | 2026-08-03 | 15 |
+| [google-research/timesfm](../repos/google-research/timesfm.md) | ⭐ 36,450 | 2026-08-16 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | ⭐ 80,438 | 2026-08-03 | 23 |
+| [Zie619/n8n-workflows](../repos/Zie619/n8n-workflows.md) | ⭐ 57,554 | 2026-09-07 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-plugins-official](../repos/anthropics/claude-plugins-official.md) | ⭐ 49,946 | 2026-08-07 | 18 |
+| [anthropics/knowledge-work-plugins](../repos/anthropics/knowledge-work-plugins.md) | ⭐ 38,307 | 2026-09-19 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) | ⭐ 10,493 | 2026-08-09 | 6 |
+| [odoo/odoo](../repos/odoo/odoo.md) | ⭐ 56,532 | 2026-10-16 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/skills](../repos/openai/skills.md) | ⭐ 30,198 | 2026-09-06 | 8 |
+| [beenuar/AiSOC](../repos/beenuar/AiSOC.md) | ⭐ 9,038 | 2026-10-28 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 202,104 | 2026-09-07 | 19 |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 17,705 | 2026-12-06 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [beenuar/AiSOC](../repos/beenuar/AiSOC.md) | ⭐ 9,005 | 2026-10-28 | 4 |
+| [apache/superset](../repos/apache/superset.md) | ⭐ 75,978 | 2026-12-08 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [antoniaci/blackbird](../repos/antoniaci/blackbird.md) | ⭐ 11,248 | 2026-11-06 | 4 |
+| [wagtail/wagtail](../repos/wagtail/wagtail.md) | ⭐ 20,765 | 2026-12-16 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 15,710 | 2026-12-06 | 7 |
+| [commaai/openpilot](../repos/commaai/openpilot.md) | ⭐ 64,820 | 2026-12-16 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [google-research/paper-orchestra](../repos/google-research/paper-orchestra.md) | ⭐ 7,226 | 2026-11-16 | PaperOrchestra is a multi-agent framework for automated AI research paper writing. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [vstorm-co/agenticos](../repos/vstorm-co/agenticos.md) | ⭐ 404 | 2026-11-16 | Open-source, self-hosted AI agent platform for your company&#39;s AI teammates. Build, run and govern... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [dograh-hq/dograh](../repos/dograh-hq/dograh.md) | ⭐ 6,180 | 2026-11-17 | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  ... |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [agentscope-ai/agentscope](../repos/agentscope-ai/agentscope.md) | ⭐ 37,128 | 2026-11-19 | Build and run agents you can see, understand and trust. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [samuelgursky/davinci-resolve-mcp](../repos/samuelgursky/davinci-resolve-mcp.md) | ⭐ 4,579 | 2026-11-24 | MCP server integration for DaVinci Resolve Studio |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [CroqueMr/libreelec-CB1](../repos/CroqueMr/libreelec-CB1.md) | ⭐ 481 | 2026-11-26 | LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR&#x2F;HDR rendering and Blu-ray menus for Intel... |
 
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.892Z*
+*Last updated: 2026-12-16T21:01:20.542Z*

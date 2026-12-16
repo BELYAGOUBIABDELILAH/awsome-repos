@@ -7,31 +7,11 @@
 ## December 2026
 
 **Period**: 2026-12-01 to 2026-12-28  
-**Gems Found**: 474
+**Gems Found**: 492
 
 ---
 
-### 1. [aquamarine5&#x2F;ChaoxingSignFaker](../../repos/aquamarine5/ChaoxingSignFaker.md)
-
-**伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,778 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 98/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Sep 24, 2026 |
-
-**Why it's a gem**: High growth velocity (+57 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/aquamarine5/ChaoxingSignFaker.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aquamarine5&#x2F;ChaoxingSignFaker)
-
----
-
-### 2. [GeorgeXie2333&#x2F;usque-app](../../repos/GeorgeXie2333/usque-app.md)
+### 1. [GeorgeXie2333&#x2F;usque-app](../../repos/GeorgeXie2333/usque-app.md)
 
 **Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.**
 
@@ -48,6 +28,26 @@
 **Best for**: 
 
 [View Passport](../../repos/GeorgeXie2333/usque-app.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;GeorgeXie2333&#x2F;usque-app)
+
+---
+
+### 2. [aquamarine5&#x2F;ChaoxingSignFaker](../../repos/aquamarine5/ChaoxingSignFaker.md)
+
+**伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,778 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 97/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Sep 24, 2026 |
+
+**Why it's a gem**: High growth velocity (+57 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/aquamarine5/ChaoxingSignFaker.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aquamarine5&#x2F;ChaoxingSignFaker)
 
 ---
 
@@ -351,27 +351,7 @@
 
 ---
 
-### 18. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
-
-**A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X&#x2F;Twitter account.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 6,964 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 93/100 |
-| 📈 **Trending Days** | 8 |
-| 📅 **First Seen** | Aug 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+106 stars&#x2F;day) • Trending 8 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/Gaurav-Gosain/tuios.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gaurav-Gosain&#x2F;tuios)
-
----
-
-### 19. [weave-os&#x2F;router](../../repos/weave-os/router.md)
+### 18. [weave-os&#x2F;router](../../repos/weave-os/router.md)
 
 **Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.**
 
@@ -391,7 +371,7 @@
 
 ---
 
-### 20. [michael-denyer&#x2F;pstack-claude](../../repos/michael-denyer/pstack-claude.md)
+### 19. [michael-denyer&#x2F;pstack-claude](../../repos/michael-denyer/pstack-claude.md)
 
 **Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto&#39;s pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.**
 
@@ -411,6 +391,26 @@
 
 ---
 
+### 20. [datazip-inc&#x2F;olake-go](../../repos/datazip-inc/olake-go.md)
+
+**OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc&#x2F;olake. Table maintenance lives in datazip-inc&#x2F;olake-fusion.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,575 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 93/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Nov 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/datazip-inc/olake-go.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;datazip-inc&#x2F;olake-go)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-15T21:01:30.648Z*  
+*Generated: 2026-12-16T21:01:28.538Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

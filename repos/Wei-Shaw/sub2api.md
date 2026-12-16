@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | LGPL-3.0 |
-| **Stars** | ⭐ 47,517 |
-| **Forks** | 🍴 10,350 |
-| **Trending Days** | 24 |
+| **Stars** | ⭐ 47,600 |
+| **Forks** | 🍴 10,371 |
+| **Trending Days** | 25 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 24
+- **Trending Days**: 25
 - **Longest Streak**: 5 days
 
 ---
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:28.371Z*  
-*Data from 24 trending reports*
+*Last updated: 2026-12-16T21:01:24.545Z*  
+*Data from 25 trending reports*

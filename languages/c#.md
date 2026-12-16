@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 225
+- **Total Repositories**: 228
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-10
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,580 | 2026-08-01 | 35 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,584 | 2026-08-01 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 18,794 | 2026-08-02 | 30 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,588 | 2026-08-02 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lostindark/DriverStoreExplorer](../repos/lostindark/DriverStoreExplorer.md) | ⭐ 12,380 | 2026-08-02 | 8 |
+| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,572 | 2026-08-03 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,566 | 2026-08-03 | 52 |
+| [space-wizards/space-station-14](../repos/space-wizards/space-station-14.md) | ⭐ 3,931 | 2026-08-04 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [btcpayserver/btcpayserver](../repos/btcpayserver/btcpayserver.md) | ⭐ 7,977 | 2026-08-08 | 6 |
+| [git-ecosystem/git-credential-manager](../repos/git-ecosystem/git-credential-manager.md) | ⭐ 9,535 | 2026-08-04 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,341 | 2026-08-10 | 15 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,503 | 2026-08-04 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [1Remote/1Remote](../repos/1Remote/1Remote.md) | ⭐ 6,208 | 2026-08-19 | 4 |
+| [microsoft/aspire](../repos/microsoft/aspire.md) | ⭐ 6,493 | 2026-08-05 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [duplicati/duplicati](../repos/duplicati/duplicati.md) | ⭐ 15,348 | 2026-09-12 | 3 |
+| [Facepunch/sbox-public](../repos/Facepunch/sbox-public.md) | ⭐ 6,709 | 2026-08-23 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tianyu199509/DeskBox](../repos/Tianyu199509/DeskBox.md) | ⭐ 11,200 | 2026-09-27 | 14 |
+| [MrJackSpade/SuperMetroidDecomp](../repos/MrJackSpade/SuperMetroidDecomp.md) | ⭐ 247 | 2026-12-14 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 12,028 | 2026-11-04 | 8 |
+| [VlcekM/MeitouClient](../repos/VlcekM/MeitouClient.md) | ⭐ 315 | 2026-12-15 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [lay295/TwitchDownloader](../repos/lay295/TwitchDownloader.md) | ⭐ 4,169 | 2026-11-16 | Twitch VOD&#x2F;Clip Downloader - Chat Download&#x2F;Render&#x2F;Replay |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [WalletWasabi/WalletWasabi](../repos/WalletWasabi/WalletWasabi.md) | ⭐ 2,636 | 2026-11-17 | Open-source, non-custodial, privacy preserving Bitcoin wallet for Windows, Linux, and Mac. |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [teesofttech/SMSBridge](../repos/teesofttech/SMSBridge.md) | ⭐ 261 | 2026-12-06 | SMSBridge is a provider-agnostic .NET SDK for sending SMS through multiple providers with deliver... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [1848639272/AzurAssistant](../repos/1848639272/AzurAssistant.md) | ⭐ 216 | 2026-12-07 | 蔚蓝助手（AzurAssistant）是一款基于计算机视觉的《蓝色星原：旅谣》自动化辅助，通过图像识别、OCR 与模拟键鼠操作，处理日常领奖、副本挑战、剧情与采集交互，并提供地图定位和路线管理。 |
 
 
 ---
@@ -89,12 +89,12 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 122,560 | 2026-08-02 | 52 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,292 | 2026-08-02 | 29 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,588 | 2026-08-02 | 30 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,503 | 2026-08-06 | 29 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,143 | 2026-08-01 | 21 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,059 | 2026-08-14 | 11 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,627 | 2026-08-03 | 19 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,580 | 2026-08-01 | 35 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,584 | 2026-08-01 | 36 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,988 | 2026-08-01 | 44 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
 | [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,359 | 2026-08-22 | 7 |
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
+| [dotnet/skills](../repos/dotnet/skills.md) | 53 | ⭐ 6,572 | 2026-08-03 | 2026-12-16 |
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | 52 | ⭐ 122,560 | 2026-08-02 | 2026-12-10 |
-| [dotnet/skills](../repos/dotnet/skills.md) | 52 | ⭐ 6,566 | 2026-08-03 | 2026-12-15 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 44 | ⭐ 33,988 | 2026-08-01 | 2026-12-12 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 35 | ⭐ 38,580 | 2026-08-01 | 2026-12-15 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 36 | ⭐ 38,584 | 2026-08-01 | 2026-12-16 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 34 | ⭐ 8,267 | 2026-08-02 | 2026-12-14 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | 32 | ⭐ 18,503 | 2026-08-04 | 2026-12-16 |
 | [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 31 | ⭐ 13,874 | 2026-08-04 | 2026-12-03 |
-| [dotnet/runtime](../repos/dotnet/runtime.md) | 31 | ⭐ 18,502 | 2026-08-04 | 2026-12-14 |
 | [bitwarden/server](../repos/bitwarden/server.md) | 30 | ⭐ 20,812 | 2026-08-01 | 2026-12-08 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.825Z*
+*Last updated: 2026-12-16T21:01:20.416Z*

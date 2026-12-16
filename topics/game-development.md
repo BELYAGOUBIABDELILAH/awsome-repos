@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 386
+- **Total Repositories**: 388
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-11-07
-- **Average Stars**: 17648
+- **Average Stars**: 17643
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,267 | Go |  |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,428 | Go |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,904 | Ruby |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,905 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,714 | Scala |  |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,909 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,792 | Scala |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,715 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,890 | Clojure |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,798 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,386 | Vim Script |  |
+| [BeamMP/BeamMP](../repos/BeamMP/BeamMP.md) | ⭐ 536 | Lua |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,913 | Clojure |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,569 | Perl |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,399 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,064 | Assembly |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,710 | Assembly |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [vlang/v](../repos/vlang/v.md) | ⭐ 38,257 | V |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 18,794 | C# |  |
 
 
 ---
@@ -56,11 +56,11 @@
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 440,692 | TypeScript | 2026-10-06 | 11 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | Python | 2026-11-12 | 1 |
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,502 | Go | 2026-08-01 | 31 |
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,185 | C | 2026-08-07 | 23 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,302 | C | 2026-08-07 | 24 |
 | [golang/go](../repos/golang/go.md) | ⭐ 139,564 | Go | 2026-07-31 | 22 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | Go | 2026-08-04 | 18 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | C++ | 2026-08-01 | 14 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 106,482 | TypeScript | 2026-08-08 | 26 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 108,387 | TypeScript | 2026-08-08 | 27 |
 | [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 90,509 | Go | 2026-08-03 | 6 |
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,599 | Go | 2026-08-05 | 6 |
 
@@ -70,42 +70,39 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,267 | Go | 1 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,428 | Go | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,070 | C++ | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,904 | Ruby | 3 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,905 | Ruby | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [ubicloud/ubicloud](../repos/ubicloud/ubicloud.md) | ⭐ 12,465 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,714 | Scala | 1 |
+| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,909 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,792 | Scala | 14 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,715 | Scala | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,890 | Clojure | 14 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,798 | Scala | 15 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | ⭐ 1,321 | Zig | 1 |
+| [BeamMP/BeamMP](../repos/BeamMP/BeamMP.md) | ⭐ 536 | Lua | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [PixelGuys/Cubyz](../repos/PixelGuys/Cubyz.md) | ⭐ 3,795 | Zig | 1 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,913 | Clojure | 15 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,386 | Vim Script | 12 |
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,569 | Perl | 1 |
 
 ---
 
 ## 🆕 New This Month
 
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [esengine/estella](../repos/esengine/estella.md) | ⭐ 1,170 | TypeScript | 2026-11-16 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [clice-io/clice](../repos/clice-io/clice.md) | ⭐ 1,772 | C++ | 2026-11-17 |
@@ -133,10 +130,17 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [micro-editor/micro](../repos/micro-editor/micro.md) | ⭐ 30,111 | Go | 2026-12-06 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [techschool/simplebank](../repos/techschool/simplebank.md) | ⭐ 6,857 | Go | 2026-12-07 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-16](../archive/2026/12/2026-12-16.md)
+- 39 repositories trending
+- Top: Genymobile&#x2F;scrcpy
 
 ### [2026-12-15](../archive/2026/12/2026-12-15.md)
 - 28 repositories trending
@@ -162,10 +166,6 @@
 - 21 repositories trending
 - Top: kubernetes&#x2F;kubernetes
 
-### [2026-12-09](../archive/2026/12/2026-12-09.md)
-- 20 repositories trending
-- Top: ocornut&#x2F;imgui
-
 
 ---
 
@@ -175,26 +175,26 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 116 days | 2026-08-01 | 2026-12-15 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 110 days | 2026-08-01 | 2026-12-15 |
-| [vlang/v](../repos/vlang/v.md) | 109 days | 2026-08-01 | 2026-12-15 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | 99 days | 2026-08-02 | 2026-12-15 |
-| [joernio/joern](../repos/joernio/joern.md) | 90 days | 2026-08-01 | 2026-12-15 |
-| [vim/vim](../repos/vim/vim.md) | 88 days | 2026-08-01 | 2026-12-15 |
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 82 days | 2026-08-01 | 2026-12-15 |
+| [apache/spark](../repos/apache/spark.md) | 117 days | 2026-08-01 | 2026-12-16 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 111 days | 2026-08-01 | 2026-12-16 |
+| [vlang/v](../repos/vlang/v.md) | 110 days | 2026-08-01 | 2026-12-16 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | 100 days | 2026-08-02 | 2026-12-16 |
+| [joernio/joern](../repos/joernio/joern.md) | 91 days | 2026-08-01 | 2026-12-16 |
+| [vim/vim](../repos/vim/vim.md) | 89 days | 2026-08-01 | 2026-12-16 |
+| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 83 days | 2026-08-01 | 2026-12-16 |
 | [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | 79 days | 2026-08-01 | 2026-12-11 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 71 days | 2026-08-01 | 2026-12-15 |
-| [ebitengine/purego](../repos/ebitengine/purego.md) | 68 days | 2026-08-04 | 2026-12-15 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 72 days | 2026-08-01 | 2026-12-16 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | 69 days | 2026-08-04 | 2026-12-16 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Go**: 83 repositories (22%)
+- **Go**: 84 repositories (22%)
 - **C++**: 58 repositories (15%)
-- **C**: 44 repositories (11%)
-- **C#**: 29 repositories (8%)
+- **C**: 45 repositories (12%)
+- **C#**: 29 repositories (7%)
 - **Rust**: 16 repositories (4%)
 
 ### Trending Frequency
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.669Z*
+*Last updated: 2026-12-16T21:01:20.187Z*

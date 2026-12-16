@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | ⭐ 3,795 | 2026-08-02 | 25 |
+| [Fate-Grand-Automata/FGA](../repos/Fate-Grand-Automata/FGA.md) | ⭐ 2,500 | 2026-08-01 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,740 | 2026-08-02 | 13 |
+| [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,750 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AAswordman/Operit](../repos/AAswordman/Operit.md) | ⭐ 10,220 | 2026-08-03 | 11 |
+| [AAswordman/Operit](../repos/AAswordman/Operit.md) | ⭐ 10,235 | 2026-08-03 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [android/skills](../repos/android/skills.md) | ⭐ 11,022 | 2026-08-07 | 11 |
+| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,805 | 2026-08-04 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,795 | 2026-08-08 | 30 |
+| [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,613 | 2026-08-05 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shiaho777/web-to-app](../repos/shiaho777/web-to-app.md) | ⭐ 7,537 | 2026-08-16 | 11 |
+| [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,804 | 2026-08-05 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Kunzisoft/KeePassDX](../repos/Kunzisoft/KeePassDX.md) | ⭐ 7,916 | 2026-09-01 | 5 |
+| [android/skills](../repos/android/skills.md) | ⭐ 11,043 | 2026-08-07 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kushagrasinghx/BitChord](../repos/kushagrasinghx/BitChord.md) | ⭐ 8,693 | 2026-10-12 | 19 |
+| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | ⭐ 3,291 | 2026-08-09 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ravindu644/Droidspaces-OSS](../repos/ravindu644/Droidspaces-OSS.md) | ⭐ 3,707 | 2026-11-18 | 4 |
+| [yairm210/Unciv](../repos/yairm210/Unciv.md) | ⭐ 11,741 | 2026-08-10 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mangi-11/Eta](../repos/Mangi-11/Eta.md) | ⭐ 3,665 | 2026-12-08 | 3 |
+| [capcom6/android-sms-gateway](../repos/capcom6/android-sms-gateway.md) | ⭐ 6,130 | 2026-08-11 | 12 |
 
 
 ---
@@ -52,16 +52,13 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 7,703 | 2026-11-16 | Kernel-based Android Root Solution &amp; KPM |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [madkongo/CallVault](../repos/madkongo/CallVault.md) | ⭐ 328 | 2026-11-17 | FOSS call recorder for Android, no root or PC — records both sides of a call on its own over buil... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ravindu644/Droidspaces-OSS](../repos/ravindu644/Droidspaces-OSS.md) | ⭐ 3,707 | 2026-11-18 | A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions nat... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 888 | 2026-11-18 | A free, open-source Android music app with no ads, synced lyrics, background playback, and custom... |
+| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 1,377 | 2026-11-18 | A free, open-source Android music app with no ads, synced lyrics, background playback, and custom... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,147 | 2026-11-19 | Unlock Google 11&#39;s Gemini &quot;Rambler&quot; Natural Voice Dictation &amp; AI Writing Tools on ANY Android pho... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,471 | 2026-12-04 | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 11,600 | 2026-12-05 | Morphe app patcher for Android |
 
 
 ---
@@ -91,21 +91,21 @@
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 67,242 | 2026-08-02 | 27 |
 | [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
-| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,561 | 2026-08-04 | 15 |
+| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,805 | 2026-08-04 | 16 |
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,184 | 2026-08-03 | 19 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,795 | 2026-08-08 | 30 |
-| [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,537 | 2026-08-05 | 8 |
+| [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,804 | 2026-08-05 | 9 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,523 | 2026-08-11 | 22 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,966 | 2026-08-01 | 21 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
-| [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,479 | 2026-08-05 | 6 |
+| [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,613 | 2026-08-05 | 7 |
 | [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,173 | 2026-08-02 | 6 |
 | [android/nowinandroid](../repos/android/nowinandroid.md) | ⭐ 22,074 | 2026-08-01 | 12 |
 | [open-ani/animeko](../repos/open-ani/animeko.md) | ⭐ 21,437 | 2026-09-07 | 11 |
 | [JetBrains/compose-multiplatform](../repos/JetBrains/compose-multiplatform.md) | ⭐ 19,354 | 2026-08-12 | 4 |
 | [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 19,263 | 2026-08-17 | 10 |
-| [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,740 | 2026-08-02 | 13 |
+| [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,750 | 2026-08-02 | 14 |
 | [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,590 | 2026-09-12 | 2 |
 | [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,471 | 2026-12-04 | 1 |
 
@@ -121,8 +121,8 @@
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 27 | ⭐ 67,242 | 2026-08-02 | 2026-12-06 |
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 25 | ⭐ 3,795 | 2026-08-02 | 2026-12-15 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
+| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 23 | ⭐ 3,291 | 2026-08-09 | 2026-12-16 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
-| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 22 | ⭐ 3,121 | 2026-08-09 | 2026-12-08 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 22 | ⭐ 29,523 | 2026-08-11 | 2026-12-12 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 21 | ⭐ 25,966 | 2026-08-01 | 2026-12-06 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.870Z*
+*Last updated: 2026-12-16T21:01:20.499Z*

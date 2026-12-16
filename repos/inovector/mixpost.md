@@ -1,6 +1,6 @@
 # inovector&#x2F;mixpost
 
-> 📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)
+> Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon, Bluesky and Pixelfed from your own server.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;inovector&#x2F;mixpost) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Vue |
 | **License** | MIT |
-| **Stars** | ⭐ 4,007 |
-| **Forks** | 🍴 618 |
-| **Trending Days** | 25 |
+| **Stars** | ⭐ 4,029 |
+| **Forks** | 🍴 619 |
+| **Trending Days** | 26 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 11, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 25
+- **Trending Days**: 26
 - **Longest Streak**: 3 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`automated-post`](../../topics/automated-post.md) [`buffer`](../../topics/buffer.md) [`buffer-alternative`](../../topics/buffer-alternative.md) [`content-calendar`](../../topics/content-calendar.md) [`content-scheduler`](../../topics/content-scheduler.md) [`cross-platform-posting`](../../topics/cross-platform-posting.md) [`engagement-analytics`](../../topics/engagement-analytics.md) [`laravel`](../../topics/laravel.md) [`php`](../../topics/php.md) [`smm`](../../topics/smm.md) 
+[`automated-post`](../../topics/automated-post.md) [`bluesky`](../../topics/bluesky.md) [`buffer`](../../topics/buffer.md) [`buffer-alternative`](../../topics/buffer-alternative.md) [`content-calendar`](../../topics/content-calendar.md) [`content-scheduler`](../../topics/content-scheduler.md) [`cross-platform-posting`](../../topics/cross-platform-posting.md) [`engagement-analytics`](../../topics/engagement-analytics.md) [`fediverse`](../../topics/fediverse.md) [`hootsuite-alternative`](../../topics/hootsuite-alternative.md) [`laravel`](../../topics/laravel.md) [`mastodon`](../../topics/mastodon.md) [`open-source`](../../topics/open-source.md) [`php`](../../topics/php.md) [`pixelfed`](../../topics/pixelfed.md) [`self-hosted`](../../topics/self-hosted.md) [`smm`](../../topics/smm.md) [`social-media-management`](../../topics/social-media-management.md) [`social-media-scheduler`](../../topics/social-media-scheduler.md) 
 
 ### Curated Categories
-`Systems Programming` `Robotics` 
+`Frontend Development` `Systems Programming` `Robotics` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Inactive | No recent updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:27.578Z*  
-*Data from 25 trending reports*
+*Last updated: 2026-12-16T21:01:23.350Z*  
+*Data from 26 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 382
+- **Total Repositories**: 385
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-07
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,267 | 2026-08-01 | 29 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,428 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 9,070 | 2026-08-02 | 43 |
+| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,572 | 2026-08-04 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [restic/restic](../repos/restic/restic.md) | ⭐ 37,886 | 2026-08-03 | 7 |
+| [moby/moby](../repos/moby/moby.md) | ⭐ 72,390 | 2026-08-04 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 36,267 | 2026-08-06 | 35 |
+| [docker/compose](../repos/docker/compose.md) | ⭐ 39,280 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,517 | 2026-08-07 | 24 |
+| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,600 | 2026-08-07 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [safing/portmaster](../repos/safing/portmaster.md) | ⭐ 14,461 | 2026-08-11 | 4 |
+| [gitleaks/gitleaks](../repos/gitleaks/gitleaks.md) | ⭐ 31,867 | 2026-08-11 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [milvus-io/milvus](../repos/milvus-io/milvus.md) | ⭐ 46,880 | 2026-08-19 | 7 |
+| [open-telemetry/opentelemetry-collector](../repos/open-telemetry/opentelemetry-collector.md) | ⭐ 7,880 | 2026-08-22 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vshulcz/deja-vu](../repos/vshulcz/deja-vu.md) | ⭐ 1,909 | 2026-09-20 | 6 |
+| [open-telemetry/opentelemetry-collector-contrib](../repos/open-telemetry/opentelemetry-collector-contrib.md) | ⭐ 5,106 | 2026-08-26 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/ax](../repos/google/ax.md) | ⭐ 15,342 | 2026-09-22 | 12 |
+| [grafana/gcx](../repos/grafana/gcx.md) | ⭐ 869 | 2026-09-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Autumn-27/ScopeSentry](../repos/Autumn-27/ScopeSentry.md) | ⭐ 2,961 | 2026-10-11 | 19 |
+| [cockroachdb/cockroach](../repos/cockroachdb/cockroach.md) | ⭐ 32,675 | 2026-09-27 | 4 |
 
 
 ---
@@ -67,7 +67,7 @@
 | [Velocidex/velociraptor](../repos/Velocidex/velociraptor.md) | ⭐ 4,562 | 2026-12-05 | Digging Deeper.... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [misakano7545/workbuddy2api-panel](../repos/misakano7545/workbuddy2api-panel.md) | ⭐ 1,727 | 2026-12-05 | 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 &#x2F; 积分任务 &#x2F; 配置热更新）。基于 Sliverk... |
+| [misakano7545/workbuddy2api-panel](../repos/misakano7545/workbuddy2api-panel.md) | ⭐ 1,976 | 2026-12-05 | 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 &#x2F; 积分任务 &#x2F; 配置热更新）。基于 Sliverk... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [linguo2625469/workbuddy2api-panel](../repos/linguo2625469/workbuddy2api-panel.md) | ⭐ 5,077 | 2026-12-05 | 把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 &#x2F; 积分任务 &#x2F; 配置热更新）。基于 Sliverk... |
@@ -97,8 +97,8 @@
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,599 | 2026-08-05 | 6 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
 | [caddyserver/caddy](../repos/caddyserver/caddy.md) | ⭐ 78,808 | 2026-08-03 | 9 |
-| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,548 | 2026-08-04 | 6 |
-| [moby/moby](../repos/moby/moby.md) | ⭐ 72,382 | 2026-08-04 | 9 |
+| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,572 | 2026-08-04 | 7 |
+| [moby/moby](../repos/moby/moby.md) | ⭐ 72,390 | 2026-08-04 | 10 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | 2026-08-07 | 2 |
 | [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,505 | 2026-08-11 | 12 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
@@ -120,8 +120,8 @@
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 35 | ⭐ 36,267 | 2026-08-06 | 2026-12-15 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 32 | ⭐ 29,582 | 2026-08-04 | 2026-12-11 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 30 | ⭐ 40,428 | 2026-08-01 | 2026-12-16 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 29 | ⭐ 40,267 | 2026-08-01 | 2026-12-15 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 27 | ⭐ 59,070 | 2026-08-20 | 2026-12-09 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
 | [GopeedLab/gopeed](../repos/GopeedLab/gopeed.md) | 26 | ⭐ 29,493 | 2026-09-06 | 2026-12-09 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.853Z*
+*Last updated: 2026-12-16T21:01:20.460Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 368
+- **Total Repositories**: 371
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-07
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 25,278 | 2026-08-01 | 44 |
+| [promptfoo/promptfoo](../repos/promptfoo/promptfoo.md) | ⭐ 28,512 | 2026-08-06 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 108,387 | 2026-08-08 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 106,482 | 2026-08-08 | 26 |
+| [elastic/kibana](../repos/elastic/kibana.md) | ⭐ 21,430 | 2026-08-15 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KeygraphHQ/shannon](../repos/KeygraphHQ/shannon.md) | ⭐ 54,414 | 2026-09-02 | 6 |
+| [motiondivision/motion](../repos/motiondivision/motion.md) | ⭐ 36,757 | 2026-11-15 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/brotli](../repos/google/brotli.md) | ⭐ 15,241 | 2026-10-25 | 2 |
+| [motion-canvas/motion-canvas](../repos/motion-canvas/motion-canvas.md) | ⭐ 21,219 | 2026-11-15 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [motiondivision/motion](../repos/motiondivision/motion.md) | ⭐ 36,664 | 2026-11-15 | 2 |
+| [twobirdsfly/Hentai-Park](../repos/twobirdsfly/Hentai-Park.md) | ⭐ 18,546 | 2026-12-12 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [motion-canvas/motion-canvas](../repos/motion-canvas/motion-canvas.md) | ⭐ 21,115 | 2026-11-15 | 3 |
+| [konvajs/konva](../repos/konvajs/konva.md) | ⭐ 15,293 | 2026-12-15 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [twobirdsfly/Hentai-Park](../repos/twobirdsfly/Hentai-Park.md) | ⭐ 17,230 | 2026-12-12 | 4 |
+| [jitsi/jitsi-meet](../repos/jitsi/jitsi-meet.md) | ⭐ 30,439 | 2026-12-16 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AgnesAI-Labs/agnes-harness](../repos/AgnesAI-Labs/agnes-harness.md) | ⭐ 4,583 | 2026-12-13 | 2 |
+| [ionic-team/ionic-framework](../repos/ionic-team/ionic-framework.md) | ⭐ 52,816 | 2026-12-16 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [konvajs/konva](../repos/konvajs/konva.md) | ⭐ 15,241 | 2026-12-15 | 1 |
+| [sqfcyily/deva](../repos/sqfcyily/deva.md) | ⭐ 2,353 | 2026-12-16 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [s0ld13rr/pentestcode](../repos/s0ld13rr/pentestcode.md) | ⭐ 1,086 | 2026-11-16 | PentestCode - Multi-agent AI penetration testing system with persistent engagement state, strateg... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [esengine/estella](../repos/esengine/estella.md) | ⭐ 1,170 | 2026-11-16 | A fast 2D and 3D game engine — TypeScript SDK, C++&#x2F;WebAssembly core, visual editor. Ship one proj... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [bendlang/bend](../repos/bendlang/bend.md) | ⭐ 26,164 | 2026-11-19 | Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https:&#x2F;&#x2F;bend-lang.... |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Hao0321/Editkin](../repos/Hao0321/Editkin.md) | ⭐ 1,224 | 2026-12-04 | Community source for Editkin, a local-first video editor with an editable timeline and structured... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [GTAI-1/flow-mcp](../repos/GTAI-1/flow-mcp.md) | ⭐ 1,027 | 2026-12-05 | Drive Google Flow from Claude, Codex or a local control panel, on Mac or Windows — using your Goo... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [trailhq/Trail-Code](../repos/trailhq/Trail-Code.md) | ⭐ 11,643 | 2026-12-05 | One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of... |
 
 
 ---
@@ -103,8 +103,8 @@
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 121,444 | 2026-08-17 | 6 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 108,387 | 2026-08-08 | 27 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 106,482 | 2026-08-08 | 26 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,442 | 2026-08-04 | 9 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | 2026-10-15 | 2 |
 | [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) | ⭐ 98,649 | 2026-08-04 | 6 |
@@ -118,9 +118,9 @@
 | [cursor/plugins](../repos/cursor/plugins.md) | 44 | ⭐ 25,278 | 2026-08-01 | 2026-12-15 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 31 | ⭐ 175,597 | 2026-08-11 | 2026-12-11 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 27 | ⭐ 108,387 | 2026-08-08 | 2026-12-16 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 26 | ⭐ 106,482 | 2026-08-08 | 2026-12-15 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 24 | ⭐ 159,076 | 2026-08-07 | 2026-12-12 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 24 | ⭐ 65,556 | 2026-08-07 | 2026-12-14 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.911Z*
+*Last updated: 2026-12-16T21:01:20.578Z*

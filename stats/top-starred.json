@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:01:30.831Z",
+  "generated_at": "2026-12-16T21:01:28.783Z",
   "total_count": 100,
   "repositories": [
     {
@@ -227,10 +227,10 @@
       "full_name": "flutter/flutter",
       "owner": "flutter",
       "name": "flutter",
-      "stars": 181631,
+      "stars": 181640,
       "language": "Dart",
       "first_seen": "2026-08-01",
-      "trending_days": 59
+      "trending_days": 60
     },
     {
       "rank": 24,
@@ -294,6 +294,16 @@
     },
     {
       "rank": 30,
+      "full_name": "Genymobile/scrcpy",
+      "owner": "Genymobile",
+      "name": "scrcpy",
+      "stars": 158302,
+      "language": "C",
+      "first_seen": "2026-08-07",
+      "trending_days": 24
+    },
+    {
+      "rank": 31,
       "full_name": "langgenius/dify",
       "owner": "langgenius",
       "name": "dify",
@@ -301,16 +311,6 @@
       "language": "TypeScript",
       "first_seen": "2026-09-01",
       "trending_days": 4
-    },
-    {
-      "rank": 31,
-      "full_name": "Genymobile/scrcpy",
-      "owner": "Genymobile",
-      "name": "scrcpy",
-      "stars": 158185,
-      "language": "C",
-      "first_seen": "2026-08-07",
-      "trending_days": 23
     },
     {
       "rank": 32,
@@ -347,10 +347,10 @@
       "full_name": "ripienaar/free-for-dev",
       "owner": "ripienaar",
       "name": "free-for-dev",
-      "stars": 145619,
+      "stars": 145716,
       "language": "HTML",
       "first_seen": "2026-08-08",
-      "trending_days": 23
+      "trending_days": 24
     },
     {
       "rank": 36,
@@ -467,10 +467,10 @@
       "full_name": "react/react-native",
       "owner": "react",
       "name": "react-native",
-      "stars": 126803,
+      "stars": 127141,
       "language": "C++",
       "first_seen": "2026-08-04",
-      "trending_days": 7
+      "trending_days": 8
     },
     {
       "rank": 48,
@@ -497,10 +497,10 @@
       "full_name": "addyosmani/agent-skills",
       "owner": "addyosmani",
       "name": "agent-skills",
-      "stars": 124754,
+      "stars": 125281,
       "language": "JavaScript",
       "first_seen": "2026-08-05",
-      "trending_days": 44
+      "trending_days": 45
     },
     {
       "rank": 51,
@@ -684,6 +684,16 @@
     },
     {
       "rank": 69,
+      "full_name": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "stars": 108387,
+      "language": "TypeScript",
+      "first_seen": "2026-08-08",
+      "trending_days": 27
+    },
+    {
+      "rank": 70,
       "full_name": "google-gemini/gemini-cli",
       "owner": "google-gemini",
       "name": "gemini-cli",
@@ -693,7 +703,7 @@
       "trending_days": 2
     },
     {
-      "rank": 70,
+      "rank": 71,
       "full_name": "ruvnet/RuView",
       "owner": "ruvnet",
       "name": "RuView",
@@ -701,16 +711,6 @@
       "language": "Rust",
       "first_seen": "2026-08-09",
       "trending_days": 27
-    },
-    {
-      "rank": 71,
-      "full_name": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "stars": 106482,
-      "language": "TypeScript",
-      "first_seen": "2026-08-08",
-      "trending_days": 26
     },
     {
       "rank": 72,
@@ -747,10 +747,10 @@
       "full_name": "localsend/localsend",
       "owner": "localsend",
       "name": "localsend",
-      "stars": 104122,
+      "stars": 104335,
       "language": "Dart",
       "first_seen": "2026-08-02",
-      "trending_days": 66
+      "trending_days": 67
     },
     {
       "rank": 76,
@@ -877,10 +877,10 @@
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96356,
+      "stars": 96375,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 80
+      "trending_days": 81
     },
     {
       "rank": 89,

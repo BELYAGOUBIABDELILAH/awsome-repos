@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 251
+- **Total Repositories**: 256
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [debezium/debezium](../repos/debezium/debezium.md) | ⭐ 13,437 | 2026-08-01 | 9 |
+| [kestra-io/kestra](../repos/kestra-io/kestra.md) | ⭐ 30,536 | 2026-08-04 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [comet-ml/opik](../repos/comet-ml/opik.md) | ⭐ 23,633 | 2026-08-03 | 2 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,936 | 2026-08-04 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ashishps1/awesome-leetcode-resources](../repos/ashishps1/awesome-leetcode-resources.md) | ⭐ 18,192 | 2026-08-03 | 5 |
+| [neo4j/neo4j](../repos/neo4j/neo4j.md) | ⭐ 17,558 | 2026-08-05 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,711 | 2026-08-04 | 31 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,351 | 2026-08-05 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,919 | 2026-08-04 | 28 |
+| [apache/tomcat](../repos/apache/tomcat.md) | ⭐ 8,297 | 2026-08-07 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [camunda/camunda](../repos/camunda/camunda.md) | ⭐ 4,387 | 2026-08-04 | 5 |
+| [quarkusio/quarkus](../repos/quarkusio/quarkus.md) | ⭐ 16,035 | 2026-08-07 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/doris](../repos/apache/doris.md) | ⭐ 16,319 | 2026-08-05 | 16 |
+| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,358 | 2026-08-08 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,350 | 2026-08-05 | 35 |
+| [zalexdev/strykerapp](../repos/zalexdev/strykerapp.md) | ⭐ 2,402 | 2026-08-08 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,361 | 2026-08-08 | 14 |
+| [zaproxy/zaproxy](../repos/zaproxy/zaproxy.md) | ⭐ 16,494 | 2026-08-12 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zaproxy/zaproxy](../repos/zaproxy/zaproxy.md) | ⭐ 16,485 | 2026-08-12 | 6 |
+| [apache/fineract](../repos/apache/fineract.md) | ⭐ 2,729 | 2026-08-27 | 23 |
 
 
 ---
@@ -52,13 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [LiteLDev/LeviLauncher-Android](../repos/LiteLDev/LeviLauncher-Android.md) | ⭐ 790 | 2026-11-16 | The launcher for Minecraft: Bedrock Edition on Android |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [TelegramMessenger/Telegram-Android](../repos/TelegramMessenger/Telegram-Android.md) | ⭐ 30,529 | 2026-11-16 | Telegram for Android source |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,789 | 2026-11-18 | Multi-platform SDK for integrating GitHub Copilot Agent into apps and services |
+| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,790 | 2026-11-18 | Multi-platform SDK for integrating GitHub Copilot Agent into apps and services |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Aizistral-Studios/No-Chat-Reports](../repos/Aizistral-Studios/No-Chat-Reports.md) | ⭐ 1,294 | 2026-11-18 | Disable Player Chat Reporting and make user messages untrackable. |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [SysAdminDoc/HushGram](../repos/SysAdminDoc/HushGram.md) | ⭐ 591 | 2026-12-05 | HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Leviidev/Husk](../repos/Leviidev/Husk.md) | ⭐ 3,779 | 2026-12-08 | Run Android on iOS. Natively or Emulated. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ghorbelhamdi/buddy-android](../repos/ghorbelhamdi/buddy-android.md) | ⭐ 526 | 2026-12-09 | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI)... |
 
 
 ---
@@ -89,12 +89,12 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,053 | 2026-08-03 | 37 |
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,919 | 2026-08-04 | 28 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,936 | 2026-08-04 | 29 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,489 | 2026-08-02 | 34 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,448 | 2026-08-04 | 16 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
-| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,361 | 2026-08-08 | 14 |
+| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,358 | 2026-08-08 | 15 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,711 | 2026-08-04 | 31 |
 | [google/guava](../repos/google/guava.md) | ⭐ 51,912 | 2026-08-02 | 12 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
@@ -116,9 +116,9 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 46 | ⭐ 9,694 | 2026-08-05 | 2026-12-03 |
-| [kestra-io/kestra](../repos/kestra-io/kestra.md) | 41 | ⭐ 30,455 | 2026-08-04 | 2026-12-04 |
+| [kestra-io/kestra](../repos/kestra-io/kestra.md) | 42 | ⭐ 30,536 | 2026-08-04 | 2026-12-16 |
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 37 | ⭐ 103,053 | 2026-08-03 | 2026-12-14 |
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 35 | ⭐ 12,350 | 2026-08-05 | 2026-12-15 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 36 | ⭐ 12,351 | 2026-08-05 | 2026-12-16 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 34 | ⭐ 79,489 | 2026-08-02 | 2026-12-12 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.863Z*
+*Last updated: 2026-12-16T21:01:20.474Z*

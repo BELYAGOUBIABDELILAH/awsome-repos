@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 16
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-15
+- **Last Updated**: 2026-12-16
 
 ---
 
@@ -16,10 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,349 | 2026-08-01 | 78 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,014 | 2026-08-01 | 102 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,015 | 2026-08-01 | 103 |
 
 
 ---
@@ -35,7 +32,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,014 | 2026-08-01 | 102 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,015 | 2026-08-01 | 103 |
 | [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,349 | 2026-08-01 | 78 |
 | [ninenines/cowboy](../repos/ninenines/cowboy.md) | ⭐ 7,526 | 2026-08-03 | 26 |
 | [apache/couchdb](../repos/apache/couchdb.md) | ⭐ 7,023 | 2026-08-03 | 52 |
@@ -58,7 +55,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [emqx/emqx](../repos/emqx/emqx.md) | 102 | ⭐ 17,014 | 2026-08-01 | 2026-12-15 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 103 | ⭐ 17,015 | 2026-08-01 | 2026-12-16 |
 | [erlang/otp](../repos/erlang/otp.md) | 78 | ⭐ 12,349 | 2026-08-01 | 2026-12-15 |
 | [processone/ejabberd](../repos/processone/ejabberd.md) | 55 | ⭐ 6,757 | 2026-08-08 | 2026-12-07 |
 | [apache/couchdb](../repos/apache/couchdb.md) | 52 | ⭐ 7,023 | 2026-08-03 | 2026-12-14 |
@@ -92,4 +89,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.848Z*
+*Last updated: 2026-12-16T21:01:20.452Z*

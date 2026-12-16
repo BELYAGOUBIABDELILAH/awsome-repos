@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PowerShell |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 99 |
-| **Forks** | 🍴 110 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 132 |
+| **Forks** | 🍴 132 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 22, 2026 |
-| **Last Seen** | Nov 3, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 99+ stars, strong contributor base |
+| **Community** | Very Active | 132+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -84,12 +84,12 @@
 - Check similar projects in PowerShell
 
 #### Metrics
-- **Hidden Gem**: ✗ No
-- **Trending Score**: 80&#x2F;100
+- **Hidden Gem**: ✓ Yes
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-15T21:01:29.643Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-16T21:01:26.727Z*  
+*Data from 6 trending reports*

@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 103
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-08
+- **Last Updated**: 2026-12-16
 
 ---
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,550 | 2026-08-01 | 54 |
+| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,551 | 2026-08-01 | 55 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,750 | 2026-08-02 | 25 |
+| [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,045 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Virtual-Browser/VirtualBrowser](../repos/Virtual-Browser/VirtualBrowser.md) | ⭐ 3,341 | 2026-08-02 | 12 |
+| [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,947 | 2026-08-01 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,255 | 2026-08-02 | 53 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,726 | 2026-08-01 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | ⭐ 12,628 | 2026-08-04 | 54 |
+| [aniyomiorg/aniyomi-website](../repos/aniyomiorg/aniyomi-website.md) | ⭐ 243 | 2026-08-01 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [primefaces/primevue](../repos/primefaces/primevue.md) | ⭐ 14,448 | 2026-08-05 | 17 |
+| [inovector/mixpost](../repos/inovector/mixpost.md) | ⭐ 4,029 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HuLaSpark/HuLa](../repos/HuLaSpark/HuLa.md) | ⭐ 7,904 | 2026-08-08 | 37 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 489 | 2026-08-02 | 62 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hefengxian/my-ielts](../repos/hefengxian/my-ielts.md) | ⭐ 4,606 | 2026-08-19 | 39 |
+| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,754 | 2026-08-02 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pipipi-pikachu/PPTist](../repos/pipipi-pikachu/PPTist.md) | ⭐ 9,549 | 2026-08-23 | 36 |
+| [cfw-guide/ios.cfw.guide](../repos/cfw-guide/ios.cfw.guide.md) | ⭐ 803 | 2026-08-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruxailab/RUXAILAB](../repos/ruxailab/RUXAILAB.md) | ⭐ 199 | 2026-09-07 | 18 |
+| [HuLaSpark/HuLa](../repos/HuLaSpark/HuLa.md) | ⭐ 7,903 | 2026-08-08 | 38 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [JannisX11/snowstorm](../repos/JannisX11/snowstorm.md) | ⭐ 248 | 2026-11-16 | Minecraft Bedrock Particle Generator |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [melissawm/open-source-ai-contribution-policies](../repos/melissawm/open-source-ai-contribution-policies.md) | ⭐ 334 | 2026-12-06 | A list of policies by different open source projects about how to engage with AI-generated contri... |
@@ -73,14 +70,14 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,065 | 2026-08-01 | 25 |
-| [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,972 | 2026-08-01 | 18 |
+| [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,045 | 2026-08-01 | 26 |
+| [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,947 | 2026-08-01 | 19 |
 | [vbenjs/vue-vben-admin](../repos/vbenjs/vue-vben-admin.md) | ⭐ 33,587 | 2026-08-01 | 35 |
 | [requarks/wiki](../repos/requarks/wiki.md) | ⭐ 29,058 | 2026-08-01 | 36 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,484 | 2026-10-06 | 48 |
-| [iview/iview](../repos/iview/iview.md) | ⭐ 23,732 | 2026-08-22 | 3 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,707 | 2026-08-01 | 56 |
-| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,750 | 2026-08-02 | 25 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,499 | 2026-10-06 | 49 |
+| [iview/iview](../repos/iview/iview.md) | ⭐ 23,729 | 2026-08-22 | 4 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,726 | 2026-08-01 | 57 |
+| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,754 | 2026-08-02 | 26 |
 | [zxwk1998/vue-admin-better](../repos/zxwk1998/vue-admin-better.md) | ⭐ 18,922 | 2026-08-07 | 3 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | ⭐ 17,561 | 2026-08-02 | 48 |
 | [Hunlongyu/ZY-Player](../repos/Hunlongyu/ZY-Player.md) | ⭐ 14,518 | 2026-10-12 | 6 |
@@ -90,7 +87,7 @@
 | [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,802 | 2026-08-12 | 22 |
 | [zyronon/douyin](../repos/zyronon/douyin.md) | ⭐ 11,550 | 2026-08-17 | 5 |
 | [dicebear/dicebear](../repos/dicebear/dicebear.md) | ⭐ 10,038 | 2026-10-16 | 5 |
-| [pipipi-pikachu/PPTist](../repos/pipipi-pikachu/PPTist.md) | ⭐ 9,549 | 2026-08-23 | 36 |
+| [pipipi-pikachu/PPTist](../repos/pipipi-pikachu/PPTist.md) | ⭐ 9,548 | 2026-08-23 | 37 |
 | [crmeb/CRMEB](../repos/crmeb/CRMEB.md) | ⭐ 9,479 | 2026-08-03 | 26 |
 | [BewlyBewly/BewlyBewly](../repos/BewlyBewly/BewlyBewly.md) | ⭐ 8,812 | 2026-08-03 | 7 |
 
@@ -100,16 +97,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 61 | ⭐ 488 | 2026-08-02 | 2026-12-14 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 56 | ⭐ 22,707 | 2026-08-01 | 2026-12-14 |
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | 54 | ⭐ 3,550 | 2026-08-01 | 2026-12-15 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 62 | ⭐ 489 | 2026-08-02 | 2026-12-16 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 57 | ⭐ 22,726 | 2026-08-01 | 2026-12-16 |
+| [frappe/helpdesk](../repos/frappe/helpdesk.md) | 55 | ⭐ 3,551 | 2026-08-01 | 2026-12-16 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | 54 | ⭐ 12,628 | 2026-08-04 | 2026-12-15 |
 | [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 53 | ⭐ 2,255 | 2026-08-02 | 2026-12-15 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 49 | ⭐ 25,499 | 2026-10-06 | 2026-12-16 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | 48 | ⭐ 17,561 | 2026-08-02 | 2026-11-12 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 48 | ⭐ 25,484 | 2026-10-06 | 2026-12-15 |
 | [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | 43 | ⭐ 6,054 | 2026-08-07 | 2026-12-12 |
 | [wux1an/wxapkg](../repos/wux1an/wxapkg.md) | 41 | ⭐ 4,472 | 2026-08-01 | 2026-12-11 |
-| [hefengxian/my-ielts](../repos/hefengxian/my-ielts.md) | 39 | ⭐ 4,606 | 2026-08-19 | 2026-12-15 |
+| [hefengxian/my-ielts](../repos/hefengxian/my-ielts.md) | 40 | ⭐ 4,612 | 2026-08-19 | 2026-12-16 |
 
 ---
 
@@ -126,7 +123,7 @@
 - [ElemeFE/element](../repos/ElemeFE/element.md) - A Vue.js 2.0 UI Toolkit for Web
 - [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) - An Open Source YouTube app for privacy
 - [aniyomiorg/aniyomi-website](../repos/aniyomiorg/aniyomi-website.md) - website for aniyomi
-- [inovector/mixpost](../repos/inovector/mixpost.md) - 📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions,...
+- [inovector/mixpost](../repos/inovector/mixpost.md) - Open source, self-hosted social media management and scheduler. Publish to Facebook, X, Mastodon,...
 - [vbenjs/vue-vben-admin](../repos/vbenjs/vue-vben-admin.md) - A modern vue admin panel built with Vue3, Shadcn UI, Vite, TypeScript, and Monorepo. It&#39;s fast!
 - [RikkaApps/websites](../repos/RikkaApps/websites.md) - Websites for Rikka apps.
 - [FoggedLens/deflock](../repos/FoggedLens/deflock.md) - Crowdsourced tool for locating and reporting ALPRs
@@ -218,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.921Z*
+*Last updated: 2026-12-16T21:01:20.597Z*

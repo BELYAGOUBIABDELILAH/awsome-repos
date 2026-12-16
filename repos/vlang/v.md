@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | V |
 | **License** | MIT |
-| **Stars** | ⭐ 38,257 |
-| **Forks** | 🍴 2,373 |
-| **Trending Days** | 109 |
+| **Stars** | ⭐ 38,271 |
+| **Forks** | 🍴 2,383 |
+| **Trending Days** | 110 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 109
-- **Longest Streak**: 14 days
+- **Trending Days**: 110
+- **Longest Streak**: 15 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:27.633Z*  
-*Data from 109 trending reports*
+*Last updated: 2026-12-16T21:01:23.429Z*  
+*Data from 110 trending reports*

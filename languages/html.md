@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 136
+- **Total Repositories**: 137
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 70,340 | 2026-08-01 | 41 |
+| [deanpeters/Product-Manager-Skills](../repos/deanpeters/Product-Manager-Skills.md) | ⭐ 8,396 | 2026-08-01 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 15,967 | 2026-08-05 | 13 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 71,140 | 2026-08-01 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,619 | 2026-08-08 | 23 |
+| [kubernetes/website](../repos/kubernetes/website.md) | ⭐ 5,459 | 2026-08-03 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 77,069 | 2026-08-19 | 11 |
+| [Sjj1024/PakePlus](../repos/Sjj1024/PakePlus.md) | ⭐ 16,688 | 2026-08-07 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MengTo/threeui](../repos/MengTo/threeui.md) | ⭐ 7,783 | 2026-10-22 | 5 |
+| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,716 | 2026-08-08 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nautilus-os/GUST](../repos/nautilus-os/GUST.md) | ⭐ 169 | 2026-11-13 | 4 |
+| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,067 | 2026-08-12 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [chen-006/meow-ai-arena](../repos/chen-006/meow-ai-arena.md) | ⭐ 882 | 2026-12-07 | 3 |
+| [github/opensource.guide](../repos/github/opensource.guide.md) | ⭐ 15,870 | 2026-09-19 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 739 | 2026-12-10 | 2 |
+| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 1,005 | 2026-10-25 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [UnderleveledBuilder/awesome-short-drama-skills](../repos/UnderleveledBuilder/awesome-short-drama-skills.md) | ⭐ 3,494 | 2026-12-14 | 2 |
+| [Azure/Azure-Sentinel](../repos/Azure/Azure-Sentinel.md) | ⭐ 6,295 | 2026-11-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [istio/istio.io](../repos/istio/istio.io.md) | ⭐ 821 | 2026-12-15 | 1 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 79,405 | 2026-11-13 | 7 |
 
 
 ---
@@ -64,7 +64,7 @@
 | [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 47 | 2026-12-04 | Geometry Dash Webport. Play directly in your browser without installing the original game. Offlin... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,065 | 2026-12-06 | FOSSology is an open source license compliance software system and toolkit.  As a toolkit you can... |
+| [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,067 | 2026-12-06 | FOSSology is an open source license compliance software system and toolkit.  As a toolkit you can... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [chen-006/meow-ai-arena](../repos/chen-006/meow-ai-arena.md) | ⭐ 882 | 2026-12-07 | AI 算法对抗大赛 |
@@ -89,17 +89,17 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,373 | 2026-08-03 | 43 |
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,619 | 2026-08-08 | 23 |
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 78,982 | 2026-11-13 | 6 |
+| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,716 | 2026-08-08 | 24 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 79,405 | 2026-11-13 | 7 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 77,069 | 2026-08-19 | 11 |
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 70,340 | 2026-08-01 | 41 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 71,140 | 2026-08-01 | 42 |
 | [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,844 | 2026-08-01 | 12 |
 | [cathrynlavery/diagram-design](../repos/cathrynlavery/diagram-design.md) | ⭐ 43,224 | 2026-08-12 | 13 |
 | [QSCTech/zju-icicles](../repos/QSCTech/zju-icicles.md) | ⭐ 41,365 | 2026-09-03 | 5 |
 | [google/styleguide](../repos/google/styleguide.md) | ⭐ 39,722 | 2026-08-07 | 7 |
 | [fengdu78/Coursera-ML-AndrewNg-Notes](../repos/fengdu78/Coursera-ML-AndrewNg-Notes.md) | ⭐ 37,699 | 2026-09-06 | 1 |
 | [geekan/HowToLiveLonger](../repos/geekan/HowToLiveLonger.md) | ⭐ 36,035 | 2026-11-07 | 1 |
-| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,066 | 2026-08-12 | 3 |
+| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,067 | 2026-08-12 | 4 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | ⭐ 30,881 | 2026-08-04 | 20 |
 | [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,569 | 2026-08-19 | 16 |
 | [wilsonfreitas/awesome-quant](../repos/wilsonfreitas/awesome-quant.md) | ⭐ 30,478 | 2026-08-09 | 17 |
@@ -116,10 +116,10 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [ossu/computer-science](../repos/ossu/computer-science.md) | 43 | ⭐ 213,373 | 2026-08-03 | 2026-12-14 |
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 41 | ⭐ 70,340 | 2026-08-01 | 2026-12-15 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 42 | ⭐ 71,140 | 2026-08-01 | 2026-12-16 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 23 | ⭐ 145,619 | 2026-08-08 | 2026-12-15 |
+| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 24 | ⭐ 145,716 | 2026-08-08 | 2026-12-16 |
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 22 | ⭐ 6,341 | 2026-08-05 | 2026-12-11 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
 | [MengTo/Skills](../repos/MengTo/Skills.md) | 21 | ⭐ 10,282 | 2026-08-19 | 2026-12-12 |
@@ -130,6 +130,7 @@
 
 ## 📋 All HTML Repositories
 
+- [deanpeters/Product-Manager-Skills](../repos/deanpeters/Product-Manager-Skills.md) - Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex...
 - [uiverse-io/galaxy](../repos/uiverse-io/galaxy.md) - The largest Open-Source UI Library! Community-made and free to use. Made with either CSS or Tailw...
 - [cipher387/osint_stuff_tool_collection](../repos/cipher387/osint_stuff_tool_collection.md) - A collection of several hundred online tools for OSINT
 - [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) - :blue_book: Home Assistant User documentation
@@ -229,8 +230,7 @@
 - [gn-math/html](../repos/gn-math/html.md) - used for statistics https:&#x2F;&#x2F;data.jsdelivr.com&#x2F;v1&#x2F;stats&#x2F;packages&#x2F;gh&#x2F;gn-math&#x2F;html@main&#x2F;files?period...
 - [pedrohcgs/claude-code-my-workflow](../repos/pedrohcgs/claude-code-my-workflow.md) - A ready-to-fork Claude Code template for academics using LaTeX&#x2F;Beamer + R. Multi-agent review, qu...
 - [alchaincyf/darwin-skill](../repos/alchaincyf/darwin-skill.md) - 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimizati...
-- [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) - Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 &#x2F; App 原型 &#x2F; 可编辑 PPTX &#x2F; 动画 &#x2F; 信息图 · 六个候选挑三个方向 · 84 种带样...
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.858Z*
+*Last updated: 2026-12-16T21:01:20.466Z*

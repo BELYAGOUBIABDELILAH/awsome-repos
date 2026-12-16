@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 39,871 |
-| **Forks** | 🍴 11,039 |
-| **Trending Days** | 34 |
+| **Stars** | ⭐ 39,886 |
+| **Forks** | 🍴 11,040 |
+| **Trending Days** | 35 |
 | **Peak Rank** | #13 |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 16, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #13
-- **Trending Days**: 34
+- **Trending Days**: 35
 - **Longest Streak**: 4 days
 
 ---
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:28.050Z*  
-*Data from 34 trending reports*
+*Last updated: 2026-12-16T21:01:24.061Z*  
+*Data from 35 trending reports*

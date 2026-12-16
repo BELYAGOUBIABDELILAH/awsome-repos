@@ -16,22 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gravitee-io/issues](../repos/gravitee-io/issues.md) | ⭐ 69 | 2026-08-01 | 25 |
+| [gravitee-io/issues](../repos/gravitee-io/issues.md) | ⭐ 69 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,977 | 2026-08-01 | 109 |
+| [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,398 | 2026-08-02 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,396 | 2026-08-02 | 75 |
+| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | ⭐ 3,554 | 2026-08-02 | 63 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | ⭐ 3,553 | 2026-08-02 | 62 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,938 | 2026-08-03 | 59 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,507 | 2026-09-13 | 45 |
+| [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,938 | 2026-08-03 | 60 |
 
 
 ---
@@ -48,17 +42,17 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,977 | 2026-08-01 | 109 |
-| [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,396 | 2026-08-02 | 75 |
+| [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,398 | 2026-08-02 | 76 |
 | [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,507 | 2026-09-13 | 45 |
 | [ben-manes/gradle-versions-plugin](../repos/ben-manes/gradle-versions-plugin.md) | ⭐ 4,078 | 2026-08-10 | 1 |
-| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | ⭐ 3,553 | 2026-08-02 | 62 |
-| [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,938 | 2026-08-03 | 59 |
+| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | ⭐ 3,554 | 2026-08-02 | 63 |
+| [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,938 | 2026-08-03 | 60 |
 | [jenkinsci/job-dsl-plugin](../repos/jenkinsci/job-dsl-plugin.md) | ⭐ 1,922 | 2026-11-02 | 6 |
 | [openboxes/openboxes](../repos/openboxes/openboxes.md) | ⭐ 923 | 2026-08-01 | 12 |
 | [apache/bigtop](../repos/apache/bigtop.md) | ⭐ 684 | 2026-10-03 | 33 |
 | [NationalSecurityAgency/skills-service](../repos/NationalSecurityAgency/skills-service.md) | ⭐ 682 | 2026-08-27 | 2 |
 | [okta/okta-jwt-verifier-java](../repos/okta/okta-jwt-verifier-java.md) | ⭐ 96 | 2026-08-06 | 1 |
-| [gravitee-io/issues](../repos/gravitee-io/issues.md) | ⭐ 69 | 2026-08-01 | 25 |
+| [gravitee-io/issues](../repos/gravitee-io/issues.md) | ⭐ 69 | 2026-08-01 | 26 |
 | [AllTheMods/ATM-11](../repos/AllTheMods/ATM-11.md) | ⭐ 65 | 2026-11-09 | 2 |
 | [openshift-eng/aos-cd-jobs](../repos/openshift-eng/aos-cd-jobs.md) | ⭐ 50 | 2026-10-11 | 3 |
 | [Percona-Lab/jenkins-pipelines](../repos/Percona-Lab/jenkins-pipelines.md) | ⭐ 27 | 2026-09-25 | 2 |
@@ -70,12 +64,12 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [gradle/gradle](../repos/gradle/gradle.md) | 109 | ⭐ 18,977 | 2026-08-01 | 2026-12-15 |
-| [rundeck/rundeck](../repos/rundeck/rundeck.md) | 75 | ⭐ 6,396 | 2026-08-02 | 2026-12-15 |
-| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | 62 | ⭐ 3,553 | 2026-08-02 | 2026-12-15 |
-| [apache/grails-core](../repos/apache/grails-core.md) | 59 | ⭐ 2,938 | 2026-08-03 | 2026-12-15 |
+| [rundeck/rundeck](../repos/rundeck/rundeck.md) | 76 | ⭐ 6,398 | 2026-08-02 | 2026-12-16 |
+| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | 63 | ⭐ 3,554 | 2026-08-02 | 2026-12-16 |
+| [apache/grails-core](../repos/apache/grails-core.md) | 60 | ⭐ 2,938 | 2026-08-03 | 2026-12-16 |
 | [apache/groovy](../repos/apache/groovy.md) | 45 | ⭐ 5,507 | 2026-09-13 | 2026-12-15 |
 | [apache/bigtop](../repos/apache/bigtop.md) | 33 | ⭐ 684 | 2026-10-03 | 2026-12-14 |
-| [gravitee-io/issues](../repos/gravitee-io/issues.md) | 25 | ⭐ 69 | 2026-08-01 | 2026-12-15 |
+| [gravitee-io/issues](../repos/gravitee-io/issues.md) | 26 | ⭐ 69 | 2026-08-01 | 2026-12-16 |
 | [openboxes/openboxes](../repos/openboxes/openboxes.md) | 12 | ⭐ 923 | 2026-08-01 | 2026-11-10 |
 | [jenkinsci/job-dsl-plugin](../repos/jenkinsci/job-dsl-plugin.md) | 6 | ⭐ 1,922 | 2026-11-02 | 2026-12-14 |
 | [openshift-eng/aos-cd-jobs](../repos/openshift-eng/aos-cd-jobs.md) | 3 | ⭐ 50 | 2026-10-11 | 2026-10-17 |
@@ -102,4 +96,4 @@
 
 ---
 
-*Last updated: 2026-12-15T21:01:25.855Z*
+*Last updated: 2026-12-16T21:01:20.462Z*
