@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | MIT |
-| **Stars** | ⭐ 276 |
-| **Forks** | 🍴 200 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 316 |
+| **Forks** | 🍴 211 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 5, 2026 |
-| **Last Seen** | Nov 12, 2026 |
+| **Last Seen** | Dec 17, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Shell or git*
+*Similar: Check repositories in Shell or beginner*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`git`](../../topics/git.md) [`skills-course`](../../topics/skills-course.md) [`skills-exercise`](../../topics/skills-exercise.md) 
+[`beginner`](../../topics/beginner.md) [`git`](../../topics/git.md) [`skills-course`](../../topics/skills-course.md) [`skills-exercise`](../../topics/skills-exercise.md) 
 
 ### Curated Categories
 `Systems Programming` `Education &amp; Learning` 
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 276+ stars, strong contributor base |
+| **Community** | Very Active | 316+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Inactive | No recent updates |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-16T21:01:26.205Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-17T21:01:14.658Z*  
+*Data from 3 trending reports*

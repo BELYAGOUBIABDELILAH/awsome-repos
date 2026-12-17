@@ -7,7 +7,7 @@
 ## All Time
 
 **Period**: Beginning to Present  
-**Gems Found**: 1153
+**Gems Found**: 1157
 
 ---
 
@@ -151,27 +151,7 @@
 
 ---
 
-### 8. [ArnasDon&#x2F;wacrm](../../repos/ArnasDon/wacrm.md)
-
-**Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,388 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Aug 28, 2026 |
-
-**Why it's a gem**: High growth velocity (+283 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/ArnasDon/wacrm.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ArnasDon&#x2F;wacrm)
-
----
-
-### 9. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
+### 8. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
 
 **Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud &amp; ownCloud. Local and cloud models side by side.**
 
@@ -191,7 +171,7 @@
 
 ---
 
-### 10. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
+### 9. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
 
 **An an app that installs Sidestore on iOS 27, fully on-device **
 
@@ -211,7 +191,7 @@
 
 ---
 
-### 11. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
+### 10. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
 
 **⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.**
 
@@ -231,7 +211,7 @@
 
 ---
 
-### 12. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
+### 11. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
 
 **A high-performance inference engine for AI models**
 
@@ -251,7 +231,7 @@
 
 ---
 
-### 13. [incoai&#x2F;splash](../../repos/incoai/splash.md)
+### 12. [incoai&#x2F;splash](../../repos/incoai/splash.md)
 
 **A local inference engine for Apple silicon, built around the model.**
 
@@ -271,7 +251,7 @@
 
 ---
 
-### 14. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
+### 13. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
 
 **Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
 
@@ -291,7 +271,7 @@
 
 ---
 
-### 15. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
+### 14. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
 
 **The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0&#x2F;query. Public beta.**
 
@@ -311,7 +291,7 @@
 
 ---
 
-### 16. [PrismML-Eng&#x2F;Bonsai-demo](../../repos/PrismML-Eng/Bonsai-demo.md)
+### 15. [PrismML-Eng&#x2F;Bonsai-demo](../../repos/PrismML-Eng/Bonsai-demo.md)
 
 **Bonsai Demo**
 
@@ -328,6 +308,26 @@
 **Best for**: 
 
 [View Passport](../../repos/PrismML-Eng/Bonsai-demo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;PrismML-Eng&#x2F;Bonsai-demo)
+
+---
+
+### 16. [ArnasDon&#x2F;wacrm](../../repos/ArnasDon/wacrm.md)
+
+**Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,388 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 94/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Aug 28, 2026 |
+
+**Why it's a gem**: High growth velocity (+283 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/ArnasDon/wacrm.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ArnasDon&#x2F;wacrm)
 
 ---
 
@@ -431,27 +431,7 @@
 
 ---
 
-### 22. [datazip-inc&#x2F;olake-go](../../repos/datazip-inc/olake-go.md)
-
-**OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc&#x2F;olake. Table maintenance lives in datazip-inc&#x2F;olake-fusion.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,575 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 93/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Nov 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/datazip-inc/olake-go.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;datazip-inc&#x2F;olake-go)
-
----
-
-### 23. [HelixDB&#x2F;helix-foundry](../../repos/HelixDB/helix-foundry.md)
+### 22. [HelixDB&#x2F;helix-foundry](../../repos/HelixDB/helix-foundry.md)
 
 **Connect your company&#39;s data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.**
 
@@ -471,7 +451,7 @@
 
 ---
 
-### 24. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
+### 23. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
 
 **A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X&#x2F;Twitter account.**
 
@@ -491,27 +471,7 @@
 
 ---
 
-### 25. [bookorbit&#x2F;bookorbit](../../repos/bookorbit/bookorbit.md)
-
-**BookOrbit: Your Reading Space**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 8,015 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Aug 20, 2026 |
-
-**Why it's a gem**: High growth velocity (+164 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/bookorbit/bookorbit.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;bookorbit&#x2F;bookorbit)
-
----
-
-### 26. [PCL-Community&#x2F;PCL-CE](../../repos/PCL-Community/PCL-CE.md)
+### 24. [PCL-Community&#x2F;PCL-CE](../../repos/PCL-Community/PCL-CE.md)
 
 **PCL 社区版 由社区开发者维护与管理**
 
@@ -531,7 +491,7 @@
 
 ---
 
-### 27. [harry0703&#x2F;MangoDisk](../../repos/harry0703/MangoDisk.md)
+### 25. [harry0703&#x2F;MangoDisk](../../repos/harry0703/MangoDisk.md)
 
 **Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.**
 
@@ -551,7 +511,7 @@
 
 ---
 
-### 28. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
+### 26. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
 
 **Object-storage native graph database with branching and typed ontology**
 
@@ -571,7 +531,7 @@
 
 ---
 
-### 29. [realidkroo&#x2F;Mochy-Music](../../repos/realidkroo/Mochy-Music.md)
+### 27. [realidkroo&#x2F;Mochy-Music](../../repos/realidkroo/Mochy-Music.md)
 
 **A modern, cool, sleek music player. made with &lt;3**
 
@@ -591,23 +551,63 @@
 
 ---
 
-### 30. [Tencent&#x2F;LoopForge](../../repos/Tencent/LoopForge.md)
+### 28. [NVIDIA&#x2F;SkillEvaluator](../../repos/NVIDIA/SkillEvaluator.md)
 
-**Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.**
+**Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6,254 |
-| 💻 **Language** | Go |
+| ⭐ **Stars** | 3,655 |
+| 💻 **Language** | Python |
 | 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 22 |
-| 📅 **First Seen** | Nov 11, 2026 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Nov 12, 2026 |
 
-**Why it's a gem**: High growth velocity (+356 stars&#x2F;day) • Trending 22 times • Very active development • Strong community engagement
+**Why it's a gem**: High growth velocity (+697 stars&#x2F;day) • Trending 6 times • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/Tencent/LoopForge.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Tencent&#x2F;LoopForge)
+[View Passport](../../repos/NVIDIA/SkillEvaluator.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;NVIDIA&#x2F;SkillEvaluator)
+
+---
+
+### 29. [ravindu644&#x2F;Droidspaces-OSS](../../repos/ravindu644/Droidspaces-OSS.md)
+
+**A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 3,707 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 92/100 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Nov 18, 2026 |
+
+**Why it's a gem**: High growth velocity (+102 stars&#x2F;day) • Trending 4 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/ravindu644/Droidspaces-OSS.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ravindu644&#x2F;Droidspaces-OSS)
+
+---
+
+### 30. [datazip-inc&#x2F;olake-go](../../repos/datazip-inc/olake-go.md)
+
+**OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc&#x2F;olake. Table maintenance lives in datazip-inc&#x2F;olake-fusion.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,575 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 92/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Nov 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/datazip-inc/olake-go.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;datazip-inc&#x2F;olake-go)
 
 ---
 
@@ -627,5 +627,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-16T21:01:28.572Z*  
+*Generated: 2026-12-17T21:01:17.101Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

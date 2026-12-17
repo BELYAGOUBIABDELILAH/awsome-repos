@@ -1,6 +1,6 @@
 # Zaneris&#x2F;passenger
 
-> An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+> A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;Zaneris&#x2F;passenger) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | MIT |
-| **Stars** | ⭐ 1,833 |
-| **Forks** | 🍴 133 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 2,137 |
+| **Forks** | 🍴 150 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #7 |
 
 | **First Seen** | Dec 16, 2026 |
-| **Last Seen** | Dec 16, 2026 |
+| **Last Seen** | Dec 17, 2026 |
 
 
 ---
@@ -43,12 +43,13 @@
 
 ## Trending Timeline
 
+**Dec 17, 2026** — Rank #9 (+388 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #7
-- **Trending Days**: 1
-- **Longest Streak**: 1 days
+- **Trending Days**: 2
+- **Longest Streak**: 2 days
 
 ---
 
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 40&#x2F;100
 - **Historical Rank**: Top 10 (Peak: #7)
 
 
 ---
 
-*Last updated: 2026-12-16T21:01:28.193Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-17T21:01:16.693Z*  
+*Data from 2 trending reports*

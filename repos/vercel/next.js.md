@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | JavaScript |
 | **License** | MIT |
-| **Stars** | ⭐ 143,756 |
-| **Forks** | 🍴 32,817 |
-| **Trending Days** | 15 |
+| **Stars** | ⭐ 144,071 |
+| **Forks** | 🍴 32,180 |
+| **Trending Days** | 16 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Jul 30, 2026 |
-| **Last Seen** | Nov 18, 2026 |
+| **Last Seen** | Dec 17, 2026 |
 
 
 ---
@@ -51,7 +51,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 15
+- **Trending Days**: 16
 - **Longest Streak**: 3 days
 
 ---
@@ -74,9 +74,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 143,756+ stars, strong contributor base |
+| **Community** | Very Active | 144,071+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:22.937Z*  
-*Data from 15 trending reports*
+*Last updated: 2026-12-17T21:01:11.254Z*  
+*Data from 16 trending reports*

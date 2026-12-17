@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 371
+- **Total Repositories**: 375
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-11-07
+- **Last Updated**: 2026-12-17
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [promptfoo/promptfoo](../repos/promptfoo/promptfoo.md) | ⭐ 28,512 | 2026-08-06 | 3 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 109,574 | 2026-08-08 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 108,387 | 2026-08-08 | 27 |
+| [yikart/AiToEarn](../repos/yikart/AiToEarn.md) | ⭐ 29,867 | 2026-08-09 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elastic/kibana](../repos/elastic/kibana.md) | ⭐ 21,430 | 2026-08-15 | 3 |
+| [cloudflare/cloudflare-os](../repos/cloudflare/cloudflare-os.md) | ⭐ 12,083 | 2026-08-25 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [motiondivision/motion](../repos/motiondivision/motion.md) | ⭐ 36,757 | 2026-11-15 | 3 |
+| [mastra-ai/mastra](../repos/mastra-ai/mastra.md) | ⭐ 30,253 | 2026-08-25 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [motion-canvas/motion-canvas](../repos/motion-canvas/motion-canvas.md) | ⭐ 21,219 | 2026-11-15 | 4 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 502,827 | 2026-10-06 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [twobirdsfly/Hentai-Park](../repos/twobirdsfly/Hentai-Park.md) | ⭐ 18,546 | 2026-12-12 | 5 |
+| [elder-plinius/T3MP3ST](../repos/elder-plinius/T3MP3ST.md) | ⭐ 7,380 | 2026-11-06 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [konvajs/konva](../repos/konvajs/konva.md) | ⭐ 15,293 | 2026-12-15 | 2 |
+| [Expensify/App](../repos/Expensify/App.md) | ⭐ 5,138 | 2026-12-17 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jitsi/jitsi-meet](../repos/jitsi/jitsi-meet.md) | ⭐ 30,439 | 2026-12-16 | 1 |
+| [sun168567/cc-desk-tunnel](../repos/sun168567/cc-desk-tunnel.md) | ⭐ 1,789 | 2026-12-17 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ionic-team/ionic-framework](../repos/ionic-team/ionic-framework.md) | ⭐ 52,816 | 2026-12-16 | 1 |
+| [ui-layouts/uilayouts](../repos/ui-layouts/uilayouts.md) | ⭐ 3,955 | 2026-12-17 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sqfcyily/deva](../repos/sqfcyily/deva.md) | ⭐ 2,353 | 2026-12-16 | 1 |
+| [truefoundry/trueforge](../repos/truefoundry/trueforge.md) | ⭐ 7,231 | 2026-12-17 | 1 |
 
 
 ---
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 440,692 | 2026-10-06 | 11 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 502,827 | 2026-10-06 | 12 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | 2026-08-07 | 22 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
@@ -103,7 +103,7 @@
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 121,444 | 2026-08-17 | 6 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 108,387 | 2026-08-08 | 27 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 109,574 | 2026-08-08 | 28 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,442 | 2026-08-04 | 9 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | 2026-10-15 | 2 |
@@ -118,7 +118,7 @@
 | [cursor/plugins](../repos/cursor/plugins.md) | 44 | ⭐ 25,278 | 2026-08-01 | 2026-12-15 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 31 | ⭐ 175,597 | 2026-08-11 | 2026-12-11 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 27 | ⭐ 108,387 | 2026-08-08 | 2026-12-16 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 28 | ⭐ 109,574 | 2026-08-08 | 2026-12-17 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.578Z*
+*Last updated: 2026-12-17T21:01:08.838Z*

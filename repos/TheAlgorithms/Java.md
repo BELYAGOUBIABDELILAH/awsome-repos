@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | MIT |
-| **Stars** | ⭐ 67,448 |
-| **Forks** | 🍴 21,559 |
-| **Trending Days** | 16 |
+| **Stars** | ⭐ 67,549 |
+| **Forks** | 🍴 21,564 |
+| **Trending Days** | 17 |
 | **Peak Rank** | #10 |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 17, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #10
-- **Trending Days**: 16
+- **Trending Days**: 17
 - **Longest Streak**: 4 days
 
 ---
@@ -71,9 +71,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Good | Well-maintained documentation |
-| **Community** | Very Active | 67,448+ stars, strong contributor base |
+| **Community** | Very Active | 67,549+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:24.040Z*  
-*Data from 16 trending reports*
+*Last updated: 2026-12-17T21:01:12.426Z*  
+*Data from 17 trending reports*

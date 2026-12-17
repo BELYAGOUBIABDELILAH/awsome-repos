@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [deanpeters/Product-Manager-Skills](../repos/deanpeters/Product-Manager-Skills.md) | ⭐ 8,396 | 2026-08-01 | 12 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 72,367 | 2026-08-01 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 71,140 | 2026-08-01 | 42 |
+| [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 24,528 | 2026-08-01 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kubernetes/website](../repos/kubernetes/website.md) | ⭐ 5,459 | 2026-08-03 | 6 |
+| [cotes2020/jekyll-theme-chirpy](../repos/cotes2020/jekyll-theme-chirpy.md) | ⭐ 10,351 | 2026-08-05 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sjj1024/PakePlus](../repos/Sjj1024/PakePlus.md) | ⭐ 16,688 | 2026-08-07 | 13 |
+| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,844 | 2026-08-08 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,716 | 2026-08-08 | 24 |
+| [Guyungy/damaihelper](../repos/Guyungy/damaihelper.md) | ⭐ 6,198 | 2026-09-09 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,067 | 2026-08-12 | 4 |
+| [tegal1337/CiLocks](../repos/tegal1337/CiLocks.md) | ⭐ 3,480 | 2026-09-19 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [github/opensource.guide](../repos/github/opensource.guide.md) | ⭐ 15,870 | 2026-09-19 | 7 |
+| [Azure/Azure-Sentinel](../repos/Azure/Azure-Sentinel.md) | ⭐ 6,296 | 2026-11-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 1,005 | 2026-10-25 | 7 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 79,529 | 2026-11-13 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Azure/Azure-Sentinel](../repos/Azure/Azure-Sentinel.md) | ⭐ 6,295 | 2026-11-03 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 79,405 | 2026-11-13 | 7 |
+| [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 55 | 2026-12-04 | 5 |
 
 
 ---
@@ -61,7 +58,7 @@
 | [jasonku09/grill-with-ui](../repos/jasonku09/grill-with-ui.md) | ⭐ 546 | 2026-12-04 | Agent-agnostic skill: run a grilling design interview on a local browser page instead of the term... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 47 | 2026-12-04 | Geometry Dash Webport. Play directly in your browser without installing the original game. Offlin... |
+| [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 55 | 2026-12-04 | Geometry Dash Webport. Play directly in your browser without installing the original game. Offlin... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,067 | 2026-12-06 | FOSSology is an open source license compliance software system and toolkit.  As a toolkit you can... |
@@ -89,10 +86,10 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,373 | 2026-08-03 | 43 |
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,716 | 2026-08-08 | 24 |
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 79,405 | 2026-11-13 | 7 |
+| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,844 | 2026-08-08 | 25 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 79,529 | 2026-11-13 | 8 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 77,069 | 2026-08-19 | 11 |
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 71,140 | 2026-08-01 | 42 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 72,367 | 2026-08-01 | 43 |
 | [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,844 | 2026-08-01 | 12 |
 | [cathrynlavery/diagram-design](../repos/cathrynlavery/diagram-design.md) | ⭐ 43,224 | 2026-08-12 | 13 |
 | [QSCTech/zju-icicles](../repos/QSCTech/zju-icicles.md) | ⭐ 41,365 | 2026-09-03 | 5 |
@@ -106,7 +103,7 @@
 | [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) | ⭐ 27,955 | 2026-10-09 | 7 |
 | [Tencent/weui](../repos/Tencent/weui.md) | ⭐ 27,434 | 2026-09-25 | 1 |
 | [liguodongiot/llm-action](../repos/liguodongiot/llm-action.md) | ⭐ 24,907 | 2026-08-19 | 1 |
-| [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 23,781 | 2026-08-01 | 13 |
+| [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 24,528 | 2026-08-01 | 14 |
 | [google/fonts](../repos/google/fonts.md) | ⭐ 20,756 | 2026-08-03 | 9 |
 
 ---
@@ -115,11 +112,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 43 | ⭐ 72,367 | 2026-08-01 | 2026-12-17 |
 | [ossu/computer-science](../repos/ossu/computer-science.md) | 43 | ⭐ 213,373 | 2026-08-03 | 2026-12-14 |
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 42 | ⭐ 71,140 | 2026-08-01 | 2026-12-16 |
+| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 25 | ⭐ 145,844 | 2026-08-08 | 2026-12-17 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 24 | ⭐ 145,716 | 2026-08-08 | 2026-12-16 |
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 22 | ⭐ 6,341 | 2026-08-05 | 2026-12-11 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
 | [MengTo/Skills](../repos/MengTo/Skills.md) | 21 | ⭐ 10,282 | 2026-08-19 | 2026-12-12 |
@@ -233,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.466Z*
+*Last updated: 2026-12-17T21:01:08.760Z*

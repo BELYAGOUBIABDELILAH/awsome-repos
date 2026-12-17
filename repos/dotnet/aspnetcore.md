@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | MIT |
-| **Stars** | ⭐ 38,584 |
-| **Forks** | 🍴 11,284 |
-| **Trending Days** | 36 |
+| **Stars** | ⭐ 38,586 |
+| **Forks** | 🍴 10,901 |
+| **Trending Days** | 37 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 16, 2026 |
+| **Last Seen** | Dec 17, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 36
+- **Trending Days**: 37
 - **Longest Streak**: 6 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:23.125Z*  
-*Data from 36 trending reports*
+*Last updated: 2026-12-17T21:01:11.447Z*  
+*Data from 37 trending reports*

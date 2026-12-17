@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 83
+- **Total Repositories**: 84
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-03
 
@@ -16,16 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | ⭐ 1,442 | 2026-08-01 | 32 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,511 | 2026-08-01 | 72 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 70,811 | 2026-08-02 | 65 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [mingw-w64/mingw-w64.github.io](../repos/mingw-w64/mingw-w64.github.io.md) | ⭐ 1,064 | 2026-08-22 | 11 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [jxl-community/jxl-community.github.io](../repos/jxl-community/jxl-community.github.io.md) | ⭐ 37 | 2026-12-16 | 1 |
+| [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) | ⭐ 435 | 2026-12-17 | 1 |
 
 
 ---
@@ -41,6 +35,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [jxl-community/jxl-community.github.io](../repos/jxl-community/jxl-community.github.io.md) | ⭐ 37 | 2026-12-16 | JPEG XL community website |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) | ⭐ 435 | 2026-12-17 | Dark variant of Windows 10 theme |
 
 
 ---
@@ -76,7 +73,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 71 | ⭐ 1,510 | 2026-08-01 | 2026-12-15 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 72 | ⭐ 1,511 | 2026-08-01 | 2026-12-17 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 65 | ⭐ 70,811 | 2026-08-02 | 2026-12-16 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 51 | ⭐ 12,688 | 2026-08-10 | 2026-12-13 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
@@ -174,7 +171,8 @@
 - [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) - 
 - [Adapta-Projects/Adapta-Colorpack](../repos/Adapta-Projects/Adapta-Colorpack.md) - Modified version of Adapta Theme created by Adapta Project
 - [jxl-community/jxl-community.github.io](../repos/jxl-community/jxl-community.github.io.md) - JPEG XL community website
+- [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) - Dark variant of Windows 10 theme
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.423Z*
+*Last updated: 2026-12-17T21:01:08.717Z*

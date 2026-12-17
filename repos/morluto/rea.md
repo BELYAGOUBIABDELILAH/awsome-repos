@@ -1,6 +1,6 @@
 # morluto&#x2F;rea
 
-> Reverse engineer anything with agents, from app behavior down to native binaries.
+> Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https:&#x2F;&#x2F;discord.gg&#x2F;reatools
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;morluto&#x2F;rea) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 440,692 |
-| **Forks** | 🍴 109,051 |
-| **Trending Days** | 11 |
+| **Stars** | ⭐ 502,827 |
+| **Forks** | 🍴 120,387 |
+| **Trending Days** | 12 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Oct 6, 2026 |
-| **Last Seen** | Nov 7, 2026 |
+| **Last Seen** | Dec 17, 2026 |
 
 
 ---
@@ -55,7 +55,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 11
+- **Trending Days**: 12
 - **Longest Streak**: 6 days
 
 ---
@@ -78,9 +78,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 440,692+ stars, strong contributor base |
+| **Community** | Very Active | 502,827+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -99,5 +99,5 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:26.972Z*  
-*Data from 11 trending reports*
+*Last updated: 2026-12-17T21:01:15.435Z*  
+*Data from 12 trending reports*

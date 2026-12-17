@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 26,328 |
-| **Forks** | 🍴 4,262 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 29,867 |
+| **Forks** | 🍴 5,097 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Sep 22, 2026 |
+| **Last Seen** | Dec 17, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or auto-publish*
+*Similar: Check repositories in TypeScript or agent-skills*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 2 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`auto-publish`](../../topics/auto-publish.md) [`douyin`](../../topics/douyin.md) [`douyin-api`](../../topics/douyin-api.md) [`electron-app`](../../topics/electron-app.md) [`electron-react`](../../topics/electron-react.md) [`kuaishou`](../../topics/kuaishou.md) [`kwai`](../../topics/kwai.md) [`published`](../../topics/published.md) [`shipinhao`](../../topics/shipinhao.md) [`tool`](../../topics/tool.md) [`xiaohongshu`](../../topics/xiaohongshu.md) 
+[`agent-skills`](../../topics/agent-skills.md) [`auto-publish`](../../topics/auto-publish.md) [`codex-skills`](../../topics/codex-skills.md) [`douyin`](../../topics/douyin.md) [`douyin-api`](../../topics/douyin-api.md) [`dsh-plugin`](../../topics/dsh-plugin.md) [`electron-app`](../../topics/electron-app.md) [`electron-react`](../../topics/electron-react.md) [`kuaishou`](../../topics/kuaishou.md) [`kwai`](../../topics/kwai.md) [`mcp`](../../topics/mcp.md) [`mcp-server`](../../topics/mcp-server.md) [`published`](../../topics/published.md) [`shipinhao`](../../topics/shipinhao.md) [`tool`](../../topics/tool.md) [`xiaohongshu`](../../topics/xiaohongshu.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Web Development` `Backend Development` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 70&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-16T21:01:24.763Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-17T21:01:13.173Z*  
+*Data from 5 trending reports*

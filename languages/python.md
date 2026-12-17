@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 392
+- **Total Repositories**: 393
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,49 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jamwithai/production-agentic-rag-course](../repos/jamwithai/production-agentic-rag-course.md) | ⭐ 10,845 | 2026-08-03 | 3 |
+| [jamwithai/production-agentic-rag-course](../repos/jamwithai/production-agentic-rag-course.md) | ⭐ 11,140 | 2026-08-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-research/timesfm](../repos/google-research/timesfm.md) | ⭐ 36,450 | 2026-08-16 | 7 |
+| [MemPalace/mempalace](../repos/MemPalace/mempalace.md) | ⭐ 60,985 | 2026-08-25 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Zie619/n8n-workflows](../repos/Zie619/n8n-workflows.md) | ⭐ 57,554 | 2026-09-07 | 3 |
+| [google-gemini/gemini-skills](../repos/google-gemini/gemini-skills.md) | ⭐ 5,883 | 2026-09-12 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/knowledge-work-plugins](../repos/anthropics/knowledge-work-plugins.md) | ⭐ 38,307 | 2026-09-19 | 12 |
+| [anthropics/knowledge-work-plugins](../repos/anthropics/knowledge-work-plugins.md) | ⭐ 38,375 | 2026-09-19 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [odoo/odoo](../repos/odoo/odoo.md) | ⭐ 56,532 | 2026-10-16 | 17 |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 19,036 | 2026-12-06 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [beenuar/AiSOC](../repos/beenuar/AiSOC.md) | ⭐ 9,038 | 2026-10-28 | 5 |
+| [apache/superset](../repos/apache/superset.md) | ⭐ 76,005 | 2026-12-08 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 17,705 | 2026-12-06 | 8 |
+| [commaai/openpilot](../repos/commaai/openpilot.md) | ⭐ 65,227 | 2026-12-16 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/superset](../repos/apache/superset.md) | ⭐ 75,978 | 2026-12-08 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [wagtail/wagtail](../repos/wagtail/wagtail.md) | ⭐ 20,765 | 2026-12-16 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [commaai/openpilot](../repos/commaai/openpilot.md) | ⭐ 64,820 | 2026-12-16 | 1 |
+| [Wan-Video/Wan2.1](../repos/Wan-Video/Wan2.1.md) | ⭐ 17,720 | 2026-12-17 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [dograh-hq/dograh](../repos/dograh-hq/dograh.md) | ⭐ 6,180 | 2026-11-17 | Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  ... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [HKUDS/RAG-Anything](../repos/HKUDS/RAG-Anything.md) | ⭐ 24,593 | 2026-11-17 | &quot;RAG-Anything: All-in-One RAG Framework&quot; |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [3441293738/creatorhub](../repos/3441293738/creatorhub.md) | ⭐ 3,632 | 2026-11-17 | 多平台内容监控·采集·搬运 一个 Web 面板管起抖音 &#x2F; 小红书 &#x2F; 快手 &#x2F; 视频号 &#x2F; TikTok |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [pytorch/torchtitan](../repos/pytorch/torchtitan.md) | ⭐ 6,048 | 2026-11-19 | A PyTorch native platform for training generative AI models |
@@ -80,6 +65,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [CroqueMr/libreelec-CB1](../repos/CroqueMr/libreelec-CB1.md) | ⭐ 481 | 2026-11-26 | LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR&#x2F;HDR rendering and Blu-ray menus for Intel... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | An AI skill that provides design intelligence for building professional UI&#x2F;UX across multiple pla... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [1c7/chinese-independent-developer](../repos/1c7/chinese-independent-developer.md) | ⭐ 62,503 | 2026-12-04 | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [frappe/erpnext](../repos/frappe/erpnext.md) | ⭐ 41,877 | 2026-12-04 | Free and Open Source Enterprise Resource Planning (ERP) |
 
 
 ---
@@ -233,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.542Z*
+*Last updated: 2026-12-17T21:01:08.811Z*

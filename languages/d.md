@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 2
+- **Total Repositories**: 3
 - **First Seen**: 2026-08-09
 - **Last Updated**: 2026-12-06
 
@@ -14,15 +14,19 @@
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [vibe-d/vibe.d](../repos/vibe-d/vibe.d.md) | ⭐ 1,225 | 2026-12-17 | 1 |
 
-*No D repositories trending today*
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [vibe-d/vibe.d](../repos/vibe-d/vibe.d.md) | ⭐ 1,225 | 2026-12-17 | Official vibe.d development |
 
-*No new D repositories in the last 30 days*
 
 ---
 
@@ -32,6 +36,7 @@
 |------------|-------|------------|---------------|
 | [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | ⭐ 1,899 | 2026-11-14 | 18 |
 | [ldc-developers/ldc](../repos/ldc-developers/ldc.md) | ⭐ 1,384 | 2026-08-09 | 9 |
+| [vibe-d/vibe.d](../repos/vibe-d/vibe.d.md) | ⭐ 1,225 | 2026-12-17 | 1 |
 
 ---
 
@@ -41,6 +46,7 @@
 |------------|---------------|-------|------------|-----------|
 | [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | 18 | ⭐ 1,899 | 2026-11-14 | 2026-12-06 |
 | [ldc-developers/ldc](../repos/ldc-developers/ldc.md) | 9 | ⭐ 1,384 | 2026-08-09 | 2026-11-06 |
+| [vibe-d/vibe.d](../repos/vibe-d/vibe.d.md) | 1 | ⭐ 1,225 | 2026-12-17 | 2026-12-17 |
 
 ---
 
@@ -48,7 +54,8 @@
 
 - [ldc-developers/ldc](../repos/ldc-developers/ldc.md) - The LLVM-based D Compiler.
 - [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) - Inochi2D SDK - Bring your characters to life
+- [vibe-d/vibe.d](../repos/vibe-d/vibe.d.md) - Official vibe.d development
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.445Z*
+*Last updated: 2026-12-17T21:01:08.736Z*

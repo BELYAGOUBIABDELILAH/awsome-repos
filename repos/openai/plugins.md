@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | JavaScript |
 | **License** | Not specified |
-| **Stars** | ⭐ 9,960 |
-| **Forks** | 🍴 1,255 |
-| **Trending Days** | 15 |
+| **Stars** | ⭐ 11,114 |
+| **Forks** | 🍴 1,331 |
+| **Trending Days** | 16 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 27, 2026 |
-| **Last Seen** | Dec 16, 2026 |
+| **Last Seen** | Dec 17, 2026 |
 
 
 ---
@@ -47,11 +47,12 @@
 **Sep 9, 2026** — Rank #9 (+505 ⭐)  
 **Dec 15, 2026** — Rank #11 (+232 ⭐)  
 **Dec 16, 2026** — Rank #1 (+621 ⭐)  
+**Dec 17, 2026** — Rank #1 (+1238 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 15
+- **Trending Days**: 16
 - **Longest Streak**: 6 days
 
 ---
@@ -73,8 +74,8 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -95,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:25.854Z*  
-*Data from 15 trending reports*
+*Last updated: 2026-12-17T21:01:14.298Z*  
+*Data from 16 trending reports*

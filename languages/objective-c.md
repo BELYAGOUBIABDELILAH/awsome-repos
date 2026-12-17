@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,068 | 2026-08-01 | 42 |
+| [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) | ⭐ 28 | 2026-08-01 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/promises](../repos/google/promises.md) | ⭐ 3,829 | 2026-08-01 | 82 |
+| [google/promises](../repos/google/promises.md) | ⭐ 3,829 | 2026-08-01 | 83 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 82 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 83 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 83 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 84 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 82 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | 2026-08-01 | 70 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,609 | 2026-08-01 | 69 |
+| [amplitude/Amplitude-iOS](../repos/amplitude/Amplitude-iOS.md) | ⭐ 328 | 2026-08-02 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) | ⭐ 33,302 | 2026-08-02 | 8 |
+| [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,610 | 2026-08-04 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | ⭐ 679 | 2026-08-04 | 45 |
+| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | ⭐ 679 | 2026-08-04 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AzureAD/microsoft-authentication-library-common-for-objc](../repos/AzureAD/microsoft-authentication-library-common-for-objc.md) | ⭐ 66 | 2026-08-07 | 38 |
+| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | ⭐ 4,517 | 2026-08-05 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | ⭐ 2,052 | 2026-08-08 | 53 |
+| [AzureAD/microsoft-authentication-library-common-for-objc](../repos/AzureAD/microsoft-authentication-library-common-for-objc.md) | ⭐ 66 | 2026-08-07 | 39 |
 
 
 ---
@@ -72,11 +72,11 @@
 |------------|-------|------------|---------------|
 | [dcloudio/uni-app](../repos/dcloudio/uni-app.md) | ⭐ 41,600 | 2026-08-12 | 1 |
 | [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) | ⭐ 33,302 | 2026-08-02 | 8 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,609 | 2026-08-01 | 69 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | 2026-08-01 | 70 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,917 | 2026-08-02 | 50 |
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
 | [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,746 | 2026-12-13 | 3 |
-| [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,609 | 2026-08-04 | 56 |
+| [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,610 | 2026-08-04 | 57 |
 | [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,557 | 2026-08-04 | 26 |
 | [jdg/MBProgressHUD](../repos/jdg/MBProgressHUD.md) | ⭐ 15,889 | 2026-08-04 | 17 |
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
@@ -97,16 +97,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 83 | ⭐ 62 | 2026-08-01 | 2026-12-16 |
-| [google/promises](../repos/google/promises.md) | 82 | ⭐ 3,829 | 2026-08-01 | 2026-12-16 |
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 82 | ⭐ 136 | 2026-08-01 | 2026-12-16 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 84 | ⭐ 62 | 2026-08-01 | 2026-12-17 |
+| [google/promises](../repos/google/promises.md) | 83 | ⭐ 3,829 | 2026-08-01 | 2026-12-17 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 83 | ⭐ 136 | 2026-08-01 | 2026-12-17 |
 | [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 82 | ⭐ 293 | 2026-08-01 | 2026-12-16 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 69 | ⭐ 25,609 | 2026-08-01 | 2026-12-16 |
-| [realm/realm-swift](../repos/realm/realm-swift.md) | 56 | ⭐ 16,609 | 2026-08-04 | 2026-12-15 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 70 | ⭐ 25,610 | 2026-08-01 | 2026-12-17 |
+| [realm/realm-swift](../repos/realm/realm-swift.md) | 57 | ⭐ 16,610 | 2026-08-04 | 2026-12-17 |
 | [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 53 | ⭐ 2,052 | 2026-08-08 | 2026-12-16 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | 50 | ⭐ 22,917 | 2026-08-02 | 2026-12-14 |
-| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 46 | ⭐ 4,517 | 2026-08-05 | 2026-12-12 |
-| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 45 | ⭐ 679 | 2026-08-04 | 2026-12-16 |
+| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 47 | ⭐ 4,517 | 2026-08-05 | 2026-12-17 |
+| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 46 | ⭐ 679 | 2026-08-04 | 2026-12-17 |
 
 ---
 
@@ -215,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.522Z*
+*Last updated: 2026-12-17T21:01:08.797Z*

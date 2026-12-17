@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 6
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-16
+- **Last Updated**: 2026-12-17
 
 ---
 
@@ -16,7 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,361 | 2026-08-01 | 62 |
+| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,362 | 2026-08-01 | 63 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | ⭐ 3,168 | 2026-10-07 | 13 |
 
 
 ---
@@ -32,8 +35,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,361 | 2026-08-01 | 62 |
-| [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | ⭐ 3,161 | 2026-10-07 | 12 |
+| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,362 | 2026-08-01 | 63 |
+| [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | ⭐ 3,168 | 2026-10-07 | 13 |
 | [fsprojects/Paket](../repos/fsprojects/Paket.md) | ⭐ 2,095 | 2026-08-09 | 24 |
 | [fsprojects/FAKE](../repos/fsprojects/FAKE.md) | ⭐ 1,327 | 2026-10-26 | 2 |
 | [leafOfTree/WindowTabs](../repos/leafOfTree/WindowTabs.md) | ⭐ 1,034 | 2026-10-25 | 3 |
@@ -45,9 +48,9 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | 62 | ⭐ 4,361 | 2026-08-01 | 2026-12-16 |
+| [dotnet/fsharp](../repos/dotnet/fsharp.md) | 63 | ⭐ 4,362 | 2026-08-01 | 2026-12-17 |
 | [fsprojects/Paket](../repos/fsprojects/Paket.md) | 24 | ⭐ 2,095 | 2026-08-09 | 2026-12-10 |
-| [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | 12 | ⭐ 3,161 | 2026-10-07 | 2026-11-06 |
+| [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | 13 | ⭐ 3,168 | 2026-10-07 | 2026-12-17 |
 | [leafOfTree/WindowTabs](../repos/leafOfTree/WindowTabs.md) | 3 | ⭐ 1,034 | 2026-10-25 | 2026-11-09 |
 | [fsprojects/FAKE](../repos/fsprojects/FAKE.md) | 2 | ⭐ 1,327 | 2026-10-26 | 2026-11-16 |
 | [dotnet/performance](../repos/dotnet/performance.md) | 1 | ⭐ 771 | 2026-08-07 | 2026-08-07 |
@@ -65,4 +68,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.454Z*
+*Last updated: 2026-12-17T21:01:08.745Z*

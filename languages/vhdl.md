@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 2
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-16
+- **Last Updated**: 2026-12-17
 
 ---
 
@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,953 | 2026-08-01 | 50 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,953 | 2026-08-01 | 51 |
 
 
 ---
@@ -32,7 +32,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,953 | 2026-08-01 | 50 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,953 | 2026-08-01 | 51 |
 | [stnolting/neorv32](../repos/stnolting/neorv32.md) | ⭐ 2,294 | 2026-08-07 | 15 |
 
 ---
@@ -41,7 +41,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | 50 | ⭐ 2,953 | 2026-08-01 | 2026-12-16 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | 51 | ⭐ 2,953 | 2026-08-01 | 2026-12-17 |
 | [stnolting/neorv32](../repos/stnolting/neorv32.md) | 15 | ⭐ 2,294 | 2026-08-07 | 2026-10-13 |
 
 ---
@@ -53,4 +53,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.583Z*
+*Last updated: 2026-12-17T21:01:08.842Z*

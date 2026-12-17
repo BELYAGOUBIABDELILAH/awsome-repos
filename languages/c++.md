@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 334
+- **Total Repositories**: 335
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-18
 
@@ -16,34 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/googletest](../repos/google/googletest.md) | ⭐ 39,886 | 2026-08-04 | 35 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [react/react-native](../repos/react/react-native.md) | ⭐ 127,141 | 2026-08-04 | 8 |
+| [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | 2026-08-01 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,777 | 2026-08-05 | 9 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,935 | 2026-08-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [envoyproxy/envoy](../repos/envoyproxy/envoy.md) | ⭐ 29,392 | 2026-08-05 | 6 |
+| [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,507 | 2026-08-02 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/WSL](../repos/microsoft/WSL.md) | ⭐ 34,640 | 2026-08-08 | 14 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,578 | 2026-08-03 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,029 | 2026-08-19 | 17 |
+| [wazuh/wazuh](../repos/wazuh/wazuh.md) | ⭐ 18,285 | 2026-08-04 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vpinball/vpinball](../repos/vpinball/vpinball.md) | ⭐ 1,166 | 2026-12-15 | 2 |
+| [ai-dynamo/nixl](../repos/ai-dynamo/nixl.md) | ⭐ 1,419 | 2026-08-05 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,786 | 2026-08-05 | 10 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [envoyproxy/envoy](../repos/envoyproxy/envoy.md) | ⭐ 29,395 | 2026-08-05 | 7 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [google/leveldb](../repos/google/leveldb.md) | ⭐ 39,632 | 2026-08-07 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [clice-io/clice](../repos/clice-io/clice.md) | ⭐ 1,772 | 2026-11-17 | A C&#x2F;C++, Objective-C and CUDA language server built on Clang: crash-isolated worker processes, C+... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,962 | 2026-11-18 | A local inference engine for Apple silicon, built around the model. |
@@ -71,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [simplefoc/Arduino-FOC](../repos/simplefoc/Arduino-FOC.md) | ⭐ 3,209 | 2026-12-10 | Arduino FOC for BLDC and Stepper motors - Arduino Based Field Oriented Control Algorithm Library |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [LingCore/WinShun](../repos/LingCore/WinShun.md) | ⭐ 1,942 | 2026-12-10 | Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word&#x2F;Excel&#x2F;PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助... |
 
 
 ---
@@ -83,18 +92,18 @@
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,411 | 2026-08-01 | 44 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 127,141 | 2026-08-04 | 8 |
 | [electron/electron](../repos/electron/electron.md) | ⭐ 124,329 | 2026-08-01 | 8 |
-| [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 120,277 | 2026-08-01 | 14 |
+| [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | 2026-08-01 | 15 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,443 | 2026-08-08 | 20 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,226 | 2026-08-01 | 26 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 27 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,540 | 2026-08-03 | 18 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,578 | 2026-08-03 | 19 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
-| [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,497 | 2026-08-02 | 11 |
+| [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,507 | 2026-08-02 | 12 |
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,881 | 2026-11-15 | 3 |
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,029 | 2026-08-19 | 17 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
@@ -112,10 +121,10 @@
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 44 | ⭐ 138,411 | 2026-08-01 | 2026-12-09 |
 | [google/googletest](../repos/google/googletest.md) | 35 | ⭐ 39,886 | 2026-08-04 | 2026-12-16 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
-| [gabime/spdlog](../repos/gabime/spdlog.md) | 31 | ⭐ 29,923 | 2026-08-01 | 2026-12-15 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | 32 | ⭐ 29,935 | 2026-08-01 | 2026-12-17 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 26 | ⭐ 72,226 | 2026-08-01 | 2026-12-13 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 27 | ⭐ 72,244 | 2026-08-01 | 2026-12-17 |
 
 ---
 
@@ -224,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.420Z*
+*Last updated: 2026-12-17T21:01:08.714Z*

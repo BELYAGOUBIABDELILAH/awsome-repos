@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 259
+- **Total Repositories**: 262
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-16
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [php/php-src](../repos/php/php-src.md) | ⭐ 41,909 | 2026-08-01 | 31 |
+| [libuv/libuv](../repos/libuv/libuv.md) | ⭐ 27,387 | 2026-08-01 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,235 | 2026-08-03 | 10 |
+| [fluent/fluent-bit](../repos/fluent/fluent-bit.md) | ⭐ 8,253 | 2026-08-01 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [karpathy/llama2.c](../repos/karpathy/llama2.c.md) | ⭐ 20,568 | 2026-08-03 | 3 |
+| [php/php-src](../repos/php/php-src.md) | ⭐ 41,927 | 2026-08-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [systemd/systemd](../repos/systemd/systemd.md) | ⭐ 17,129 | 2026-08-03 | 12 |
+| [Mbed-TLS/mbedtls](../repos/Mbed-TLS/mbedtls.md) | ⭐ 7,126 | 2026-08-04 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mbed-TLS/mbedtls](../repos/Mbed-TLS/mbedtls.md) | ⭐ 7,125 | 2026-08-04 | 23 |
+| [radareorg/radare2](../repos/radareorg/radare2.md) | ⭐ 25,667 | 2026-08-05 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,368 | 2026-08-06 | 50 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,376 | 2026-08-06 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wolfSSL/wolfssl](../repos/wolfSSL/wolfssl.md) | ⭐ 3,016 | 2026-08-07 | 2 |
+| [tianocore/edk2](../repos/tianocore/edk2.md) | ⭐ 6,488 | 2026-08-08 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,302 | 2026-08-07 | 24 |
+| [eclipse-mosquitto/mosquitto](../repos/eclipse-mosquitto/mosquitto.md) | ⭐ 11,580 | 2026-08-14 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [coolsnowwolf/lede](../repos/coolsnowwolf/lede.md) | ⭐ 31,616 | 2026-08-16 | 4 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,973 | 2026-09-01 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ventoy/Ventoy](../repos/ventoy/Ventoy.md) | ⭐ 82,002 | 2026-08-24 | 8 |
+| [vanhauser-thc/thc-hydra](../repos/vanhauser-thc/thc-hydra.md) | ⭐ 12,684 | 2026-09-04 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [aircrack-ng/aircrack-ng](../repos/aircrack-ng/aircrack-ng.md) | ⭐ 7,928 | 2026-11-17 | WiFi security auditing tools suite |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 2,857 | 2026-11-19 | A free Windows-compatible Operating System |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [bmdhacks/malisx2](../repos/bmdhacks/malisx2.md) | ⭐ 288 | 2026-12-06 | Vulkan driver for Arm Mali v7, v9 and v11 on the stock kbase kernel driver, built for the ARMSX2 ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [LumaTeam/Luma3DS](../repos/LumaTeam/Luma3DS.md) | ⭐ 6,969 | 2026-12-07 | Nintendo 3DS &quot;Custom Firmware&quot; |
 
 
 ---
@@ -94,9 +94,9 @@
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 80,671 | 2026-08-02 | 22 |
 | [redis/redis](../repos/redis/redis.md) | ⭐ 78,057 | 2026-08-04 | 15 |
 | [git/git](../repos/git/git.md) | ⭐ 64,639 | 2026-08-05 | 11 |
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,806 | 2026-09-01 | 33 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,973 | 2026-09-01 | 34 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | ⭐ 49,861 | 2026-08-07 | 29 |
-| [php/php-src](../repos/php/php-src.md) | ⭐ 41,909 | 2026-08-01 | 31 |
+| [php/php-src](../repos/php/php-src.md) | ⭐ 41,927 | 2026-08-01 | 32 |
 | [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,613 | 2026-08-08 | 6 |
 | [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,488 | 2026-08-02 | 13 |
 | [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 36,710 | 2026-08-04 | 11 |
@@ -116,9 +116,9 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 | ⭐ 18,174 | 2026-08-01 | 2026-12-03 |
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 50 | ⭐ 17,368 | 2026-08-06 | 2026-12-16 |
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | 33 | ⭐ 56,806 | 2026-09-01 | 2026-12-16 |
-| [php/php-src](../repos/php/php-src.md) | 31 | ⭐ 41,909 | 2026-08-01 | 2026-12-16 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 51 | ⭐ 17,376 | 2026-08-06 | 2026-12-17 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | 34 | ⭐ 56,973 | 2026-09-01 | 2026-12-17 |
+| [php/php-src](../repos/php/php-src.md) | 32 | ⭐ 41,927 | 2026-08-01 | 2026-12-17 |
 | [madler/zlib](../repos/madler/zlib.md) | 31 | ⭐ 7,372 | 2026-08-07 | 2026-12-11 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | 29 | ⭐ 49,861 | 2026-08-07 | 2026-12-09 |
 | [pgvector/pgvector](../repos/pgvector/pgvector.md) | 29 | ⭐ 24,013 | 2026-08-12 | 2026-12-12 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.407Z*
+*Last updated: 2026-12-17T21:01:08.704Z*

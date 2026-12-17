@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Haskell |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 292 |
-| **Forks** | 🍴 179 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 297 |
+| **Forks** | 🍴 185 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Aug 23, 2026 |
+| **Last Seen** | Dec 17, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Haskell or ada*
+*Similar: Check repositories in Haskell or blockchain*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 2 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`ada`](../../topics/ada.md) [`blockchain`](../../topics/blockchain.md) [`cardano`](../../topics/cardano.md) [`cryptocurrency`](../../topics/cryptocurrency.md) 
+[`blockchain`](../../topics/blockchain.md) [`cardano`](../../topics/cardano.md) [`cryptocurrency`](../../topics/cryptocurrency.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Blockchain &amp; Web3` `Systems Programming` 
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 292+ stars, strong contributor base |
+| **Community** | Very Active | 297+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 80&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-16T21:01:23.682Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-17T21:01:12.050Z*  
+*Data from 6 trending reports*

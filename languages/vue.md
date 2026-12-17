@@ -16,34 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,551 | 2026-08-01 | 55 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,045 | 2026-08-01 | 26 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,947 | 2026-08-01 | 19 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,726 | 2026-08-01 | 57 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [aniyomiorg/aniyomi-website](../repos/aniyomiorg/aniyomi-website.md) | ⭐ 243 | 2026-08-01 | 17 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [inovector/mixpost](../repos/inovector/mixpost.md) | ⭐ 4,029 | 2026-08-01 | 26 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 489 | 2026-08-02 | 62 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,754 | 2026-08-02 | 26 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [cfw-guide/ios.cfw.guide](../repos/cfw-guide/ios.cfw.guide.md) | ⭐ 803 | 2026-08-02 | 8 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [HuLaSpark/HuLa](../repos/HuLaSpark/HuLa.md) | ⭐ 7,903 | 2026-08-08 | 38 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,742 | 2026-08-01 | 58 |
 
 
 ---
@@ -76,7 +49,7 @@
 | [requarks/wiki](../repos/requarks/wiki.md) | ⭐ 29,058 | 2026-08-01 | 36 |
 | [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,499 | 2026-10-06 | 49 |
 | [iview/iview](../repos/iview/iview.md) | ⭐ 23,729 | 2026-08-22 | 4 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,726 | 2026-08-01 | 57 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,742 | 2026-08-01 | 58 |
 | [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,754 | 2026-08-02 | 26 |
 | [zxwk1998/vue-admin-better](../repos/zxwk1998/vue-admin-better.md) | ⭐ 18,922 | 2026-08-07 | 3 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | ⭐ 17,561 | 2026-08-02 | 48 |
@@ -98,7 +71,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [RikkaApps/websites](../repos/RikkaApps/websites.md) | 62 | ⭐ 489 | 2026-08-02 | 2026-12-16 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 57 | ⭐ 22,726 | 2026-08-01 | 2026-12-16 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 58 | ⭐ 22,742 | 2026-08-01 | 2026-12-17 |
 | [frappe/helpdesk](../repos/frappe/helpdesk.md) | 55 | ⭐ 3,551 | 2026-08-01 | 2026-12-16 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | 54 | ⭐ 12,628 | 2026-08-04 | 2026-12-15 |
 | [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 53 | ⭐ 2,255 | 2026-08-02 | 2026-12-15 |
@@ -215,4 +188,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.597Z*
+*Last updated: 2026-12-17T21:01:08.853Z*

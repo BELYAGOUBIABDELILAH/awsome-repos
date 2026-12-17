@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:01:28.783Z",
+  "generated_at": "2026-12-17T21:01:17.321Z",
   "total_count": 100,
   "repositories": [
     {
@@ -14,22 +14,22 @@
     },
     {
       "rank": 2,
+      "full_name": "morluto/rea",
+      "owner": "morluto",
+      "name": "rea",
+      "stars": 502827,
+      "language": "TypeScript",
+      "first_seen": "2026-10-06",
+      "trending_days": 12
+    },
+    {
+      "rank": 3,
       "full_name": "public-apis/public-apis",
       "owner": "public-apis",
       "name": "public-apis",
       "stars": 495697,
       "language": "Python",
       "first_seen": "2026-08-01",
-      "trending_days": 11
-    },
-    {
-      "rank": 3,
-      "full_name": "morluto/rea",
-      "owner": "morluto",
-      "name": "rea",
-      "stars": 440692,
-      "language": "TypeScript",
-      "first_seen": "2026-10-06",
       "trending_days": 11
     },
     {
@@ -227,10 +227,10 @@
       "full_name": "flutter/flutter",
       "owner": "flutter",
       "name": "flutter",
-      "stars": 181640,
+      "stars": 181668,
       "language": "Dart",
       "first_seen": "2026-08-01",
-      "trending_days": 60
+      "trending_days": 61
     },
     {
       "rank": 24,
@@ -347,20 +347,20 @@
       "full_name": "ripienaar/free-for-dev",
       "owner": "ripienaar",
       "name": "free-for-dev",
-      "stars": 145716,
+      "stars": 145844,
       "language": "HTML",
       "first_seen": "2026-08-08",
-      "trending_days": 24
+      "trending_days": 25
     },
     {
       "rank": 36,
       "full_name": "vercel/next.js",
       "owner": "vercel",
       "name": "next.js",
-      "stars": 143756,
+      "stars": 144071,
       "language": "JavaScript",
       "first_seen": "2026-07-30",
-      "trending_days": 15
+      "trending_days": 16
     },
     {
       "rank": 37,
@@ -484,6 +484,16 @@
     },
     {
       "rank": 49,
+      "full_name": "addyosmani/agent-skills",
+      "owner": "addyosmani",
+      "name": "agent-skills",
+      "stars": 125476,
+      "language": "JavaScript",
+      "first_seen": "2026-08-05",
+      "trending_days": 46
+    },
+    {
+      "rank": 50,
       "full_name": "earendil-works/pi",
       "owner": "earendil-works",
       "name": "pi",
@@ -491,16 +501,6 @@
       "language": "TypeScript",
       "first_seen": "2026-08-07",
       "trending_days": 26
-    },
-    {
-      "rank": 50,
-      "full_name": "addyosmani/agent-skills",
-      "owner": "addyosmani",
-      "name": "agent-skills",
-      "stars": 125281,
-      "language": "JavaScript",
-      "first_seen": "2026-08-05",
-      "trending_days": 45
     },
     {
       "rank": 51,
@@ -527,13 +527,23 @@
       "full_name": "2dust/v2rayN",
       "owner": "2dust",
       "name": "v2rayN",
-      "stars": 122560,
+      "stars": 123066,
       "language": "C#",
       "first_seen": "2026-08-02",
-      "trending_days": 52
+      "trending_days": 53
     },
     {
       "rank": 54,
+      "full_name": "godotengine/godot",
+      "owner": "godotengine",
+      "name": "godot",
+      "stars": 122349,
+      "language": "C++",
+      "first_seen": "2026-08-01",
+      "trending_days": 15
+    },
+    {
+      "rank": 55,
       "full_name": "paperclipai/paperclip",
       "owner": "paperclipai",
       "name": "paperclip",
@@ -543,7 +553,7 @@
       "trending_days": 13
     },
     {
-      "rank": 55,
+      "rank": 56,
       "full_name": "rust-lang/rust",
       "owner": "rust-lang",
       "name": "rust",
@@ -553,7 +563,7 @@
       "trending_days": 18
     },
     {
-      "rank": 56,
+      "rank": 57,
       "full_name": "immich-app/immich",
       "owner": "immich-app",
       "name": "immich",
@@ -563,7 +573,7 @@
       "trending_days": 6
     },
     {
-      "rank": 57,
+      "rank": 58,
       "full_name": "browser-use/browser-use",
       "owner": "browser-use",
       "name": "browser-use",
@@ -571,16 +581,6 @@
       "language": "Python",
       "first_seen": "2026-08-20",
       "trending_days": 10
-    },
-    {
-      "rank": 58,
-      "full_name": "godotengine/godot",
-      "owner": "godotengine",
-      "name": "godot",
-      "stars": 120277,
-      "language": "C++",
-      "first_seen": "2026-08-01",
-      "trending_days": 14
     },
     {
       "rank": 59,
@@ -674,6 +674,16 @@
     },
     {
       "rank": 68,
+      "full_name": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "stars": 109574,
+      "language": "TypeScript",
+      "first_seen": "2026-08-08",
+      "trending_days": 28
+    },
+    {
+      "rank": 69,
       "full_name": "denoland/deno",
       "owner": "denoland",
       "name": "deno",
@@ -681,16 +691,6 @@
       "language": "Rust",
       "first_seen": "2026-07-30",
       "trending_days": 5
-    },
-    {
-      "rank": 69,
-      "full_name": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "stars": 108387,
-      "language": "TypeScript",
-      "first_seen": "2026-08-08",
-      "trending_days": 27
     },
     {
       "rank": 70,
@@ -877,10 +877,10 @@
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96375,
+      "stars": 96406,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 81
+      "trending_days": 82
     },
     {
       "rank": 89,

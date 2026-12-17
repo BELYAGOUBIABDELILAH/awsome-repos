@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,428 | 2026-08-01 | 30 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,775 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,572 | 2026-08-04 | 7 |
+| [komari-monitor/komari](../repos/komari-monitor/komari.md) | ⭐ 7,714 | 2026-08-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [moby/moby](../repos/moby/moby.md) | ⭐ 72,390 | 2026-08-04 | 10 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 36,433 | 2026-08-06 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [docker/compose](../repos/docker/compose.md) | ⭐ 39,280 | 2026-08-04 | 9 |
+| [gitleaks/gitleaks](../repos/gitleaks/gitleaks.md) | ⭐ 31,908 | 2026-08-11 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,600 | 2026-08-07 | 25 |
+| [kedacore/keda](../repos/kedacore/keda.md) | ⭐ 10,783 | 2026-08-14 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gitleaks/gitleaks](../repos/gitleaks/gitleaks.md) | ⭐ 31,867 | 2026-08-11 | 15 |
+| [argoproj/argo-workflows](../repos/argoproj/argo-workflows.md) | ⭐ 17,165 | 2026-08-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-telemetry/opentelemetry-collector](../repos/open-telemetry/opentelemetry-collector.md) | ⭐ 7,880 | 2026-08-22 | 6 |
+| [seaweedfs/seaweedfs](../repos/seaweedfs/seaweedfs.md) | ⭐ 36,638 | 2026-08-19 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-telemetry/opentelemetry-collector-contrib](../repos/open-telemetry/opentelemetry-collector-contrib.md) | ⭐ 5,106 | 2026-08-26 | 9 |
+| [open-telemetry/opentelemetry-collector-contrib](../repos/open-telemetry/opentelemetry-collector-contrib.md) | ⭐ 5,108 | 2026-08-26 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grafana/gcx](../repos/grafana/gcx.md) | ⭐ 869 | 2026-09-19 | 4 |
+| [temporalio/temporal](../repos/temporalio/temporal.md) | ⭐ 25,138 | 2026-08-26 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cockroachdb/cockroach](../repos/cockroachdb/cockroach.md) | ⭐ 32,675 | 2026-09-27 | 4 |
+| [skyhook-io/radar](../repos/skyhook-io/radar.md) | ⭐ 4,479 | 2026-09-22 | 4 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [basketikun/chatgpt2api](../repos/basketikun/chatgpt2api.md) | ⭐ 6,936 | 2026-11-17 | ChatGPT 官网接口纯协议逆向实现，Go 语言编写，高并发、低内存、高性能。指纹级请求还原，支持 GPT-Image-2.6 生图&#x2F;改图、GIF 动图、文本模型与语音合成&#x2F;转写，兼容 Ope... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [datazip-inc/olake-go](../repos/datazip-inc/olake-go.md) | ⭐ 2,575 | 2026-11-19 | OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sou... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [micro-editor/micro](../repos/micro-editor/micro.md) | ⭐ 30,111 | 2026-12-06 | A modern and intuitive terminal-based text editor |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [gotify/server](../repos/gotify/server.md) | ⭐ 16,525 | 2026-12-06 | A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek ... |
 
 
 ---
@@ -117,10 +117,10 @@
 |------------|---------------|-------|------------|-----------|
 | [multica-ai/multica](../repos/multica-ai/multica.md) | 47 | ⭐ 60,164 | 2026-08-01 | 2026-12-11 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 43 | ⭐ 9,070 | 2026-08-02 | 2026-12-15 |
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 35 | ⭐ 36,267 | 2026-08-06 | 2026-12-15 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 36 | ⭐ 36,433 | 2026-08-06 | 2026-12-17 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 32 | ⭐ 29,582 | 2026-08-04 | 2026-12-11 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 31 | ⭐ 40,775 | 2026-08-01 | 2026-12-17 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 30 | ⭐ 40,428 | 2026-08-01 | 2026-12-16 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 27 | ⭐ 59,070 | 2026-08-20 | 2026-12-09 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.460Z*
+*Last updated: 2026-12-17T21:01:08.751Z*

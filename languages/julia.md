@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 28
+- **Total Repositories**: 29
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-10-29
 
@@ -16,10 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 745 | 2026-08-01 | 82 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 745 | 2026-08-01 | 83 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,465 | 2026-08-02 | 43 |
+| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,466 | 2026-08-02 | 44 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [FermiQC/Fermi.jl](../repos/FermiQC/Fermi.jl.md) | ⭐ 168 | 2026-12-17 | 1 |
 
 
 ---
@@ -32,6 +35,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [JuliaGraphs/GraphNeuralNetworks.jl](../repos/JuliaGraphs/GraphNeuralNetworks.jl.md) | ⭐ 315 | 2026-12-07 | Graph Neural Networks in Julia |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [FermiQC/Fermi.jl](../repos/FermiQC/Fermi.jl.md) | ⭐ 168 | 2026-12-17 | Fermi quantum chemistry program |
 
 
 ---
@@ -44,10 +50,10 @@
 | [jump-dev/JuMP.jl](../repos/jump-dev/JuMP.jl.md) | ⭐ 2,462 | 2026-08-12 | 1 |
 | [TuringLang/Turing.jl](../repos/TuringLang/Turing.jl.md) | ⭐ 2,246 | 2026-08-12 | 1 |
 | [FluxML/Zygote.jl](../repos/FluxML/Zygote.jl.md) | ⭐ 1,568 | 2026-08-12 | 1 |
-| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,465 | 2026-08-02 | 43 |
+| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,466 | 2026-08-02 | 44 |
 | [JuliaGPU/CUDA.jl](../repos/JuliaGPU/CUDA.jl.md) | ⭐ 1,443 | 2026-08-12 | 2 |
 | [JuliaStats/Distributions.jl](../repos/JuliaStats/Distributions.jl.md) | ⭐ 1,196 | 2026-08-12 | 1 |
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 745 | 2026-08-01 | 82 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 745 | 2026-08-01 | 83 |
 | [trixi-framework/Trixi.jl](../repos/trixi-framework/Trixi.jl.md) | ⭐ 736 | 2026-08-07 | 3 |
 | [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 721 | 2026-08-12 | 1 |
 | [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 586 | 2026-09-09 | 2 |
@@ -57,9 +63,9 @@
 | [JuliaGraphs/GraphNeuralNetworks.jl](../repos/JuliaGraphs/GraphNeuralNetworks.jl.md) | ⭐ 315 | 2026-12-07 | 2 |
 | [FourierFlows/FourierFlows.jl](../repos/FourierFlows/FourierFlows.jl.md) | ⭐ 219 | 2026-11-11 | 2 |
 | [Evovest/EvoTrees.jl](../repos/Evovest/EvoTrees.jl.md) | ⭐ 200 | 2026-09-02 | 1 |
+| [FermiQC/Fermi.jl](../repos/FermiQC/Fermi.jl.md) | ⭐ 168 | 2026-12-17 | 1 |
 | [JuliaLLVM/LLVM.jl](../repos/JuliaLLVM/LLVM.jl.md) | ⭐ 145 | 2026-10-02 | 2 |
 | [JuliaPy/CondaPkg.jl](../repos/JuliaPy/CondaPkg.jl.md) | ⭐ 145 | 2026-12-06 | 1 |
-| [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | ⭐ 126 | 2026-08-01 | 14 |
 
 ---
 
@@ -67,8 +73,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 82 | ⭐ 745 | 2026-08-01 | 2026-12-16 |
-| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 43 | ⭐ 1,465 | 2026-08-02 | 2026-12-16 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 83 | ⭐ 745 | 2026-08-01 | 2026-12-17 |
+| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 44 | ⭐ 1,466 | 2026-08-02 | 2026-12-17 |
 | [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 18 | ⭐ 56 | 2026-11-09 | 2026-12-03 |
 | [CliMA/ClimaCoupler.jl](../repos/CliMA/ClimaCoupler.jl.md) | 15 | ⭐ 46 | 2026-08-02 | 2026-08-25 |
 | [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | 14 | ⭐ 126 | 2026-08-01 | 2026-09-12 |
@@ -110,7 +116,8 @@
 - [SciFracX/FractionalCalculus.jl](../repos/SciFracX/FractionalCalculus.jl.md) - FractionalCalculus.jl: A Julia package for high performance, comprehensive and high precision num...
 - [JuliaPy/CondaPkg.jl](../repos/JuliaPy/CondaPkg.jl.md) - Add Conda dependencies to your Julia project
 - [JuliaGraphs/GraphNeuralNetworks.jl](../repos/JuliaGraphs/GraphNeuralNetworks.jl.md) - Graph Neural Networks in Julia
+- [FermiQC/Fermi.jl](../repos/FermiQC/Fermi.jl.md) - Fermi quantum chemistry program
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.493Z*
+*Last updated: 2026-12-17T21:01:08.774Z*

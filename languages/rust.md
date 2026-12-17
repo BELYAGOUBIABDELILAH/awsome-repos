@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 261
+- **Total Repositories**: 264
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,25 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 33,563 | 2026-08-01 | 33 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 33,773 | 2026-08-01 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [surrealdb/surrealdb](../repos/surrealdb/surrealdb.md) | ⭐ 33,434 | 2026-08-09 | 5 |
+| [Automattic/harper](../repos/Automattic/harper.md) | ⭐ 18,471 | 2026-08-10 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | ⭐ 13,052 | 2026-08-26 | 21 |
+| [rust-unofficial/awesome-rust](../repos/rust-unofficial/awesome-rust.md) | ⭐ 61,571 | 2026-09-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [serde-rs/serde](../repos/serde-rs/serde.md) | ⭐ 11,160 | 2026-11-07 | 2 |
+| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 15,128 | 2026-12-12 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 14,746 | 2026-12-12 | 5 |
+| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 4,619 | 2026-12-16 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NextAgentX/qoder-trae-workbuddy-switch](../repos/NextAgentX/qoder-trae-workbuddy-switch.md) | ⭐ 644 | 2026-12-15 | 2 |
+| [degenview/degenview](../repos/degenview/degenview.md) | ⭐ 465 | 2026-12-17 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 4,446 | 2026-12-16 | 1 |
+| [storytold/pdfcraft](../repos/storytold/pdfcraft.md) | ⭐ 23,768 | 2026-12-17 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [FortoGraphy/prism-download-manager](../repos/FortoGraphy/prism-download-manager.md) | ⭐ 5,389 | 2026-12-17 | 1 |
 
 
 ---
@@ -70,7 +73,7 @@
 | [matthart1983/netwatch](../repos/matthart1983/netwatch.md) | ⭐ 4,127 | 2026-12-08 | Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built w... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 14,746 | 2026-12-12 | Minecraft 26.3 rewritten in Rust. |
+| [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 15,128 | 2026-12-12 | Minecraft 26.3 rewritten in Rust. |
 
 
 ---
@@ -93,7 +96,7 @@
 | [warpdotdev/warp](../repos/warpdotdev/warp.md) | ⭐ 66,260 | 2026-08-20 | 6 |
 | [alacritty/alacritty](../repos/alacritty/alacritty.md) | ⭐ 65,327 | 2026-08-11 | 1 |
 | [rust-lang/rustlings](../repos/rust-lang/rustlings.md) | ⭐ 64,099 | 2026-08-03 | 2 |
-| [rust-unofficial/awesome-rust](../repos/rust-unofficial/awesome-rust.md) | ⭐ 59,459 | 2026-09-03 | 3 |
+| [rust-unofficial/awesome-rust](../repos/rust-unofficial/awesome-rust.md) | ⭐ 61,571 | 2026-09-03 | 4 |
 | [aaif-goose/goose](../repos/aaif-goose/goose.md) | ⭐ 56,661 | 2026-08-19 | 8 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | ⭐ 55,508 | 2026-08-02 | 24 |
 | [astral-sh/ruff](../repos/astral-sh/ruff.md) | ⭐ 51,270 | 2026-08-12 | 8 |
@@ -106,7 +109,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | 33 | ⭐ 33,563 | 2026-08-01 | 2026-12-16 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | 34 | ⭐ 33,773 | 2026-08-01 | 2026-12-17 |
 | [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 30 | ⭐ 112,097 | 2026-08-05 | 2026-11-17 |
 | [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 27 | ⭐ 107,289 | 2026-08-09 | 2026-12-13 |
@@ -224,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.557Z*
+*Last updated: 2026-12-17T21:01:08.822Z*

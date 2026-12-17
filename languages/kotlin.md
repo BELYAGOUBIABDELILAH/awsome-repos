@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Fate-Grand-Automata/FGA](../repos/Fate-Grand-Automata/FGA.md) | ⭐ 2,500 | 2026-08-01 | 5 |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,280 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,750 | 2026-08-02 | 14 |
+| [breezy-weather/breezy-weather](../repos/breezy-weather/breezy-weather.md) | ⭐ 12,408 | 2026-08-02 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AAswordman/Operit](../repos/AAswordman/Operit.md) | ⭐ 10,235 | 2026-08-03 | 12 |
+| [android/skills](../repos/android/skills.md) | ⭐ 11,058 | 2026-08-07 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,805 | 2026-08-04 | 16 |
+| [Davidona/StreamVault-IPTV](../repos/Davidona/StreamVault-IPTV.md) | ⭐ 1,172 | 2026-08-12 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,613 | 2026-08-05 | 7 |
+| [shiaho777/web-to-app](../repos/shiaho777/web-to-app.md) | ⭐ 7,576 | 2026-08-16 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,804 | 2026-08-05 | 9 |
+| [d4rken-org/sdmaid-se](../repos/d4rken-org/sdmaid-se.md) | ⭐ 8,690 | 2026-08-28 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [android/skills](../repos/android/skills.md) | ⭐ 11,043 | 2026-08-07 | 12 |
+| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 1,436 | 2026-11-18 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | ⭐ 3,291 | 2026-08-09 | 23 |
+| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,741 | 2026-11-21 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yairm210/Unciv](../repos/yairm210/Unciv.md) | ⭐ 11,741 | 2026-08-10 | 14 |
+| [DataDog/dd-sdk-android](../repos/DataDog/dd-sdk-android.md) | ⭐ 230 | 2026-12-05 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [capcom6/android-sms-gateway](../repos/capcom6/android-sms-gateway.md) | ⭐ 6,130 | 2026-08-11 | 12 |
+| [Mangi-11/Eta](../repos/Mangi-11/Eta.md) | ⭐ 3,720 | 2026-12-08 | 4 |
 
 
 ---
@@ -52,19 +52,16 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [madkongo/CallVault](../repos/madkongo/CallVault.md) | ⭐ 328 | 2026-11-17 | FOSS call recorder for Android, no root or PC — records both sides of a call on its own over buil... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [ravindu644/Droidspaces-OSS](../repos/ravindu644/Droidspaces-OSS.md) | ⭐ 3,707 | 2026-11-18 | A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions nat... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 1,377 | 2026-11-18 | A free, open-source Android music app with no ads, synced lyrics, background playback, and custom... |
+| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 1,436 | 2026-11-18 | A free, open-source Android music app with no ads, synced lyrics, background playback, and custom... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,147 | 2026-11-19 | Unlock Google 11&#39;s Gemini &quot;Rambler&quot; Natural Voice Dictation &amp; AI Writing Tools on ANY Android pho... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,590 | 2026-11-21 | 安卓 TV 红果短剧客户端 |
+| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,741 | 2026-11-21 | 安卓 TV 红果短剧客户端 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,768 | 2026-12-04 | 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 11,600 | 2026-12-05 | Morphe app patcher for Android |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [DataDog/dd-sdk-android](../repos/DataDog/dd-sdk-android.md) | ⭐ 230 | 2026-12-05 | Datadog SDK for Android (Compatible with Kotlin and Java) |
 
 
 ---
@@ -97,7 +97,7 @@
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,795 | 2026-08-08 | 30 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,804 | 2026-08-05 | 9 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,523 | 2026-08-11 | 22 |
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 25,966 | 2026-08-01 | 21 |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,280 | 2026-08-01 | 22 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
 | [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,613 | 2026-08-05 | 7 |
 | [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,173 | 2026-08-02 | 6 |
@@ -122,9 +122,9 @@
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 25 | ⭐ 3,795 | 2026-08-02 | 2026-12-15 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 23 | ⭐ 3,291 | 2026-08-09 | 2026-12-16 |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | 22 | ⭐ 26,280 | 2026-08-01 | 2026-12-17 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 22 | ⭐ 29,523 | 2026-08-11 | 2026-12-12 |
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | 21 | ⭐ 25,966 | 2026-08-01 | 2026-12-06 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.499Z*
+*Last updated: 2026-12-17T21:01:08.780Z*

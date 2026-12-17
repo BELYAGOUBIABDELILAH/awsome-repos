@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 213
+- **Total Repositories**: 216
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,34 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 125,281 | 2026-08-05 | 45 |
+| [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 144,071 | 2026-07-30 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/plugins](../repos/openai/plugins.md) | ⭐ 9,960 | 2026-08-27 | 15 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 125,476 | 2026-08-05 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [maboloshi/github-chinese](../repos/maboloshi/github-chinese.md) | ⭐ 41,067 | 2026-10-25 | 2 |
+| [FB208/OpenBidKit_Yibiao](../repos/FB208/OpenBidKit_Yibiao.md) | ⭐ 3,523 | 2026-08-25 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mattdesl/gifenc](../repos/mattdesl/gifenc.md) | ⭐ 579 | 2026-12-16 | 1 |
+| [poteto/hiring-without-whiteboards](../repos/poteto/hiring-without-whiteboards.md) | ⭐ 54,362 | 2026-08-26 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DefiLlama/DefiLlama-Adapters](../repos/DefiLlama/DefiLlama-Adapters.md) | ⭐ 1,285 | 2026-12-16 | 1 |
+| [openai/plugins](../repos/openai/plugins.md) | ⭐ 11,114 | 2026-08-27 | 16 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [PenglongHuang/chinese-novelist-skill](../repos/PenglongHuang/chinese-novelist-skill.md) | ⭐ 6,484 | 2026-09-19 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [maboloshi/github-chinese](../repos/maboloshi/github-chinese.md) | ⭐ 41,239 | 2026-10-25 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [openai/community-plugins](../repos/openai/community-plugins.md) | ⭐ 67 | 2026-12-17 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [soumatheusgomes/vibe-coding-toolkit](../repos/soumatheusgomes/vibe-coding-toolkit.md) | ⭐ 2,684 | 2026-12-17 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [gaotianliuyun/gao](../repos/gaotianliuyun/gao.md) | ⭐ 8,444 | 2026-12-17 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Jeffallan/claude-skills](../repos/Jeffallan/claude-skills.md) | ⭐ 12,425 | 2026-11-17 | 67 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair prog... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Minglink/dsh-infinite-gen-5](../repos/Minglink/dsh-infinite-gen-5.md) | ⭐ 4,534 | 2026-11-17 | DeepSeek v4.1 flash 最强逆向工具（无限五代）     求 Star 收藏 ⭐欢迎大家提交项目的改进 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [aliyun/ai-agent-handbook](../repos/aliyun/ai-agent-handbook.md) | ⭐ 3,440 | 2026-11-17 | A practical guide to building enterprise AI agents across their full lifecycle. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [qwdwqfwq/topconf-paper-figure-gallery](../repos/qwdwqfwq/topconf-paper-figure-gallery.md) | ⭐ 1,890 | 2026-11-18 | 3,516 curated Figure 1 &#x2F; teasers from ICLR, ICML, NeurIPS, CVPR, ACL, AAAI (2023-2026), with tier... |
@@ -65,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,871 | 2026-12-08 | Simple HTML5 Charts using the &lt;canvas&gt; tag |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [rorygallagher2024/glasshouse](../repos/rorygallagher2024/glasshouse.md) | ⭐ 2,608 | 2026-12-10 | For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad &amp; telemetry blocker... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,279 | 2026-12-11 | 🚀 Awesome list of open source applications for macOS. https:&#x2F;&#x2F;serhii-londar.github.io&#x2F;open-sourc... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 585 | 2026-12-12 | Unofficial community study wiki for Stanford&#39;s CS 329Z: lecture guides, field notes, and study pa... |
 
 
 ---
@@ -77,8 +92,8 @@
 | [facebook/react](../repos/facebook/react.md) | ⭐ 219,500 | 2026-07-30 | 3 |
 | [Snailclimb/JavaGuide](../repos/Snailclimb/JavaGuide.md) | ⭐ 158,907 | 2026-08-06 | 4 |
 | [airbnb/javascript](../repos/airbnb/javascript.md) | ⭐ 148,139 | 2026-08-12 | 2 |
-| [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 143,756 | 2026-07-30 | 15 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 125,281 | 2026-08-05 | 45 |
+| [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 144,071 | 2026-07-30 | 16 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 125,476 | 2026-08-05 | 46 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 110,265 | 2026-08-04 | 28 |
 | [react/create-react-app](../repos/react/create-react-app.md) | ⭐ 103,296 | 2026-08-06 | 1 |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft/Web-Dev-For-Beginners.md) | ⭐ 97,290 | 2026-08-06 | 4 |
@@ -101,7 +116,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [frappe/crm](../repos/frappe/crm.md) | 72 | ⭐ 4,120 | 2026-08-01 | 2026-12-11 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 45 | ⭐ 125,281 | 2026-08-05 | 2026-12-16 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 46 | ⭐ 125,476 | 2026-08-05 | 2026-12-17 |
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | 28 | ⭐ 110,265 | 2026-08-04 | 2026-12-14 |
@@ -218,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.487Z*
+*Last updated: 2026-12-17T21:01:08.771Z*

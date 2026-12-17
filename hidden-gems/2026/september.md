@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 100
+**Gems Found**: 93
 
 ---
 
@@ -39,7 +39,7 @@
 |---|---|
 | ⭐ **Stars** | 4,130 |
 | 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 83/100 |
+| 🏆 **Gem Score** | 82/100 |
 | 📈 **Trending Days** | 6 |
 | 📅 **First Seen** | Aug 5, 2026 |
 
@@ -59,7 +59,7 @@
 |---|---|
 | ⭐ **Stars** | 8,197 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 79/100 |
+| 🏆 **Gem Score** | 78/100 |
 | 📈 **Trending Days** | 8 |
 | 📅 **First Seen** | Aug 14, 2026 |
 
@@ -191,27 +191,7 @@
 
 ---
 
-### 10. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
-
-**Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 8,403 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 71/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 27, 2026 |
-
-**Why it's a gem**: High growth velocity (+408 stars&#x2F;day) • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/mobile-next/mobile-mcp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;mobile-next&#x2F;mobile-mcp)
-
----
-
-### 11. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
+### 10. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
 
 **洛雪音乐源**
 
@@ -231,7 +211,7 @@
 
 ---
 
-### 12. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 11. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
 
 **Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
 
@@ -251,7 +231,7 @@
 
 ---
 
-### 13. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
+### 12. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
 
 **Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK.**
 
@@ -268,6 +248,26 @@
 **Best for**: 
 
 [View Passport](../../repos/aayushch/laya.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aayushch&#x2F;laya)
+
+---
+
+### 13. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
+
+**Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 8,403 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 70/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 27, 2026 |
+
+**Why it's a gem**: High growth velocity (+408 stars&#x2F;day) • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/mobile-next/mobile-mcp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;mobile-next&#x2F;mobile-mcp)
 
 ---
 
@@ -299,7 +299,7 @@
 |---|---|
 | ⭐ **Stars** | 6,026 |
 | 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 69/100 |
+| 🏆 **Gem Score** | 68/100 |
 | 📈 **Trending Days** | 3 |
 | 📅 **First Seen** | Aug 27, 2026 |
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-16T21:01:28.548Z*  
+*Generated: 2026-12-17T21:01:17.071Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

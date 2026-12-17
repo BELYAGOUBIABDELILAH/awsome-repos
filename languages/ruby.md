@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 125
+- **Total Repositories**: 127
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-16
+- **Last Updated**: 2026-12-17
 
 ---
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,905 | 2026-08-01 | 72 |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,204 | 2026-08-01 | 66 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,901 | 2026-08-01 | 49 |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,213 | 2026-08-01 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,909 | 2026-08-01 | 56 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,908 | 2026-08-01 | 73 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rapid7/metasploit-framework](../repos/rapid7/metasploit-framework.md) | ⭐ 39,837 | 2026-08-01 | 52 |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,900 | 2026-08-01 | 50 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | ⭐ 1,083 | 2026-08-01 | 55 |
+| [DataDog/dd-trace-rb](../repos/DataDog/dd-trace-rb.md) | ⭐ 420 | 2026-08-01 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rails/rails](../repos/rails/rails.md) | ⭐ 59,080 | 2026-08-02 | 68 |
+| [rails/rails](../repos/rails/rails.md) | ⭐ 59,106 | 2026-08-02 | 69 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [publiclab/plots2](../repos/publiclab/plots2.md) | ⭐ 1,023 | 2026-08-02 | 3 |
+| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,833 | 2026-08-03 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,833 | 2026-08-03 | 34 |
+| [forem/forem](../repos/forem/forem.md) | ⭐ 22,850 | 2026-08-04 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [postalserver/postal](../repos/postalserver/postal.md) | ⭐ 17,042 | 2026-08-04 | 28 |
+| [openSUSE/open-build-service](../repos/openSUSE/open-build-service.md) | ⭐ 1,094 | 2026-09-12 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openstreetmap/openstreetmap-website](../repos/openstreetmap/openstreetmap-website.md) | ⭐ 2,923 | 2026-08-08 | 24 |
+| [CMSgov/price-transparency-guide](../repos/CMSgov/price-transparency-guide.md) | ⭐ 472 | 2026-11-04 | 7 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [eventmachine/eventmachine](../repos/eventmachine/eventmachine.md) | ⭐ 4,281 | 2026-11-17 | EventMachine: fast, simple event-processing library for Ruby programs |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [tmm1/rbtrace](../repos/tmm1/rbtrace.md) | ⭐ 1,721 | 2026-12-04 | like strace, but for ruby code |
@@ -73,13 +70,16 @@
 | [basecamp/bc-integrations](../repos/basecamp/bc-integrations.md) | ⭐ 103 | 2026-12-09 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [demarche-numerique/demarche.numerique.gouv.fr](../repos/demarche-numerique/demarche.numerique.gouv.fr.md) | ⭐ 280 | 2026-12-10 | Dématérialiser et simplifier les démarches administratives  |
+| [demarche-numerique/demarche.numerique.gouv.fr](../repos/demarche-numerique/demarche.numerique.gouv.fr.md) | ⭐ 284 | 2026-12-10 | Dématérialiser et simplifier les démarches administratives  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [wpscanteam/wpscan](../repos/wpscanteam/wpscan.md) | ⭐ 9,900 | 2026-12-16 | WPScan WordPress security scanner. Written for security professionals and blog maintainers to tes... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ManageIQ/manageiq-ui-classic](../repos/ManageIQ/manageiq-ui-classic.md) | ⭐ 54 | 2026-12-16 | Classic UI of ManageIQ |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [elanthia-online/dr-scripts](../repos/elanthia-online/dr-scripts.md) | ⭐ 58 | 2026-12-16 | A series of lich scripts for use with DragonRealms. |
 
 
 ---
@@ -88,23 +88,23 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rails/rails](../repos/rails/rails.md) | ⭐ 59,080 | 2026-08-02 | 68 |
-| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,833 | 2026-08-03 | 34 |
+| [rails/rails](../repos/rails/rails.md) | ⭐ 59,106 | 2026-08-02 | 69 |
+| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,833 | 2026-08-03 | 35 |
 | [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,773 | 2026-08-01 | 55 |
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,196 | 2026-08-01 | 65 |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,204 | 2026-08-01 | 66 |
 | [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,657 | 2026-08-04 | 57 |
 | [rapid7/metasploit-framework](../repos/rapid7/metasploit-framework.md) | ⭐ 39,837 | 2026-08-01 | 52 |
 | [hashicorp/vagrant](../repos/hashicorp/vagrant.md) | ⭐ 27,231 | 2026-08-05 | 17 |
 | [matteocrippa/awesome-swift](../repos/matteocrippa/awesome-swift.md) | ⭐ 26,412 | 2026-09-27 | 10 |
 | [gitlabhq/gitlabhq](../repos/gitlabhq/gitlabhq.md) | ⭐ 24,581 | 2026-08-01 | 20 |
 | [heartcombo/devise](../repos/heartcombo/devise.md) | ⭐ 24,355 | 2026-09-08 | 5 |
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,905 | 2026-08-01 | 72 |
-| [forem/forem](../repos/forem/forem.md) | ⭐ 22,837 | 2026-08-04 | 38 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,908 | 2026-08-01 | 73 |
+| [forem/forem](../repos/forem/forem.md) | ⭐ 22,850 | 2026-08-04 | 39 |
 | [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 19,494 | 2026-08-02 | 50 |
 | [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,347 | 2026-08-02 | 58 |
 | [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,337 | 2026-08-01 | 82 |
 | [postalserver/postal](../repos/postalserver/postal.md) | ⭐ 17,042 | 2026-08-04 | 28 |
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,901 | 2026-08-01 | 49 |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,900 | 2026-08-01 | 50 |
 | [neutraltone/awesome-stock-resources](../repos/neutraltone/awesome-stock-resources.md) | ⭐ 14,939 | 2026-09-04 | 13 |
 | [CocoaPods/CocoaPods](../repos/CocoaPods/CocoaPods.md) | ⭐ 14,833 | 2026-09-02 | 5 |
 | [basecamp/kamal](../repos/basecamp/kamal.md) | ⭐ 14,810 | 2026-08-12 | 19 |
@@ -116,9 +116,9 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [opf/openproject](../repos/opf/openproject.md) | 82 | ⭐ 18,337 | 2026-08-01 | 2026-12-15 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 72 | ⭐ 23,905 | 2026-08-01 | 2026-12-16 |
-| [rails/rails](../repos/rails/rails.md) | 68 | ⭐ 59,080 | 2026-08-02 | 2026-12-16 |
-| [discourse/discourse](../repos/discourse/discourse.md) | 65 | ⭐ 48,196 | 2026-08-01 | 2026-12-14 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 73 | ⭐ 23,908 | 2026-08-01 | 2026-12-17 |
+| [rails/rails](../repos/rails/rails.md) | 69 | ⭐ 59,106 | 2026-08-02 | 2026-12-17 |
+| [discourse/discourse](../repos/discourse/discourse.md) | 66 | ⭐ 48,204 | 2026-08-01 | 2026-12-17 |
 | [docusealco/docuseal](../repos/docusealco/docuseal.md) | 58 | ⭐ 19,347 | 2026-08-02 | 2026-12-15 |
 | [fastlane/fastlane](../repos/fastlane/fastlane.md) | 57 | ⭐ 42,657 | 2026-08-04 | 2026-12-15 |
 | [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | 56 | ⭐ 5,909 | 2026-08-01 | 2026-12-16 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.553Z*
+*Last updated: 2026-12-17T21:01:08.819Z*

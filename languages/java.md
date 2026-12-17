@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 256
+- **Total Repositories**: 257
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kestra-io/kestra](../repos/kestra-io/kestra.md) | ⭐ 30,536 | 2026-08-04 | 42 |
+| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,914 | 2026-08-01 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,936 | 2026-08-04 | 29 |
+| [comet-ml/opik](../repos/comet-ml/opik.md) | ⭐ 23,654 | 2026-08-03 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [neo4j/neo4j](../repos/neo4j/neo4j.md) | ⭐ 17,558 | 2026-08-05 | 7 |
+| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,549 | 2026-08-04 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,351 | 2026-08-05 | 36 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,962 | 2026-08-04 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/tomcat](../repos/apache/tomcat.md) | ⭐ 8,297 | 2026-08-07 | 4 |
+| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,968 | 2026-08-05 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [quarkusio/quarkus](../repos/quarkusio/quarkus.md) | ⭐ 16,035 | 2026-08-07 | 15 |
+| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,522 | 2026-08-05 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,358 | 2026-08-08 | 15 |
+| [thingsboard/thingsboard](../repos/thingsboard/thingsboard.md) | ⭐ 22,802 | 2026-08-08 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zalexdev/strykerapp](../repos/zalexdev/strykerapp.md) | ⭐ 2,402 | 2026-08-08 | 9 |
+| [zhukunpenglinyutong/jetbrains-cc-gui](../repos/zhukunpenglinyutong/jetbrains-cc-gui.md) | ⭐ 8,038 | 2026-08-14 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zaproxy/zaproxy](../repos/zaproxy/zaproxy.md) | ⭐ 16,494 | 2026-08-12 | 7 |
+| [open-telemetry/opentelemetry-java-instrumentation](../repos/open-telemetry/opentelemetry-java-instrumentation.md) | ⭐ 2,676 | 2026-08-15 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/fineract](../repos/apache/fineract.md) | ⭐ 2,729 | 2026-08-27 | 23 |
+| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,886 | 2026-08-19 | 24 |
 
 
 ---
@@ -70,7 +70,7 @@
 | [strimzi/strimzi-kafka-operator](../repos/strimzi/strimzi-kafka-operator.md) | ⭐ 5,994 | 2026-11-19 | Apache Kafka® running on Kubernetes |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [MorpheApp/morphe-patches](../repos/MorpheApp/morphe-patches.md) | ⭐ 5,637 | 2026-12-05 | Morphe Patches |
+| [MorpheApp/morphe-patches](../repos/MorpheApp/morphe-patches.md) | ⭐ 5,668 | 2026-12-05 | Morphe Patches |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [SysAdminDoc/HushGram](../repos/SysAdminDoc/HushGram.md) | ⭐ 591 | 2026-12-05 | HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 ... |
@@ -89,10 +89,10 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,053 | 2026-08-03 | 37 |
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,936 | 2026-08-04 | 29 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,962 | 2026-08-04 | 30 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,489 | 2026-08-02 | 34 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
-| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,448 | 2026-08-04 | 16 |
+| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,549 | 2026-08-04 | 17 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
 | [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,358 | 2026-08-08 | 15 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,711 | 2026-08-04 | 31 |
@@ -100,7 +100,7 @@
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
 | [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,734 | 2026-08-07 | 15 |
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
-| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,739 | 2026-08-05 | 23 |
+| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,968 | 2026-08-05 | 24 |
 | [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,394 | 2026-08-02 | 18 |
 | [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,963 | 2026-08-06 | 20 |
 | [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,622 | 2026-08-22 | 8 |
@@ -124,7 +124,7 @@
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 32 | ⭐ 4,614 | 2026-08-01 | 2026-12-12 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 31 | ⭐ 52,711 | 2026-08-04 | 2026-12-15 |
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | 29 | ⭐ 37,221 | 2026-08-04 | 2026-12-14 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | 30 | ⭐ 81,962 | 2026-08-04 | 2026-12-17 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-16T21:01:20.474Z*
+*Last updated: 2026-12-17T21:01:08.767Z*
