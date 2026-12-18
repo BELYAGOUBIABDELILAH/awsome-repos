@@ -6,16 +6,18 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 1
+- **Total Repositories**: 2
 - **First Seen**: 2026-12-08
-- **Last Updated**: 2026-12-11
+- **Last Updated**: 2026-12-18
 
 ---
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | ⭐ 6,532 | 2026-12-18 | 1 |
 
-*No Hack repositories trending today*
 
 ---
 
@@ -24,6 +26,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,456 | 2026-12-08 | System for collecting, deriving and working with facts about source code. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | ⭐ 6,532 | 2026-12-18 | Platform to host Capture the Flag competitions |
 
 
 ---
@@ -32,6 +37,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
+| [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | ⭐ 6,532 | 2026-12-18 | 1 |
 | [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,456 | 2026-12-08 | 3 |
 
 ---
@@ -41,13 +47,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | 3 | ⭐ 1,456 | 2026-12-08 | 2026-12-11 |
+| [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | 1 | ⭐ 6,532 | 2026-12-18 | 2026-12-18 |
 
 ---
 
 ## 📋 All Hack Repositories
 
 - [facebookincubator/Glean](../repos/facebookincubator/Glean.md) - System for collecting, deriving and working with facts about source code.
+- [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) - Platform to host Capture the Flag competitions
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.762Z*
+*Last updated: 2026-12-18T21:01:23.693Z*

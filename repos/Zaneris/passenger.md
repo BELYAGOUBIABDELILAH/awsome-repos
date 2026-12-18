@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | MIT |
-| **Stars** | ⭐ 2,137 |
-| **Forks** | 🍴 150 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 2,298 |
+| **Forks** | 🍴 160 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #7 |
 
 | **First Seen** | Dec 16, 2026 |
-| **Last Seen** | Dec 17, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -48,8 +48,8 @@
 ### Highlights
 
 - **Peak Rank**: #7
-- **Trending Days**: 2
-- **Longest Streak**: 2 days
+- **Trending Days**: 3
+- **Longest Streak**: 3 days
 
 ---
 
@@ -86,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 60&#x2F;100
 - **Historical Rank**: Top 10 (Peak: #7)
 
 
 ---
 
-*Last updated: 2026-12-17T21:01:16.693Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-18T21:01:31.678Z*  
+*Data from 3 trending reports*

@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 455 | 2026-08-01 | 103 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 455 | 2026-08-01 | 104 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MetOffice/lfric_apps](../repos/MetOffice/lfric_apps.md) | ⭐ 33 | 2026-08-01 | 60 |
+| [MetOffice/lfric_apps](../repos/MetOffice/lfric_apps.md) | ⭐ 33 | 2026-08-01 | 61 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MetOffice/lfric_core](../repos/MetOffice/lfric_core.md) | ⭐ 29 | 2026-08-01 | 67 |
+| [MetOffice/lfric_core](../repos/MetOffice/lfric_core.md) | ⭐ 29 | 2026-08-01 | 68 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 930 | 2026-08-01 | 72 |
+| [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,263 | 2026-08-01 | 93 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,262 | 2026-08-01 | 92 |
+| [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | ⭐ 1,005 | 2026-08-01 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | ⭐ 1,005 | 2026-08-01 | 75 |
+| [MCSclimate/MCT](../repos/MCSclimate/MCT.md) | ⭐ 53 | 2026-08-02 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MCSclimate/MCT](../repos/MCSclimate/MCT.md) | ⭐ 53 | 2026-08-02 | 47 |
+| [NGEET/fates](../repos/NGEET/fates.md) | ⭐ 131 | 2026-08-02 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NGEET/fates](../repos/NGEET/fates.md) | ⭐ 131 | 2026-08-02 | 76 |
+| [wrf-model/WRF](../repos/wrf-model/WRF.md) | ⭐ 1,834 | 2026-08-04 | 86 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wrf-model/WRF](../repos/wrf-model/WRF.md) | ⭐ 1,834 | 2026-08-04 | 85 |
+| [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | ⭐ 1,831 | 2026-08-04 | 70 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | ⭐ 1,826 | 2026-08-04 | 69 |
+| [MetOffice/jules](../repos/MetOffice/jules.md) | ⭐ 31 | 2026-08-11 | 67 |
 
 
 ---
@@ -65,16 +65,16 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [Reference-LAPACK/lapack](../repos/Reference-LAPACK/lapack.md) | ⭐ 1,914 | 2026-08-02 | 4 |
-| [wrf-model/WRF](../repos/wrf-model/WRF.md) | ⭐ 1,834 | 2026-08-04 | 85 |
-| [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | ⭐ 1,826 | 2026-08-04 | 69 |
+| [wrf-model/WRF](../repos/wrf-model/WRF.md) | ⭐ 1,834 | 2026-08-04 | 86 |
+| [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | ⭐ 1,831 | 2026-08-04 | 70 |
 | [fortran-lang/stdlib](../repos/fortran-lang/stdlib.md) | ⭐ 1,349 | 2026-09-08 | 1 |
-| [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,262 | 2026-08-01 | 92 |
+| [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,263 | 2026-08-01 | 93 |
 | [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,093 | 2026-12-11 | 3 |
-| [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | ⭐ 1,005 | 2026-08-01 | 75 |
+| [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | ⭐ 1,005 | 2026-08-01 | 76 |
 | [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 930 | 2026-08-01 | 72 |
-| [grimme-lab/xtb](../repos/grimme-lab/xtb.md) | ⭐ 900 | 2026-09-20 | 29 |
+| [grimme-lab/xtb](../repos/grimme-lab/xtb.md) | ⭐ 900 | 2026-09-20 | 30 |
 | [OpenRadioss/OpenRadioss](../repos/OpenRadioss/OpenRadioss.md) | ⭐ 874 | 2026-09-04 | 6 |
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 455 | 2026-08-01 | 103 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 455 | 2026-08-01 | 104 |
 | [MFlowCode/MFC](../repos/MFlowCode/MFC.md) | ⭐ 434 | 2026-08-19 | 10 |
 | [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 410 | 2026-08-03 | 45 |
 | [MODFLOW-ORG/modflow6](../repos/MODFLOW-ORG/modflow6.md) | ⭐ 366 | 2026-08-20 | 3 |
@@ -91,16 +91,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 103 | ⭐ 455 | 2026-08-01 | 2026-12-17 |
-| [cp2k/cp2k](../repos/cp2k/cp2k.md) | 92 | ⭐ 1,262 | 2026-08-01 | 2026-12-17 |
-| [wrf-model/WRF](../repos/wrf-model/WRF.md) | 85 | ⭐ 1,834 | 2026-08-04 | 2026-12-17 |
-| [NGEET/fates](../repos/NGEET/fates.md) | 76 | ⭐ 131 | 2026-08-02 | 2026-12-17 |
-| [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | 75 | ⭐ 1,005 | 2026-08-01 | 2026-12-17 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 104 | ⭐ 455 | 2026-08-01 | 2026-12-18 |
+| [cp2k/cp2k](../repos/cp2k/cp2k.md) | 93 | ⭐ 1,263 | 2026-08-01 | 2026-12-18 |
+| [wrf-model/WRF](../repos/wrf-model/WRF.md) | 86 | ⭐ 1,834 | 2026-08-04 | 2026-12-18 |
+| [NGEET/fates](../repos/NGEET/fates.md) | 77 | ⭐ 131 | 2026-08-02 | 2026-12-18 |
+| [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | 76 | ⭐ 1,005 | 2026-08-01 | 2026-12-18 |
 | [firemodels/fds](../repos/firemodels/fds.md) | 72 | ⭐ 930 | 2026-08-01 | 2026-12-17 |
-| [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | 69 | ⭐ 1,826 | 2026-08-04 | 2026-12-17 |
-| [MetOffice/lfric_core](../repos/MetOffice/lfric_core.md) | 67 | ⭐ 29 | 2026-08-01 | 2026-12-17 |
-| [MetOffice/jules](../repos/MetOffice/jules.md) | 66 | ⭐ 31 | 2026-08-11 | 2026-12-17 |
-| [MetOffice/lfric_apps](../repos/MetOffice/lfric_apps.md) | 60 | ⭐ 33 | 2026-08-01 | 2026-12-17 |
+| [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | 70 | ⭐ 1,831 | 2026-08-04 | 2026-12-18 |
+| [MetOffice/lfric_core](../repos/MetOffice/lfric_core.md) | 68 | ⭐ 29 | 2026-08-01 | 2026-12-18 |
+| [MetOffice/jules](../repos/MetOffice/jules.md) | 67 | ⭐ 31 | 2026-08-11 | 2026-12-18 |
+| [MetOffice/lfric_apps](../repos/MetOffice/lfric_apps.md) | 61 | ⭐ 33 | 2026-08-01 | 2026-12-18 |
 
 ---
 
@@ -144,4 +144,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.747Z*
+*Last updated: 2026-12-18T21:01:23.678Z*

@@ -1,6 +1,6 @@
 # AlexxIT&#x2F;go2rtc
 
-> Ultimate camera streaming application
+> Ultimate camera streaming application and universal low-latency media gateway
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;AlexxIT&#x2F;go2rtc) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | MIT |
-| **Stars** | ⭐ 14,119 |
-| **Forks** | 🍴 1,300 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 14,952 |
+| **Forks** | 🍴 1,596 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Sep 5, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Go or ffmpeg*
+*Similar: Check repositories in Go or camera*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`ffmpeg`](../../topics/ffmpeg.md) [`go`](../../topics/go.md) [`golang`](../../topics/golang.md) [`hassio`](../../topics/hassio.md) [`hls`](../../topics/hls.md) [`home-assistant`](../../topics/home-assistant.md) [`homekit`](../../topics/homekit.md) [`media-server`](../../topics/media-server.md) [`mjpeg`](../../topics/mjpeg.md) [`mp4`](../../topics/mp4.md) [`onvif`](../../topics/onvif.md) [`rtmp`](../../topics/rtmp.md) [`rtsp`](../../topics/rtsp.md) [`rtsp-server`](../../topics/rtsp-server.md) [`streaming`](../../topics/streaming.md) [`tapo`](../../topics/tapo.md) [`webcam-streaming`](../../topics/webcam-streaming.md) [`webrtc`](../../topics/webrtc.md) [`wyze`](../../topics/wyze.md) [`xiaomi`](../../topics/xiaomi.md) 
+[`camera`](../../topics/camera.md) [`ffmpeg`](../../topics/ffmpeg.md) [`golang`](../../topics/golang.md) [`hls`](../../topics/hls.md) [`home-assistant`](../../topics/home-assistant.md) [`homekit`](../../topics/homekit.md) [`ip-camera`](../../topics/ip-camera.md) [`low-latency`](../../topics/low-latency.md) [`media-server`](../../topics/media-server.md) [`mjpeg`](../../topics/mjpeg.md) [`mp4`](../../topics/mp4.md) [`onvif`](../../topics/onvif.md) [`rtmp`](../../topics/rtmp.md) [`rtp`](../../topics/rtp.md) [`rtsp`](../../topics/rtsp.md) [`rtsp-server`](../../topics/rtsp-server.md) [`self-hosted`](../../topics/self-hosted.md) [`streaming`](../../topics/streaming.md) [`video-streaming`](../../topics/video-streaming.md) [`webrtc`](../../topics/webrtc.md) 
 
 ### Curated Categories
-`Data Engineering` `Web Development` `Backend Development` `Systems Programming` 
+`Data Engineering` `Web Development` `Backend Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-17T21:01:11.889Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-18T21:01:26.452Z*  
+*Data from 4 trending reports*

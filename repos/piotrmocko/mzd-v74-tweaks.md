@@ -1,6 +1,6 @@
 # piotrmocko&#x2F;mzd-v74-tweaks
 
-> Modifications of Mazda MZD Connect infotainment system version 74.00.324
+> A free USB installer for safely customizing the Mazda MZD Connect infotainment system, including themes, menus, HUD navigation, Android Auto, Apple CarPlay, and driving conveniences.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;piotrmocko&#x2F;mzd-v74-tweaks) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | JavaScript |
 | **License** | Other |
-| **Stars** | ⭐ 53 |
-| **Forks** | 🍴 14 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 81 |
+| **Forks** | 🍴 29 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 12, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Active | Regular contributions and discussions |
+| **Community** | Very Active | 81+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-17T21:01:16.597Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-18T21:01:31.599Z*  
+*Data from 2 trending reports*

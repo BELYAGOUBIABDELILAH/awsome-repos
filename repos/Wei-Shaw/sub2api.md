@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | LGPL-3.0 |
-| **Stars** | ⭐ 47,600 |
-| **Forks** | 🍴 10,371 |
-| **Trending Days** | 25 |
+| **Stars** | ⭐ 47,731 |
+| **Forks** | 🍴 10,408 |
+| **Trending Days** | 26 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Dec 16, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 25
+- **Trending Days**: 26
 - **Longest Streak**: 5 days
 
 ---
@@ -72,7 +72,7 @@
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Active | Regular contributions and discussions |
-| **Maturity** | Experimental | New project, evolving rapidly |
+| **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:12.943Z*  
-*Data from 25 trending reports*
+*Last updated: 2026-12-18T21:01:27.401Z*  
+*Data from 26 trending reports*

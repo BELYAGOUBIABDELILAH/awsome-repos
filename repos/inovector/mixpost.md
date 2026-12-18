@@ -11,14 +11,14 @@
 | | |
 |---|---|
 | **Language** | Vue |
-| **License** | MIT |
-| **Stars** | ⭐ 4,029 |
-| **Forks** | 🍴 619 |
-| **Trending Days** | 26 |
+| **License** | AGPL-3.0 |
+| **Stars** | ⭐ 4,033 |
+| **Forks** | 🍴 622 |
+| **Trending Days** | 27 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 16, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 26
+- **Trending Days**: 27
 - **Longest Streak**: 3 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:11.682Z*  
-*Data from 26 trending reports*
+*Last updated: 2026-12-18T21:01:26.278Z*  
+*Data from 27 trending reports*

@@ -16,46 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 144,071 | 2026-07-30 | 16 |
+| [openai/plugins](../repos/openai/plugins.md) | ⭐ 11,945 | 2026-08-27 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 125,476 | 2026-08-05 | 46 |
+| [maboloshi/github-chinese](../repos/maboloshi/github-chinese.md) | ⭐ 41,391 | 2026-10-25 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FB208/OpenBidKit_Yibiao](../repos/FB208/OpenBidKit_Yibiao.md) | ⭐ 3,523 | 2026-08-25 | 4 |
+| [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,858 | 2026-11-10 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [poteto/hiring-without-whiteboards](../repos/poteto/hiring-without-whiteboards.md) | ⭐ 54,362 | 2026-08-26 | 7 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [openai/plugins](../repos/openai/plugins.md) | ⭐ 11,114 | 2026-08-27 | 16 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [PenglongHuang/chinese-novelist-skill](../repos/PenglongHuang/chinese-novelist-skill.md) | ⭐ 6,484 | 2026-09-19 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [maboloshi/github-chinese](../repos/maboloshi/github-chinese.md) | ⭐ 41,239 | 2026-10-25 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [openai/community-plugins](../repos/openai/community-plugins.md) | ⭐ 67 | 2026-12-17 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [soumatheusgomes/vibe-coding-toolkit](../repos/soumatheusgomes/vibe-coding-toolkit.md) | ⭐ 2,684 | 2026-12-17 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [gaotianliuyun/gao](../repos/gaotianliuyun/gao.md) | ⭐ 8,444 | 2026-12-17 | 1 |
+| [piotrmocko/mzd-v74-tweaks](../repos/piotrmocko/mzd-v74-tweaks.md) | ⭐ 81 | 2026-12-12 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [qwdwqfwq/topconf-paper-figure-gallery](../repos/qwdwqfwq/topconf-paper-figure-gallery.md) | ⭐ 1,890 | 2026-11-18 | 3,516 curated Figure 1 &#x2F; teasers from ICLR, ICML, NeurIPS, CVPR, ACL, AAAI (2023-2026), with tier... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [pugarte7/spanish-top-tech-companies](../repos/pugarte7/spanish-top-tech-companies.md) | ⭐ 601 | 2026-11-18 | MCP con las mejores ofertas tech de España, para que tus agentes puedan aplicar por ti de forma a... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [micromatch/picomatch](../repos/micromatch/picomatch.md) | ⭐ 1,353 | 2026-11-19 | Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support ... |
@@ -80,6 +56,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 585 | 2026-12-12 | Unofficial community study wiki for Stanford&#39;s CS 329Z: lecture guides, field notes, and study pa... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [piotrmocko/mzd-v74-tweaks](../repos/piotrmocko/mzd-v74-tweaks.md) | ⭐ 81 | 2026-12-12 | A free USB installer for safely customizing the Mazda MZD Connect infotainment system, including ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [neomjs/neo](../repos/neomjs/neo.md) | ⭐ 3,347 | 2026-12-13 | Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose... |
 
 
 ---
@@ -233,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.771Z*
+*Last updated: 2026-12-18T21:01:23.703Z*

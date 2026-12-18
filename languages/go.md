@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 385
+- **Total Repositories**: 388
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-07
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 40,775 | 2026-08-01 | 31 |
+| [golang/go](../repos/golang/go.md) | ⭐ 138,374 | 2026-07-31 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [komari-monitor/komari](../repos/komari-monitor/komari.md) | ⭐ 7,714 | 2026-08-06 | 2 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 41,065 | 2026-08-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 36,433 | 2026-08-06 | 36 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 39,686 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gitleaks/gitleaks](../repos/gitleaks/gitleaks.md) | ⭐ 31,908 | 2026-08-11 | 16 |
+| [AlexxIT/go2rtc](../repos/AlexxIT/go2rtc.md) | ⭐ 14,952 | 2026-08-02 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kedacore/keda](../repos/kedacore/keda.md) | ⭐ 10,783 | 2026-08-14 | 5 |
+| [tailscale/tailscale](../repos/tailscale/tailscale.md) | ⭐ 41,102 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [argoproj/argo-workflows](../repos/argoproj/argo-workflows.md) | ⭐ 17,165 | 2026-08-19 | 4 |
+| [Project-HAMi/HAMi](../repos/Project-HAMi/HAMi.md) | ⭐ 5,525 | 2026-08-04 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seaweedfs/seaweedfs](../repos/seaweedfs/seaweedfs.md) | ⭐ 36,638 | 2026-08-19 | 7 |
+| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,677 | 2026-08-06 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-telemetry/opentelemetry-collector-contrib](../repos/open-telemetry/opentelemetry-collector-contrib.md) | ⭐ 5,108 | 2026-08-26 | 10 |
+| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,731 | 2026-08-07 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [temporalio/temporal](../repos/temporalio/temporal.md) | ⭐ 25,138 | 2026-08-26 | 6 |
+| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 30,191 | 2026-08-12 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [skyhook-io/radar](../repos/skyhook-io/radar.md) | ⭐ 4,479 | 2026-09-22 | 4 |
+| [kedacore/keda](../repos/kedacore/keda.md) | ⭐ 10,787 | 2026-08-14 | 6 |
 
 
 ---
@@ -89,10 +89,10 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,502 | 2026-08-01 | 31 |
-| [golang/go](../repos/golang/go.md) | ⭐ 139,564 | 2026-07-31 | 22 |
+| [golang/go](../repos/golang/go.md) | ⭐ 138,374 | 2026-07-31 | 23 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | 2026-08-04 | 18 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
-| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,371 | 2026-08-06 | 16 |
+| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,677 | 2026-08-06 | 17 |
 | [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 90,509 | 2026-08-03 | 6 |
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,599 | 2026-08-05 | 6 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
@@ -118,13 +118,13 @@
 | [multica-ai/multica](../repos/multica-ai/multica.md) | 47 | ⭐ 60,164 | 2026-08-01 | 2026-12-11 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 43 | ⭐ 9,070 | 2026-08-02 | 2026-12-15 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 36 | ⭐ 36,433 | 2026-08-06 | 2026-12-17 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 32 | ⭐ 41,065 | 2026-08-01 | 2026-12-18 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 32 | ⭐ 29,582 | 2026-08-04 | 2026-12-11 |
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 31 | ⭐ 40,775 | 2026-08-01 | 2026-12-17 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 31 | ⭐ 39,686 | 2026-08-01 | 2026-12-18 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 30 | ⭐ 38,859 | 2026-08-01 | 2026-12-04 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 27 | ⭐ 59,070 | 2026-08-20 | 2026-12-09 |
+| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | 26 | ⭐ 47,731 | 2026-08-07 | 2026-12-18 |
 | [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
-| [GopeedLab/gopeed](../repos/GopeedLab/gopeed.md) | 26 | ⭐ 29,493 | 2026-09-06 | 2026-12-09 |
 
 ---
 
@@ -155,7 +155,7 @@
 - [Solr159/JavBoss](../repos/Solr159/JavBoss.md) - 开箱即用的本地 JAV&#x2F;视频 刮削、管理、播放软件，支持命令行一键安装和 Docker 部署。只需简单添加目录，即可打造你的私人 JAV&#x2F;视频 媒体库，带给你顶级的浏览体验，懒人必备。| You...
 - [XTLS/Xray-core](../repos/XTLS/Xray-core.md) - Xray, Penetrates Everything. Also the best v2ray-core. Where the magic happens. An open platform ...
 - [kgretzky/evilginx2](../repos/kgretzky/evilginx2.md) - Standalone man-in-the-middle attack framework used for phishing login credentials along with sess...
-- [AlexxIT/go2rtc](../repos/AlexxIT/go2rtc.md) - Ultimate camera streaming application
+- [AlexxIT/go2rtc](../repos/AlexxIT/go2rtc.md) - Ultimate camera streaming application and universal low-latency media gateway
 - [tailscale/tailscale](../repos/tailscale/tailscale.md) - The easiest, most secure way to use WireGuard and 2FA.
 - [1Panel-dev/1Panel](../repos/1Panel-dev/1Panel.md) - 🔥 1Panel is a modern, open-source VPS control panel — and the only one with native AI agent supp...
 - [kubescape/kubescape](../repos/kubescape/kubescape.md) - Kubescape is an open-source Kubernetes security platform for your IDE, CI&#x2F;CD pipelines, and clust...
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.751Z*
+*Last updated: 2026-12-18T21:01:23.682Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 335
+- **Total Repositories**: 336
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-18
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 27 |
+| [ROCm/rocm-systems](../repos/ROCm/rocm-systems.md) | ⭐ 598 | 2026-08-01 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | 2026-08-01 | 15 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,935 | 2026-08-01 | 32 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,934 | 2026-08-01 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,507 | 2026-08-02 | 12 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,596 | 2026-08-03 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,578 | 2026-08-03 | 19 |
+| [wazuh/wazuh](../repos/wazuh/wazuh.md) | ⭐ 18,299 | 2026-08-04 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wazuh/wazuh](../repos/wazuh/wazuh.md) | ⭐ 18,285 | 2026-08-04 | 7 |
+| [ai-dynamo/nixl](../repos/ai-dynamo/nixl.md) | ⭐ 1,425 | 2026-08-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ai-dynamo/nixl](../repos/ai-dynamo/nixl.md) | ⭐ 1,419 | 2026-08-05 | 5 |
+| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | ⭐ 13,895 | 2026-08-07 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MariaDB/server](../repos/MariaDB/server.md) | ⭐ 8,786 | 2026-08-05 | 10 |
+| [esphome/esphome](../repos/esphome/esphome.md) | ⭐ 12,311 | 2026-08-17 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [envoyproxy/envoy](../repos/envoyproxy/envoy.md) | ⭐ 29,395 | 2026-08-05 | 7 |
+| [M2Team/NanaZip](../repos/M2Team/NanaZip.md) | ⭐ 16,922 | 2026-08-25 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/leveldb](../repos/google/leveldb.md) | ⭐ 39,632 | 2026-08-07 | 3 |
+| [yhirose/cpp-httplib](../repos/yhirose/cpp-httplib.md) | ⭐ 17,047 | 2026-08-26 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [incoai/splash](../repos/incoai/splash.md) | ⭐ 3,962 | 2026-11-18 | A local inference engine for Apple silicon, built around the model. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [intrinsic-ai/intrinsic-core](../repos/intrinsic-ai/intrinsic-core.md) | ⭐ 827 | 2026-11-19 | Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control fr... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [LingCore/WinShun](../repos/LingCore/WinShun.md) | ⭐ 1,942 | 2026-12-10 | Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word&#x2F;Excel&#x2F;PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [lballabio/QuantLib](../repos/lballabio/QuantLib.md) | ⭐ 7,894 | 2026-12-11 | The QuantLib C++ library |
 
 
 ---
@@ -97,10 +97,10 @@
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,443 | 2026-08-08 | 20 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 27 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 28 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,578 | 2026-08-03 | 19 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,596 | 2026-08-03 | 20 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,507 | 2026-08-02 | 12 |
@@ -121,10 +121,10 @@
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 44 | ⭐ 138,411 | 2026-08-01 | 2026-12-09 |
 | [google/googletest](../repos/google/googletest.md) | 35 | ⭐ 39,886 | 2026-08-04 | 2026-12-16 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
-| [gabime/spdlog](../repos/gabime/spdlog.md) | 32 | ⭐ 29,935 | 2026-08-01 | 2026-12-17 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 27 | ⭐ 72,244 | 2026-08-01 | 2026-12-17 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 28 | ⭐ 72,244 | 2026-08-01 | 2026-12-18 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.714Z*
+*Last updated: 2026-12-18T21:01:23.649Z*

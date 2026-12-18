@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 202
+- **Total Repositories**: 204
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-06
 
@@ -16,46 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,280 | 2026-08-01 | 22 |
+| [breezy-weather/breezy-weather](../repos/breezy-weather/breezy-weather.md) | ⭐ 12,422 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [breezy-weather/breezy-weather](../repos/breezy-weather/breezy-weather.md) | ⭐ 12,408 | 2026-08-02 | 16 |
+| [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,769 | 2026-08-02 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [android/skills](../repos/android/skills.md) | ⭐ 11,058 | 2026-08-07 | 13 |
+| [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,814 | 2026-08-05 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Davidona/StreamVault-IPTV](../repos/Davidona/StreamVault-IPTV.md) | ⭐ 1,172 | 2026-08-12 | 9 |
+| [android/skills](../repos/android/skills.md) | ⭐ 11,069 | 2026-08-07 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shiaho777/web-to-app](../repos/shiaho777/web-to-app.md) | ⭐ 7,576 | 2026-08-16 | 13 |
+| [shiaho777/web-to-app](../repos/shiaho777/web-to-app.md) | ⭐ 7,594 | 2026-08-16 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [d4rken-org/sdmaid-se](../repos/d4rken-org/sdmaid-se.md) | ⭐ 8,690 | 2026-08-28 | 8 |
+| [JetBrains/intellij-community](../repos/JetBrains/intellij-community.md) | ⭐ 20,811 | 2026-08-25 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 1,436 | 2026-11-18 | 19 |
+| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,600 | 2026-09-12 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,741 | 2026-11-21 | 14 |
+| [PimpinPumpkin/Vela](../repos/PimpinPumpkin/Vela.md) | ⭐ 3,070 | 2026-10-06 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DataDog/dd-sdk-android](../repos/DataDog/dd-sdk-android.md) | ⭐ 230 | 2026-12-05 | 3 |
+| [kushagrasinghx/BitChord](../repos/kushagrasinghx/BitChord.md) | ⭐ 8,854 | 2026-10-12 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mangi-11/Eta](../repos/Mangi-11/Eta.md) | ⭐ 3,720 | 2026-12-08 | 4 |
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 3,932 | 2026-12-08 | 3 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ravindu644/Droidspaces-OSS](../repos/ravindu644/Droidspaces-OSS.md) | ⭐ 3,707 | 2026-11-18 | A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions nat... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [justshivv/Opentune](../repos/justshivv/Opentune.md) | ⭐ 1,436 | 2026-11-18 | A free, open-source Android music app with no ads, synced lyrics, background playback, and custom... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,147 | 2026-11-19 | Unlock Google 11&#39;s Gemini &quot;Rambler&quot; Natural Voice Dictation &amp; AI Writing Tools on ANY Android pho... |
@@ -80,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [DataDog/dd-sdk-android](../repos/DataDog/dd-sdk-android.md) | ⭐ 230 | 2026-12-05 | Datadog SDK for Android (Compatible with Kotlin and Java) |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [romanvht/ByeByeDPI](../repos/romanvht/ByeByeDPI.md) | ⭐ 7,485 | 2026-12-06 | Приложение локально запускает ByeDPI и перенаправляет весь трафик через него |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 401 | 2026-12-07 | On-device, ComfyUI-style node graph for image&#x2F;video diffusion on Android. Run MiniMax H3 and WAN ... |
 
 
 ---
@@ -95,7 +95,7 @@
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,184 | 2026-08-03 | 19 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,795 | 2026-08-08 | 30 |
-| [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,804 | 2026-08-05 | 9 |
+| [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,814 | 2026-08-05 | 10 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,523 | 2026-08-11 | 22 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,280 | 2026-08-01 | 22 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
@@ -103,11 +103,11 @@
 | [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,173 | 2026-08-02 | 6 |
 | [android/nowinandroid](../repos/android/nowinandroid.md) | ⭐ 22,074 | 2026-08-01 | 12 |
 | [open-ani/animeko](../repos/open-ani/animeko.md) | ⭐ 21,437 | 2026-09-07 | 11 |
+| [JetBrains/intellij-community](../repos/JetBrains/intellij-community.md) | ⭐ 20,811 | 2026-08-25 | 9 |
 | [JetBrains/compose-multiplatform](../repos/JetBrains/compose-multiplatform.md) | ⭐ 19,354 | 2026-08-12 | 4 |
 | [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 19,263 | 2026-08-17 | 10 |
-| [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,750 | 2026-08-02 | 14 |
-| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,590 | 2026-09-12 | 2 |
-| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,471 | 2026-12-04 | 1 |
+| [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,769 | 2026-08-02 | 15 |
+| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,600 | 2026-09-12 | 3 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.780Z*
+*Last updated: 2026-12-18T21:01:23.711Z*

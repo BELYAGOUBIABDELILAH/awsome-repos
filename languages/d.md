@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [vibe-d/vibe.d](../repos/vibe-d/vibe.d.md) | ⭐ 1,225 | 2026-12-17 | 1 |
 
+*No D repositories trending today*
 
 ---
 
@@ -58,4 +56,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.736Z*
+*Last updated: 2026-12-18T21:01:23.668Z*

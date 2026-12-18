@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 262
+- **Total Repositories**: 263
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-16
 
@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [libuv/libuv](../repos/libuv/libuv.md) | ⭐ 27,387 | 2026-08-01 | 15 |
+| [php/php-src](../repos/php/php-src.md) | ⭐ 41,971 | 2026-08-01 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fluent/fluent-bit](../repos/fluent/fluent-bit.md) | ⭐ 8,253 | 2026-08-01 | 10 |
+| [tr4m0ryp/tr4mpass](../repos/tr4m0ryp/tr4mpass.md) | ⭐ 1,750 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [php/php-src](../repos/php/php-src.md) | ⭐ 41,927 | 2026-08-01 | 32 |
+| [madler/zlib](../repos/madler/zlib.md) | ⭐ 7,431 | 2026-08-07 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mbed-TLS/mbedtls](../repos/Mbed-TLS/mbedtls.md) | ⭐ 7,126 | 2026-08-04 | 24 |
+| [coolsnowwolf/lede](../repos/coolsnowwolf/lede.md) | ⭐ 31,620 | 2026-08-16 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [radareorg/radare2](../repos/radareorg/radare2.md) | ⭐ 25,667 | 2026-08-05 | 11 |
+| [antirez/ds4](../repos/antirez/ds4.md) | ⭐ 24,715 | 2026-12-10 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,376 | 2026-08-06 | 51 |
+| [henrypp/memreduct](../repos/henrypp/memreduct.md) | ⭐ 11,736 | 2026-12-14 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tianocore/edk2](../repos/tianocore/edk2.md) | ⭐ 6,488 | 2026-08-08 | 7 |
+| [VirtualBox/virtualbox](../repos/VirtualBox/virtualbox.md) | ⭐ 1,674 | 2026-12-17 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [eclipse-mosquitto/mosquitto](../repos/eclipse-mosquitto/mosquitto.md) | ⭐ 11,580 | 2026-08-14 | 7 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,973 | 2026-09-01 | 34 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [vanhauser-thc/thc-hydra](../repos/vanhauser-thc/thc-hydra.md) | ⭐ 12,684 | 2026-09-04 | 2 |
+| [MacsInSpace/mib-cluster-map](../repos/MacsInSpace/mib-cluster-map.md) | ⭐ 429 | 2026-12-18 | 1 |
 
 
 ---
@@ -96,7 +90,7 @@
 | [git/git](../repos/git/git.md) | ⭐ 64,639 | 2026-08-05 | 11 |
 | [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,973 | 2026-09-01 | 34 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | ⭐ 49,861 | 2026-08-07 | 29 |
-| [php/php-src](../repos/php/php-src.md) | ⭐ 41,927 | 2026-08-01 | 32 |
+| [php/php-src](../repos/php/php-src.md) | ⭐ 41,971 | 2026-08-01 | 33 |
 | [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,613 | 2026-08-08 | 6 |
 | [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,488 | 2026-08-02 | 13 |
 | [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 36,710 | 2026-08-04 | 11 |
@@ -105,7 +99,7 @@
 | [nginx/nginx](../repos/nginx/nginx.md) | ⭐ 34,343 | 2026-08-02 | 23 |
 | [kingToolbox/WindTerm](../repos/kingToolbox/WindTerm.md) | ⭐ 32,509 | 2026-08-01 | 6 |
 | [lizongying/my-tv](../repos/lizongying/my-tv.md) | ⭐ 31,960 | 2026-08-17 | 2 |
-| [coolsnowwolf/lede](../repos/coolsnowwolf/lede.md) | ⭐ 31,616 | 2026-08-16 | 4 |
+| [coolsnowwolf/lede](../repos/coolsnowwolf/lede.md) | ⭐ 31,620 | 2026-08-16 | 5 |
 | [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,405 | 2026-08-02 | 17 |
 | [openwrt/openwrt](../repos/openwrt/openwrt.md) | ⭐ 29,569 | 2026-08-09 | 17 |
 
@@ -118,8 +112,8 @@
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 | ⭐ 18,174 | 2026-08-01 | 2026-12-03 |
 | [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 51 | ⭐ 17,376 | 2026-08-06 | 2026-12-17 |
 | [JustVugg/colibri](../repos/JustVugg/colibri.md) | 34 | ⭐ 56,973 | 2026-09-01 | 2026-12-17 |
-| [php/php-src](../repos/php/php-src.md) | 32 | ⭐ 41,927 | 2026-08-01 | 2026-12-17 |
-| [madler/zlib](../repos/madler/zlib.md) | 31 | ⭐ 7,372 | 2026-08-07 | 2026-12-11 |
+| [php/php-src](../repos/php/php-src.md) | 33 | ⭐ 41,971 | 2026-08-01 | 2026-12-18 |
+| [madler/zlib](../repos/madler/zlib.md) | 32 | ⭐ 7,431 | 2026-08-07 | 2026-12-18 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | 29 | ⭐ 49,861 | 2026-08-07 | 2026-12-09 |
 | [pgvector/pgvector](../repos/pgvector/pgvector.md) | 29 | ⭐ 24,013 | 2026-08-12 | 2026-12-12 |
 | [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | 27 | ⭐ 17,201 | 2026-08-01 | 2026-12-13 |
@@ -233,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.704Z*
+*Last updated: 2026-12-18T21:01:23.638Z*

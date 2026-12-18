@@ -8,8 +8,8 @@
 
 - **Total Repositories**: 592
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-17
-- **Average Stars**: 21323
+- **Last Updated**: 2026-12-18
+- **Average Stars**: 21354
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 144,071 | JavaScript |  |
+| [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 33,773 | Rust |  |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,811 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [fluent/fluent-bit](../repos/fluent/fluent-bit.md) | ⭐ 8,253 | C |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,911 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,213 | Ruby |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,811 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,908 | Ruby |  |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,447 | Shell |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,720 | Scala |  |
+| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | ⭐ 2,967 | Haskell |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,298 | Scala |  |
+| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,554 | Vue |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,805 | Scala |  |
+| [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,940 | Vue |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,406 | Shell |  |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,609 | Objective-C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,668 | Dart |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,441 | Vim Script |  |
 
 
 ---
@@ -53,7 +53,7 @@
 
 | Repository | Stars | Language | First Seen | Trending Days |
 |------------|-------|----------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 502,827 | TypeScript | 2026-10-06 | 12 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 503,887 | TypeScript | 2026-10-06 | 13 |
 | [donnemartin/system-design-primer](../repos/donnemartin/system-design-primer.md) | ⭐ 377,251 | Python | 2026-08-03 | 7 |
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | Python | 2026-08-08 | 4 |
 | [react/react](../repos/react/react.md) | ⭐ 252,502 | JavaScript | 2026-08-04 | 9 |
@@ -61,8 +61,8 @@
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | TypeScript | 2026-08-07 | 22 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | TypeScript | 2026-08-04 | 2 |
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,668 | Dart | 2026-08-01 | 61 |
+| [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 163,291 | Python | 2026-09-01 | 5 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | Python | 2026-12-04 | 3 |
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,302 | C | 2026-08-07 | 24 |
 
 ---
 
@@ -71,6 +71,9 @@
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 144,071 | JavaScript | 1 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | TypeScript | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 33,773 | Rust | 2 |
@@ -85,19 +88,16 @@
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,100 | PHP | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,773 | Ruby | 1 |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,811 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,213 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,908 | Ruby | 5 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,911 | Ruby | 6 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,337 | Ruby | 14 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,720 | Scala | 3 |
 
 ---
 
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-18](../archive/2026/12/2026-12-18.md)
+- 37 repositories trending
+- Top: morluto&#x2F;rea
+
 ### [2026-12-17](../archive/2026/12/2026-12-17.md)
 - 48 repositories trending
 - Top: morluto&#x2F;rea
@@ -162,10 +166,6 @@
 - 39 repositories trending
 - Top: electron&#x2F;electron
 
-### [2026-12-11](../archive/2026/12/2026-12-11.md)
-- 35 repositories trending
-- Top: ruvnet&#x2F;RuView
-
 
 ---
 
@@ -175,30 +175,30 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 118 days | 2026-08-01 | 2026-12-17 |
-| [vlang/v](../repos/vlang/v.md) | 111 days | 2026-08-01 | 2026-12-17 |
+| [apache/spark](../repos/apache/spark.md) | 119 days | 2026-08-01 | 2026-12-18 |
+| [vlang/v](../repos/vlang/v.md) | 112 days | 2026-08-01 | 2026-12-18 |
 | [joernio/joern](../repos/joernio/joern.md) | 92 days | 2026-08-01 | 2026-12-17 |
-| [vim/vim](../repos/vim/vim.md) | 90 days | 2026-08-01 | 2026-12-17 |
+| [vim/vim](../repos/vim/vim.md) | 91 days | 2026-08-01 | 2026-12-18 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 83 days | 2026-08-01 | 2026-12-18 |
 | [opf/openproject](../repos/opf/openproject.md) | 82 days | 2026-08-01 | 2026-12-15 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 82 days | 2026-08-01 | 2026-12-17 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 81 days | 2026-08-03 | 2026-12-15 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 73 days | 2026-08-01 | 2026-12-17 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 82 days | 2026-08-03 | 2026-12-18 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 74 days | 2026-08-01 | 2026-12-18 |
 | [frappe/crm](../repos/frappe/crm.md) | 72 days | 2026-08-01 | 2026-12-11 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 70 days | 2026-08-01 | 2026-12-17 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 71 days | 2026-08-01 | 2026-12-18 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **TypeScript**: 105 repositories (18%)
+- **TypeScript**: 104 repositories (18%)
 - **JavaScript**: 57 repositories (10%)
 - **Vue**: 53 repositories (9%)
 - **Go**: 47 repositories (8%)
 - **C**: 44 repositories (7%)
 
 ### Trending Frequency
-- **Daily Average**: 43.3 repositories
+- **Daily Average**: 43.2 repositories
 - **Peak Day**: 2026-11-06 (79 repositories)
 - **Growth Rate**: 8% this month
 
@@ -214,7 +214,7 @@
 - [facebook/react](../repos/facebook/react.md) - The library for web and native user interfaces
 - [vercel/next.js](../repos/vercel/next.js.md) - The React Framework
 - [tauri-apps/tauri](../repos/tauri-apps/tauri.md) - Build smaller, faster, and more secure desktop applications with a web frontend
-- [shadcn-ui/ui](../repos/shadcn-ui/ui.md) - A set of beautifully-designed, accessible components and a code distribution platform. Works with...
+- [shadcn-ui/ui](../repos/shadcn-ui/ui.md) - Composable, accessible components with thoughtful defaults. Build your own component library with...
 - [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) - Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHu...
 - [WhiskeySockets/Baileys](../repos/WhiskeySockets/Baileys.md) - Socket-based TS&#x2F;JavaScript API for WhatsApp Web
 - [huggingface/transformers.js](../repos/huggingface/transformers.js.md) - State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with...
@@ -273,7 +273,7 @@
 - [storybookjs/storybook](../repos/storybookjs/storybook.md) - Storybook is the industry standard workshop for building, documenting, and testing UI components ...
 - [simstudioai/sim](../repos/simstudioai/sim.md) - Sim is the collaborative workspace to build, deploy, and monitor AI agents and workflows. Used by...
 - [superplanehq/superplane](../repos/superplanehq/superplane.md) - Open source workflow engine for building and running your software factory.
-- [AlexxIT/go2rtc](../repos/AlexxIT/go2rtc.md) - Ultimate camera streaming application
+- [AlexxIT/go2rtc](../repos/AlexxIT/go2rtc.md) - Ultimate camera streaming application and universal low-latency media gateway
 - [1Panel-dev/1Panel](../repos/1Panel-dev/1Panel.md) - 🔥 1Panel is a modern, open-source VPS control panel — and the only one with native AI agent supp...
 - [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) - ehviewer，用爱发电，快乐前行
 - [nginx/nginx](../repos/nginx/nginx.md) - The official NGINX Open Source repository.
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.373Z*
+*Last updated: 2026-12-18T21:01:23.325Z*

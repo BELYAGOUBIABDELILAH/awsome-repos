@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 169
+- **Total Repositories**: 170
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,406 | 2026-08-01 | 82 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,447 | 2026-08-01 | 83 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [void-linux/void-packages](../repos/void-linux/void-packages.md) | ⭐ 3,537 | 2026-08-01 | 5 |
+| [openshift/release](../repos/openshift/release.md) | ⭐ 337 | 2026-08-04 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openshift/release](../repos/openshift/release.md) | ⭐ 337 | 2026-08-04 | 16 |
+| [marcusquinn/aidevops](../repos/marcusquinn/aidevops.md) | ⭐ 488 | 2026-08-04 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SimoneAvogadro/android-reverse-engineering-skill](../repos/SimoneAvogadro/android-reverse-engineering-skill.md) | ⭐ 8,932 | 2026-08-04 | 13 |
+| [cloudflare/skills](../repos/cloudflare/skills.md) | ⭐ 3,737 | 2026-08-05 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/oss-fuzz](../repos/google/oss-fuzz.md) | ⭐ 13,034 | 2026-08-04 | 29 |
+| [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,596 | 2026-08-06 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CISOfy/lynis](../repos/CISOfy/lynis.md) | ⭐ 16,948 | 2026-08-24 | 5 |
+| [quickemu-project/quickemu](../repos/quickemu-project/quickemu.md) | ⭐ 16,924 | 2026-08-11 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [skills/introduction-to-git](../repos/skills/introduction-to-git.md) | ⭐ 316 | 2026-09-05 | 3 |
+| [rawfilejson/awesome-osint-arsenal](../repos/rawfilejson/awesome-osint-arsenal.md) | ⭐ 4,752 | 2026-08-19 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aditya-shri/VPN](../repos/aditya-shri/VPN.md) | ⭐ 2,579 | 2026-09-06 | 5 |
+| [ophub/fnnas](../repos/ophub/fnnas.md) | ⭐ 3,518 | 2026-08-22 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../repos/Ryze-AI-Adgent/open-seo-mcp-claude-skills.md) | ⭐ 12,438 | 2026-12-06 | 2 |
+| [233boy/sing-box](../repos/233boy/sing-box.md) | ⭐ 5,906 | 2026-09-01 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Installomator/Installomator](../repos/Installomator/Installomator.md) | ⭐ 1,534 | 2026-12-17 | 1 |
+| [open-saas-directory/awesome-native-macosx-apps](../repos/open-saas-directory/awesome-native-macosx-apps.md) | ⭐ 2,816 | 2026-10-23 | 2 |
 
 
 ---
@@ -52,7 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,150 | 2026-11-19 |  |
+| [FFmpeg-Builds/FFmpeg-Builds](../repos/FFmpeg-Builds/FFmpeg-Builds.md) | ⭐ 12,183 | 2026-11-19 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [home-assistant/apps](../repos/home-assistant/apps.md) | ⭐ 2,281 | 2026-11-19 | :toolbox: The official Apps repository for Home Assistant |
@@ -67,7 +67,7 @@
 | [weicj/vLLM-2080Ti-Definitive](../repos/weicj/vLLM-2080Ti-Definitive.md) | ⭐ 1,303 | 2026-12-05 | The definitive vLLM runtime for dual RTX 2080 Ti 22GB + NVLink, delivering Qwen 27B local inferen... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../repos/Ryze-AI-Adgent/open-seo-mcp-claude-skills.md) | ⭐ 12,438 | 2026-12-06 | Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the... |
+| [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../repos/Ryze-AI-Adgent/open-seo-mcp-claude-skills.md) | ⭐ 12,637 | 2026-12-06 | Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
@@ -90,11 +90,11 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,406 | 2026-08-01 | 82 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,447 | 2026-08-01 | 83 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
-| [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,542 | 2026-08-06 | 17 |
+| [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,596 | 2026-08-06 | 18 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,466 | 2026-08-29 | 21 |
 | [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,045 | 2026-08-04 | 18 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
@@ -115,10 +115,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 82 | ⭐ 96,406 | 2026-08-01 | 2026-12-17 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 83 | ⭐ 96,447 | 2026-08-01 | 2026-12-18 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 32 | ⭐ 9,647 | 2026-08-12 | 2026-12-14 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 31 | ⭐ 2,402 | 2026-08-01 | 2026-12-08 |
-| [cloudflare/skills](../repos/cloudflare/skills.md) | 30 | ⭐ 3,591 | 2026-08-05 | 2026-12-03 |
+| [cloudflare/skills](../repos/cloudflare/skills.md) | 31 | ⭐ 3,737 | 2026-08-05 | 2026-12-18 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 29 | ⭐ 13,034 | 2026-08-04 | 2026-12-17 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | 23 | ⭐ 29,980 | 2026-09-02 | 2026-12-12 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.828Z*
+*Last updated: 2026-12-18T21:01:23.765Z*

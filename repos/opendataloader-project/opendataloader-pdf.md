@@ -1,6 +1,6 @@
 # opendataloader-project&#x2F;opendataloader-pdf
 
-> PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+> PDF Parser for AI-ready data. Open-source.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;opendataloader-project&#x2F;opendataloader-pdf) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 30,441 |
-| **Forks** | 🍴 2,898 |
-| **Trending Days** | 17 |
+| **Stars** | ⭐ 30,475 |
+| **Forks** | 🍴 2,905 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Java or a11y*
+*Similar: Check repositories in Java or ai*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 17
+- **Trending Days**: 18
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`a11y`](../../topics/a11y.md) [`accessibility`](../../topics/accessibility.md) [`ai`](../../topics/ai.md) [`bounding-box`](../../topics/bounding-box.md) [`document-parsing`](../../topics/document-parsing.md) [`eaa`](../../topics/eaa.md) [`html`](../../topics/html.md) [`json`](../../topics/json.md) [`markdown`](../../topics/markdown.md) [`ocr`](../../topics/ocr.md) [`ocr-recognition`](../../topics/ocr-recognition.md) [`pdf`](../../topics/pdf.md) [`pdf-accessibility`](../../topics/pdf-accessibility.md) [`pdf-converter`](../../topics/pdf-converter.md) [`pdf-extraction`](../../topics/pdf-extraction.md) [`pdf-parser`](../../topics/pdf-parser.md) [`pdf-ua`](../../topics/pdf-ua.md) [`rag`](../../topics/rag.md) [`tables`](../../topics/tables.md) [`tagged-pdf`](../../topics/tagged-pdf.md) 
+[`ai`](../../topics/ai.md) [`bounding-box`](../../topics/bounding-box.md) [`document-parsing`](../../topics/document-parsing.md) [`html`](../../topics/html.md) [`java`](../../topics/java.md) [`json`](../../topics/json.md) [`llm`](../../topics/llm.md) [`markdown`](../../topics/markdown.md) [`ocr`](../../topics/ocr.md) [`opendataloader`](../../topics/opendataloader.md) [`opendataloader-pdf`](../../topics/opendataloader-pdf.md) [`pdf`](../../topics/pdf.md) [`pdf-converter`](../../topics/pdf-converter.md) [`pdf-extraction`](../../topics/pdf-extraction.md) [`pdf-parser`](../../topics/pdf-parser.md) [`python`](../../topics/python.md) [`rag`](../../topics/rag.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Frontend Development` `Systems Programming` `Documentation` 
+`Artificial Intelligence` `Large Language Models` `Frontend Development` `Systems Programming` `Documentation` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:12.204Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-12-18T21:01:26.724Z*  
+*Data from 18 trending reports*

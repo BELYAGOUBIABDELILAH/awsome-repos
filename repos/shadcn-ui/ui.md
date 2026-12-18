@@ -1,6 +1,6 @@
 # shadcn-ui&#x2F;ui
 
-> A set of beautifully-designed, accessible components and a code distribution platform. Works with your favorite frameworks. Open Source. Open Code.
+> Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;shadcn-ui&#x2F;ui) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 123,301 |
-| **Forks** | 🍴 10,142 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 130,966 |
+| **Forks** | 🍴 11,115 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #10 |
 
 | **First Seen** | Jul 31, 2026 |
-| **Last Seen** | Sep 7, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -39,7 +39,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or base-ui*
+*Similar: Check repositories in TypeScript or ai*
 
 ---
 
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #10
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -57,10 +57,10 @@
 ## Categories
 
 ### Topics
-[`base-ui`](../../topics/base-ui.md) [`components`](../../topics/components.md) [`laravel`](../../topics/laravel.md) [`nextjs`](../../topics/nextjs.md) [`radix-ui`](../../topics/radix-ui.md) [`react`](../../topics/react.md) [`react-aria`](../../topics/react-aria.md) [`react-aria-components`](../../topics/react-aria-components.md) [`shadcn`](../../topics/shadcn.md) [`tailwindcss`](../../topics/tailwindcss.md) [`tanstack`](../../topics/tanstack.md) [`ui`](../../topics/ui.md) [`vite`](../../topics/vite.md) 
+[`ai`](../../topics/ai.md) [`base-ui`](../../topics/base-ui.md) [`components`](../../topics/components.md) [`gen-ui`](../../topics/gen-ui.md) [`generative-ai`](../../topics/generative-ai.md) [`generative-ui`](../../topics/generative-ui.md) [`laravel`](../../topics/laravel.md) [`nextjs`](../../topics/nextjs.md) [`radix-ui`](../../topics/radix-ui.md) [`react`](../../topics/react.md) [`react-aria`](../../topics/react-aria.md) [`react-aria-components`](../../topics/react-aria-components.md) [`shadcn`](../../topics/shadcn.md) [`tailwindcss`](../../topics/tailwindcss.md) [`tanstack`](../../topics/tanstack.md) [`ui`](../../topics/ui.md) [`vite`](../../topics/vite.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Web Development` `Frontend Development` `Systems Programming` 
+`Artificial Intelligence` `Generative AI` `Web Development` `Frontend Development` `Systems Programming` 
 
 ---
 
@@ -72,9 +72,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 123,301+ stars, strong contributor base |
+| **Community** | Very Active | 130,966+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -93,11 +93,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: Top 10 (Peak: #10)
 
 
 ---
 
-*Last updated: 2026-12-17T21:01:11.267Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-18T21:01:25.910Z*  
+*Data from 4 trending reports*

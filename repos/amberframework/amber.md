@@ -1,6 +1,6 @@
 # amberframework&#x2F;amber
 
-> A Crystal web framework that makes building applications fast, simple, and enjoyable. Get started with quick prototyping, less bugs, and blazing fast performance.
+> Amber V2 is current: a Crystal web framework for fast, simple, enjoyable apps. V2 lives on v2-dev; 1.x (master, final release v1.5.0) is hard deprecated.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;amberframework&#x2F;amber) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Crystal |
 | **License** | MIT |
-| **Stars** | ⭐ 2,607 |
-| **Forks** | 🍴 213 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 2,604 |
+| **Forks** | 🍴 206 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 19, 2026 |
-| **Last Seen** | Oct 19, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`amber`](../../topics/amber.md) [`amber-framework`](../../topics/amber-framework.md) [`cli`](../../topics/cli.md) [`cohesive`](../../topics/cohesive.md) [`crystal`](../../topics/crystal.md) [`efficient`](../../topics/efficient.md) [`fast`](../../topics/fast.md) [`framework`](../../topics/framework.md) [`scaffolding`](../../topics/scaffolding.md) [`web`](../../topics/web.md) [`web-framework`](../../topics/web-framework.md) 
+[`amber`](../../topics/amber.md) [`amber-framework`](../../topics/amber-framework.md) [`amber-v2`](../../topics/amber-v2.md) [`cli`](../../topics/cli.md) [`cohesive`](../../topics/cohesive.md) [`crystal`](../../topics/crystal.md) [`crystal-lang`](../../topics/crystal-lang.md) [`efficient`](../../topics/efficient.md) [`fast`](../../topics/fast.md) [`framework`](../../topics/framework.md) [`scaffolding`](../../topics/scaffolding.md) [`web`](../../topics/web.md) [`web-framework`](../../topics/web-framework.md) 
 
 ### Curated Categories
 `Web Development` `Systems Programming` `Developer Tools` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-17T21:01:15.788Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-18T21:01:30.841Z*  
+*Data from 2 trending reports*

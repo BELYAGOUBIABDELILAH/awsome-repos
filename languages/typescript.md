@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 375
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-17
+- **Last Updated**: 2026-12-18
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 109,574 | 2026-08-08 | 28 |
+| [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | 2026-07-31 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yikart/AiToEarn](../repos/yikart/AiToEarn.md) | ⭐ 29,867 | 2026-08-09 | 5 |
+| [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 144,843 | 2026-08-02 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cloudflare/cloudflare-os](../repos/cloudflare/cloudflare-os.md) | ⭐ 12,083 | 2026-08-25 | 4 |
+| [yikart/AiToEarn](../repos/yikart/AiToEarn.md) | ⭐ 30,288 | 2026-08-09 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mastra-ai/mastra](../repos/mastra-ai/mastra.md) | ⭐ 30,253 | 2026-08-25 | 17 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 194,304 | 2026-08-11 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 502,827 | 2026-10-06 | 12 |
+| [cloudflare/cloudflare-os](../repos/cloudflare/cloudflare-os.md) | ⭐ 12,098 | 2026-08-25 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elder-plinius/T3MP3ST](../repos/elder-plinius/T3MP3ST.md) | ⭐ 7,380 | 2026-11-06 | 3 |
+| [YishenTu/claudian](../repos/YishenTu/claudian.md) | ⭐ 16,323 | 2026-09-01 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Expensify/App](../repos/Expensify/App.md) | ⭐ 5,138 | 2026-12-17 | 1 |
+| [awslabs/aidlc-workflows](../repos/awslabs/aidlc-workflows.md) | ⭐ 6,629 | 2026-09-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sun168567/cc-desk-tunnel](../repos/sun168567/cc-desk-tunnel.md) | ⭐ 1,789 | 2026-12-17 | 1 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 503,887 | 2026-10-06 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ui-layouts/uilayouts](../repos/ui-layouts/uilayouts.md) | ⭐ 3,955 | 2026-12-17 | 1 |
+| [ranxianglei/billion-context](../repos/ranxianglei/billion-context.md) | ⭐ 9,534 | 2026-10-12 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [truefoundry/trueforge](../repos/truefoundry/trueforge.md) | ⭐ 7,231 | 2026-12-17 | 1 |
+| [elder-plinius/T3MP3ST](../repos/elder-plinius/T3MP3ST.md) | ⭐ 7,413 | 2026-11-06 | 4 |
 
 
 ---
@@ -88,19 +88,18 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 502,827 | 2026-10-06 | 12 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 503,887 | 2026-10-06 | 13 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | 2026-08-07 | 22 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 175,597 | 2026-08-11 | 31 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 194,304 | 2026-08-11 | 32 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 159,076 | 2026-08-07 | 24 |
-| [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 158,228 | 2026-09-01 | 4 |
-| [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 143,603 | 2026-08-02 | 20 |
+| [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 144,843 | 2026-08-02 | 21 |
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
+| [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | 2026-07-31 | 4 |
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,603 | 2026-08-08 | 19 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
-| [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 123,301 | 2026-07-31 | 3 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 121,444 | 2026-08-17 | 6 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 109,574 | 2026-08-08 | 28 |
@@ -108,6 +107,7 @@
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,442 | 2026-08-04 | 9 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 98,817 | 2026-10-15 | 2 |
 | [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) | ⭐ 98,649 | 2026-08-04 | 6 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 96,917 | 2026-08-01 | 22 |
 
 ---
 
@@ -117,7 +117,7 @@
 |------------|---------------|-------|------------|-----------|
 | [cursor/plugins](../repos/cursor/plugins.md) | 44 | ⭐ 25,278 | 2026-08-01 | 2026-12-15 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 41 | ⭐ 79,497 | 2026-08-01 | 2026-12-03 |
-| [stablyai/orca](../repos/stablyai/orca.md) | 31 | ⭐ 175,597 | 2026-08-11 | 2026-12-11 |
+| [stablyai/orca](../repos/stablyai/orca.md) | 32 | ⭐ 194,304 | 2026-08-11 | 2026-12-18 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 28 | ⭐ 109,574 | 2026-08-08 | 2026-12-17 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
@@ -131,7 +131,7 @@
 ## 📋 All TypeScript Repositories
 
 - [microsoft/vscode](../repos/microsoft/vscode.md) - Visual Studio Code
-- [shadcn-ui/ui](../repos/shadcn-ui/ui.md) - A set of beautifully-designed, accessible components and a code distribution platform. Works with...
+- [shadcn-ui/ui](../repos/shadcn-ui/ui.md) - Composable, accessible components with thoughtful defaults. Build your own component library with...
 - [excalidraw/excalidraw](../repos/excalidraw/excalidraw.md) - Virtual whiteboard for sketching hand-drawn like diagrams
 - [different-ai/openwork](../repos/different-ai/openwork.md) - The open-source alternative to Claude Cowork (powered by opencode)
 - [cursor/plugins](../repos/cursor/plugins.md) - Cursor plugin specification and official plugins
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.838Z*
+*Last updated: 2026-12-18T21:01:23.775Z*

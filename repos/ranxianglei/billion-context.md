@@ -1,6 +1,6 @@
 # ranxianglei&#x2F;billion-context
 
-> A context-compression plugin for month-long single sessions (billions of tokens) ,small context windows (a 100K context is enough) and token savings (5x fewer tokens) .上下文压缩插件，月级长会话会话， 兼顾小窗口(100k上下文足矣)省token(省5倍token) . billion-context is all you need
+> A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;ranxianglei&#x2F;billion-context) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Other |
-| **Stars** | ⭐ 6,808 |
-| **Forks** | 🍴 554 |
-| **Trending Days** | 10 |
+| **Stars** | ⭐ 9,534 |
+| **Forks** | 🍴 788 |
+| **Trending Days** | 11 |
 | **Peak Rank** | #9 |
 
 | **First Seen** | Oct 12, 2026 |
-| **Last Seen** | Nov 11, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #9
-- **Trending Days**: 10
+- **Trending Days**: 11
 - **Longest Streak**: 5 days
 
 ---
@@ -75,7 +75,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:15.614Z*  
-*Data from 10 trending reports*
+*Last updated: 2026-12-18T21:01:30.686Z*  
+*Data from 11 trending reports*

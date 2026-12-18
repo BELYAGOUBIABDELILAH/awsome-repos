@@ -16,28 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,662 | 2026-08-01 | 90 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,660 | 2026-08-01 | 91 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,865 | 2026-08-01 | 55 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,699 | 2026-08-01 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,694 | 2026-08-01 | 38 |
+| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | ⭐ 962 | 2026-08-01 | 71 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | ⭐ 962 | 2026-08-01 | 70 |
+| [microsoft/AL](../repos/microsoft/AL.md) | ⭐ 891 | 2026-08-01 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,439 | 2026-08-06 | 28 |
+| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,867 | 2026-08-11 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SharePoint/sp-dev-docs](../repos/SharePoint/sp-dev-docs.md) | ⭐ 1,394 | 2026-08-15 | 13 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [MicrosoftEdge/WebView2Feedback](../repos/MicrosoftEdge/WebView2Feedback.md) | ⭐ 529 | 2026-09-01 | 7 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 613 | 2026-11-06 | 8 |
+| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,401 | 2026-10-29 | 3 |
 
 
 ---
@@ -77,7 +71,7 @@
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,585 | 2026-11-05 | 14 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 25 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,662 | 2026-08-01 | 90 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,660 | 2026-08-01 | 91 |
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | 3 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
@@ -92,7 +86,7 @@
 | [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,590 | 2026-09-06 | 3 |
 | [omerbsezer/Fast-Kubernetes](../repos/omerbsezer/Fast-Kubernetes.md) | ⭐ 3,884 | 2026-12-12 | 1 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | ⭐ 3,576 | 2026-08-01 | 29 |
-| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,391 | 2026-10-29 | 2 |
+| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,401 | 2026-10-29 | 3 |
 
 ---
 
@@ -100,11 +94,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 90 | ⭐ 13,662 | 2026-08-01 | 2026-12-17 |
-| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 70 | ⭐ 962 | 2026-08-01 | 2026-12-17 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 91 | ⭐ 13,660 | 2026-08-01 | 2026-12-18 |
+| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 71 | ⭐ 962 | 2026-08-01 | 2026-12-18 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 55 | ⭐ 8,865 | 2026-08-01 | 2026-12-17 |
-| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 41 | ⭐ 2,863 | 2026-08-11 | 2026-12-16 |
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 38 | ⭐ 1,694 | 2026-08-01 | 2026-12-17 |
+| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 42 | ⭐ 2,867 | 2026-08-11 | 2026-12-18 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 39 | ⭐ 1,699 | 2026-08-01 | 2026-12-18 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 35 | ⭐ 11,331 | 2026-09-02 | 2026-12-09 |
 | [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 30 | ⭐ 1,601 | 2026-08-01 | 2026-12-16 |
@@ -192,4 +186,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.808Z*
+*Last updated: 2026-12-18T21:01:23.743Z*

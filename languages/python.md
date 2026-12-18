@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 393
+- **Total Repositories**: 396
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,28 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jamwithai/production-agentic-rag-course](../repos/jamwithai/production-agentic-rag-course.md) | ⭐ 11,140 | 2026-08-03 | 4 |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 15,269 | 2026-08-01 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MemPalace/mempalace](../repos/MemPalace/mempalace.md) | ⭐ 60,985 | 2026-08-25 | 2 |
+| [anthropics/claude-plugins-official](../repos/anthropics/claude-plugins-official.md) | ⭐ 50,170 | 2026-08-07 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-gemini/gemini-skills](../repos/google-gemini/gemini-skills.md) | ⭐ 5,883 | 2026-09-12 | 3 |
+| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 40,250 | 2026-08-24 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/knowledge-work-plugins](../repos/anthropics/knowledge-work-plugins.md) | ⭐ 38,375 | 2026-09-19 | 13 |
+| [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 163,291 | 2026-09-01 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 19,036 | 2026-12-06 | 9 |
+| [google-gemini/gemini-skills](../repos/google-gemini/gemini-skills.md) | ⭐ 6,526 | 2026-09-12 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/superset](../repos/apache/superset.md) | ⭐ 76,005 | 2026-12-08 | 3 |
+| [commaai/openpilot](../repos/commaai/openpilot.md) | ⭐ 65,786 | 2026-12-16 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [commaai/openpilot](../repos/commaai/openpilot.md) | ⭐ 65,227 | 2026-12-16 | 2 |
+| [NVIDIA/physicsnemo](../repos/NVIDIA/physicsnemo.md) | ⭐ 3,786 | 2026-12-18 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Wan-Video/Wan2.1](../repos/Wan-Video/Wan2.1.md) | ⭐ 17,720 | 2026-12-17 | 1 |
+| [digitalsamba/agent-video-toolkit](../repos/digitalsamba/agent-video-toolkit.md) | ⭐ 3,073 | 2026-12-18 | 1 |
 
 
 ---
@@ -93,6 +93,7 @@
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 193,049 | 2026-08-11 | 13 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
+| [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 163,291 | 2026-09-01 | 5 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | 3 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 159,487 | 2026-08-03 | 13 |
 | [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 154,791 | 2026-08-14 | 28 |
@@ -101,7 +102,6 @@
 | [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | ⭐ 139,731 | 2026-08-01 | 19 |
 | [krahets/hello-algo](../repos/krahets/hello-algo.md) | ⭐ 132,217 | 2026-08-04 | 17 |
 | [browser-use/browser-use](../repos/browser-use/browser-use.md) | ⭐ 120,731 | 2026-08-20 | 10 |
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 118,709 | 2026-08-01 | 15 |
 
 ---
 
@@ -227,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.811Z*
+*Last updated: 2026-12-18T21:01:23.748Z*

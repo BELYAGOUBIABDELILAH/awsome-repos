@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Java |
+| **Language** | Kotlin |
 | **License** | Other |
-| **Stars** | ⭐ 20,740 |
-| **Forks** | 🍴 6,153 |
-| **Trending Days** | 8 |
+| **Stars** | ⭐ 20,811 |
+| **Forks** | 🍴 6,195 |
+| **Trending Days** | 9 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 25, 2026 |
-| **Last Seen** | Nov 17, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Java or code-editor*
+*Similar: Check repositories in Kotlin or code-editor*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 8
+- **Trending Days**: 9
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Java
+- Check similar projects in Kotlin
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:14.218Z*  
-*Data from 8 trending reports*
+*Last updated: 2026-12-18T21:01:28.528Z*  
+*Data from 9 trending reports*

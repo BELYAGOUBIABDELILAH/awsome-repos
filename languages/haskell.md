@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 44
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-17
+- **Last Updated**: 2026-12-18
 
 ---
 
@@ -16,34 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | ⭐ 2,967 | 2026-08-01 | 29 |
+| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | ⭐ 2,967 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,795 | 2026-08-01 | 87 |
+| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,800 | 2026-08-01 | 88 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [haskell/cabal](../repos/haskell/cabal.md) | ⭐ 1,756 | 2026-08-01 | 42 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,485 | 2026-08-01 | 102 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,478 | 2026-08-01 | 101 |
+| [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | ⭐ 3,172 | 2026-08-01 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | ⭐ 3,173 | 2026-08-01 | 58 |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,247 | 2026-08-01 | 74 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IntersectMBO/cardano-ledger](../repos/IntersectMBO/cardano-ledger.md) | ⭐ 297 | 2026-08-02 | 6 |
+| [unisonweb/unison](../repos/unisonweb/unison.md) | ⭐ 6,835 | 2026-08-06 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agda/agda](../repos/agda/agda.md) | ⭐ 2,998 | 2026-08-03 | 39 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [nammayatri/nammayatri](../repos/nammayatri/nammayatri.md) | ⭐ 2,599 | 2026-08-03 | 23 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [unisonweb/unison](../repos/unisonweb/unison.md) | ⭐ 6,833 | 2026-08-06 | 14 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [reanimate/reanimate](../repos/reanimate/reanimate.md) | ⭐ 1,525 | 2026-11-02 | 30 |
+| [reanimate/reanimate](../repos/reanimate/reanimate.md) | ⭐ 1,525 | 2026-11-02 | 31 |
 
 
 ---
@@ -76,11 +67,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,478 | 2026-08-01 | 101 |
-| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,795 | 2026-08-01 | 87 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,485 | 2026-08-01 | 102 |
+| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,800 | 2026-08-01 | 88 |
 | [purescript/purescript](../repos/purescript/purescript.md) | ⭐ 8,914 | 2026-08-08 | 6 |
 | [elm/compiler](../repos/elm/compiler.md) | ⭐ 7,931 | 2026-08-09 | 6 |
-| [unisonweb/unison](../repos/unisonweb/unison.md) | ⭐ 6,833 | 2026-08-06 | 14 |
+| [unisonweb/unison](../repos/unisonweb/unison.md) | ⭐ 6,835 | 2026-08-06 | 15 |
 | [carp-lang/Carp](../repos/carp-lang/Carp.md) | ⭐ 6,100 | 2026-09-04 | 2 |
 | [digitallyinduced/ihp](../repos/digitallyinduced/ihp.md) | ⭐ 5,330 | 2026-08-02 | 1 |
 | [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | ⭐ 4,864 | 2026-09-29 | 30 |
@@ -88,13 +79,13 @@
 | [HigherOrderCO/Kind](../repos/HigherOrderCO/Kind.md) | ⭐ 3,768 | 2026-12-05 | 1 |
 | [ghc/ghc](../repos/ghc/ghc.md) | ⭐ 3,289 | 2026-10-22 | 3 |
 | [crytic/echidna](../repos/crytic/echidna.md) | ⭐ 3,212 | 2026-12-11 | 2 |
-| [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | ⭐ 3,173 | 2026-08-01 | 58 |
+| [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | ⭐ 3,172 | 2026-08-01 | 59 |
 | [agda/agda](../repos/agda/agda.md) | ⭐ 2,998 | 2026-08-03 | 39 |
-| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | ⭐ 2,967 | 2026-08-01 | 29 |
+| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | ⭐ 2,967 | 2026-08-01 | 30 |
 | [wireapp/wire-server](../repos/wireapp/wire-server.md) | ⭐ 2,783 | 2026-08-04 | 2 |
 | [diku-dk/futhark](../repos/diku-dk/futhark.md) | ⭐ 2,778 | 2026-08-02 | 1 |
 | [nammayatri/nammayatri](../repos/nammayatri/nammayatri.md) | ⭐ 2,599 | 2026-08-03 | 23 |
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,238 | 2026-08-01 | 73 |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,247 | 2026-08-01 | 74 |
 | [haskell-servant/servant](../repos/haskell-servant/servant.md) | ⭐ 1,967 | 2026-09-02 | 1 |
 
 ---
@@ -103,16 +94,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 101 | ⭐ 40,478 | 2026-08-01 | 2026-12-17 |
-| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | 87 | ⭐ 27,795 | 2026-08-01 | 2026-12-17 |
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 73 | ⭐ 2,238 | 2026-08-01 | 2026-12-16 |
-| [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | 58 | ⭐ 3,173 | 2026-08-01 | 2026-12-17 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 102 | ⭐ 40,485 | 2026-08-01 | 2026-12-18 |
+| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | 88 | ⭐ 27,800 | 2026-08-01 | 2026-12-18 |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 74 | ⭐ 2,247 | 2026-08-01 | 2026-12-18 |
+| [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | 59 | ⭐ 3,172 | 2026-08-01 | 2026-12-18 |
 | [mtolly/onyx](../repos/mtolly/onyx.md) | 48 | ⭐ 321 | 2026-08-08 | 2026-12-16 |
 | [haskell/cabal](../repos/haskell/cabal.md) | 42 | ⭐ 1,756 | 2026-08-01 | 2026-12-17 |
 | [agda/agda](../repos/agda/agda.md) | 39 | ⭐ 2,998 | 2026-08-03 | 2026-12-17 |
+| [reanimate/reanimate](../repos/reanimate/reanimate.md) | 31 | ⭐ 1,525 | 2026-11-02 | 2026-12-18 |
+| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | 30 | ⭐ 2,967 | 2026-08-01 | 2026-12-18 |
 | [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | 30 | ⭐ 4,864 | 2026-09-29 | 2026-12-16 |
-| [reanimate/reanimate](../repos/reanimate/reanimate.md) | 30 | ⭐ 1,525 | 2026-11-02 | 2026-12-17 |
-| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | 29 | ⭐ 2,967 | 2026-08-01 | 2026-12-17 |
 
 ---
 
@@ -165,4 +156,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.764Z*
+*Last updated: 2026-12-18T21:01:23.695Z*

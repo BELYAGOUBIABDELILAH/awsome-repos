@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T21:01:17.321Z",
+  "generated_at": "2026-12-18T21:01:32.276Z",
   "total_count": 100,
   "repositories": [
     {
@@ -17,10 +17,10 @@
       "full_name": "morluto/rea",
       "owner": "morluto",
       "name": "rea",
-      "stars": 502827,
+      "stars": 503887,
       "language": "TypeScript",
       "first_seen": "2026-10-06",
-      "trending_days": 12
+      "trending_days": 13
     },
     {
       "rank": 3,
@@ -194,6 +194,16 @@
     },
     {
       "rank": 20,
+      "full_name": "stablyai/orca",
+      "owner": "stablyai",
+      "name": "orca",
+      "stars": 194304,
+      "language": "TypeScript",
+      "first_seen": "2026-08-11",
+      "trending_days": 32
+    },
+    {
+      "rank": 21,
       "full_name": "anthropics/skills",
       "owner": "anthropics",
       "name": "skills",
@@ -203,7 +213,7 @@
       "trending_days": 13
     },
     {
-      "rank": 21,
+      "rank": 22,
       "full_name": "ollama/ollama",
       "owner": "ollama",
       "name": "ollama",
@@ -213,7 +223,7 @@
       "trending_days": 31
     },
     {
-      "rank": 22,
+      "rank": 23,
       "full_name": "Significant-Gravitas/AutoGPT",
       "owner": "Significant-Gravitas",
       "name": "AutoGPT",
@@ -223,7 +233,7 @@
       "trending_days": 9
     },
     {
-      "rank": 23,
+      "rank": 24,
       "full_name": "flutter/flutter",
       "owner": "flutter",
       "name": "flutter",
@@ -231,16 +241,6 @@
       "language": "Dart",
       "first_seen": "2026-08-01",
       "trending_days": 61
-    },
-    {
-      "rank": 24,
-      "full_name": "stablyai/orca",
-      "owner": "stablyai",
-      "name": "orca",
-      "stars": 175597,
-      "language": "TypeScript",
-      "first_seen": "2026-08-11",
-      "trending_days": 31
     },
     {
       "rank": 25,
@@ -254,6 +254,16 @@
     },
     {
       "rank": 26,
+      "full_name": "langgenius/dify",
+      "owner": "langgenius",
+      "name": "dify",
+      "stars": 163291,
+      "language": "Python",
+      "first_seen": "2026-09-01",
+      "trending_days": 5
+    },
+    {
+      "rank": 27,
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
       "name": "ui-ux-pro-max-skill",
@@ -263,7 +273,7 @@
       "trending_days": 3
     },
     {
-      "rank": 27,
+      "rank": 28,
       "full_name": "Graphify-Labs/graphify",
       "owner": "Graphify-Labs",
       "name": "graphify",
@@ -273,7 +283,7 @@
       "trending_days": 13
     },
     {
-      "rank": 28,
+      "rank": 29,
       "full_name": "anthropics/claude-code",
       "owner": "anthropics",
       "name": "claude-code",
@@ -283,7 +293,7 @@
       "trending_days": 24
     },
     {
-      "rank": 29,
+      "rank": 30,
       "full_name": "Snailclimb/JavaGuide",
       "owner": "Snailclimb",
       "name": "JavaGuide",
@@ -293,7 +303,7 @@
       "trending_days": 4
     },
     {
-      "rank": 30,
+      "rank": 31,
       "full_name": "Genymobile/scrcpy",
       "owner": "Genymobile",
       "name": "scrcpy",
@@ -301,16 +311,6 @@
       "language": "C",
       "first_seen": "2026-08-07",
       "trending_days": 24
-    },
-    {
-      "rank": 31,
-      "full_name": "langgenius/dify",
-      "owner": "langgenius",
-      "name": "dify",
-      "stars": 158228,
-      "language": "TypeScript",
-      "first_seen": "2026-09-01",
-      "trending_days": 4
     },
     {
       "rank": 32,
@@ -347,13 +347,23 @@
       "full_name": "ripienaar/free-for-dev",
       "owner": "ripienaar",
       "name": "free-for-dev",
-      "stars": 145844,
+      "stars": 145926,
       "language": "HTML",
       "first_seen": "2026-08-08",
-      "trending_days": 25
+      "trending_days": 26
     },
     {
       "rank": 36,
+      "full_name": "garrytan/gstack",
+      "owner": "garrytan",
+      "name": "gstack",
+      "stars": 144843,
+      "language": "TypeScript",
+      "first_seen": "2026-08-02",
+      "trending_days": 21
+    },
+    {
+      "rank": 37,
       "full_name": "vercel/next.js",
       "owner": "vercel",
       "name": "next.js",
@@ -361,16 +371,6 @@
       "language": "JavaScript",
       "first_seen": "2026-07-30",
       "trending_days": 16
-    },
-    {
-      "rank": 37,
-      "full_name": "garrytan/gstack",
-      "owner": "garrytan",
-      "name": "gstack",
-      "stars": 143603,
-      "language": "TypeScript",
-      "first_seen": "2026-08-02",
-      "trending_days": 20
     },
     {
       "rank": 38,
@@ -414,16 +414,6 @@
     },
     {
       "rank": 42,
-      "full_name": "golang/go",
-      "owner": "golang",
-      "name": "go",
-      "stars": 139564,
-      "language": "Go",
-      "first_seen": "2026-07-31",
-      "trending_days": 22
-    },
-    {
-      "rank": 43,
       "full_name": "openai/codex",
       "owner": "openai",
       "name": "codex",
@@ -433,7 +423,7 @@
       "trending_days": 22
     },
     {
-      "rank": 44,
+      "rank": 43,
       "full_name": "ggml-org/llama.cpp",
       "owner": "ggml-org",
       "name": "llama.cpp",
@@ -441,6 +431,16 @@
       "language": "C++",
       "first_seen": "2026-08-01",
       "trending_days": 44
+    },
+    {
+      "rank": 44,
+      "full_name": "golang/go",
+      "owner": "golang",
+      "name": "go",
+      "stars": 138374,
+      "language": "Go",
+      "first_seen": "2026-07-31",
+      "trending_days": 23
     },
     {
       "rank": 45,
@@ -454,6 +454,16 @@
     },
     {
       "rank": 46,
+      "full_name": "shadcn-ui/ui",
+      "owner": "shadcn-ui",
+      "name": "ui",
+      "stars": 130966,
+      "language": "TypeScript",
+      "first_seen": "2026-07-31",
+      "trending_days": 4
+    },
+    {
+      "rank": 47,
       "full_name": "kubernetes/kubernetes",
       "owner": "kubernetes",
       "name": "kubernetes",
@@ -463,7 +473,17 @@
       "trending_days": 18
     },
     {
-      "rank": 47,
+      "rank": 48,
+      "full_name": "pbakaus/impeccable",
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "stars": 128114,
+      "language": "Rust",
+      "first_seen": "2026-08-05",
+      "trending_days": 31
+    },
+    {
+      "rank": 49,
       "full_name": "react/react-native",
       "owner": "react",
       "name": "react-native",
@@ -473,7 +493,7 @@
       "trending_days": 8
     },
     {
-      "rank": 48,
+      "rank": 50,
       "full_name": "TauricResearch/TradingAgents",
       "owner": "TauricResearch",
       "name": "TradingAgents",
@@ -483,7 +503,7 @@
       "trending_days": 19
     },
     {
-      "rank": 49,
+      "rank": 51,
       "full_name": "addyosmani/agent-skills",
       "owner": "addyosmani",
       "name": "agent-skills",
@@ -493,7 +513,7 @@
       "trending_days": 46
     },
     {
-      "rank": 50,
+      "rank": 52,
       "full_name": "earendil-works/pi",
       "owner": "earendil-works",
       "name": "pi",
@@ -503,7 +523,7 @@
       "trending_days": 26
     },
     {
-      "rank": 51,
+      "rank": 53,
       "full_name": "electron/electron",
       "owner": "electron",
       "name": "electron",
@@ -513,17 +533,7 @@
       "trending_days": 8
     },
     {
-      "rank": 52,
-      "full_name": "shadcn-ui/ui",
-      "owner": "shadcn-ui",
-      "name": "ui",
-      "stars": 123301,
-      "language": "TypeScript",
-      "first_seen": "2026-07-31",
-      "trending_days": 3
-    },
-    {
-      "rank": 53,
+      "rank": 54,
       "full_name": "2dust/v2rayN",
       "owner": "2dust",
       "name": "v2rayN",
@@ -533,7 +543,7 @@
       "trending_days": 53
     },
     {
-      "rank": 54,
+      "rank": 55,
       "full_name": "godotengine/godot",
       "owner": "godotengine",
       "name": "godot",
@@ -543,7 +553,7 @@
       "trending_days": 15
     },
     {
-      "rank": 55,
+      "rank": 56,
       "full_name": "paperclipai/paperclip",
       "owner": "paperclipai",
       "name": "paperclip",
@@ -553,7 +563,7 @@
       "trending_days": 13
     },
     {
-      "rank": 56,
+      "rank": 57,
       "full_name": "rust-lang/rust",
       "owner": "rust-lang",
       "name": "rust",
@@ -563,7 +573,7 @@
       "trending_days": 18
     },
     {
-      "rank": 57,
+      "rank": 58,
       "full_name": "immich-app/immich",
       "owner": "immich-app",
       "name": "immich",
@@ -573,7 +583,7 @@
       "trending_days": 6
     },
     {
-      "rank": 58,
+      "rank": 59,
       "full_name": "browser-use/browser-use",
       "owner": "browser-use",
       "name": "browser-use",
@@ -583,7 +593,7 @@
       "trending_days": 10
     },
     {
-      "rank": 59,
+      "rank": 60,
       "full_name": "Panniantong/Agent-Reach",
       "owner": "Panniantong",
       "name": "Agent-Reach",
@@ -593,7 +603,7 @@
       "trending_days": 15
     },
     {
-      "rank": 60,
+      "rank": 61,
       "full_name": "microsoft/generative-ai-for-beginners",
       "owner": "microsoft",
       "name": "generative-ai-for-beginners",
@@ -603,7 +613,7 @@
       "trending_days": 3
     },
     {
-      "rank": 61,
+      "rank": 62,
       "full_name": "d3/d3",
       "owner": "d3",
       "name": "d3",
@@ -613,7 +623,7 @@
       "trending_days": 7
     },
     {
-      "rank": 62,
+      "rank": 63,
       "full_name": "openai/whisper",
       "owner": "openai",
       "name": "whisper",
@@ -623,7 +633,7 @@
       "trending_days": 9
     },
     {
-      "rank": 63,
+      "rank": 64,
       "full_name": "papers-we-love/papers-we-love",
       "owner": "papers-we-love",
       "name": "papers-we-love",
@@ -631,16 +641,6 @@
       "language": "Shell",
       "first_seen": "2026-10-27",
       "trending_days": 2
-    },
-    {
-      "rank": 64,
-      "full_name": "pbakaus/impeccable",
-      "owner": "pbakaus",
-      "name": "impeccable",
-      "stars": 112097,
-      "language": "Rust",
-      "first_seen": "2026-08-05",
-      "trending_days": 30
     },
     {
       "rank": 65,
@@ -724,6 +724,16 @@
     },
     {
       "rank": 73,
+      "full_name": "localsend/localsend",
+      "owner": "localsend",
+      "name": "localsend",
+      "stars": 104717,
+      "language": "Dart",
+      "first_seen": "2026-08-02",
+      "trending_days": 68
+    },
+    {
+      "rank": 74,
       "full_name": "pytorch/pytorch",
       "owner": "pytorch",
       "name": "pytorch",
@@ -733,7 +743,7 @@
       "trending_days": 6
     },
     {
-      "rank": 74,
+      "rank": 75,
       "full_name": "fastapi/fastapi",
       "owner": "fastapi",
       "name": "fastapi",
@@ -741,16 +751,6 @@
       "language": "Python",
       "first_seen": "2026-10-19",
       "trending_days": 3
-    },
-    {
-      "rank": 75,
-      "full_name": "localsend/localsend",
-      "owner": "localsend",
-      "name": "localsend",
-      "stars": 104335,
-      "language": "Dart",
-      "first_seen": "2026-08-02",
-      "trending_days": 67
     },
     {
       "rank": 76,
@@ -877,13 +877,23 @@
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96406,
+      "stars": 96447,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 82
+      "trending_days": 83
     },
     {
       "rank": 89,
+      "full_name": "infiniflow/ragflow",
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "stars": 95677,
+      "language": "Go",
+      "first_seen": "2026-08-06",
+      "trending_days": 17
+    },
+    {
+      "rank": 90,
       "full_name": "puppeteer/puppeteer",
       "owner": "puppeteer",
       "name": "puppeteer",
@@ -891,16 +901,6 @@
       "language": "TypeScript",
       "first_seen": "2026-08-22",
       "trending_days": 1
-    },
-    {
-      "rank": 90,
-      "full_name": "infiniflow/ragflow",
-      "owner": "infiniflow",
-      "name": "ragflow",
-      "stars": 95371,
-      "language": "Go",
-      "first_seen": "2026-08-06",
-      "trending_days": 16
     },
     {
       "rank": 91,

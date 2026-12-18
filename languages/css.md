@@ -16,10 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,511 | 2026-08-01 | 72 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,511 | 2026-08-01 | 73 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) | ⭐ 435 | 2026-12-17 | 1 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 71,290 | 2026-08-02 | 66 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,893 | 2026-08-04 | 11 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [froala/wysiwyg-editor](../repos/froala/wysiwyg-editor.md) | ⭐ 5,396 | 2026-08-09 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) | ⭐ 446 | 2026-12-17 | 2 |
 
 
 ---
@@ -37,7 +46,7 @@
 | [jxl-community/jxl-community.github.io](../repos/jxl-community/jxl-community.github.io.md) | ⭐ 37 | 2026-12-16 | JPEG XL community website |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) | ⭐ 435 | 2026-12-17 | Dark variant of Windows 10 theme |
+| [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) | ⭐ 446 | 2026-12-17 | Dark variant of Windows 10 theme |
 
 
 ---
@@ -47,7 +56,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,098 | 2026-08-06 | 48 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 70,811 | 2026-08-02 | 65 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 71,290 | 2026-08-02 | 66 |
 | [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,480 | 2026-08-01 | 15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,532 | 2026-08-04 | 37 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
@@ -56,7 +65,7 @@
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,688 | 2026-08-10 | 51 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
-| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,885 | 2026-08-04 | 10 |
+| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,893 | 2026-08-04 | 11 |
 | [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,839 | 2026-08-06 | 32 |
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
 | [jdan/98.css](../repos/jdan/98.css.md) | ⭐ 11,557 | 2026-08-09 | 3 |
@@ -73,8 +82,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 72 | ⭐ 1,511 | 2026-08-01 | 2026-12-17 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 65 | ⭐ 70,811 | 2026-08-02 | 2026-12-16 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 73 | ⭐ 1,511 | 2026-08-01 | 2026-12-18 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 66 | ⭐ 71,290 | 2026-08-02 | 2026-12-18 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 51 | ⭐ 12,688 | 2026-08-10 | 2026-12-13 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 48 | ⭐ 83,098 | 2026-08-06 | 2026-12-03 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 42 | ⭐ 927 | 2026-08-01 | 2026-12-12 |
@@ -175,4 +184,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.717Z*
+*Last updated: 2026-12-18T21:01:23.652Z*

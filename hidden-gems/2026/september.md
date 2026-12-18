@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 93
+**Gems Found**: 87
 
 ---
 
@@ -159,7 +159,7 @@
 |---|---|
 | ⭐ **Stars** | 4,884 |
 | 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 73/100 |
+| 🏆 **Gem Score** | 72/100 |
 | 📈 **Trending Days** | 3 |
 | 📅 **First Seen** | Sep 6, 2026 |
 
@@ -191,27 +191,7 @@
 
 ---
 
-### 10. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
-
-**洛雪音乐源**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 9,160 |
-| 💻 **Language** | JavaScript |
-| 🏆 **Gem Score** | 70/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Aug 2, 2026 |
-
-**Why it's a gem**: High growth velocity (+41 stars&#x2F;day) • Trending 5 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/pdone/lx-music-source.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;pdone&#x2F;lx-music-source)
-
----
-
-### 11. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 10. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
 
 **Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
 
@@ -231,27 +211,7 @@
 
 ---
 
-### 12. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
-
-**Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 275 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 70/100 |
-| 📈 **Trending Days** | 1 |
-| 📅 **First Seen** | Sep 24, 2026 |
-
-**Why it's a gem**: High growth velocity (+79 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/aayushch/laya.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aayushch&#x2F;laya)
-
----
-
-### 13. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
+### 11. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
 
 **Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
 
@@ -271,6 +231,46 @@
 
 ---
 
+### 12. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
+
+**洛雪音乐源**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 9,160 |
+| 💻 **Language** | JavaScript |
+| 🏆 **Gem Score** | 69/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Aug 2, 2026 |
+
+**Why it's a gem**: High growth velocity (+41 stars&#x2F;day) • Trending 5 times • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/pdone/lx-music-source.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;pdone&#x2F;lx-music-source)
+
+---
+
+### 13. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
+
+**Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 275 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 69/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 24, 2026 |
+
+**Why it's a gem**: High growth velocity (+79 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/aayushch/laya.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aayushch&#x2F;laya)
+
+---
+
 ### 14. [timhartmann7&#x2F;omnyssh](../../repos/timhartmann7/omnyssh.md)
 
 **Fast, open-source SSH client and server manager for macOS, Windows and Linux. Desktop GUI and terminal TUI with a live metrics dashboard, tabbed terminal, SFTP file manager, port forwarding, one-click SSH keys and snippets. Built in Rust.**
@@ -279,7 +279,7 @@
 |---|---|
 | ⭐ **Stars** | 1,068 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 70/100 |
+| 🏆 **Gem Score** | 69/100 |
 | 📈 **Trending Days** | 1 |
 | 📅 **First Seen** | Sep 29, 2026 |
 
@@ -311,47 +311,7 @@
 
 ---
 
-### 16. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
-
-**HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 6,077 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 68/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 20, 2026 |
-
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/HelixDB/helix-db.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;HelixDB&#x2F;helix-db)
-
----
-
-### 17. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
-
-**An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,745 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 68/100 |
-| 📈 **Trending Days** | 1 |
-| 📅 **First Seen** | Sep 28, 2026 |
-
-**Why it's a gem**: High growth velocity (+97 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/samugit83/redamon.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;samugit83&#x2F;redamon)
-
----
-
-### 18. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
+### 16. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
 
 **Achieve state of the art inference performance with modern accelerators on Kubernetes**
 
@@ -368,6 +328,46 @@
 **Best for**: 
 
 [View Passport](../../repos/llm-d/llm-d.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;llm-d&#x2F;llm-d)
+
+---
+
+### 17. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
+
+**HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 6,077 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 67/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 20, 2026 |
+
+**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/HelixDB/helix-db.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;HelixDB&#x2F;helix-db)
+
+---
+
+### 18. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
+
+**An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,745 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 67/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 28, 2026 |
+
+**Why it's a gem**: High growth velocity (+97 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/samugit83/redamon.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;samugit83&#x2F;redamon)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-17T21:01:17.071Z*  
+*Generated: 2026-12-18T21:01:32.037Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

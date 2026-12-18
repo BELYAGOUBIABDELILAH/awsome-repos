@@ -16,49 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,914 | 2026-08-01 | 11 |
+| [LaurieWired/GhidraMCP](../repos/LaurieWired/GhidraMCP.md) | ⭐ 12,329 | 2026-08-01 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [comet-ml/opik](../repos/comet-ml/opik.md) | ⭐ 23,654 | 2026-08-03 | 3 |
+| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,919 | 2026-08-01 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,549 | 2026-08-04 | 17 |
+| [opendataloader-project/opendataloader-pdf](../repos/opendataloader-project/opendataloader-pdf.md) | ⭐ 30,475 | 2026-08-03 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,962 | 2026-08-04 | 30 |
+| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,558 | 2026-08-04 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,968 | 2026-08-05 | 24 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,990 | 2026-08-04 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,522 | 2026-08-05 | 27 |
+| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | ⭐ 6,693 | 2026-08-05 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thingsboard/thingsboard](../repos/thingsboard/thingsboard.md) | ⭐ 22,802 | 2026-08-08 | 13 |
+| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,527 | 2026-08-05 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zhukunpenglinyutong/jetbrains-cc-gui](../repos/zhukunpenglinyutong/jetbrains-cc-gui.md) | ⭐ 8,038 | 2026-08-14 | 24 |
+| [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,831 | 2026-08-07 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-telemetry/opentelemetry-java-instrumentation](../repos/open-telemetry/opentelemetry-java-instrumentation.md) | ⭐ 2,676 | 2026-08-15 | 3 |
+| [alibaba/spring-ai-alibaba](../repos/alibaba/spring-ai-alibaba.md) | ⭐ 11,270 | 2026-08-11 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,886 | 2026-08-19 | 24 |
+| [apache/kafka](../repos/apache/kafka.md) | ⭐ 34,508 | 2026-08-12 | 20 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [microsoft/copilot-sdk](../repos/microsoft/copilot-sdk.md) | ⭐ 10,790 | 2026-11-18 | Multi-platform SDK for integrating GitHub Copilot Agent into apps and services |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Aizistral-Studios/No-Chat-Reports](../repos/Aizistral-Studios/No-Chat-Reports.md) | ⭐ 1,294 | 2026-11-18 | Disable Player Chat Reporting and make user messages untrackable. |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Aizistral-Studios/No-Chat-Restrictions](../repos/Aizistral-Studios/No-Chat-Restrictions.md) | ⭐ 210 | 2026-11-18 | A Minecraft mod dedicated to removing restrictions around the use of multiplayer features, includ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [apache/polaris](../repos/apache/polaris.md) | ⭐ 2,130 | 2026-11-19 | Apache Polaris, the interoperable, open source catalog for Apache Iceberg |
@@ -80,6 +71,15 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ghorbelhamdi/buddy-android](../repos/ghorbelhamdi/buddy-android.md) | ⭐ 526 | 2026-12-09 | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Gemini (Antigravity CLI)... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [KyleBeep/Legacy-Connector](../repos/KyleBeep/Legacy-Connector.md) | ⭐ 153 | 2026-12-12 | Run unmodified legacy Forge mods on NeoForge 1.21.1: 1.7.10, 1.12.2 and 1.6.4 (beta); 1.2.5, 1.5.... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [hxreborn/morphe-patches](../repos/hxreborn/morphe-patches.md) | ⭐ 692 | 2026-12-14 | 🧩 Android patches for Viber, BeReal, MovieBox, Proton Mail, Proton VPN, TeraBox and more. AMOLED... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [exteraSquad/exteraGram](../repos/exteraSquad/exteraGram.md) | ⭐ 2,035 | 2026-12-14 | Telegram client based on Android sources with new features |
 
 
 ---
@@ -89,16 +89,16 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,053 | 2026-08-03 | 37 |
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,962 | 2026-08-04 | 30 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 81,990 | 2026-08-04 | 31 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,489 | 2026-08-02 | 34 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
-| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,549 | 2026-08-04 | 17 |
+| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,558 | 2026-08-04 | 18 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
 | [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,358 | 2026-08-08 | 15 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,711 | 2026-08-04 | 31 |
 | [google/guava](../repos/google/guava.md) | ⭐ 51,912 | 2026-08-02 | 12 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
-| [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,734 | 2026-08-07 | 15 |
+| [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,831 | 2026-08-07 | 16 |
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
 | [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,968 | 2026-08-05 | 24 |
 | [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,394 | 2026-08-02 | 18 |
@@ -119,12 +119,12 @@
 | [kestra-io/kestra](../repos/kestra-io/kestra.md) | 42 | ⭐ 30,536 | 2026-08-04 | 2026-12-16 |
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 37 | ⭐ 103,053 | 2026-08-03 | 2026-12-14 |
 | [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 36 | ⭐ 12,351 | 2026-08-05 | 2026-12-16 |
+| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 35 | ⭐ 6,693 | 2026-08-05 | 2026-12-18 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 34 | ⭐ 79,489 | 2026-08-02 | 2026-12-12 |
-| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 34 | ⭐ 6,364 | 2026-08-05 | 2026-11-13 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 32 | ⭐ 4,614 | 2026-08-01 | 2026-12-12 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 31 | ⭐ 52,711 | 2026-08-04 | 2026-12-15 |
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | 30 | ⭐ 81,962 | 2026-08-04 | 2026-12-17 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | 31 | ⭐ 81,990 | 2026-08-04 | 2026-12-18 |
 
 ---
 
@@ -163,7 +163,7 @@
 - [google/guava](../repos/google/guava.md) - Google core libraries for Java
 - [comet-ml/opik](../repos/comet-ml/opik.md) - Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with compr...
 - [ashishps1/awesome-leetcode-resources](../repos/ashishps1/awesome-leetcode-resources.md) - Awesome LeetCode resources to learn Data Structures and Algorithms and prepare for Coding Intervi...
-- [opendataloader-project/opendataloader-pdf](../repos/opendataloader-project/opendataloader-pdf.md) - PDF Parser for AI-ready data. Automate PDF accessibility. Open-source.
+- [opendataloader-project/opendataloader-pdf](../repos/opendataloader-project/opendataloader-pdf.md) - PDF Parser for AI-ready data. Open-source.
 - [adityatandon15/Low-Level-Design-Course](../repos/adityatandon15/Low-Level-Design-Course.md) - All Code of LLD Playlist
 - [Crystaelix/Create-Simurail](../repos/Crystaelix/Create-Simurail.md) - An experimental train mod using Create and Sable.
 - [AntennaPod/AntennaPod](../repos/AntennaPod/AntennaPod.md) - A podcast manager for Android
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:08.767Z*
+*Last updated: 2026-12-18T21:01:23.699Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 5,883 |
-| **Forks** | 🍴 637 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 6,526 |
+| **Forks** | 🍴 675 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Sep 12, 2026 |
-| **Last Seen** | Dec 17, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -44,12 +44,13 @@
 ## Trending Timeline
 
 **Dec 17, 2026** — Rank #4 (+242 ⭐)  
+**Dec 18, 2026** — Rank #5 (+711 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 3
-- **Longest Streak**: 1 days
+- **Trending Days**: 4
+- **Longest Streak**: 2 days
 
 ---
 
@@ -86,11 +87,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 70&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #4)
 
 
 ---
 
-*Last updated: 2026-12-17T21:01:14.906Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-18T21:01:30.055Z*  
+*Data from 4 trending reports*

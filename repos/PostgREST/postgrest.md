@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Haskell |
 | **License** | MIT |
-| **Stars** | ⭐ 27,795 |
-| **Forks** | 🍴 1,248 |
-| **Trending Days** | 87 |
+| **Stars** | ⭐ 27,800 |
+| **Forks** | 🍴 1,250 |
+| **Trending Days** | 88 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 17, 2026 |
+| **Last Seen** | Dec 18, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 87
-- **Longest Streak**: 12 days
+- **Trending Days**: 88
+- **Longest Streak**: 13 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-17T21:01:11.592Z*  
-*Data from 87 trending reports*
+*Last updated: 2026-12-18T21:01:26.192Z*  
+*Data from 88 trending reports*
