@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 48,831 |
-| **Forks** | 🍴 16,215 |
-| **Trending Days** | 16 |
+| **Stars** | ⭐ 48,841 |
+| **Forks** | 🍴 16,213 |
+| **Trending Days** | 17 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Dec 18, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 16
+- **Trending Days**: 17
 - **Longest Streak**: 2 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 48,831+ stars, strong contributor base |
+| **Community** | Very Active | 48,841+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:27.410Z*  
-*Data from 16 trending reports*
+*Last updated: 2026-12-19T21:01:09.617Z*  
+*Data from 17 trending reports*

@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | ⭐ 6,532 | 2026-12-18 | 1 |
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,464 | 2026-12-08 | 4 |
 
 
 ---
@@ -25,7 +25,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,456 | 2026-12-08 | System for collecting, deriving and working with facts about source code. |
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,464 | 2026-12-08 | System for collecting, deriving and working with facts about source code. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | ⭐ 6,532 | 2026-12-18 | Platform to host Capture the Flag competitions |
@@ -38,7 +38,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | ⭐ 6,532 | 2026-12-18 | 1 |
-| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,456 | 2026-12-08 | 3 |
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,464 | 2026-12-08 | 4 |
 
 ---
 
@@ -46,7 +46,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | 3 | ⭐ 1,456 | 2026-12-08 | 2026-12-11 |
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | 4 | ⭐ 1,464 | 2026-12-08 | 2026-12-19 |
 | [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | 1 | ⭐ 6,532 | 2026-12-18 | 2026-12-18 |
 
 ---
@@ -58,4 +58,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.693Z*
+*Last updated: 2026-12-19T21:01:06.914Z*

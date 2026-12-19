@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 84
+- **Total Repositories**: 85
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-03
 
@@ -16,19 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,511 | 2026-08-01 | 73 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 71,290 | 2026-08-02 | 66 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,893 | 2026-08-04 | 11 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [froala/wysiwyg-editor](../repos/froala/wysiwyg-editor.md) | ⭐ 5,396 | 2026-08-09 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) | ⭐ 446 | 2026-12-17 | 2 |
+| [AbdelStark/awesome-jepa](../repos/AbdelStark/awesome-jepa.md) | ⭐ 374 | 2026-12-19 | 1 |
 
 
 ---
@@ -47,6 +35,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) | ⭐ 446 | 2026-12-17 | Dark variant of Windows 10 theme |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [AbdelStark/awesome-jepa](../repos/AbdelStark/awesome-jepa.md) | ⭐ 374 | 2026-12-19 | Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-superv... |
 
 
 ---
@@ -181,7 +172,8 @@
 - [Adapta-Projects/Adapta-Colorpack](../repos/Adapta-Projects/Adapta-Colorpack.md) - Modified version of Adapta Theme created by Adapta Project
 - [jxl-community/jxl-community.github.io](../repos/jxl-community/jxl-community.github.io.md) - JPEG XL community website
 - [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) - Dark variant of Windows 10 theme
+- [AbdelStark/awesome-jepa](../repos/AbdelStark/awesome-jepa.md) - Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-superv...
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.652Z*
+*Last updated: 2026-12-19T21:01:06.733Z*

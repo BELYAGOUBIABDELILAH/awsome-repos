@@ -16,31 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Beingpax/VoiceInk](../repos/Beingpax/VoiceInk.md) | ⭐ 7,409 | 2026-08-01 | 15 |
+| [modelcontextprotocol/swift-sdk](../repos/modelcontextprotocol/swift-sdk.md) | ⭐ 1,654 | 2026-08-03 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 29,239 | 2026-08-01 | 32 |
+| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | ⭐ 14,899 | 2026-08-17 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [airbnb/lottie-ios](../repos/airbnb/lottie-ios.md) | ⭐ 26,980 | 2026-08-04 | 19 |
+| [ronitsingh10/FineTune](../repos/ronitsingh10/FineTune.md) | ⭐ 10,528 | 2026-08-22 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | ⭐ 14,664 | 2026-08-17 | 20 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [YangJiiii/3105](../repos/YangJiiii/3105.md) | ⭐ 1,055 | 2026-10-25 | 7 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,278 | 2026-12-18 | 1 |
+| [abue-ammar/tinycast](../repos/abue-ammar/tinycast.md) | ⭐ 10,607 | 2026-09-01 | 15 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [gauthierpiarrette/highball](../repos/gauthierpiarrette/highball.md) | ⭐ 2,420 | 2026-11-19 | Run Windows games on Apple Silicon — free, open source, with an open compatibility database that ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [driceroland/Search](../repos/driceroland/Search.md) | ⭐ 4,801 | 2026-11-20 | A small, fast WebKit browser for macOS, by Office Commun. |
@@ -68,6 +59,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [alejandrobujan/tendedero](../repos/alejandrobujan/tendedero.md) | ⭐ 3,561 | 2026-12-10 | Capture it. Copy it. Hang it all out to dry. A tiny native macOS app that hangs every screenshot,... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Mak5er/AirCard](../repos/Mak5er/AirCard.md) | ⭐ 7,348 | 2026-12-11 | Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required) |
 
 
 ---
@@ -112,7 +106,7 @@
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 24 | ⭐ 9,649 | 2026-08-02 | 2026-12-15 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | 23 | ⭐ 18,214 | 2026-09-21 | 2026-12-14 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 22 | ⭐ 70,704 | 2026-08-05 | 2026-12-14 |
-| [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | 20 | ⭐ 37,352 | 2026-08-12 | 2026-12-14 |
+| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 21 | ⭐ 14,899 | 2026-08-17 | 2026-12-19 |
 
 ---
 
@@ -137,7 +131,7 @@
 - [zachlatta/freeflow](../repos/zachlatta/freeflow.md) - Free &amp; fast alternative to Wispr Flow
 - [tddworks/ClaudeBar](../repos/tddworks/ClaudeBar.md) - A macOS menu bar application that monitors AI coding assistant usage quotas. Keep track of your C...
 - [pluk-inc/markdown-preview](../repos/pluk-inc/markdown-preview.md) - A simple Markdown viewer for reading .md files
-- [modelcontextprotocol/swift-sdk](../repos/modelcontextprotocol/swift-sdk.md) - The official Swift SDK for Model Context Protocol servers and clients.
+- [modelcontextprotocol/swift-sdk](../repos/modelcontextprotocol/swift-sdk.md) - The official Swift SDK for Model Context Protocol servers and clients. Maintained in collaboratio...
 - [Ranchero-Software/NetNewsWire](../repos/Ranchero-Software/NetNewsWire.md) - RSS reader for macOS and iOS.
 - [Aidoku/Aidoku](../repos/Aidoku/Aidoku.md) - Manga reading app for iOS, iPadOS, and macOS
 - [osaurus-ai/osaurus](../repos/osaurus-ai/osaurus.md) - Own your AI. The native macOS harness for AI agents -- any model, persistent memory, autonomous e...
@@ -206,7 +200,7 @@
 - [awaseem/foqos](../repos/awaseem/foqos.md) - Foqos allows you to lock apps behind the tap of a NFC tag or scan of a QR code. Free and open sou...
 - [kitknox/rootshell](../repos/kitknox/rootshell.md) - rootshell - The terminal, reimagined for Apple platforms
 - [Nanako0129/TokenBar](../repos/Nanako0129/TokenBar.md) - AI token usage &amp; quota monitor for the macOS menu bar — native Swift, Liquid Glass, 3D contributi...
-- [abue-ammar/tinycast](../repos/abue-ammar/tinycast.md) - A native macOS launcher for everyday productivity. Lightweight and open source.
+- [abue-ammar/tinycast](../repos/abue-ammar/tinycast.md) - A native macOS launcher built for productivity. Fast, lightweight, and open source.
 - [MonitorControl/MonitorControl](../repos/MonitorControl/MonitorControl.md) - 🖥 Control your display&#39;s brightness &amp; volume on your Mac as if it was a native Apple Display. Us...
 - [cshariq/Sapphire](../repos/cshariq/Sapphire.md) - The all in one mac app that redefines the notch
 - [ninxsoft/Mist](../repos/ninxsoft/Mist.md) - A Mac utility that automatically downloads macOS Firmwares &#x2F; Installers.
@@ -221,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.770Z*
+*Last updated: 2026-12-19T21:01:06.958Z*

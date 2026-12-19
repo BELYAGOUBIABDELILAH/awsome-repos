@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-18T21:01:32.267Z",
-  "total_repositories": 5057,
-  "trending_today": 371,
-  "new_this_month": 406,
+  "generated_at": "2026-12-19T21:01:12.849Z",
+  "total_repositories": 5083,
+  "trending_today": 290,
+  "new_this_month": 405,
   "first_collection": "2026-07-30",
-  "last_collection": "2026-12-18",
+  "last_collection": "2026-12-19",
   "most_starred": {
     "full_name": "codecrafters-io/build-your-own-x",
     "stars": 534798,
@@ -12,13 +12,13 @@
   },
   "most_frequent": {
     "full_name": "apache/spark",
-    "trending_days": 119,
+    "trending_days": 120,
     "first_seen": "2026-08-01"
   },
   "newest_discovery": {
-    "full_name": "NVIDIA/physicsnemo",
-    "stars": 3786,
-    "first_seen": "2026-12-18"
+    "full_name": "google/GNM",
+    "stars": 2810,
+    "first_seen": "2026-12-19"
   },
   "fastest_growing": {
     "full_name": "different-ai/openwork",
@@ -26,11 +26,11 @@
     "growth_rate": 100,
     "first_seen": "2026-08-01"
   },
-  "total_stars": 66442323,
-  "avg_stars": 13139,
+  "total_stars": 66658144,
+  "avg_stars": 13114,
   "avg_trending_days": 8.8,
   "language_count": 61,
-  "topic_count": 12189,
+  "topic_count": 12238,
   "collection_success_rate": 100,
   "data_quality_score": 99
 }

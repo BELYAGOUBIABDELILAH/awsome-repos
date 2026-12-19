@@ -16,31 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 73,415 | 2026-08-01 | 44 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,926 | 2026-08-08 | 26 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 10,880 | 2026-08-19 | 22 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Guyungy/damaihelper](../repos/Guyungy/damaihelper.md) | ⭐ 6,236 | 2026-09-09 | 7 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [tegal1337/CiLocks](../repos/tegal1337/CiLocks.md) | ⭐ 3,488 | 2026-09-19 | 11 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 79,611 | 2026-11-13 | 9 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 74,056 | 2026-08-01 | 45 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [projectcontour/contour](../repos/projectcontour/contour.md) | ⭐ 3,975 | 2026-11-19 | Contour is a Kubernetes ingress controller using Envoy proxy. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [paullarionov/claude-certified-architect](../repos/paullarionov/claude-certified-architect.md) | ⭐ 5,548 | 2026-11-25 | This repository contains study materials for the **Claude Certified Architect — Foundations** cer... |
@@ -68,6 +50,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 739 | 2026-12-10 |  |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Vxtzq/CrowdGPT](../repos/Vxtzq/CrowdGPT.md) | ⭐ 641 | 2026-12-12 | CrowdGPT is an opensource framework that aims to train AI without any datacenters |
 
 
 ---
@@ -80,7 +65,7 @@
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 145,926 | 2026-08-08 | 26 |
 | [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 79,611 | 2026-11-13 | 9 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 77,069 | 2026-08-19 | 11 |
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 73,415 | 2026-08-01 | 44 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 74,056 | 2026-08-01 | 45 |
 | [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,844 | 2026-08-01 | 12 |
 | [cathrynlavery/diagram-design](../repos/cathrynlavery/diagram-design.md) | ⭐ 43,224 | 2026-08-12 | 13 |
 | [QSCTech/zju-icicles](../repos/QSCTech/zju-icicles.md) | ⭐ 41,365 | 2026-09-03 | 5 |
@@ -103,7 +88,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 44 | ⭐ 73,415 | 2026-08-01 | 2026-12-18 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 45 | ⭐ 74,056 | 2026-08-01 | 2026-12-19 |
 | [ossu/computer-science](../repos/ossu/computer-science.md) | 43 | ⭐ 213,373 | 2026-08-03 | 2026-12-14 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 26 | ⭐ 145,926 | 2026-08-08 | 2026-12-18 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
@@ -221,4 +206,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.690Z*
+*Last updated: 2026-12-19T21:01:06.912Z*

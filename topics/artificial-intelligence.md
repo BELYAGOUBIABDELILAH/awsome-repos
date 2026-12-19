@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 1239
+- **Total Repositories**: 1247
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
-- **Average Stars**: 18250
+- **Average Stars**: 18263
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | TypeScript |  |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,267 | C++ |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 15,269 | Python |  |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 15,666 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 41,065 | Go |  |
+| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,612 | Rust |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 39,686 | Go |  |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,783 | Go |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,570 | PHP |  |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 41,212 | Go |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,205 | Ruby |  |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,418 | C++ |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,911 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [gitlabhq/gitlabhq](../repos/gitlabhq/gitlabhq.md) | ⭐ 24,540 | Ruby |  |
+| [gitlabhq/gitlabhq](../repos/gitlabhq/gitlabhq.md) | ⭐ 24,539 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,899 | Ruby |  |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,896 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,264 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,815 | Scala |  |
 
 
 ---
@@ -59,7 +59,7 @@
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | TypeScript | 2026-08-07 | 22 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | TypeScript | 2026-08-11 | 9 |
 | [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 202,104 | Python | 2026-09-07 | 19 |
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 201,616 | C++ | 2026-07-30 | 34 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,267 | C++ | 2026-07-30 | 35 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 194,304 | TypeScript | 2026-08-11 | 32 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | Python | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | Python | 2026-07-31 | 12 |
@@ -70,60 +70,39 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,267 | C++ | 1 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | TypeScript | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 272,930 | Python | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 15,269 | Python | 1 |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 15,666 | Python | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 33,773 | Rust | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,402 | Rust | 1 |
+| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,612 | Rust | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,397 | Go | 1 |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,783 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 41,065 | Go | 4 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 41,212 | Go | 5 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 39,686 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,329 | C++ | 1 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [fluent/fluent-bit](../repos/fluent/fluent-bit.md) | ⭐ 8,253 | C | 1 |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,418 | C++ | 1 |
 
 ---
 
 ## 🆕 New This Month
 
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [awslabs/cli-agent-orchestrator](../repos/awslabs/cli-agent-orchestrator.md) | ⭐ 1,859 | Python | 2026-11-19 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [phone-harness/phone-harness](../repos/phone-harness/phone-harness.md) | ⭐ 6,694 | Python | 2026-11-19 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,147 | Kotlin | 2026-11-19 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [home-assistant/apps](../repos/home-assistant/apps.md) | ⭐ 2,281 | Shell | 2026-11-19 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [rusty4444/ares](../repos/rusty4444/ares.md) | ⭐ 687 | Dart | 2026-11-19 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [liuchuancong/pure_live_TV](../repos/liuchuancong/pure_live_TV.md) | ⭐ 936 | Dart | 2026-11-19 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [agentjido/jido](../repos/agentjido/jido.md) | ⭐ 1,946 | Elixir | 2026-11-19 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [AndrewDryga/emisar](../repos/AndrewDryga/emisar.md) | ⭐ 474 | Elixir | 2026-11-21 |
@@ -133,10 +112,35 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [AFK-surf/Comma](../repos/AFK-surf/Comma.md) | ⭐ 835 | Elixir | 2026-11-30 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 6,522 | Go | 2026-12-03 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | Python | 2026-12-04 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [frappe/erpnext](../repos/frappe/erpnext.md) | ⭐ 41,877 | Python | 2026-12-04 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [PaddlePaddle/PaddleOCR](../repos/PaddlePaddle/PaddleOCR.md) | ⭐ 93,789 | Python | 2026-12-04 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [e2e-inc/e2e](../repos/e2e-inc/e2e.md) | ⭐ 14,760 | TypeScript | 2026-12-04 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 940 | TypeScript | 2026-12-04 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [Hao0321/Editkin](../repos/Hao0321/Editkin.md) | ⭐ 1,224 | TypeScript | 2026-12-04 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-19](../archive/2026/12/2026-12-19.md)
+- 73 repositories trending
+- Top: tensorflow&#x2F;tensorflow
 
 ### [2026-12-18](../archive/2026/12/2026-12-18.md)
 - 94 repositories trending
@@ -162,10 +166,6 @@
 - 74 repositories trending
 - Top: NousResearch&#x2F;hermes-agent
 
-### [2026-12-12](../archive/2026/12/2026-12-12.md)
-- 79 repositories trending
-- Top: NousResearch&#x2F;hermes-agent
-
 
 ---
 
@@ -175,25 +175,25 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 119 days | 2026-08-01 | 2026-12-18 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 113 days | 2026-08-01 | 2026-12-18 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 105 days | 2026-08-01 | 2026-12-18 |
+| [apache/spark](../repos/apache/spark.md) | 120 days | 2026-08-01 | 2026-12-19 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 114 days | 2026-08-01 | 2026-12-19 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 106 days | 2026-08-01 | 2026-12-19 |
 | [joernio/joern](../repos/joernio/joern.md) | 92 days | 2026-08-01 | 2026-12-17 |
+| [vim/vim](../repos/vim/vim.md) | 92 days | 2026-08-01 | 2026-12-19 |
 | [ocaml/ocaml](../repos/ocaml/ocaml.md) | 91 days | 2026-08-01 | 2026-12-17 |
-| [vim/vim](../repos/vim/vim.md) | 91 days | 2026-08-01 | 2026-12-18 |
 | [firezone/firezone](../repos/firezone/firezone.md) | 76 days | 2026-08-02 | 2026-12-17 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 74 days | 2026-08-01 | 2026-12-18 |
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 74 days | 2026-08-01 | 2026-12-18 |
-| [rails/rails](../repos/rails/rails.md) | 70 days | 2026-08-02 | 2026-12-18 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 75 days | 2026-08-01 | 2026-12-19 |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 75 days | 2026-08-01 | 2026-12-19 |
+| [rails/rails](../repos/rails/rails.md) | 71 days | 2026-08-02 | 2026-12-19 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Python**: 191 repositories (15%)
-- **TypeScript**: 154 repositories (12%)
-- **Go**: 148 repositories (12%)
+- **Python**: 193 repositories (15%)
+- **TypeScript**: 155 repositories (12%)
+- **Go**: 149 repositories (12%)
 - **Rust**: 76 repositories (6%)
 - **JavaScript**: 73 repositories (6%)
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.255Z*
+*Last updated: 2026-12-19T21:01:06.358Z*

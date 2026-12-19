@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 87
+**Gems Found**: 75
 
 ---
 
@@ -79,7 +79,7 @@
 |---|---|
 | ⭐ **Stars** | 1,709 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 77/100 |
+| 🏆 **Gem Score** | 76/100 |
 | 📈 **Trending Days** | 3 |
 | 📅 **First Seen** | Sep 10, 2026 |
 
@@ -291,47 +291,7 @@
 
 ---
 
-### 15. [Tencent&#x2F;BrowserSkill](../../repos/Tencent/BrowserSkill.md)
-
-**Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 6,026 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 68/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Aug 27, 2026 |
-
-**Why it's a gem**: High growth velocity (+552 stars&#x2F;day) • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/Tencent/BrowserSkill.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Tencent&#x2F;BrowserSkill)
-
----
-
-### 16. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
-
-**Achieve state of the art inference performance with modern accelerators on Kubernetes**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,651 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 67/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Aug 1, 2026 |
-
-**Why it's a gem**: Trending 14 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/llm-d/llm-d.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;llm-d&#x2F;llm-d)
-
----
-
-### 17. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
+### 15. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
 
 **HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.**
 
@@ -351,7 +311,7 @@
 
 ---
 
-### 18. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
+### 16. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
 
 **An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
 
@@ -371,7 +331,27 @@
 
 ---
 
-### 19. [Arrow-air&#x2F;project-quiver](../../repos/Arrow-air/project-quiver.md)
+### 17. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
+
+**Achieve state of the art inference performance with modern accelerators on Kubernetes**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,651 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 66/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Aug 1, 2026 |
+
+**Why it's a gem**: Trending 14 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/llm-d/llm-d.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;llm-d&#x2F;llm-d)
+
+---
+
+### 18. [Arrow-air&#x2F;project-quiver](../../repos/Arrow-air/project-quiver.md)
 
 **Project Quiver documentation, designs, and project artifacts.**
 
@@ -391,7 +371,7 @@
 
 ---
 
-### 20. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
+### 19. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
 
 **Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python &amp; TypeScript - any model, any cloud.**
 
@@ -399,7 +379,7 @@
 |---|---|
 | ⭐ **Stars** | 8,414 |
 | 💻 **Language** | Python |
-| 🏆 **Gem Score** | 66/100 |
+| 🏆 **Gem Score** | 65/100 |
 | 📈 **Trending Days** | 2 |
 | 📅 **First Seen** | Sep 24, 2026 |
 
@@ -408,6 +388,26 @@
 **Best for**: 
 
 [View Passport](../../repos/strands-agents/harness-sdk.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;strands-agents&#x2F;harness-sdk)
+
+---
+
+### 20. [WinNative-Emu&#x2F;WinNative](../../repos/WinNative-Emu/WinNative.md)
+
+**An Android app for playing Windows games from Steam, Epic Games, GOG, and more on your device.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 638 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 63/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Aug 8, 2026 |
+
+**Why it's a gem**: Trending 6 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/WinNative-Emu/WinNative.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;WinNative-Emu&#x2F;WinNative)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-18T21:01:32.037Z*  
+*Generated: 2026-12-19T21:01:12.668Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

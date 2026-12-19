@@ -16,22 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,660 | 2026-08-01 | 91 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,700 | 2026-08-01 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,699 | 2026-08-01 | 39 |
+| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | ⭐ 962 | 2026-08-01 | 71 |
+| [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,647 | 2026-08-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/AL](../repos/microsoft/AL.md) | ⭐ 891 | 2026-08-01 | 13 |
+| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 635 | 2026-11-06 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,867 | 2026-08-11 | 42 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,401 | 2026-10-29 | 3 |
+| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 21 | 2026-12-16 | 2 |
 
 
 ---
@@ -58,7 +55,7 @@
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 20 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
+| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 21 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
 
 
 ---
@@ -69,13 +66,13 @@
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,585 | 2026-11-05 | 14 |
-| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 25 |
+| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
 | [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,660 | 2026-08-01 | 91 |
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | 3 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
-| [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,597 | 2026-08-06 | 1 |
+| [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,647 | 2026-08-06 | 2 |
 | [samratashok/nishang](../repos/samratashok/nishang.md) | ⭐ 10,136 | 2026-08-03 | 11 |
 | [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,439 | 2026-08-06 | 28 |
 | [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
@@ -98,7 +95,7 @@
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 71 | ⭐ 962 | 2026-08-01 | 2026-12-18 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 55 | ⭐ 8,865 | 2026-08-01 | 2026-12-17 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 42 | ⭐ 2,867 | 2026-08-11 | 2026-12-18 |
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 39 | ⭐ 1,699 | 2026-08-01 | 2026-12-18 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 40 | ⭐ 1,700 | 2026-08-01 | 2026-12-19 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 35 | ⭐ 11,331 | 2026-09-02 | 2026-12-09 |
 | [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 30 | ⭐ 1,601 | 2026-08-01 | 2026-12-16 |
@@ -186,4 +183,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.743Z*
+*Last updated: 2026-12-19T21:01:06.943Z*

@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md) | ⭐ 332 | 2026-10-26 | 10 |
+| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,700 | 2026-08-03 | 68 |
 
 
 ---
@@ -33,7 +33,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,104 | 2026-08-04 | 6 |
-| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,698 | 2026-08-03 | 67 |
+| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,700 | 2026-08-03 | 68 |
 | [lem-project/lem](../repos/lem-project/lem.md) | ⭐ 3,098 | 2026-08-01 | 6 |
 | [sbcl/sbcl](../repos/sbcl/sbcl.md) | ⭐ 2,143 | 2026-08-24 | 4 |
 | [coalton-lang/coalton](../repos/coalton-lang/coalton.md) | ⭐ 1,734 | 2026-08-04 | 1 |
@@ -46,7 +46,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [open-goal/jak-project](../repos/open-goal/jak-project.md) | 67 | ⭐ 3,698 | 2026-08-03 | 2026-12-17 |
+| [open-goal/jak-project](../repos/open-goal/jak-project.md) | 68 | ⭐ 3,700 | 2026-08-03 | 2026-12-19 |
 | [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md) | 10 | ⭐ 332 | 2026-10-26 | 2026-12-18 |
 | [lem-project/lem](../repos/lem-project/lem.md) | 6 | ⭐ 3,098 | 2026-08-01 | 2026-12-15 |
 | [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | 6 | ⭐ 11,104 | 2026-08-04 | 2026-12-17 |
@@ -68,4 +68,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.658Z*
+*Last updated: 2026-12-19T21:01:06.765Z*

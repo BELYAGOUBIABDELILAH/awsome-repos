@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 375
+- **Total Repositories**: 377
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
 
@@ -16,46 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | 2026-07-31 | 4 |
+| [CherryHQ/cherry-studio](../repos/CherryHQ/cherry-studio.md) | ⭐ 54,571 | 2026-08-06 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 144,843 | 2026-08-02 | 21 |
+| [CodebuffAI/freebuff](../repos/CodebuffAI/freebuff.md) | ⭐ 14,918 | 2026-08-07 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yikart/AiToEarn](../repos/yikart/AiToEarn.md) | ⭐ 30,288 | 2026-08-09 | 6 |
+| [yikart/AiToEarn](../repos/yikart/AiToEarn.md) | ⭐ 30,496 | 2026-08-09 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 194,304 | 2026-08-11 | 32 |
+| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 122,230 | 2026-08-17 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cloudflare/cloudflare-os](../repos/cloudflare/cloudflare-os.md) | ⭐ 12,098 | 2026-08-25 | 5 |
+| [pascalorg/editor](../repos/pascalorg/editor.md) | ⭐ 26,392 | 2026-09-07 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [YishenTu/claudian](../repos/YishenTu/claudian.md) | ⭐ 16,323 | 2026-09-01 | 2 |
+| [ag-ui-protocol/ag-ui](../repos/ag-ui-protocol/ag-ui.md) | ⭐ 23,128 | 2026-10-01 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [awslabs/aidlc-workflows](../repos/awslabs/aidlc-workflows.md) | ⭐ 6,629 | 2026-09-03 | 7 |
+| [tobi/qmd](../repos/tobi/qmd.md) | ⭐ 32,144 | 2026-12-19 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 503,887 | 2026-10-06 | 13 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [ranxianglei/billion-context](../repos/ranxianglei/billion-context.md) | ⭐ 9,534 | 2026-10-12 | 11 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [elder-plinius/T3MP3ST](../repos/elder-plinius/T3MP3ST.md) | ⭐ 7,413 | 2026-11-06 | 4 |
+| [cynicalight/NeoRead](../repos/cynicalight/NeoRead.md) | ⭐ 1,020 | 2026-12-19 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [bendlang/bend](../repos/bendlang/bend.md) | ⭐ 26,164 | 2026-11-19 | Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https:&#x2F;&#x2F;bend-lang.... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [visgl/deck.gl](../repos/visgl/deck.gl.md) | ⭐ 14,860 | 2026-11-19 | WebGL2 powered visualization framework |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [NYLLON-SOFTWARE/SignuDoc](../repos/NYLLON-SOFTWARE/SignuDoc.md) | ⭐ 4,000 | 2026-11-28 | Open-source document signature platform. Not affiliated with DocuSign.  |
@@ -80,6 +68,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [trailhq/Trail-Code](../repos/trailhq/Trail-Code.md) | ⭐ 11,643 | 2026-12-05 | One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [langfuse/langfuse](../repos/langfuse/langfuse.md) | ⭐ 38,242 | 2026-12-05 | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt&#x2F;skill ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [raycast/extensions](../repos/raycast/extensions.md) | ⭐ 7,876 | 2026-12-07 | Everything you need to extend Raycast. |
 
 
 ---
@@ -100,8 +94,8 @@
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | 2026-07-31 | 4 |
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 125,603 | 2026-08-08 | 19 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
+| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 122,230 | 2026-08-17 | 7 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
-| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 121,444 | 2026-08-17 | 6 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 109,574 | 2026-08-08 | 28 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,442 | 2026-08-04 | 9 |
@@ -189,7 +183,7 @@
 - [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) - 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one ...
 - [open-mercato/open-mercato](../repos/open-mercato/open-mercato.md) - AI-Engineering Foundation Framework built with AI and designed for AI. Hundreds of architectural ...
 - [payloadcms/payload](../repos/payloadcms/payload.md) - Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. ...
-- [CodebuffAI/freebuff](../repos/CodebuffAI/freebuff.md) - The free coding agent
+- [CodebuffAI/freebuff](../repos/CodebuffAI/freebuff.md) - Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deploymen...
 - [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to...
 - [CopilotKit/CopilotKit](../repos/CopilotKit/CopilotKit.md) - The Frontend Stack for Agents &amp; Generative UI. React, Angular, Mobile, Slack, and more.  Makers o...
 - [earendil-works/pi](../repos/earendil-works/pi.md) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
@@ -233,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.775Z*
+*Last updated: 2026-12-19T21:01:06.961Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 148
+- **Total Repositories**: 150
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-18
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,450 | 2026-08-01 | 49 |
+| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,906 | 2026-08-01 | 70 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,506 | 2026-08-01 | 60 |
+| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,451 | 2026-08-01 | 50 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | ⭐ 316 | 2026-08-01 | 76 |
+| [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | ⭐ 316 | 2026-08-01 | 77 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RLS-Modding/rls_career_overhaul](../repos/RLS-Modding/rls_career_overhaul.md) | ⭐ 307 | 2026-08-01 | 25 |
+| [RLS-Modding/rls_career_overhaul](../repos/RLS-Modding/rls_career_overhaul.md) | ⭐ 308 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [id577/FS25_AdvancedDamageSystem](../repos/id577/FS25_AdvancedDamageSystem.md) | ⭐ 372 | 2026-08-02 | 32 |
+| [id577/FS25_AdvancedDamageSystem](../repos/id577/FS25_AdvancedDamageSystem.md) | ⭐ 372 | 2026-08-02 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,769 | 2026-08-03 | 37 |
+| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,758 | 2026-08-04 | 65 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,753 | 2026-08-04 | 64 |
+| [xmake-io/xmake](../repos/xmake-io/xmake.md) | ⭐ 12,368 | 2026-08-04 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xmake-io/xmake](../repos/xmake-io/xmake.md) | ⭐ 12,364 | 2026-08-04 | 19 |
+| [pd2-stuff/DLC-Unlocker-PD2](../repos/pd2-stuff/DLC-Unlocker-PD2.md) | ⭐ 293 | 2026-08-14 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [miscusi-peek/cheatengine-mcp-bridge](../repos/miscusi-peek/cheatengine-mcp-bridge.md) | ⭐ 1,928 | 2026-08-09 | 11 |
+| [bol-van/zapret-win-bundle](../repos/bol-van/zapret-win-bundle.md) | ⭐ 1,996 | 2026-08-19 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvim-mini/mini.nvim](../repos/nvim-mini/mini.nvim.md) | ⭐ 9,714 | 2026-08-26 | 21 |
+| [lite-xl/lite-xl](../repos/lite-xl/lite-xl.md) | ⭐ 6,617 | 2026-09-03 | 6 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Questie/QuestieDB](../repos/Questie/QuestieDB.md) | ⭐ 28 | 2026-11-19 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Sjj1024/PakePlus-Android](../repos/Sjj1024/PakePlus-Android.md) | ⭐ 11,531 | 2026-12-04 | Turn any webpage&#x2F;HTML&#x2F;Vue&#x2F;React and so on into desktop and mobile app under 5M with easy in few m... |
@@ -77,6 +74,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [LuaLS/lua-language-server](../repos/LuaLS/lua-language-server.md) | ⭐ 4,433 | 2026-12-18 | A language server that offers Lua language support - programmed in Lua |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Automaat/lightroom-mcp](../repos/Automaat/lightroom-mcp.md) | ⭐ 296 | 2026-12-19 | MCP server for Adobe Lightroom Classic |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [latex3/luaotfload](../repos/latex3/luaotfload.md) | ⭐ 72 | 2026-12-19 | OpenType font loader for LuaTeX |
 
 
 ---
@@ -86,9 +89,9 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,506 | 2026-08-01 | 60 |
-| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,265 | 2026-09-12 | 16 |
-| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,818 | 2026-08-01 | 69 |
-| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,753 | 2026-08-04 | 64 |
+| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,324 | 2026-09-12 | 17 |
+| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,906 | 2026-08-01 | 70 |
+| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,758 | 2026-08-04 | 65 |
 | [NvChad/NvChad](../repos/NvChad/NvChad.md) | ⭐ 28,507 | 2026-10-01 | 2 |
 | [nagadomi/waifu2x](../repos/nagadomi/waifu2x.md) | ⭐ 28,218 | 2026-08-01 | 2 |
 | [LazyVim/LazyVim](../repos/LazyVim/LazyVim.md) | ⭐ 28,009 | 2026-08-04 | 37 |
@@ -97,8 +100,8 @@
 | [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,977 | 2026-08-11 | 38 |
 | [LunarVim/LunarVim](../repos/LunarVim/LunarVim.md) | ⭐ 19,234 | 2026-10-23 | 2 |
 | [yetone/avante.nvim](../repos/yetone/avante.nvim.md) | ⭐ 18,120 | 2026-08-03 | 5 |
-| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,450 | 2026-08-01 | 49 |
-| [xmake-io/xmake](../repos/xmake-io/xmake.md) | ⭐ 12,364 | 2026-08-04 | 19 |
+| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,451 | 2026-08-01 | 50 |
+| [xmake-io/xmake](../repos/xmake-io/xmake.md) | ⭐ 12,368 | 2026-08-04 | 20 |
 | [Sjj1024/PakePlus-Android](../repos/Sjj1024/PakePlus-Android.md) | ⭐ 11,531 | 2026-12-04 | 2 |
 | [mason-org/mason.nvim](../repos/mason-org/mason.nvim.md) | ⭐ 10,626 | 2026-08-04 | 11 |
 | [nvim-mini/mini.nvim](../repos/nvim-mini/mini.nvim.md) | ⭐ 9,714 | 2026-08-26 | 21 |
@@ -112,12 +115,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | 76 | ⭐ 316 | 2026-08-01 | 2026-12-18 |
-| [koreader/koreader](../repos/koreader/koreader.md) | 69 | ⭐ 31,818 | 2026-08-01 | 2026-12-14 |
-| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | 64 | ⭐ 31,753 | 2026-08-04 | 2026-12-18 |
+| [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | 77 | ⭐ 316 | 2026-08-01 | 2026-12-19 |
+| [koreader/koreader](../repos/koreader/koreader.md) | 70 | ⭐ 31,906 | 2026-08-01 | 2026-12-19 |
+| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | 65 | ⭐ 31,758 | 2026-08-04 | 2026-12-19 |
 | [Kong/kong](../repos/Kong/kong.md) | 60 | ⭐ 44,506 | 2026-08-01 | 2026-12-18 |
 | [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | 51 | ⭐ 8,279 | 2026-08-08 | 2026-12-17 |
-| [apache/apisix](../repos/apache/apisix.md) | 49 | ⭐ 17,450 | 2026-08-01 | 2026-12-18 |
+| [apache/apisix](../repos/apache/apisix.md) | 50 | ⭐ 17,451 | 2026-08-01 | 2026-12-19 |
 | [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | 45 | ⭐ 5,391 | 2026-08-01 | 2026-12-17 |
 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | 44 | ⭐ 2,293 | 2026-08-20 | 2026-12-15 |
 | [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | 42 | ⭐ 4,388 | 2026-08-03 | 2026-12-16 |
@@ -230,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.715Z*
+*Last updated: 2026-12-19T21:01:06.926Z*

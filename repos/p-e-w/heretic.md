@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 45,269 |
-| **Forks** | 🍴 8,347 |
-| **Trending Days** | 24 |
+| **Stars** | ⭐ 47,956 |
+| **Forks** | 🍴 10,384 |
+| **Trending Days** | 25 |
 | **Peak Rank** | #6 |
 
 | **First Seen** | Aug 29, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #6
-- **Trending Days**: 24
+- **Trending Days**: 25
 - **Longest Streak**: 13 days
 
 ---
@@ -72,7 +72,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Growing | Emerging community |
+| **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:28.678Z*  
-*Data from 24 trending reports*
+*Last updated: 2026-12-19T21:01:10.615Z*  
+*Data from 25 trending reports*

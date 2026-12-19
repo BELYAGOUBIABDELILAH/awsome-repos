@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 201,616 |
-| **Forks** | 🍴 77,961 |
-| **Trending Days** | 34 |
+| **Stars** | ⭐ 200,267 |
+| **Forks** | 🍴 76,830 |
+| **Trending Days** | 35 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Jul 30, 2026 |
-| **Last Seen** | Nov 18, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -52,7 +52,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 34
+- **Trending Days**: 35
 - **Longest Streak**: 6 days
 
 ---
@@ -75,9 +75,9 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 201,616+ stars, strong contributor base |
+| **Community** | Very Active | 200,267+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -102,5 +102,5 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:25.890Z*  
-*Data from 34 trending reports*
+*Last updated: 2026-12-19T21:01:08.368Z*  
+*Data from 35 trending reports*

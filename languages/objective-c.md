@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/promises](../repos/google/promises.md) | ⭐ 3,829 | 2026-08-01 | 84 |
+| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,080 | 2026-08-01 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 84 |
+| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | 2026-08-01 | 85 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 85 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 85 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 83 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 86 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AliSoftware/OHHTTPStubs](../repos/AliSoftware/OHHTTPStubs.md) | ⭐ 5,059 | 2026-08-01 | 30 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 84 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,609 | 2026-08-01 | 71 |
+| [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,579 | 2026-08-04 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,968 | 2026-08-02 | 51 |
+| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | ⭐ 680 | 2026-08-04 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) | ⭐ 804 | 2026-08-02 | 38 |
+| [Sequel-Ace/Sequel-Ace](../repos/Sequel-Ace/Sequel-Ace.md) | ⭐ 7,574 | 2026-08-04 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,610 | 2026-08-04 | 58 |
+| [zendesk/support_sdk_ios](../repos/zendesk/support_sdk_ios.md) | ⭐ 57 | 2026-08-05 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,334 | 2026-08-04 | 37 |
+| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | ⭐ 4,517 | 2026-08-05 | 49 |
 
 
 ---
@@ -55,7 +55,7 @@
 | [facebookarchive/WebDriverAgent](../repos/facebookarchive/WebDriverAgent.md) | ⭐ 4,262 | 2026-12-05 | A WebDriver server for iOS that runs inside the Simulator. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [moonlight-stream/moonlight-ios](../repos/moonlight-stream/moonlight-ios.md) | ⭐ 1,751 | 2026-12-11 | GameStream client for iOS&#x2F;tvOS |
+| [moonlight-stream/moonlight-ios](../repos/moonlight-stream/moonlight-ios.md) | ⭐ 1,756 | 2026-12-11 | GameStream client for iOS&#x2F;tvOS |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,746 | 2026-12-13 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO... |
@@ -77,7 +77,7 @@
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
 | [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,746 | 2026-12-13 | 3 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,610 | 2026-08-04 | 58 |
-| [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,557 | 2026-08-04 | 26 |
+| [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,579 | 2026-08-04 | 27 |
 | [jdg/MBProgressHUD](../repos/jdg/MBProgressHUD.md) | ⭐ 15,889 | 2026-08-04 | 17 |
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
 | [FLEXTool/FLEX](../repos/FLEXTool/FLEX.md) | ⭐ 14,650 | 2026-08-04 | 6 |
@@ -97,16 +97,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 85 | ⭐ 62 | 2026-08-01 | 2026-12-18 |
-| [google/promises](../repos/google/promises.md) | 84 | ⭐ 3,829 | 2026-08-01 | 2026-12-18 |
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 84 | ⭐ 136 | 2026-08-01 | 2026-12-18 |
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 83 | ⭐ 293 | 2026-08-01 | 2026-12-18 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 86 | ⭐ 62 | 2026-08-01 | 2026-12-19 |
+| [google/promises](../repos/google/promises.md) | 85 | ⭐ 3,828 | 2026-08-01 | 2026-12-19 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 85 | ⭐ 136 | 2026-08-01 | 2026-12-19 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 84 | ⭐ 293 | 2026-08-01 | 2026-12-19 |
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 71 | ⭐ 25,609 | 2026-08-01 | 2026-12-18 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | 58 | ⭐ 16,610 | 2026-08-04 | 2026-12-18 |
 | [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 53 | ⭐ 2,052 | 2026-08-08 | 2026-12-16 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | 51 | ⭐ 22,968 | 2026-08-02 | 2026-12-18 |
-| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 48 | ⭐ 4,517 | 2026-08-05 | 2026-12-18 |
-| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 47 | ⭐ 679 | 2026-08-04 | 2026-12-18 |
+| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 49 | ⭐ 4,517 | 2026-08-05 | 2026-12-19 |
+| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 48 | ⭐ 680 | 2026-08-04 | 2026-12-19 |
 
 ---
 
@@ -215,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.731Z*
+*Last updated: 2026-12-19T21:01:06.936Z*

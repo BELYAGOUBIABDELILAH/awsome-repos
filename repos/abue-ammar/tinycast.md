@@ -1,6 +1,6 @@
 # abue-ammar&#x2F;tinycast
 
-> A native macOS launcher for everyday productivity. Lightweight and open source.
+> A native macOS launcher built for productivity. Fast, lightweight, and open source.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;abue-ammar&#x2F;tinycast) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | Other |
-| **Stars** | ⭐ 9,363 |
-| **Forks** | 🍴 587 |
-| **Trending Days** | 14 |
+| **Stars** | ⭐ 10,607 |
+| **Forks** | 🍴 696 |
+| **Trending Days** | 15 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 1, 2026 |
-| **Last Seen** | Nov 10, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Swift or similar-topics*
+*Similar: Check repositories in Swift or app-launcher*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 14
+- **Trending Days**: 15
 - **Longest Streak**: 3 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-
+[`app-launcher`](../../topics/app-launcher.md) [`clipboard-manager`](../../topics/clipboard-manager.md) [`macos`](../../topics/macos.md) [`macos-launcher`](../../topics/macos-launcher.md) [`menubar-app`](../../topics/menubar-app.md) [`native-macos`](../../topics/native-macos.md) [`productivity`](../../topics/productivity.md) [`swift`](../../topics/swift.md) [`window-manager`](../../topics/window-manager.md) 
 
 ### Curated Categories
-`General` 
+`Mobile Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -69,10 +69,10 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:28.747Z*  
-*Data from 14 trending reports*
+*Last updated: 2026-12-19T21:01:10.673Z*  
+*Data from 15 trending reports*

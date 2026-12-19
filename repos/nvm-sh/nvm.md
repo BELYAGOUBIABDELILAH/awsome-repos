@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | MIT |
-| **Stars** | ⭐ 96,447 |
-| **Forks** | 🍴 10,699 |
-| **Trending Days** | 83 |
+| **Stars** | ⭐ 96,478 |
+| **Forks** | 🍴 10,700 |
+| **Trending Days** | 84 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 18, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -52,7 +52,7 @@
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 83
+- **Trending Days**: 84
 - **Longest Streak**: 15 days
 
 ---
@@ -77,7 +77,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Very Active | Updated within last week |
+| **Maintenance** | Active | Regular updates |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -96,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:26.152Z*  
-*Data from 83 trending reports*
+*Last updated: 2026-12-19T21:01:08.581Z*  
+*Data from 84 trending reports*

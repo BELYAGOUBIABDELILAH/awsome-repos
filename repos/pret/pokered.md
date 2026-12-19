@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Assembly |
 | **License** | Not specified |
-| **Stars** | ⭐ 5,064 |
-| **Forks** | 🍴 1,373 |
-| **Trending Days** | 65 |
+| **Stars** | ⭐ 5,065 |
+| **Forks** | 🍴 1,374 |
+| **Trending Days** | 66 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 17, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 65
+- **Trending Days**: 66
 - **Longest Streak**: 8 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:26.327Z*  
-*Data from 65 trending reports*
+*Last updated: 2026-12-19T21:01:08.715Z*  
+*Data from 66 trending reports*

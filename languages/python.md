@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 396
+- **Total Repositories**: 399
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,49 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 15,269 | 2026-08-01 | 6 |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 15,666 | 2026-08-01 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-plugins-official](../repos/anthropics/claude-plugins-official.md) | ⭐ 50,170 | 2026-08-07 | 19 |
+| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 148,582 | 2026-08-04 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 40,250 | 2026-08-24 | 7 |
+| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 40,624 | 2026-08-24 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 163,291 | 2026-09-01 | 5 |
+| [p-e-w/heretic](../repos/p-e-w/heretic.md) | ⭐ 47,956 | 2026-08-29 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-gemini/gemini-skills](../repos/google-gemini/gemini-skills.md) | ⭐ 6,526 | 2026-09-12 | 4 |
+| [google-gemini/gemini-skills](../repos/google-gemini/gemini-skills.md) | ⭐ 7,028 | 2026-09-12 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [commaai/openpilot](../repos/commaai/openpilot.md) | ⭐ 65,786 | 2026-12-16 | 3 |
+| [FlashML-org/FreeToken](../repos/FlashML-org/FreeToken.md) | ⭐ 18,089 | 2026-11-02 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/physicsnemo](../repos/NVIDIA/physicsnemo.md) | ⭐ 3,786 | 2026-12-18 | 1 |
+| [commaai/openpilot](../repos/commaai/openpilot.md) | ⭐ 66,153 | 2026-12-16 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [digitalsamba/agent-video-toolkit](../repos/digitalsamba/agent-video-toolkit.md) | ⭐ 3,073 | 2026-12-18 | 1 |
+| [NVIDIA/physicsnemo](../repos/NVIDIA/physicsnemo.md) | ⭐ 4,089 | 2026-12-18 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [google/GNM](../repos/google/GNM.md) | ⭐ 2,810 | 2026-12-19 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [openbq-org/OpenBB](../repos/openbq-org/OpenBB.md) | ⭐ 76,594 | 2026-12-19 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [pytorch/torchtitan](../repos/pytorch/torchtitan.md) | ⭐ 6,048 | 2026-11-19 | A PyTorch native platform for training generative AI models |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [awslabs/cli-agent-orchestrator](../repos/awslabs/cli-agent-orchestrator.md) | ⭐ 1,859 | 2026-11-19 | Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [FlashML-org/FreeVideo](../repos/FlashML-org/FreeVideo.md) | ⭐ 5,773 | 2026-11-19 | Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VR... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [phone-harness/phone-harness](../repos/phone-harness/phone-harness.md) | ⭐ 6,694 | 2026-11-19 | let your agent control your phone |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [agentscope-ai/agentscope](../repos/agentscope-ai/agentscope.md) | ⭐ 37,128 | 2026-11-19 | Build and run agents you can see, understand and trust. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [samuelgursky/davinci-resolve-mcp](../repos/samuelgursky/davinci-resolve-mcp.md) | ⭐ 4,579 | 2026-11-24 | MCP server integration for DaVinci Resolve Studio |
@@ -74,6 +65,21 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [frappe/erpnext](../repos/frappe/erpnext.md) | ⭐ 41,877 | 2026-12-04 | Free and Open Source Enterprise Resource Planning (ERP) |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [PaddlePaddle/PaddleOCR](../repos/PaddlePaddle/PaddleOCR.md) | ⭐ 93,789 | 2026-12-04 | Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR tool... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [karpathy/autoresearch](../repos/karpathy/autoresearch.md) | ⭐ 102,107 | 2026-12-05 | AI agents running research on single-GPU nanochat training automatically |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Jakeschincariol/instagram-agent-skill](../repos/Jakeschincariol/instagram-agent-skill.md) | ⭐ 12,209 | 2026-12-05 | Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 10,528 | 2026-12-06 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agen... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 19,036 | 2026-12-06 | Autonomous Hacking Agent for Red Team |
 
 
 ---
@@ -97,7 +103,7 @@
 | [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | 3 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 159,487 | 2026-08-03 | 13 |
 | [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 154,791 | 2026-08-14 | 28 |
-| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 148,088 | 2026-08-04 | 12 |
+| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 148,582 | 2026-08-04 | 13 |
 | [Comfy-Org/ComfyUI](../repos/Comfy-Org/ComfyUI.md) | ⭐ 141,991 | 2026-08-05 | 13 |
 | [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | ⭐ 139,731 | 2026-08-01 | 19 |
 | [krahets/hello-algo](../repos/krahets/hello-algo.md) | ⭐ 132,217 | 2026-08-04 | 17 |
@@ -114,7 +120,7 @@
 | [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | 28 | ⭐ 70,466 | 2026-08-15 | 2026-12-03 |
 | [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | 27 | ⭐ 80,166 | 2026-08-01 | 2026-12-03 |
 | [github/copilot-cli](../repos/github/copilot-cli.md) | 26 | ⭐ 11,544 | 2026-08-04 | 2026-12-09 |
-| [p-e-w/heretic](../repos/p-e-w/heretic.md) | 24 | ⭐ 45,269 | 2026-08-29 | 2026-12-03 |
+| [p-e-w/heretic](../repos/p-e-w/heretic.md) | 25 | ⭐ 47,956 | 2026-08-29 | 2026-12-19 |
 | [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 23 | ⭐ 80,438 | 2026-08-03 | 2026-12-15 |
 | [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 23 | ⭐ 60,374 | 2026-09-01 | 2026-12-10 |
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 22 | ⭐ 272,930 | 2026-08-01 | 2026-12-15 |
@@ -227,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.748Z*
+*Last updated: 2026-12-19T21:01:06.945Z*

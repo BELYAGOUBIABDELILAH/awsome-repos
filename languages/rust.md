@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 128,114 | 2026-08-05 | 31 |
+| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,612 | 2026-08-01 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [akitaonrails/ai-memory](../repos/akitaonrails/ai-memory.md) | ⭐ 17,128 | 2026-08-17 | 17 |
+| [huggingface/tokenizers](../repos/huggingface/tokenizers.md) | ⭐ 11,437 | 2026-09-22 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [huggingface/tokenizers](../repos/huggingface/tokenizers.md) | ⭐ 11,430 | 2026-09-22 | 2 |
+| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 4,901 | 2026-12-16 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lexmount/moli](../repos/lexmount/moli.md) | ⭐ 25,281 | 2026-11-03 | 2 |
+| [degenview/degenview](../repos/degenview/degenview.md) | ⭐ 559 | 2026-12-17 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 4,765 | 2026-12-16 | 3 |
+| [FortoGraphy/prism-download-manager](../repos/FortoGraphy/prism-download-manager.md) | ⭐ 5,866 | 2026-12-17 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grapedjuice/ytm-rs](../repos/grapedjuice/ytm-rs.md) | ⭐ 5,120 | 2026-12-18 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [longbridge/nsh](../repos/longbridge/nsh.md) | ⭐ 5,085 | 2026-12-18 | 1 |
+| [longbridge/nsh](../repos/longbridge/nsh.md) | ⭐ 5,198 | 2026-12-18 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [perspective-dev/perspective](../repos/perspective-dev/perspective.md) | ⭐ 12,002 | 2026-11-19 | A data visualization and analytics component, especially well-suited for large and&#x2F;or streaming d... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [rustls/rustls](../repos/rustls/rustls.md) | ⭐ 7,929 | 2026-12-04 | A modern TLS library in Rust |
@@ -71,6 +65,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [danieldaeschle/rusty-teams](../repos/danieldaeschle/rusty-teams.md) | ⭐ 1,751 | 2026-12-15 | A fast, native Microsoft Teams chat client. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [NextAgentX/qoder-trae-workbuddy-switch](../repos/NextAgentX/qoder-trae-workbuddy-switch.md) | ⭐ 644 | 2026-12-15 | WorkBuddy &#x2F; Trae &#x2F; Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控&#x2F;签到&#x2F;转Api。 WorkBuddy &#x2F; Trae &#x2F; Qoder domest... |
 
 
 ---
@@ -224,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.758Z*
+*Last updated: 2026-12-19T21:01:06.951Z*

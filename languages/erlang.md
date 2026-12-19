@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 16
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-18
+- **Last Updated**: 2026-12-19
 
 ---
 
@@ -16,13 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,348 | 2026-08-01 | 80 |
+| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,350 | 2026-08-01 | 81 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,019 | 2026-08-01 | 105 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [apache/couchdb-couch](../repos/apache/couchdb-couch.md) | ⭐ 44 | 2026-10-16 | 13 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,020 | 2026-08-01 | 106 |
 
 
 ---
@@ -38,8 +35,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,019 | 2026-08-01 | 105 |
-| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,348 | 2026-08-01 | 80 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,020 | 2026-08-01 | 106 |
+| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,350 | 2026-08-01 | 81 |
 | [ninenines/cowboy](../repos/ninenines/cowboy.md) | ⭐ 7,526 | 2026-08-03 | 26 |
 | [apache/couchdb](../repos/apache/couchdb.md) | ⭐ 7,023 | 2026-08-03 | 52 |
 | [processone/ejabberd](../repos/processone/ejabberd.md) | ⭐ 6,765 | 2026-08-08 | 56 |
@@ -61,8 +58,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [emqx/emqx](../repos/emqx/emqx.md) | 105 | ⭐ 17,019 | 2026-08-01 | 2026-12-18 |
-| [erlang/otp](../repos/erlang/otp.md) | 80 | ⭐ 12,348 | 2026-08-01 | 2026-12-18 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 106 | ⭐ 17,020 | 2026-08-01 | 2026-12-19 |
+| [erlang/otp](../repos/erlang/otp.md) | 81 | ⭐ 12,350 | 2026-08-01 | 2026-12-19 |
 | [processone/ejabberd](../repos/processone/ejabberd.md) | 56 | ⭐ 6,765 | 2026-08-08 | 2026-12-17 |
 | [apache/couchdb](../repos/apache/couchdb.md) | 52 | ⭐ 7,023 | 2026-08-03 | 2026-12-14 |
 | [blt/port_compiler](../repos/blt/port_compiler.md) | 28 | ⭐ 70 | 2026-08-01 | 2026-12-05 |
@@ -95,4 +92,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.675Z*
+*Last updated: 2026-12-19T21:01:06.902Z*

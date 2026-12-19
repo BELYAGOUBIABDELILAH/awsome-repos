@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:01:32.276Z",
+  "generated_at": "2026-12-19T21:01:12.868Z",
   "total_count": 100,
   "repositories": [
     {
@@ -177,10 +177,10 @@
       "full_name": "tensorflow/tensorflow",
       "owner": "tensorflow",
       "name": "tensorflow",
-      "stars": 201616,
+      "stars": 200267,
       "language": "C++",
       "first_seen": "2026-07-30",
-      "trending_days": 34
+      "trending_days": 35
     },
     {
       "rank": 19,
@@ -324,6 +324,16 @@
     },
     {
       "rank": 33,
+      "full_name": "Shubhamsaboo/awesome-llm-apps",
+      "owner": "Shubhamsaboo",
+      "name": "awesome-llm-apps",
+      "stars": 148582,
+      "language": "Python",
+      "first_seen": "2026-08-04",
+      "trending_days": 13
+    },
+    {
+      "rank": 34,
       "full_name": "airbnb/javascript",
       "owner": "airbnb",
       "name": "javascript",
@@ -331,16 +341,6 @@
       "language": "JavaScript",
       "first_seen": "2026-08-12",
       "trending_days": 2
-    },
-    {
-      "rank": 34,
-      "full_name": "Shubhamsaboo/awesome-llm-apps",
-      "owner": "Shubhamsaboo",
-      "name": "awesome-llm-apps",
-      "stars": 148088,
-      "language": "Python",
-      "first_seen": "2026-08-04",
-      "trending_days": 12
     },
     {
       "rank": 35,
@@ -487,10 +487,10 @@
       "full_name": "react/react-native",
       "owner": "react",
       "name": "react-native",
-      "stars": 127141,
+      "stars": 127170,
       "language": "C++",
       "first_seen": "2026-08-04",
-      "trending_days": 8
+      "trending_days": 9
     },
     {
       "rank": 50,
@@ -527,10 +527,10 @@
       "full_name": "electron/electron",
       "owner": "electron",
       "name": "electron",
-      "stars": 124329,
+      "stars": 124418,
       "language": "C++",
       "first_seen": "2026-08-01",
-      "trending_days": 8
+      "trending_days": 9
     },
     {
       "rank": 54,
@@ -554,6 +554,16 @@
     },
     {
       "rank": 56,
+      "full_name": "immich-app/immich",
+      "owner": "immich-app",
+      "name": "immich",
+      "stars": 122230,
+      "language": "TypeScript",
+      "first_seen": "2026-08-17",
+      "trending_days": 7
+    },
+    {
+      "rank": 57,
       "full_name": "paperclipai/paperclip",
       "owner": "paperclipai",
       "name": "paperclip",
@@ -563,7 +573,7 @@
       "trending_days": 13
     },
     {
-      "rank": 57,
+      "rank": 58,
       "full_name": "rust-lang/rust",
       "owner": "rust-lang",
       "name": "rust",
@@ -571,16 +581,6 @@
       "language": "Rust",
       "first_seen": "2026-07-30",
       "trending_days": 18
-    },
-    {
-      "rank": 58,
-      "full_name": "immich-app/immich",
-      "owner": "immich-app",
-      "name": "immich",
-      "stars": 121444,
-      "language": "TypeScript",
-      "first_seen": "2026-08-17",
-      "trending_days": 6
     },
     {
       "rank": 59,
@@ -877,10 +877,10 @@
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96447,
+      "stars": 96478,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 83
+      "trending_days": 84
     },
     {
       "rank": 89,

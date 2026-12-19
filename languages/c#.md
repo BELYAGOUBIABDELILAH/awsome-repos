@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 228
+- **Total Repositories**: 229
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-17
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenRA/OpenRA](../repos/OpenRA/OpenRA.md) | ⭐ 17,985 | 2026-08-01 | 9 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,702 | 2026-08-02 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,847 | 2026-08-02 | 16 |
+| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 18,949 | 2026-08-02 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 18,905 | 2026-08-02 | 32 |
+| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,592 | 2026-08-03 | 56 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,591 | 2026-08-03 | 55 |
+| [DataDog/dd-trace-dotnet](../repos/DataDog/dd-trace-dotnet.md) | ⭐ 577 | 2026-08-04 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/efcore](../repos/dotnet/efcore.md) | ⭐ 14,827 | 2026-08-04 | 8 |
+| [srwi/EverythingToolbar](../repos/srwi/EverythingToolbar.md) | ⭐ 15,274 | 2026-08-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,585 | 2026-08-06 | 31 |
+| [NickvisionApps/Parabolic](../repos/NickvisionApps/Parabolic.md) | ⭐ 7,997 | 2026-08-14 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tichau/FileConverter](../repos/Tichau/FileConverter.md) | ⭐ 15,960 | 2026-08-11 | 10 |
+| [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,413 | 2026-08-22 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Azure/azure-sdk-for-net](../repos/Azure/azure-sdk-for-net.md) | ⭐ 6,077 | 2026-08-12 | 12 |
+| [microsoft/WinUI-Gallery](../repos/microsoft/WinUI-Gallery.md) | ⭐ 3,795 | 2026-09-01 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Facepunch/sbox-public](../repos/Facepunch/sbox-public.md) | ⭐ 6,728 | 2026-08-23 | 12 |
+| [stride3d/stride](../repos/stride3d/stride.md) | ⭐ 8,014 | 2026-09-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ggml-org/Llama-Windows](../repos/ggml-org/Llama-Windows.md) | ⭐ 698 | 2026-10-07 | 11 |
+| [PCL-Community/PCL-CE](../repos/PCL-Community/PCL-CE.md) | ⭐ 5,302 | 2026-09-14 | 7 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [dlsandy/Transub-Player](../repos/dlsandy/Transub-Player.md) | ⭐ 1,652 | 2026-11-19 | Open a video. Subtitles follow. Windows player with live dual-language subtitles. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Paving-Base/APK-Installer](../repos/Paving-Base/APK-Installer.md) | ⭐ 2,101 | 2026-12-04 | An Android Application Installer for Windows |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Babyhamsta/Aimmy](../repos/Babyhamsta/Aimmy.md) | ⭐ 1,666 | 2026-12-11 | Universal Second Eye for Gamers with Impairments (Universal AI Aim Aligner (AI Aimbot) - ONNX&#x2F;YOL... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [dotnet-architecture/eShopOnContainers](../repos/dotnet-architecture/eShopOnContainers.md) | ⭐ 24,252 | 2026-12-11 | Cross-platform .NET sample microservices and container based application that runs on Linux Windo... |
 
 
 ---
@@ -89,7 +89,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 123,066 | 2026-08-02 | 53 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,588 | 2026-08-02 | 30 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,702 | 2026-08-02 | 31 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,585 | 2026-08-06 | 31 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,143 | 2026-08-01 | 21 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,059 | 2026-08-14 | 11 |
@@ -97,7 +97,7 @@
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,586 | 2026-08-01 | 37 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,988 | 2026-08-01 | 44 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
-| [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,359 | 2026-08-22 | 7 |
+| [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,413 | 2026-08-22 | 8 |
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
 | [dnSpy/dnSpy](../repos/dnSpy/dnSpy.md) | ⭐ 29,693 | 2026-08-08 | 2 |
 | [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,851 | 2026-08-05 | 18 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [dotnet/skills](../repos/dotnet/skills.md) | 55 | ⭐ 6,591 | 2026-08-03 | 2026-12-18 |
+| [dotnet/skills](../repos/dotnet/skills.md) | 56 | ⭐ 6,592 | 2026-08-03 | 2026-12-19 |
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | 53 | ⭐ 123,066 | 2026-08-02 | 2026-12-17 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 44 | ⭐ 33,988 | 2026-08-01 | 2026-12-12 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 37 | ⭐ 38,586 | 2026-08-01 | 2026-12-17 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 34 | ⭐ 8,267 | 2026-08-02 | 2026-12-14 |
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 32 | ⭐ 18,905 | 2026-08-02 | 2026-12-18 |
+| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 33 | ⭐ 18,949 | 2026-08-02 | 2026-12-19 |
 | [dotnet/runtime](../repos/dotnet/runtime.md) | 32 | ⭐ 18,503 | 2026-08-04 | 2026-12-16 |
-| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 31 | ⭐ 13,874 | 2026-08-04 | 2026-12-03 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 31 | ⭐ 60,702 | 2026-08-02 | 2026-12-19 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.645Z*
+*Last updated: 2026-12-19T21:01:06.716Z*

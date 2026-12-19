@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 39
+- **Total Repositories**: 40
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-15
 
@@ -16,22 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 702 | 2026-08-01 | 84 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | ⭐ 702 | 2026-08-01 | 85 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,829 | 2026-08-01 | 71 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,830 | 2026-08-01 | 72 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 901 | 2026-08-01 | 62 |
+| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 901 | 2026-08-01 | 63 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,072 | 2026-08-08 | 29 |
+| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | 2026-09-08 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | 2026-09-08 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [nschiett/fishualize](../repos/nschiett/fishualize.md) | ⭐ 276 | 2026-12-12 | 5 |
+| [sparklyr/sparklyr](../repos/sparklyr/sparklyr.md) | ⭐ 971 | 2026-12-19 | 1 |
 
 
 ---
@@ -41,6 +38,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [nschiett/fishualize](../repos/nschiett/fishualize.md) | ⭐ 276 | 2026-12-12 | The fishualize package provides color scales and silhouettes for plotting in R based on nature’s ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [sparklyr/sparklyr](../repos/sparklyr/sparklyr.md) | ⭐ 971 | 2026-12-19 | R interface for Apache Spark |
 
 
 ---
@@ -57,7 +57,7 @@
 | [briatte/awesome-network-analysis](../repos/briatte/awesome-network-analysis.md) | ⭐ 4,134 | 2026-10-18 | 2 |
 | [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,933 | 2026-08-04 | 44 |
 | [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,072 | 2026-08-08 | 29 |
-| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,829 | 2026-08-01 | 71 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,830 | 2026-08-01 | 72 |
 | [r-lib/devtools](../repos/r-lib/devtools.md) | ⭐ 2,525 | 2026-11-06 | 1 |
 | [rstudio/gt](../repos/rstudio/gt.md) | ⭐ 2,161 | 2026-11-06 | 1 |
 | [rstudio/reticulate](../repos/rstudio/reticulate.md) | ⭐ 1,766 | 2026-11-06 | 1 |
@@ -67,8 +67,8 @@
 | [rstudio/renv](../repos/rstudio/renv.md) | ⭐ 1,166 | 2026-08-06 | 2 |
 | [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | 2026-11-06 | 1 |
 | [allisonhorst/palmerpenguins](../repos/allisonhorst/palmerpenguins.md) | ⭐ 1,020 | 2026-10-06 | 3 |
+| [sparklyr/sparklyr](../repos/sparklyr/sparklyr.md) | ⭐ 971 | 2026-12-19 | 1 |
 | [r-lib/usethis](../repos/r-lib/usethis.md) | ⭐ 922 | 2026-09-24 | 1 |
-| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 901 | 2026-08-01 | 62 |
 
 ---
 
@@ -76,11 +76,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 84 | ⭐ 702 | 2026-08-01 | 2026-12-18 |
+| [jinworks/CellChat](../repos/jinworks/CellChat.md) | 85 | ⭐ 702 | 2026-08-01 | 2026-12-19 |
 | [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 76 | ⭐ 4,632 | 2026-08-01 | 2026-12-17 |
 | [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 76 | ⭐ 456 | 2026-08-08 | 2026-12-07 |
-| [satijalab/seurat](../repos/satijalab/seurat.md) | 71 | ⭐ 2,829 | 2026-08-01 | 2026-12-18 |
-| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 62 | ⭐ 901 | 2026-08-01 | 2026-12-18 |
+| [satijalab/seurat](../repos/satijalab/seurat.md) | 72 | ⭐ 2,830 | 2026-08-01 | 2026-12-19 |
+| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 63 | ⭐ 901 | 2026-08-01 | 2026-12-19 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 57 | ⭐ 5,709 | 2026-08-02 | 2026-12-17 |
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 55 | ⭐ 5,093 | 2026-08-04 | 2026-12-15 |
 | [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 44 | ⭐ 3,933 | 2026-08-04 | 2026-12-17 |
@@ -130,7 +130,8 @@
 - [luisDVA/unheadr](../repos/luisDVA/unheadr.md) - Handle Data With Embedded Subheaders
 - [tidyverse/dbplyr](../repos/tidyverse/dbplyr.md) - Database (DBI) backend for dplyr
 - [nschiett/fishualize](../repos/nschiett/fishualize.md) - The fishualize package provides color scales and silhouettes for plotting in R based on nature’s ...
+- [sparklyr/sparklyr](../repos/sparklyr/sparklyr.md) - R interface for Apache Spark
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.752Z*
+*Last updated: 2026-12-19T21:01:06.947Z*

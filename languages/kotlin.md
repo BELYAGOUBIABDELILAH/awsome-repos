@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 204
+- **Total Repositories**: 206
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-06
 
@@ -16,43 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [breezy-weather/breezy-weather](../repos/breezy-weather/breezy-weather.md) | ⭐ 12,422 | 2026-08-02 | 17 |
+| [Luoyacheng/legado-E](../repos/Luoyacheng/legado-E.md) | ⭐ 3,323 | 2026-08-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,769 | 2026-08-02 | 15 |
+| [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,603 | 2026-08-03 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,814 | 2026-08-05 | 10 |
+| [keiyoushi/extensions-source](../repos/keiyoushi/extensions-source.md) | ⭐ 4,998 | 2026-08-16 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [android/skills](../repos/android/skills.md) | ⭐ 11,069 | 2026-08-07 | 14 |
+| [subhra74/xdm](../repos/subhra74/xdm.md) | ⭐ 9,332 | 2026-10-25 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shiaho777/web-to-app](../repos/shiaho777/web-to-app.md) | ⭐ 7,594 | 2026-08-16 | 14 |
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,002 | 2026-12-08 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JetBrains/intellij-community](../repos/JetBrains/intellij-community.md) | ⭐ 20,811 | 2026-08-25 | 9 |
+| [Varun7009/Obsidian-Music](../repos/Varun7009/Obsidian-Music.md) | ⭐ 584 | 2026-12-19 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,600 | 2026-09-12 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [PimpinPumpkin/Vela](../repos/PimpinPumpkin/Vela.md) | ⭐ 3,070 | 2026-10-06 | 15 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [kushagrasinghx/BitChord](../repos/kushagrasinghx/BitChord.md) | ⭐ 8,854 | 2026-10-12 | 20 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 3,932 | 2026-12-08 | 3 |
+| [open-telemetry/opentelemetry-kotlin](../repos/open-telemetry/opentelemetry-kotlin.md) | ⭐ 165 | 2026-12-19 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,147 | 2026-11-19 | Unlock Google 11&#39;s Gemini &quot;Rambler&quot; Natural Voice Dictation &amp; AI Writing Tools on ANY Android pho... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,741 | 2026-11-21 | 安卓 TV 红果短剧客户端 |
@@ -80,6 +68,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 401 | 2026-12-07 | On-device, ComfyUI-style node graph for image&#x2F;video diffusion on Android. Run MiniMax H3 and WAN ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,002 | 2026-12-08 | A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods. |
 
 
 ---
@@ -92,7 +83,7 @@
 | [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,805 | 2026-08-04 | 16 |
-| [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,184 | 2026-08-03 | 19 |
+| [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,603 | 2026-08-03 | 20 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,795 | 2026-08-08 | 30 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,814 | 2026-08-05 | 10 |
@@ -233,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.711Z*
+*Last updated: 2026-12-19T21:01:06.924Z*

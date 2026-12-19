@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 124
+- **Total Repositories**: 126
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-17
 
@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dart-lang/sdk](../repos/dart-lang/sdk.md) | ⭐ 11,378 | 2026-08-01 | 28 |
+| [dart-lang/sdk](../repos/dart-lang/sdk.md) | ⭐ 11,379 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flutter/packages](../repos/flutter/packages.md) | ⭐ 5,358 | 2026-08-01 | 36 |
+| [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,306 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 104,717 | 2026-08-02 | 68 |
+| [shiyi-0x7f/olib-mobile](../repos/shiyi-0x7f/olib-mobile.md) | ⭐ 1,680 | 2026-08-03 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 35,183 | 2026-08-02 | 57 |
+| [wanghongenpin/proxypin](../repos/wanghongenpin/proxypin.md) | ⭐ 14,683 | 2026-08-06 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pounat/absorb](../repos/pounat/absorb.md) | ⭐ 919 | 2026-08-02 | 6 |
+| [AneryCoft/course_helper](../repos/AneryCoft/course_helper.md) | ⭐ 721 | 2026-10-14 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KaringX/clashmi](../repos/KaringX/clashmi.md) | ⭐ 11,244 | 2026-08-02 | 36 |
+| [ch6vip/novel-sound](../repos/ch6vip/novel-sound.md) | ⭐ 2,168 | 2026-11-13 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gokadzev/Musify](../repos/gokadzev/Musify.md) | ⭐ 4,590 | 2026-08-02 | 24 |
+| [Moonfin-Client/Moonfin-Core](../repos/Moonfin-Client/Moonfin-Core.md) | ⭐ 1,404 | 2026-12-07 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shiyi-0x7f/olib-mobile](../repos/shiyi-0x7f/olib-mobile.md) | ⭐ 1,673 | 2026-08-03 | 8 |
+| [lollipopkit/ServerBox](../repos/lollipopkit/ServerBox.md) | ⭐ 9,241 | 2026-12-19 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sass/dart-sass](../repos/sass/dart-sass.md) | ⭐ 4,245 | 2026-08-04 | 17 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [saber-notes/saber](../repos/saber-notes/saber.md) | ⭐ 5,189 | 2026-08-12 | 20 |
+| [Begzar/BegzarApp](../repos/Begzar/BegzarApp.md) | ⭐ 728 | 2026-12-19 | 1 |
 
 
 ---
@@ -52,25 +49,22 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [z7786/wenxi](../repos/z7786/wenxi.md) | ⭐ 2,597 | 2026-11-19 | 文析助手，一个跨平台的聚合网盘解析与管理软件，目前支持17家主流网盘解析。已支持安卓，iOS，Windows，macOS端 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [rusty4444/ares](../repos/rusty4444/ares.md) | ⭐ 687 | 2026-11-19 | Ares (formerly Hermes Android): one free, open-source Hermes Agent app for Android, iPhone, iPad,... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [liuchuancong/pure_live_TV](../repos/liuchuancong/pure_live_TV.md) | ⭐ 936 | 2026-11-19 | 纯粹直播:哔哩哔哩&#x2F;虎牙&#x2F;斗鱼&#x2F;快手&#x2F;抖音&#x2F;网易cc&#x2F;M38自定义源应有尽有。 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [Xanerix/guoapp](../repos/Xanerix/guoapp.md) | ⭐ 4,902 | 2026-12-02 | Flutter 多端独立影视应用 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Leadaxe/LxBox](../repos/Leadaxe/LxBox.md) | ⭐ 838 | 2026-12-04 | L×Box — Android VPN client for VLESS, REALITY, XHTTP, Cloudflare WARP, Tailscale and AmneziaWG, p... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Moonfin-Client/Moonfin-Core](../repos/Moonfin-Client/Moonfin-Core.md) | ⭐ 1,393 | 2026-12-07 | A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows |
+| [Moonfin-Client/Moonfin-Core](../repos/Moonfin-Client/Moonfin-Core.md) | ⭐ 1,404 | 2026-12-07 | A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [KometTeam/Komet](../repos/KometTeam/Komet.md) | ⭐ 265 | 2026-12-13 | Multifunctional Max client written in Dart &#x2F; Мультифункциональный клиент Max написанный на Dart |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [lollipopkit/ServerBox](../repos/lollipopkit/ServerBox.md) | ⭐ 9,241 | 2026-12-19 | ServerBox — Cross-platform server monitor &amp; management app (SSH&#x2F;Mosh, SFTP, Docker&#x2F;Podman, Proxmo... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Begzar/BegzarApp](../repos/Begzar/BegzarApp.md) | ⭐ 728 | 2026-12-19 | Begzar, is a vpn software made for internet freedom. |
 
 
 ---
@@ -91,13 +85,13 @@
 | [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,175 | 2026-08-02 | 53 |
 | [flutter/samples](../repos/flutter/samples.md) | ⭐ 19,271 | 2026-08-06 | 6 |
 | [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,649 | 2026-08-02 | 51 |
-| [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,306 | 2026-08-01 | 30 |
-| [wanghongenpin/proxypin](../repos/wanghongenpin/proxypin.md) | ⭐ 14,571 | 2026-08-06 | 24 |
+| [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,306 | 2026-08-01 | 31 |
+| [wanghongenpin/proxypin](../repos/wanghongenpin/proxypin.md) | ⭐ 14,683 | 2026-08-06 | 25 |
 | [guozhigq/pilipala](../repos/guozhigq/pilipala.md) | ⭐ 13,848 | 2026-08-20 | 2 |
 | [Notsfsssf/pixez-flutter](../repos/Notsfsssf/pixez-flutter.md) | ⭐ 13,699 | 2026-08-09 | 27 |
 | [cfug/dio](../repos/cfug/dio.md) | ⭐ 12,840 | 2026-09-05 | 1 |
 | [venera-app/venera](../repos/venera-app/venera.md) | ⭐ 11,663 | 2026-08-02 | 33 |
-| [dart-lang/sdk](../repos/dart-lang/sdk.md) | ⭐ 11,378 | 2026-08-01 | 28 |
+| [dart-lang/sdk](../repos/dart-lang/sdk.md) | ⭐ 11,379 | 2026-08-01 | 29 |
 | [KaringX/clashmi](../repos/KaringX/clashmi.md) | ⭐ 11,244 | 2026-08-02 | 36 |
 
 ---
@@ -224,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.671Z*
+*Last updated: 2026-12-19T21:01:06.785Z*

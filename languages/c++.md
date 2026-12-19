@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 336
+- **Total Repositories**: 337
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-11-18
+- **Last Updated**: 2026-12-19
 
 ---
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ROCm/rocm-systems](../repos/ROCm/rocm-systems.md) | ⭐ 598 | 2026-08-01 | 21 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,267 | 2026-07-30 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 28 |
+| [assimp/assimp](../repos/assimp/assimp.md) | ⭐ 13,398 | 2026-08-01 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,934 | 2026-08-01 | 33 |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,418 | 2026-08-01 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,596 | 2026-08-03 | 20 |
+| [react/react-native](../repos/react/react-native.md) | ⭐ 127,170 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wazuh/wazuh](../repos/wazuh/wazuh.md) | ⭐ 18,299 | 2026-08-04 | 8 |
+| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | ⭐ 13,901 | 2026-08-07 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ai-dynamo/nixl](../repos/ai-dynamo/nixl.md) | ⭐ 1,425 | 2026-08-05 | 6 |
+| [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | ⭐ 13,895 | 2026-08-07 | 24 |
+| [google-ai-edge/LiteRT](../repos/google-ai-edge/LiteRT.md) | ⭐ 3,748 | 2026-08-08 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [esphome/esphome](../repos/esphome/esphome.md) | ⭐ 12,311 | 2026-08-17 | 12 |
+| [audacity/audacity](../repos/audacity/audacity.md) | ⭐ 19,381 | 2026-08-09 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [M2Team/NanaZip](../repos/M2Team/NanaZip.md) | ⭐ 16,922 | 2026-08-25 | 3 |
+| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 10,885 | 2026-08-15 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yhirose/cpp-httplib](../repos/yhirose/cpp-httplib.md) | ⭐ 17,047 | 2026-08-26 | 3 |
+| [project-chip/connectedhomeip](../repos/project-chip/connectedhomeip.md) | ⭐ 9,043 | 2026-08-25 | 6 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [intrinsic-ai/intrinsic-core](../repos/intrinsic-ai/intrinsic-core.md) | ⭐ 827 | 2026-11-19 | Intrinsic Core™ provides an open, local runtime, SDK, and hardware agnostic, real-time control fr... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Jetsku/KytyPS5](../repos/Jetsku/KytyPS5.md) | ⭐ 657 | 2026-11-30 | Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history a... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [lballabio/QuantLib](../repos/lballabio/QuantLib.md) | ⭐ 7,894 | 2026-12-11 | The QuantLib C++ library |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ndeadly/MissionControl](../repos/ndeadly/MissionControl.md) | ⭐ 3,678 | 2026-12-13 | Use controllers from other consoles natively on your Nintendo Switch via Bluetooth. No dongles or... |
 
 
 ---
@@ -88,14 +88,14 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 201,616 | 2026-07-30 | 34 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,267 | 2026-07-30 | 35 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,411 | 2026-08-01 | 44 |
-| [react/react-native](../repos/react/react-native.md) | ⭐ 127,141 | 2026-08-04 | 8 |
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,329 | 2026-08-01 | 8 |
+| [react/react-native](../repos/react/react-native.md) | ⭐ 127,170 | 2026-08-04 | 9 |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,418 | 2026-08-01 | 9 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | 2026-08-01 | 15 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
-| [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,443 | 2026-08-08 | 20 |
+| [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 28 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
@@ -119,8 +119,8 @@
 | [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | 54 | ⭐ 2,472 | 2026-08-04 | 2026-12-07 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 44 | ⭐ 138,411 | 2026-08-01 | 2026-12-09 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 35 | ⭐ 200,267 | 2026-07-30 | 2026-12-19 |
 | [google/googletest](../repos/google/googletest.md) | 35 | ⭐ 39,886 | 2026-08-04 | 2026-12-16 |
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 34 | ⭐ 201,616 | 2026-07-30 | 2026-11-18 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.649Z*
+*Last updated: 2026-12-19T21:01:06.723Z*

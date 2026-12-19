@@ -1,6 +1,6 @@
 # degenview&#x2F;degenview
 
-> Open-source TradingView alternative with Pine script support
+> Open-source TradingView alternative with Pine Script &amp; MT5 support
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;degenview&#x2F;degenview) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 465 |
-| **Forks** | 🍴 125 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 559 |
+| **Forks** | 🍴 139 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 17, 2026 |
-| **Last Seen** | Dec 17, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`charts`](../../topics/charts.md) [`crypto`](../../topics/crypto.md) [`pine-script`](../../topics/pine-script.md) [`pinescript`](../../topics/pinescript.md) [`stock`](../../topics/stock.md) [`trading`](../../topics/trading.md) [`tradingview`](../../topics/tradingview.md) 
+[`charts`](../../topics/charts.md) [`crypto`](../../topics/crypto.md) [`mt5`](../../topics/mt5.md) [`pine-script`](../../topics/pine-script.md) [`pinescript`](../../topics/pinescript.md) [`stock`](../../topics/stock.md) [`trading`](../../topics/trading.md) [`tradingview`](../../topics/tradingview.md) 
 
 ### Curated Categories
 `Blockchain &amp; Web3` `Systems Programming` 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-18T21:01:31.709Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-19T21:01:12.282Z*  
+*Data from 2 trending reports*

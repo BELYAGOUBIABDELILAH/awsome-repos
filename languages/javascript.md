@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 216
+- **Total Repositories**: 217
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,25 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/plugins](../repos/openai/plugins.md) | ⭐ 11,945 | 2026-08-27 | 17 |
+| [openai/plugins](../repos/openai/plugins.md) | ⭐ 12,256 | 2026-08-27 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [maboloshi/github-chinese](../repos/maboloshi/github-chinese.md) | ⭐ 41,391 | 2026-10-25 | 4 |
+| [Neet-Nestor/Telegram-Media-Downloader](../repos/Neet-Nestor/Telegram-Media-Downloader.md) | ⭐ 7,118 | 2026-09-01 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,858 | 2026-11-10 | 3 |
+| [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,880 | 2026-11-10 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [piotrmocko/mzd-v74-tweaks](../repos/piotrmocko/mzd-v74-tweaks.md) | ⭐ 81 | 2026-12-12 | 2 |
+| [helloyanis/age-verification-bypass](../repos/helloyanis/age-verification-bypass.md) | ⭐ 1,801 | 2026-12-19 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [micromatch/picomatch](../repos/micromatch/picomatch.md) | ⭐ 1,353 | 2026-11-19 | Blazing fast and accurate glob matcher written JavaScript, with no dependencies and full support ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [qqxpee/antigravity2-cn](../repos/qqxpee/antigravity2-cn.md) | ⭐ 2,467 | 2026-11-25 | 🚀 Antigravity 2.0 Chinese Localization Suite &amp; Injector. 专为 2.0 新版 Electron 架构量身定制的零依赖中文汉化包。基于 A... |
@@ -62,6 +59,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [neomjs/neo](../repos/neomjs/neo.md) | ⭐ 3,347 | 2026-12-13 | Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [S4YN3X/F_ckCensor](../repos/S4YN3X/F_ckCensor.md) | ⭐ 549 | 2026-12-14 | Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы |
 
 
 ---
@@ -215,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.703Z*
+*Last updated: 2026-12-19T21:01:06.919Z*

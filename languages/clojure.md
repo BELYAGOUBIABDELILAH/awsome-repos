@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 18
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-18
+- **Last Updated**: 2026-12-19
 
 ---
 
@@ -16,19 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,999 | 2026-08-01 | 116 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,013 | 2026-08-01 | 117 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,242 | 2026-08-01 | 86 |
+| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,242 | 2026-08-01 | 87 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,604 | 2026-08-01 | 106 |
+| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,629 | 2026-08-01 | 107 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,937 | 2026-08-01 | 113 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [xtdb/xtdb](../repos/xtdb/xtdb.md) | ⭐ 3,120 | 2026-10-06 | 4 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,944 | 2026-08-01 | 114 |
 
 
 ---
@@ -44,10 +41,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,242 | 2026-08-01 | 86 |
-| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,604 | 2026-08-01 | 106 |
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 50,999 | 2026-08-01 | 116 |
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,937 | 2026-08-01 | 113 |
+| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,242 | 2026-08-01 | 87 |
+| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,629 | 2026-08-01 | 107 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,013 | 2026-08-01 | 117 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,944 | 2026-08-01 | 114 |
 | [clojure/clojurescript](../repos/clojure/clojurescript.md) | ⭐ 9,393 | 2026-09-07 | 1 |
 | [jepsen-io/jepsen](../repos/jepsen-io/jepsen.md) | ⭐ 7,611 | 2026-11-04 | 18 |
 | [babashka/babashka](../repos/babashka/babashka.md) | ⭐ 4,630 | 2026-10-27 | 2 |
@@ -69,10 +66,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [metabase/metabase](../repos/metabase/metabase.md) | 116 | ⭐ 50,999 | 2026-08-01 | 2026-12-18 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 113 | ⭐ 45,937 | 2026-08-01 | 2026-12-18 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 106 | ⭐ 63,604 | 2026-08-01 | 2026-12-18 |
-| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | 86 | ⭐ 82,242 | 2026-08-01 | 2026-12-18 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 117 | ⭐ 51,013 | 2026-08-01 | 2026-12-19 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 114 | ⭐ 45,944 | 2026-08-01 | 2026-12-19 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 107 | ⭐ 63,629 | 2026-08-01 | 2026-12-19 |
+| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | 87 | ⭐ 82,242 | 2026-08-01 | 2026-12-19 |
 | [unclebob/swarm-forge](../repos/unclebob/swarm-forge.md) | 61 | ⭐ 4,106 | 2026-08-02 | 2026-11-15 |
 | [status-im/status-legacy](../repos/status-im/status-legacy.md) | 30 | ⭐ 4,020 | 2026-08-02 | 2026-12-17 |
 | [logseq/og](../repos/logseq/og.md) | 26 | ⭐ 328 | 2026-08-02 | 2026-10-12 |
@@ -105,4 +102,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.654Z*
+*Last updated: 2026-12-19T21:01:06.742Z*

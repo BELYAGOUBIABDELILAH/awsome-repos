@@ -1,6 +1,6 @@
 # CodebuffAI&#x2F;freebuff
 
-> The free coding agent
+> Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;CodebuffAI&#x2F;freebuff) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 14,537 |
-| **Forks** | 🍴 1,580 |
-| **Trending Days** | 8 |
+| **Stars** | ⭐ 14,918 |
+| **Forks** | 🍴 1,637 |
+| **Trending Days** | 9 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Dec 7, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or similar-topics*
+*Similar: Check repositories in TypeScript or ai-agent*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 8
+- **Trending Days**: 9
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-
+[`ai-agent`](../../topics/ai-agent.md) [`ai-coding-agent`](../../topics/ai-coding-agent.md) [`app-builder`](../../topics/app-builder.md) [`autonomous-agents`](../../topics/autonomous-agents.md) [`cli`](../../topics/cli.md) [`code-generation`](../../topics/code-generation.md) [`coding-agent`](../../topics/coding-agent.md) [`deepseek`](../../topics/deepseek.md) [`desktop-app`](../../topics/desktop-app.md) [`developer-tools`](../../topics/developer-tools.md) [`free`](../../topics/free.md) [`full-stack`](../../topics/full-stack.md) [`mcp`](../../topics/mcp.md) [`open-source`](../../topics/open-source.md) [`pair-programming`](../../topics/pair-programming.md) [`personal-ai-assistant`](../../topics/personal-ai-assistant.md) [`terminal`](../../topics/terminal.md) [`unlimited`](../../topics/unlimited.md) [`vibe-coding`](../../topics/vibe-coding.md) [`web-development`](../../topics/web-development.md) 
 
 ### Curated Categories
-`General` 
+`Artificial Intelligence` `Web Development` `Frontend Development` `Systems Programming` `Developer Tools` `Robotics` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:27.385Z*  
-*Data from 8 trending reports*
+*Last updated: 2026-12-19T21:01:09.596Z*  
+*Data from 9 trending reports*

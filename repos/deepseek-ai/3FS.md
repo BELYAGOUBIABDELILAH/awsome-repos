@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | MIT |
-| **Stars** | ⭐ 10,447 |
-| **Forks** | 🍴 1,152 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 10,885 |
+| **Forks** | 🍴 1,222 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 15, 2026 |
-| **Last Seen** | Nov 10, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in C++ or distributed-file-system*
+*Similar: Check repositories in C++ or ai-infra*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`distributed-file-system`](../../topics/distributed-file-system.md) 
+[`ai-infra`](../../topics/ai-infra.md) [`distributed-file-system`](../../topics/distributed-file-system.md) [`erasure-coding`](../../topics/erasure-coding.md) [`kvcache`](../../topics/kvcache.md) [`rdma`](../../topics/rdma.md) 
 
 ### Curated Categories
-`General` 
+`Artificial Intelligence` `Systems Programming` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 65&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-18T21:01:28.055Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-19T21:01:10.128Z*  
+*Data from 5 trending reports*

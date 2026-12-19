@@ -1,6 +1,6 @@
 # pascalorg&#x2F;editor
 
-> Open-source 3D architectural editor with a local CLI, MCP tools, and practical workflows for humans and AI agents.
+> Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;pascalorg&#x2F;editor) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 24,598 |
-| **Forks** | 🍴 3,039 |
-| **Trending Days** | 5 |
+| **Stars** | ⭐ 26,392 |
+| **Forks** | 🍴 3,307 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Sep 7, 2026 |
-| **Last Seen** | Oct 3, 2026 |
+| **Last Seen** | Dec 19, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 3 days
 
 ---
@@ -56,10 +56,10 @@
 ## Categories
 
 ### Topics
-[`3d`](../../topics/3d.md) [`agent-skills`](../../topics/agent-skills.md) [`ai-agents`](../../topics/ai-agents.md) [`architecture`](../../topics/architecture.md) [`bim`](../../topics/bim.md) [`cad`](../../topics/cad.md) [`editor`](../../topics/editor.md) [`floorplan`](../../topics/floorplan.md) [`gemini-cli-extension`](../../topics/gemini-cli-extension.md) [`local-first`](../../topics/local-first.md) [`mcp`](../../topics/mcp.md) [`mcp-server`](../../topics/mcp-server.md) [`model-context-protocol`](../../topics/model-context-protocol.md) [`nextjs`](../../topics/nextjs.md) [`parametric-design`](../../topics/parametric-design.md) [`react-three-fiber`](../../topics/react-three-fiber.md) [`threejs`](../../topics/threejs.md) [`typescript`](../../topics/typescript.md) 
+[`3d`](../../topics/3d.md) [`3d-scanning`](../../topics/3d-scanning.md) [`aec`](../../topics/aec.md) [`agent-skills`](../../topics/agent-skills.md) [`ai-agents`](../../topics/ai-agents.md) [`bim`](../../topics/bim.md) [`building-design`](../../topics/building-design.md) [`cad`](../../topics/cad.md) [`cli`](../../topics/cli.md) [`floor-plan`](../../topics/floor-plan.md) [`ifc`](../../topics/ifc.md) [`interior-design`](../../topics/interior-design.md) [`local-first`](../../topics/local-first.md) [`mcp`](../../topics/mcp.md) [`mcp-server`](../../topics/mcp-server.md) [`openbim`](../../topics/openbim.md) [`point-cloud`](../../topics/point-cloud.md) [`scan-to-bim`](../../topics/scan-to-bim.md) [`threejs`](../../topics/threejs.md) [`webgpu`](../../topics/webgpu.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Web Development` `Backend Development` `Game Development` `Systems Programming` `Developer Tools` 
+`Artificial Intelligence` `Web Development` `Frontend Development` `Backend Development` `Cloud &amp; Infrastructure` `Game Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -73,7 +73,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,12 +85,12 @@
 - Check similar projects in TypeScript
 
 #### Metrics
-- **Hidden Gem**: ✓ Yes
-- **Trending Score**: 80&#x2F;100
+- **Hidden Gem**: ✗ No
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #4)
 
 
 ---
 
-*Last updated: 2026-12-18T21:01:29.891Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-19T21:01:10.844Z*  
+*Data from 6 trending reports*

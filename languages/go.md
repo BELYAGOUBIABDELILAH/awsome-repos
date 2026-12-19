@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 388
+- **Total Repositories**: 390
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-07
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [golang/go](../repos/golang/go.md) | ⭐ 138,374 | 2026-07-31 | 23 |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,783 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 41,065 | 2026-08-01 | 32 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 41,212 | 2026-08-01 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 39,686 | 2026-08-01 | 31 |
+| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,561 | 2026-08-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AlexxIT/go2rtc](../repos/AlexxIT/go2rtc.md) | ⭐ 14,952 | 2026-08-02 | 4 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 36,564 | 2026-08-06 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tailscale/tailscale](../repos/tailscale/tailscale.md) | ⭐ 41,102 | 2026-08-02 | 9 |
+| [seaweedfs/seaweedfs](../repos/seaweedfs/seaweedfs.md) | ⭐ 36,684 | 2026-08-19 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Project-HAMi/HAMi](../repos/Project-HAMi/HAMi.md) | ⭐ 5,525 | 2026-08-04 | 8 |
+| [Armur-Ai/Pentest-Swarm-AI](../repos/Armur-Ai/Pentest-Swarm-AI.md) | ⭐ 3,743 | 2026-08-25 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,677 | 2026-08-06 | 17 |
+| [dagger/dagger](../repos/dagger/dagger.md) | ⭐ 16,714 | 2026-09-20 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,731 | 2026-08-07 | 26 |
+| [go-vikunja/vikunja](../repos/go-vikunja/vikunja.md) | ⭐ 6,400 | 2026-09-24 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 30,191 | 2026-08-12 | 15 |
+| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 1,274 | 2026-11-15 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kedacore/keda](../repos/kedacore/keda.md) | ⭐ 10,787 | 2026-08-14 | 6 |
+| [black-ant/Ant-Browser](../repos/black-ant/Ant-Browser.md) | ⭐ 2,367 | 2026-11-15 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [datazip-inc/olake-go](../repos/datazip-inc/olake-go.md) | ⭐ 2,575 | 2026-11-19 | OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sou... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 6,522 | 2026-12-03 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English de... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [gotify/server](../repos/gotify/server.md) | ⭐ 16,525 | 2026-12-06 | A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek ... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [techschool/simplebank](../repos/techschool/simplebank.md) | ⭐ 6,857 | 2026-12-07 | Backend master class: build a simple bank service in Go |
 
 
 ---
@@ -105,7 +105,7 @@
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
 | [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,164 | 2026-08-01 | 47 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 59,070 | 2026-08-20 | 27 |
-| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,397 | 2026-08-01 | 25 |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,783 | 2026-08-01 | 26 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,707 | 2026-08-22 | 8 |
 | [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) | ⭐ 51,305 | 2026-08-04 | 3 |
 
@@ -117,14 +117,14 @@
 |------------|---------------|-------|------------|-----------|
 | [multica-ai/multica](../repos/multica-ai/multica.md) | 47 | ⭐ 60,164 | 2026-08-01 | 2026-12-11 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 43 | ⭐ 9,070 | 2026-08-02 | 2026-12-15 |
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 36 | ⭐ 36,433 | 2026-08-06 | 2026-12-17 |
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 32 | ⭐ 41,065 | 2026-08-01 | 2026-12-18 |
+| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 37 | ⭐ 36,564 | 2026-08-06 | 2026-12-19 |
+| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 33 | ⭐ 41,212 | 2026-08-01 | 2026-12-19 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 32 | ⭐ 29,582 | 2026-08-04 | 2026-12-11 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 31 | ⭐ 39,686 | 2026-08-01 | 2026-12-18 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 27 | ⭐ 59,070 | 2026-08-20 | 2026-12-09 |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 26 | ⭐ 53,783 | 2026-08-01 | 2026-12-19 |
 | [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | 26 | ⭐ 47,731 | 2026-08-07 | 2026-12-18 |
-| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | 26 | ⭐ 13,547 | 2026-08-19 | 2026-12-03 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-18T21:01:23.682Z*
+*Last updated: 2026-12-19T21:01:06.907Z*
