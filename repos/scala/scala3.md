@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Scala |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 6,348 |
-| **Forks** | 🍴 1,204 |
-| **Trending Days** | 72 |
+| **Stars** | ⭐ 6,347 |
+| **Forks** | 🍴 1,206 |
+| **Trending Days** | 73 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 18, 2026 |
+| **Last Seen** | Dec 20, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 72
+- **Trending Days**: 73
 - **Longest Streak**: 17 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:08.570Z*  
-*Data from 72 trending reports*
+*Last updated: 2026-12-20T21:01:21.344Z*  
+*Data from 73 trending reports*

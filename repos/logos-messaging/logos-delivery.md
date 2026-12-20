@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Nim |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 249 |
+| **Stars** | ⭐ 248 |
 | **Forks** | 🍴 94 |
-| **Trending Days** | 17 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Dec 19, 2026 |
+| **Last Seen** | Dec 20, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 17
+- **Trending Days**: 18
 - **Longest Streak**: 3 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 249+ stars, strong contributor base |
+| **Community** | Very Active | 248+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:09.474Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-12-20T21:01:22.382Z*  
+*Data from 18 trending reports*

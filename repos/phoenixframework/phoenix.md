@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Elixir |
 | **License** | MIT |
-| **Stars** | ⭐ 23,241 |
-| **Forks** | 🍴 3,160 |
-| **Trending Days** | 83 |
+| **Stars** | ⭐ 23,243 |
+| **Forks** | 🍴 3,161 |
+| **Trending Days** | 84 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Dec 19, 2026 |
+| **Last Seen** | Dec 20, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 83
+- **Trending Days**: 84
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:09.138Z*  
-*Data from 83 trending reports*
+*Last updated: 2026-12-20T21:01:22.001Z*  
+*Data from 84 trending reports*

@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 85
+- **Total Repositories**: 86
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-15
+- **Last Updated**: 2026-12-20
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | ⭐ 1,025 | 2026-08-01 | 68 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,112 | 2026-08-01 | 99 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,484 | 2026-08-01 | 99 |
+| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | ⭐ 1,025 | 2026-08-01 | 69 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [canton-network/splice](../repos/canton-network/splice.md) | ⭐ 128 | 2026-08-01 | 56 |
+| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,297 | 2026-08-01 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ucb-bar/berkeley-hardfloat](../repos/ucb-bar/berkeley-hardfloat.md) | ⭐ 401 | 2026-08-01 | 26 |
+| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,144 | 2026-08-01 | 78 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,433 | 2026-08-01 | 46 |
+| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,347 | 2026-08-01 | 73 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,815 | 2026-08-01 | 120 |
+| [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,975 | 2026-08-01 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,171 | 2026-08-02 | 103 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,819 | 2026-08-01 | 121 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TheHive-Project/TheHive](../repos/TheHive-Project/TheHive.md) | ⭐ 3,952 | 2026-08-03 | 28 |
+| [MightyPirates/OpenComputers](../repos/MightyPirates/OpenComputers.md) | ⭐ 1,749 | 2026-08-01 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ucb-bar/chipyard](../repos/ucb-bar/chipyard.md) | ⭐ 2,510 | 2026-08-03 | 51 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,175 | 2026-08-02 | 104 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [orbeon/orbeon-forms](../repos/orbeon/orbeon-forms.md) | ⭐ 544 | 2026-09-19 | 17 |
+| [TheHive-Project/TheHive](../repos/TheHive-Project/TheHive.md) | ⭐ 3,952 | 2026-08-03 | 29 |
 
 
 ---
@@ -52,7 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [NotProtonNot/NotProton](../repos/NotProtonNot/NotProton.md) | ⭐ 3,056 | 2026-11-23 | Steam Play for macOS |
+| [NotProtonNot/NotProton](../repos/NotProtonNot/NotProton.md) | ⭐ 3,066 | 2026-11-23 | Steam Play for macOS |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [starlake-ai/qod](../repos/starlake-ai/qod.md) | ⭐ 161 | 2026-12-04 | Production-grade SQL gateway in front of DuckDB Quack + DuckLake + Iceberg. Multi-tenant pools, p... |
@@ -70,7 +70,10 @@
 | [dbpedia/extraction-framework](../repos/dbpedia/extraction-framework.md) | ⭐ 954 | 2026-12-11 | The software used to extract structured data from Wikipedia |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [NeverBlink-OSS/ohi](../repos/NeverBlink-OSS/ohi.md) | ⭐ 140 | 2026-12-18 | Find and download ontologies, and validate and convert LinkML schemas. One CLI for Linux, macOS a... |
+| [NeverBlink-OSS/ohi](../repos/NeverBlink-OSS/ohi.md) | ⭐ 141 | 2026-12-18 | Find and download ontologies, and validate and convert LinkML schemas. One CLI for Linux, macOS a... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ACINQ/eclair](../repos/ACINQ/eclair.md) | ⭐ 1,350 | 2026-12-20 | A scala implementation of the Lightning Network. |
 
 
 ---
@@ -79,21 +82,21 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,141 | 2026-08-01 | 77 |
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,815 | 2026-08-01 | 120 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,171 | 2026-08-02 | 103 |
+| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,144 | 2026-08-01 | 78 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,819 | 2026-08-01 | 121 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,175 | 2026-08-02 | 104 |
 | [scala/scala](../repos/scala/scala.md) | ⭐ 14,510 | 2026-08-01 | 68 |
-| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,298 | 2026-08-01 | 37 |
+| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,297 | 2026-08-01 | 38 |
 | [apache/predictionio](../repos/apache/predictionio.md) | ⭐ 12,518 | 2026-09-02 | 13 |
 | [yahoo/CMAK](../repos/yahoo/CMAK.md) | ⭐ 11,918 | 2026-09-07 | 2 |
 | [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,433 | 2026-08-01 | 46 |
-| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,108 | 2026-08-01 | 98 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,112 | 2026-08-01 | 99 |
 | [twitter/finagle](../repos/twitter/finagle.md) | ⭐ 8,869 | 2026-08-20 | 9 |
 | [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,484 | 2026-08-01 | 99 |
 | [snowplow/snowplow](../repos/snowplow/snowplow.md) | ⭐ 7,053 | 2026-08-11 | 13 |
-| [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,974 | 2026-08-01 | 52 |
+| [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,975 | 2026-08-01 | 53 |
 | [apache/openwhisk](../repos/apache/openwhisk.md) | ⭐ 6,805 | 2026-08-05 | 9 |
-| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,348 | 2026-08-01 | 72 |
+| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,347 | 2026-08-01 | 73 |
 | [guardian/frontend](../repos/guardian/frontend.md) | ⭐ 5,899 | 2026-08-03 | 31 |
 | [fpinscala/fpinscala](../repos/fpinscala/fpinscala.md) | ⭐ 5,860 | 2026-09-03 | 3 |
 | [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,264 | 2026-08-01 | 18 |
@@ -106,16 +109,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [apache/spark](../repos/apache/spark.md) | 120 | ⭐ 44,815 | 2026-08-01 | 2026-12-19 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | 103 | ⭐ 19,171 | 2026-08-02 | 2026-12-19 |
+| [apache/spark](../repos/apache/spark.md) | 121 | ⭐ 44,819 | 2026-08-01 | 2026-12-20 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | 104 | ⭐ 19,175 | 2026-08-02 | 2026-12-20 |
+| [delta-io/delta](../repos/delta-io/delta.md) | 99 | ⭐ 9,112 | 2026-08-01 | 2026-12-20 |
 | [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | 99 | ⭐ 7,484 | 2026-08-01 | 2026-12-19 |
-| [delta-io/delta](../repos/delta-io/delta.md) | 98 | ⭐ 9,108 | 2026-08-01 | 2026-12-18 |
 | [joernio/joern](../repos/joernio/joern.md) | 92 | ⭐ 3,720 | 2026-08-01 | 2026-12-17 |
 | [apache/gluten](../repos/apache/gluten.md) | 92 | ⭐ 1,641 | 2026-08-01 | 2026-12-18 |
 | [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | 83 | ⭐ 1,334 | 2026-08-02 | 2026-12-17 |
-| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | 77 | ⭐ 74,141 | 2026-08-01 | 2026-12-15 |
-| [scala/scala3](../repos/scala/scala3.md) | 72 | ⭐ 6,348 | 2026-08-01 | 2026-12-18 |
-| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | 68 | ⭐ 1,025 | 2026-08-01 | 2026-12-19 |
+| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | 78 | ⭐ 74,144 | 2026-08-01 | 2026-12-20 |
+| [scala/scala3](../repos/scala/scala3.md) | 73 | ⭐ 6,347 | 2026-08-01 | 2026-12-20 |
+| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | 69 | ⭐ 1,025 | 2026-08-01 | 2026-12-20 |
 
 ---
 
@@ -206,7 +209,8 @@
 - [twosigma/flint](../repos/twosigma/flint.md) - A Time Series Library for Apache Spark
 - [dbpedia/extraction-framework](../repos/dbpedia/extraction-framework.md) - The software used to extract structured data from Wikipedia
 - [NeverBlink-OSS/ohi](../repos/NeverBlink-OSS/ohi.md) - Find and download ontologies, and validate and convert LinkML schemas. One CLI for Linux, macOS a...
+- [ACINQ/eclair](../repos/ACINQ/eclair.md) - A scala implementation of the Lightning Network.
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.953Z*
+*Last updated: 2026-12-20T21:01:19.110Z*

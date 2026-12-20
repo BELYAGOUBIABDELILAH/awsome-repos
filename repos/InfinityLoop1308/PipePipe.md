@@ -1,6 +1,6 @@
 # InfinityLoop1308&#x2F;PipePipe
 
-> An open-source Android app to let you browse YouTube and other services freely. 
+> An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;InfinityLoop1308&#x2F;PipePipe) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 7,465 |
-| **Forks** | 🍴 283 |
-| **Trending Days** | 17 |
+| **Stars** | ⭐ 7,508 |
+| **Forks** | 🍴 289 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 14, 2026 |
+| **Last Seen** | Dec 20, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 17
+- **Trending Days**: 18
 - **Longest Streak**: 3 days
 
 ---
@@ -73,7 +73,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:08.921Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-12-20T21:01:21.745Z*  
+*Data from 18 trending reports*

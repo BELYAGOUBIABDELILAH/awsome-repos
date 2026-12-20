@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 117
+- **Total Repositories**: 118
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-08-12
 
@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,080 | 2026-08-01 | 43 |
+| [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) | ⭐ 806 | 2026-08-02 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | 2026-08-01 | 85 |
+| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,514 | 2026-08-02 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 85 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,068 | 2026-08-03 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 86 |
+| [NeoFreeBird/app](../repos/NeoFreeBird/app.md) | ⭐ 2,294 | 2026-10-13 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 84 |
+| [skopevoj/spoti.pw](../repos/skopevoj/spoti.pw.md) | ⭐ 1,064 | 2026-11-08 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,579 | 2026-08-04 | 27 |
+| [pookjw/HermesEnabler](../repos/pookjw/HermesEnabler.md) | ⭐ 2,954 | 2026-11-11 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | ⭐ 680 | 2026-08-04 | 48 |
+| [moonlight-stream/moonlight-ios](../repos/moonlight-stream/moonlight-ios.md) | ⭐ 1,756 | 2026-12-11 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sequel-Ace/Sequel-Ace](../repos/Sequel-Ace/Sequel-Ace.md) | ⭐ 7,574 | 2026-08-04 | 16 |
+| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,899 | 2026-12-13 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zendesk/support_sdk_ios](../repos/zendesk/support_sdk_ios.md) | ⭐ 57 | 2026-08-05 | 10 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | ⭐ 4,517 | 2026-08-05 | 49 |
+| [material-components/material-components-ios](../repos/material-components/material-components-ios.md) | ⭐ 4,759 | 2026-12-20 | 1 |
 
 
 ---
@@ -58,10 +55,13 @@
 | [moonlight-stream/moonlight-ios](../repos/moonlight-stream/moonlight-ios.md) | ⭐ 1,756 | 2026-12-11 | GameStream client for iOS&#x2F;tvOS |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,746 | 2026-12-13 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO... |
+| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,899 | 2026-12-13 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Thijs2004/CyPort](../repos/Thijs2004/CyPort.md) | ⭐ 152 | 2026-12-15 | Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included) |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [material-components/material-components-ios](../repos/material-components/material-components-ios.md) | ⭐ 4,759 | 2026-12-20 | [In maintenance mode] Modular and customizable Material Design UI components for iOS |
 
 
 ---
@@ -75,14 +75,14 @@
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,609 | 2026-08-01 | 71 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,968 | 2026-08-02 | 51 |
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
-| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,746 | 2026-12-13 | 3 |
+| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,899 | 2026-12-13 | 4 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,610 | 2026-08-04 | 58 |
 | [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,579 | 2026-08-04 | 27 |
 | [jdg/MBProgressHUD](../repos/jdg/MBProgressHUD.md) | ⭐ 15,889 | 2026-08-04 | 17 |
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
 | [FLEXTool/FLEX](../repos/FLEXTool/FLEX.md) | ⭐ 14,650 | 2026-08-04 | 6 |
 | [marcuswestin/WebViewJavascriptBridge](../repos/marcuswestin/WebViewJavascriptBridge.md) | ⭐ 14,308 | 2026-09-13 | 1 |
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,028 | 2026-08-03 | 40 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,068 | 2026-08-03 | 41 |
 | [ccgus/fmdb](../repos/ccgus/fmdb.md) | ⭐ 13,815 | 2026-08-28 | 3 |
 | [CoderMJLee/MJRefresh](../repos/CoderMJLee/MJRefresh.md) | ⭐ 13,810 | 2026-09-01 | 1 |
 | [eczarny/spectacle](../repos/eczarny/spectacle.md) | ⭐ 13,632 | 2026-09-19 | 1 |
@@ -215,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.936Z*
+*Last updated: 2026-12-20T21:01:19.084Z*

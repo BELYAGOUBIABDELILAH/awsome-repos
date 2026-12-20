@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 399
+- **Total Repositories**: 402
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 15,666 | 2026-08-01 | 7 |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 16,137 | 2026-08-01 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 148,582 | 2026-08-04 | 13 |
+| [livekit/agents](../repos/livekit/agents.md) | ⭐ 15,888 | 2026-08-03 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 40,624 | 2026-08-24 | 8 |
+| [shy3130/tick-stock-panel](../repos/shy3130/tick-stock-panel.md) | ⭐ 9,232 | 2026-08-23 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [p-e-w/heretic](../repos/p-e-w/heretic.md) | ⭐ 47,956 | 2026-08-29 | 25 |
+| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 41,022 | 2026-08-24 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-gemini/gemini-skills](../repos/google-gemini/gemini-skills.md) | ⭐ 7,028 | 2026-09-12 | 5 |
+| [SnailSploit/Claude-Red](../repos/SnailSploit/Claude-Red.md) | ⭐ 12,880 | 2026-09-12 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FlashML-org/FreeToken](../repos/FlashML-org/FreeToken.md) | ⭐ 18,089 | 2026-11-02 | 4 |
+| [google-gemini/gemini-skills](../repos/google-gemini/gemini-skills.md) | ⭐ 7,423 | 2026-09-12 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [commaai/openpilot](../repos/commaai/openpilot.md) | ⭐ 66,153 | 2026-12-16 | 4 |
+| [google-research/harness2](../repos/google-research/harness2.md) | ⭐ 30,810 | 2026-12-11 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/physicsnemo](../repos/NVIDIA/physicsnemo.md) | ⭐ 4,089 | 2026-12-18 | 2 |
+| [NVIDIA/physicsnemo](../repos/NVIDIA/physicsnemo.md) | ⭐ 4,303 | 2026-12-18 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GNM](../repos/google/GNM.md) | ⭐ 2,810 | 2026-12-19 | 1 |
+| [google/GNM](../repos/google/GNM.md) | ⭐ 4,024 | 2026-12-19 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openbq-org/OpenBB](../repos/openbq-org/OpenBB.md) | ⭐ 76,594 | 2026-12-19 | 1 |
+| [kalil0321/reverse-api-engineer](../repos/kalil0321/reverse-api-engineer.md) | ⭐ 6,392 | 2026-12-20 | 1 |
 
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.945Z*
+*Last updated: 2026-12-20T21:01:19.098Z*

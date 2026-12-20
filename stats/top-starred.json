@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:01:12.868Z",
+  "generated_at": "2026-12-20T21:01:31.242Z",
   "total_count": 100,
   "repositories": [
     {
@@ -217,10 +217,10 @@
       "full_name": "ollama/ollama",
       "owner": "ollama",
       "name": "ollama",
-      "stars": 189502,
+      "stars": 190862,
       "language": "Go",
       "first_seen": "2026-08-01",
-      "trending_days": 31
+      "trending_days": 32
     },
     {
       "rank": 23,
@@ -347,10 +347,10 @@
       "full_name": "ripienaar/free-for-dev",
       "owner": "ripienaar",
       "name": "free-for-dev",
-      "stars": 145926,
+      "stars": 146156,
       "language": "HTML",
       "first_seen": "2026-08-08",
-      "trending_days": 26
+      "trending_days": 27
     },
     {
       "rank": 36,
@@ -497,10 +497,10 @@
       "full_name": "TauricResearch/TradingAgents",
       "owner": "TauricResearch",
       "name": "TradingAgents",
-      "stars": 125603,
+      "stars": 126878,
       "language": "TypeScript",
       "first_seen": "2026-08-08",
-      "trending_days": 19
+      "trending_days": 20
     },
     {
       "rank": 51,
@@ -527,10 +527,10 @@
       "full_name": "electron/electron",
       "owner": "electron",
       "name": "electron",
-      "stars": 124418,
+      "stars": 124435,
       "language": "C++",
       "first_seen": "2026-08-01",
-      "trending_days": 9
+      "trending_days": 10
     },
     {
       "rank": 54,
@@ -544,6 +544,16 @@
     },
     {
       "rank": 55,
+      "full_name": "immich-app/immich",
+      "owner": "immich-app",
+      "name": "immich",
+      "stars": 122881,
+      "language": "TypeScript",
+      "first_seen": "2026-08-17",
+      "trending_days": 8
+    },
+    {
+      "rank": 56,
       "full_name": "godotengine/godot",
       "owner": "godotengine",
       "name": "godot",
@@ -551,16 +561,6 @@
       "language": "C++",
       "first_seen": "2026-08-01",
       "trending_days": 15
-    },
-    {
-      "rank": 56,
-      "full_name": "immich-app/immich",
-      "owner": "immich-app",
-      "name": "immich",
-      "stars": 122230,
-      "language": "TypeScript",
-      "first_seen": "2026-08-17",
-      "trending_days": 7
     },
     {
       "rank": 57,
@@ -727,10 +727,10 @@
       "full_name": "localsend/localsend",
       "owner": "localsend",
       "name": "localsend",
-      "stars": 104717,
+      "stars": 105129,
       "language": "Dart",
       "first_seen": "2026-08-02",
-      "trending_days": 68
+      "trending_days": 69
     },
     {
       "rank": 74,
@@ -797,10 +797,10 @@
       "full_name": "angular/angular",
       "owner": "angular",
       "name": "angular",
-      "stars": 101442,
+      "stars": 101613,
       "language": "TypeScript",
       "first_seen": "2026-08-04",
-      "trending_days": 9
+      "trending_days": 10
     },
     {
       "rank": 81,
@@ -834,6 +834,16 @@
     },
     {
       "rank": 84,
+      "full_name": "oven-sh/bun",
+      "owner": "oven-sh",
+      "name": "bun",
+      "stars": 97465,
+      "language": "Rust",
+      "first_seen": "2026-08-11",
+      "trending_days": 11
+    },
+    {
+      "rank": 85,
       "full_name": "3b1b/manim",
       "owner": "3b1b",
       "name": "manim",
@@ -843,7 +853,7 @@
       "trending_days": 7
     },
     {
-      "rank": 85,
+      "rank": 86,
       "full_name": "microsoft/Web-Dev-For-Beginners",
       "owner": "microsoft",
       "name": "Web-Dev-For-Beginners",
@@ -853,7 +863,7 @@
       "trending_days": 4
     },
     {
-      "rank": 86,
+      "rank": 87,
       "full_name": "pingdotgg/t3code",
       "owner": "pingdotgg",
       "name": "t3code",
@@ -863,24 +873,14 @@
       "trending_days": 22
     },
     {
-      "rank": 87,
-      "full_name": "oven-sh/bun",
-      "owner": "oven-sh",
-      "name": "bun",
-      "stars": 96635,
-      "language": "Rust",
-      "first_seen": "2026-08-11",
-      "trending_days": 10
-    },
-    {
       "rank": 88,
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96478,
+      "stars": 96489,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 84
+      "trending_days": 85
     },
     {
       "rank": 89,

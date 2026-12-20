@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 337
+- **Total Repositories**: 338
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-19
 
@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,267 | 2026-07-30 | 35 |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,435 | 2026-08-01 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [assimp/assimp](../repos/assimp/assimp.md) | ⭐ 13,398 | 2026-08-01 | 3 |
+| [official-stockfish/Stockfish](../repos/official-stockfish/Stockfish.md) | ⭐ 17,873 | 2026-08-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,418 | 2026-08-01 | 9 |
+| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 11,086 | 2026-08-15 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [react/react-native](../repos/react/react-native.md) | ⭐ 127,170 | 2026-08-04 | 9 |
+| [google-ai-edge/LiteRT-LM](../repos/google-ai-edge/LiteRT-LM.md) | ⭐ 7,197 | 2026-09-10 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openvinotoolkit/openvino](../repos/openvinotoolkit/openvino.md) | ⭐ 13,901 | 2026-08-07 | 25 |
+| [TranslucentTB/TranslucentTB](../repos/TranslucentTB/TranslucentTB.md) | ⭐ 21,243 | 2026-09-21 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
+| [synfig/synfig](../repos/synfig/synfig.md) | ⭐ 2,565 | 2026-11-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-ai-edge/LiteRT](../repos/google-ai-edge/LiteRT.md) | ⭐ 3,748 | 2026-08-08 | 4 |
+| [skizzophrenic/SquachWatch-CYD](../repos/skizzophrenic/SquachWatch-CYD.md) | ⭐ 660 | 2026-11-09 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [audacity/audacity](../repos/audacity/audacity.md) | ⭐ 19,381 | 2026-08-09 | 6 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 10,885 | 2026-08-15 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [project-chip/connectedhomeip](../repos/project-chip/connectedhomeip.md) | ⭐ 9,043 | 2026-08-25 | 6 |
+| [ARMSX2/ARMSX3](../repos/ARMSX2/ARMSX3.md) | ⭐ 1,261 | 2026-12-20 | 1 |
 
 
 ---
@@ -91,7 +85,7 @@
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,267 | 2026-07-30 | 35 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,411 | 2026-08-01 | 44 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 127,170 | 2026-08-04 | 9 |
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,418 | 2026-08-01 | 9 |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,435 | 2026-08-01 | 10 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | 2026-08-01 | 15 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
@@ -233,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.723Z*
+*Last updated: 2026-12-20T21:01:19.010Z*

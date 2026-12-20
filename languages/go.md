@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 390
+- **Total Repositories**: 393
 - **First Seen**: 2026-07-31
-- **Last Updated**: 2026-12-07
+- **Last Updated**: 2026-12-20
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,783 | 2026-08-01 | 26 |
+| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 190,862 | 2026-08-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 41,212 | 2026-08-01 | 33 |
+| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,588 | 2026-08-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,561 | 2026-08-03 | 4 |
+| [SagerNet/sing-box](../repos/SagerNet/sing-box.md) | ⭐ 41,127 | 2026-08-03 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 36,564 | 2026-08-06 | 37 |
+| [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 90,789 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seaweedfs/seaweedfs](../repos/seaweedfs/seaweedfs.md) | ⭐ 36,684 | 2026-08-19 | 8 |
+| [zzet/gortex](../repos/zzet/gortex.md) | ⭐ 2,990 | 2026-08-04 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Armur-Ai/Pentest-Swarm-AI](../repos/Armur-Ai/Pentest-Swarm-AI.md) | ⭐ 3,743 | 2026-08-25 | 9 |
+| [navidrome/navidrome](../repos/navidrome/navidrome.md) | ⭐ 25,441 | 2026-08-08 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dagger/dagger](../repos/dagger/dagger.md) | ⭐ 16,714 | 2026-09-20 | 3 |
+| [milvus-io/milvus](../repos/milvus-io/milvus.md) | ⭐ 46,917 | 2026-08-19 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [go-vikunja/vikunja](../repos/go-vikunja/vikunja.md) | ⭐ 6,400 | 2026-09-24 | 4 |
+| [Armur-Ai/Pentest-Swarm-AI](../repos/Armur-Ai/Pentest-Swarm-AI.md) | ⭐ 3,766 | 2026-08-25 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 1,274 | 2026-11-15 | 4 |
+| [cockroachdb/cockroach](../repos/cockroachdb/cockroach.md) | ⭐ 32,693 | 2026-09-27 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [black-ant/Ant-Browser](../repos/black-ant/Ant-Browser.md) | ⭐ 2,367 | 2026-11-15 | 2 |
+| [google-gemini/gemini-api-cli](../repos/google-gemini/gemini-api-cli.md) | ⭐ 5,517 | 2026-11-07 | 2 |
 
 
 ---
@@ -73,7 +73,7 @@
 | [kubeflow/trainer](../repos/kubeflow/trainer.md) | ⭐ 2,301 | 2026-12-06 | Distributed AI Model Training and LLM Fine-Tuning on Kubernetes |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [micro-editor/micro](../repos/micro-editor/micro.md) | ⭐ 30,111 | 2026-12-06 | A modern and intuitive terminal-based text editor |
+| [micro-editor/micro](../repos/micro-editor/micro.md) | ⭐ 30,137 | 2026-12-06 | A modern and intuitive terminal-based text editor |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [gotify/server](../repos/gotify/server.md) | ⭐ 16,525 | 2026-12-06 | A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek ... |
@@ -88,12 +88,12 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 189,502 | 2026-08-01 | 31 |
+| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 190,862 | 2026-08-01 | 32 |
 | [golang/go](../repos/golang/go.md) | ⭐ 138,374 | 2026-07-31 | 23 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | 2026-08-04 | 18 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
 | [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,677 | 2026-08-06 | 17 |
-| [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 90,509 | 2026-08-03 | 6 |
+| [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 90,789 | 2026-08-03 | 7 |
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,599 | 2026-08-05 | 6 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
 | [caddyserver/caddy](../repos/caddyserver/caddy.md) | ⭐ 78,808 | 2026-08-03 | 9 |
@@ -119,9 +119,9 @@
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 43 | ⭐ 9,070 | 2026-08-02 | 2026-12-15 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 37 | ⭐ 36,564 | 2026-08-06 | 2026-12-19 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 33 | ⭐ 41,212 | 2026-08-01 | 2026-12-19 |
+| [ollama/ollama](../repos/ollama/ollama.md) | 32 | ⭐ 190,862 | 2026-08-01 | 2026-12-20 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 32 | ⭐ 29,582 | 2026-08-04 | 2026-12-11 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 31 | ⭐ 39,686 | 2026-08-01 | 2026-12-18 |
-| [ollama/ollama](../repos/ollama/ollama.md) | 31 | ⭐ 189,502 | 2026-08-01 | 2026-12-07 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 27 | ⭐ 59,070 | 2026-08-20 | 2026-12-09 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 26 | ⭐ 53,783 | 2026-08-01 | 2026-12-19 |
 | [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | 26 | ⭐ 47,731 | 2026-08-07 | 2026-12-18 |
@@ -181,7 +181,7 @@
 - [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) - Go implementation of the Ethereum protocol
 - [docker/compose](../repos/docker/compose.md) - Define and run multi-container applications with Docker
 - [gastownhall/beads](../repos/gastownhall/beads.md) - Beads - A memory upgrade for your coding agent
-- [zzet/gortex](../repos/zzet/gortex.md) - High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi re...
+- [zzet/gortex](../repos/zzet/gortex.md) - Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, C...
 - [Project-HAMi/HAMi](../repos/Project-HAMi/HAMi.md) - Heterogeneous GPU Sharing on Kubernetes
 - [gin-gonic/gin](../repos/gin-gonic/gin.md) - Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but wi...
 - [github/github-mcp-server](../repos/github/github-mcp-server.md) - GitHub&#39;s official MCP Server
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.907Z*
+*Last updated: 2026-12-20T21:01:19.042Z*

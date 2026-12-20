@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,702 | 2026-08-02 | 31 |
+| [Jackett/Jackett](../repos/Jackett/Jackett.md) | ⭐ 16,523 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 18,949 | 2026-08-02 | 33 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 8,436 | 2026-08-02 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/skills](../repos/dotnet/skills.md) | ⭐ 6,592 | 2026-08-03 | 56 |
+| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,898 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DataDog/dd-trace-dotnet](../repos/DataDog/dd-trace-dotnet.md) | ⭐ 577 | 2026-08-04 | 11 |
+| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 18,992 | 2026-08-02 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [srwi/EverythingToolbar](../repos/srwi/EverythingToolbar.md) | ⭐ 15,274 | 2026-08-06 | 5 |
+| [Sonarr/Sonarr](../repos/Sonarr/Sonarr.md) | ⭐ 18,108 | 2026-08-03 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NickvisionApps/Parabolic](../repos/NickvisionApps/Parabolic.md) | ⭐ 7,997 | 2026-08-14 | 25 |
+| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | ⭐ 14,758 | 2026-08-04 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,413 | 2026-08-22 | 8 |
+| [BepInEx/BepInEx](../repos/BepInEx/BepInEx.md) | ⭐ 9,267 | 2026-08-09 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/WinUI-Gallery](../repos/microsoft/WinUI-Gallery.md) | ⭐ 3,795 | 2026-09-01 | 3 |
+| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,513 | 2026-08-10 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stride3d/stride](../repos/stride3d/stride.md) | ⭐ 8,014 | 2026-09-03 | 8 |
+| [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,469 | 2026-08-14 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PCL-Community/PCL-CE](../repos/PCL-Community/PCL-CE.md) | ⭐ 5,302 | 2026-09-14 | 7 |
+| [Orbmu2k/nvidiaProfileInspector](../repos/Orbmu2k/nvidiaProfileInspector.md) | ⭐ 7,847 | 2026-08-23 | 9 |
 
 
 ---
@@ -58,7 +58,7 @@
 | [RixyPow/netzapret](../repos/RixyPow/netzapret.md) | ⭐ 326 | 2026-12-04 | Сетевой мультитул для обхода блокировок: гибкая настройка связки запрет + впн для каждого домена. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,294 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
+| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,307 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,055 | 2026-12-06 | Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related... |
@@ -92,7 +92,7 @@
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,702 | 2026-08-02 | 31 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,585 | 2026-08-06 | 31 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,143 | 2026-08-01 | 21 |
-| [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,059 | 2026-08-14 | 11 |
+| [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,469 | 2026-08-14 | 12 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,627 | 2026-08-03 | 19 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,586 | 2026-08-01 | 37 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 33,988 | 2026-08-01 | 44 |
@@ -101,8 +101,8 @@
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
 | [dnSpy/dnSpy](../repos/dnSpy/dnSpy.md) | ⭐ 29,693 | 2026-08-08 | 2 |
 | [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,851 | 2026-08-05 | 18 |
-| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,341 | 2026-08-10 | 15 |
-| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,847 | 2026-08-02 | 16 |
+| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,513 | 2026-08-10 | 16 |
+| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,898 | 2026-08-02 | 17 |
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,100 | 2026-08-01 | 14 |
 | [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,087 | 2026-08-27 | 13 |
 | [dotnet-architecture/eShopOnContainers](../repos/dotnet-architecture/eShopOnContainers.md) | ⭐ 24,252 | 2026-12-11 | 1 |
@@ -121,10 +121,10 @@
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 44 | ⭐ 33,988 | 2026-08-01 | 2026-12-12 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 37 | ⭐ 38,586 | 2026-08-01 | 2026-12-17 |
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 34 | ⭐ 8,267 | 2026-08-02 | 2026-12-14 |
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 33 | ⭐ 18,949 | 2026-08-02 | 2026-12-19 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 35 | ⭐ 8,436 | 2026-08-02 | 2026-12-20 |
+| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 34 | ⭐ 18,992 | 2026-08-02 | 2026-12-20 |
+| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 32 | ⭐ 14,758 | 2026-08-04 | 2026-12-20 |
 | [dotnet/runtime](../repos/dotnet/runtime.md) | 32 | ⭐ 18,503 | 2026-08-04 | 2026-12-16 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 31 | ⭐ 60,702 | 2026-08-02 | 2026-12-19 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.716Z*
+*Last updated: 2026-12-20T21:01:19.006Z*

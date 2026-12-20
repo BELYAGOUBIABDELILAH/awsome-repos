@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 59
+- **Total Repositories**: 60
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-09
 
@@ -16,13 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,791 | 2026-08-01 | 104 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,793 | 2026-08-01 | 105 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,513 | 2026-08-01 | 69 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,422 | 2026-08-02 | 104 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,241 | 2026-08-03 | 83 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,243 | 2026-08-03 | 84 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,031 | 2026-08-05 | 28 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [phoenixframework/phoenix_live_dashboard](../repos/phoenixframework/phoenix_live_dashboard.md) | ⭐ 2,179 | 2026-12-20 | 1 |
 
 
 ---
@@ -53,6 +59,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [swoosh/swoosh](../repos/swoosh/swoosh.md) | ⭐ 1,531 | 2026-12-14 | Compose, deliver and test your emails easily in Elixir |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [phoenixframework/phoenix_live_dashboard](../repos/phoenixframework/phoenix_live_dashboard.md) | ⭐ 2,179 | 2026-12-20 | Realtime dashboard with metrics, request logging, plus storage, OS and VM insights |
 
 
 ---
@@ -63,24 +72,24 @@
 |------------|-------|------------|---------------|
 | [anoma/anoma](../repos/anoma/anoma.md) | ⭐ 33,620 | 2026-09-04 | 4 |
 | [openai/symphony](../repos/openai/symphony.md) | ⭐ 27,756 | 2026-08-01 | 57 |
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,791 | 2026-08-01 | 104 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,241 | 2026-08-03 | 83 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,793 | 2026-08-01 | 105 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,243 | 2026-08-03 | 84 |
 | [h4cc/awesome-elixir](../repos/h4cc/awesome-elixir.md) | ⭐ 13,166 | 2026-09-08 | 1 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,405 | 2026-08-02 | 103 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,422 | 2026-08-02 | 104 |
 | [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,221 | 2026-08-02 | 76 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | ⭐ 6,842 | 2026-08-01 | 30 |
 | [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,500 | 2026-08-06 | 8 |
 | [papercups-io/papercups](../repos/papercups-io/papercups.md) | ⭐ 6,113 | 2026-09-21 | 2 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,013 | 2026-08-05 | 27 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,031 | 2026-08-05 | 28 |
 | [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,513 | 2026-08-01 | 69 |
 | [rrrene/credo](../repos/rrrene/credo.md) | ⭐ 5,237 | 2026-12-11 | 1 |
 | [ash-project/ash](../repos/ash-project/ash.md) | ⭐ 2,580 | 2026-09-01 | 26 |
+| [phoenixframework/phoenix_live_dashboard](../repos/phoenixframework/phoenix_live_dashboard.md) | ⭐ 2,179 | 2026-12-20 | 1 |
 | [expert-lsp/expert](../repos/expert-lsp/expert.md) | ⭐ 2,048 | 2026-08-01 | 6 |
 | [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 1,977 | 2026-10-12 | 9 |
 | [agentjido/jido](../repos/agentjido/jido.md) | ⭐ 1,946 | 2026-11-19 | 3 |
 | [mtrudel/bandit](../repos/mtrudel/bandit.md) | ⭐ 1,922 | 2026-08-22 | 4 |
 | [semaphoreio/semaphore](../repos/semaphoreio/semaphore.md) | ⭐ 1,570 | 2026-08-09 | 1 |
-| [algora-io/algora](../repos/algora-io/algora.md) | ⭐ 1,541 | 2026-08-09 | 12 |
 
 ---
 
@@ -88,14 +97,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 104 | ⭐ 26,791 | 2026-08-01 | 2026-12-19 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 103 | ⭐ 9,405 | 2026-08-02 | 2026-12-16 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 83 | ⭐ 23,241 | 2026-08-03 | 2026-12-19 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 105 | ⭐ 26,793 | 2026-08-01 | 2026-12-20 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 104 | ⭐ 9,422 | 2026-08-02 | 2026-12-20 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 84 | ⭐ 23,243 | 2026-08-03 | 2026-12-20 |
 | [firezone/firezone](../repos/firezone/firezone.md) | 76 | ⭐ 9,221 | 2026-08-02 | 2026-12-17 |
 | [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 69 | ⭐ 5,513 | 2026-08-01 | 2026-12-19 |
 | [openai/symphony](../repos/openai/symphony.md) | 57 | ⭐ 27,756 | 2026-08-01 | 2026-10-20 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | 30 | ⭐ 6,842 | 2026-08-01 | 2026-12-18 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 27 | ⭐ 6,013 | 2026-08-05 | 2026-12-14 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 28 | ⭐ 6,031 | 2026-08-05 | 2026-12-20 |
 | [open-telemetry/opentelemetry-erlang-contrib](../repos/open-telemetry/opentelemetry-erlang-contrib.md) | 26 | ⭐ 220 | 2026-08-01 | 2026-11-14 |
 | [ash-project/ash](../repos/ash-project/ash.md) | 26 | ⭐ 2,580 | 2026-09-01 | 2026-12-17 |
 
@@ -162,7 +171,8 @@
 - [rrrene/credo](../repos/rrrene/credo.md) - A static code analysis tool for the Elixir language with a focus on code consistency and teaching.
 - [team-alembic/ash_authentication](../repos/team-alembic/ash_authentication.md) - The Ash Authentication framework
 - [swoosh/swoosh](../repos/swoosh/swoosh.md) - Compose, deliver and test your emails easily in Elixir
+- [phoenixframework/phoenix_live_dashboard](../repos/phoenixframework/phoenix_live_dashboard.md) - Realtime dashboard with metrics, request logging, plus storage, OS and VM insights
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.788Z*
+*Last updated: 2026-12-20T21:01:19.034Z*

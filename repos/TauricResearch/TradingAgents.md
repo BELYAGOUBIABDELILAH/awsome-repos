@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 125,603 |
-| **Forks** | 🍴 24,024 |
-| **Trending Days** | 19 |
+| **Stars** | ⭐ 126,878 |
+| **Forks** | 🍴 24,212 |
+| **Trending Days** | 20 |
 | **Peak Rank** | #2 |
 
 | **First Seen** | Aug 8, 2026 |
-| **Last Seen** | Dec 6, 2026 |
+| **Last Seen** | Dec 20, 2026 |
 
 
 ---
@@ -55,7 +55,7 @@
 ### Highlights
 
 - **Peak Rank**: #2
-- **Trending Days**: 19
+- **Trending Days**: 20
 - **Longest Streak**: 4 days
 
 ---
@@ -63,7 +63,7 @@
 ## Categories
 
 ### Topics
-[`agent`](../../topics/agent.md) [`finance`](../../topics/finance.md) [`llm`](../../topics/llm.md) [`multiagent`](../../topics/multiagent.md) [`trading`](../../topics/trading.md) 
+[`agent`](../../topics/agent.md) [`finance`](../../topics/finance.md) [`investment`](../../topics/investment.md) [`llm`](../../topics/llm.md) [`multiagent`](../../topics/multiagent.md) [`trading`](../../topics/trading.md) 
 
 ### Curated Categories
 `Large Language Models` `Systems Programming` 
@@ -78,9 +78,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 125,603+ stars, strong contributor base |
+| **Community** | Very Active | 126,878+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -99,5 +99,5 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:09.669Z*  
-*Data from 19 trending reports*
+*Last updated: 2026-12-20T21:01:22.635Z*  
+*Data from 20 trending reports*

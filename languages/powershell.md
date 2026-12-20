@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 74
+- **Total Repositories**: 76
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-21
 
@@ -16,19 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,700 | 2026-08-01 | 40 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,663 | 2026-08-01 | 92 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
+| [MicrosoftDocs/PowerShell-Docs](../repos/MicrosoftDocs/PowerShell-Docs.md) | ⭐ 2,599 | 2026-08-04 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,647 | 2026-08-06 | 2 |
+| [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,726 | 2026-08-07 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 635 | 2026-11-06 | 9 |
+| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | ⭐ 2,869 | 2026-08-11 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 21 | 2026-12-16 | 2 |
+| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 640 | 2026-11-06 | 10 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,287 | 2026-12-20 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [EmpireProject/Empire](../repos/EmpireProject/Empire.md) | ⭐ 7,853 | 2026-12-20 | 1 |
 
 
 ---
@@ -56,6 +62,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 21 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,287 | 2026-12-20 | Exchange Server support tools and scripts |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [EmpireProject/Empire](../repos/EmpireProject/Empire.md) | ⭐ 7,853 | 2026-12-20 | Empire is a PowerShell and Python post-exploitation agent. |
 
 
 ---
@@ -68,7 +80,7 @@
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,585 | 2026-11-05 | 14 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,799 | 2026-08-09 | 2 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,660 | 2026-08-01 | 91 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,663 | 2026-08-01 | 92 |
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | 3 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
@@ -77,13 +89,13 @@
 | [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,439 | 2026-08-06 | 28 |
 | [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,865 | 2026-08-01 | 55 |
+| [EmpireProject/Empire](../repos/EmpireProject/Empire.md) | ⭐ 7,853 | 2026-12-20 | 1 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
-| [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,712 | 2026-08-07 | 23 |
+| [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,726 | 2026-08-07 | 24 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,178 | 2026-08-01 | 29 |
 | [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,590 | 2026-09-06 | 3 |
 | [omerbsezer/Fast-Kubernetes](../repos/omerbsezer/Fast-Kubernetes.md) | ⭐ 3,884 | 2026-12-12 | 1 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | ⭐ 3,576 | 2026-08-01 | 29 |
-| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,401 | 2026-10-29 | 3 |
 
 ---
 
@@ -91,10 +103,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 91 | ⭐ 13,660 | 2026-08-01 | 2026-12-18 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 92 | ⭐ 13,663 | 2026-08-01 | 2026-12-20 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 71 | ⭐ 962 | 2026-08-01 | 2026-12-18 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 55 | ⭐ 8,865 | 2026-08-01 | 2026-12-17 |
-| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 42 | ⭐ 2,867 | 2026-08-11 | 2026-12-18 |
+| [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 43 | ⭐ 2,869 | 2026-08-11 | 2026-12-20 |
 | [microsoft/hve-core](../repos/microsoft/hve-core.md) | 40 | ⭐ 1,700 | 2026-08-01 | 2026-12-19 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 38 | ⭐ 1,762 | 2026-08-03 | 2026-12-07 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 35 | ⭐ 11,331 | 2026-09-02 | 2026-12-09 |
@@ -180,7 +192,9 @@
 - [Cloud-Architekt/EntraOps](../repos/Cloud-Architekt/EntraOps.md) - Community project to classify, identify and protect your privileges based on Enterprise Access Mo...
 - [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) - Force Remove Copilot, Recall and More in Windows 11
 - [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) - Package Registry for Nuclear Option Mod Manager Applications
+- [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) - Exchange Server support tools and scripts
+- [EmpireProject/Empire](../repos/EmpireProject/Empire.md) - Empire is a PowerShell and Python post-exploitation agent.
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.943Z*
+*Last updated: 2026-12-20T21:01:19.094Z*

@@ -1,60 +1,60 @@
 {
-  "generated_at": "2026-12-19T21:01:13.149Z",
+  "generated_at": "2026-12-20T21:01:31.287Z",
   "total_topics": 100,
   "topics": [
     {
       "topic": "hacktoberfest",
-      "repository_count": 322,
+      "repository_count": 323,
       "percentage": 6.3
     },
     {
       "topic": "ai",
-      "repository_count": 278,
+      "repository_count": 281,
       "percentage": 5.5
     },
     {
       "topic": "android",
-      "repository_count": 253,
+      "repository_count": 254,
       "percentage": 5
     },
     {
       "topic": "llm",
-      "repository_count": 239,
+      "repository_count": 241,
       "percentage": 4.7
     },
     {
       "topic": "rust",
-      "repository_count": 198,
+      "repository_count": 199,
       "percentage": 3.9
     },
     {
       "topic": "mcp",
-      "repository_count": 196,
+      "repository_count": 197,
       "percentage": 3.9
     },
     {
       "topic": "ai-agents",
-      "repository_count": 194,
+      "repository_count": 195,
       "percentage": 3.8
     },
     {
       "topic": "python",
-      "repository_count": 185,
+      "repository_count": 186,
       "percentage": 3.6
     },
     {
       "topic": "macos",
-      "repository_count": 180,
-      "percentage": 3.5
+      "repository_count": 182,
+      "percentage": 3.6
     },
     {
       "topic": "claude-code",
-      "repository_count": 180,
+      "repository_count": 179,
       "percentage": 3.5
     },
     {
       "topic": "windows",
-      "repository_count": 174,
+      "repository_count": 175,
       "percentage": 3.4
     },
     {
@@ -68,58 +68,58 @@
       "percentage": 2.9
     },
     {
+      "topic": "open-source",
+      "repository_count": 148,
+      "percentage": 2.9
+    },
+    {
+      "topic": "ios",
+      "repository_count": 148,
+      "percentage": 2.9
+    },
+    {
       "topic": "javascript",
       "repository_count": 147,
       "percentage": 2.9
     },
     {
-      "topic": "open-source",
-      "repository_count": 147,
-      "percentage": 2.9
-    },
-    {
-      "topic": "ios",
-      "repository_count": 147,
-      "percentage": 2.9
-    },
-    {
       "topic": "self-hosted",
-      "repository_count": 136,
+      "repository_count": 137,
       "percentage": 2.7
     },
     {
       "topic": "java",
-      "repository_count": 132,
+      "repository_count": 133,
       "percentage": 2.6
     },
     {
       "topic": "codex",
-      "repository_count": 132,
+      "repository_count": 131,
       "percentage": 2.6
     },
     {
       "topic": "golang",
-      "repository_count": 129,
+      "repository_count": 130,
       "percentage": 2.5
     },
     {
       "topic": "security",
-      "repository_count": 117,
+      "repository_count": 118,
       "percentage": 2.3
     },
     {
       "topic": "docker",
-      "repository_count": 113,
+      "repository_count": 114,
       "percentage": 2.2
     },
     {
       "topic": "cli",
-      "repository_count": 112,
+      "repository_count": 113,
       "percentage": 2.2
     },
     {
       "topic": "agent",
-      "repository_count": 106,
+      "repository_count": 107,
       "percentage": 2.1
     },
     {
@@ -134,28 +134,33 @@
     },
     {
       "topic": "swift",
-      "repository_count": 92,
-      "percentage": 1.8
-    },
-    {
-      "topic": "claude",
-      "repository_count": 92,
+      "repository_count": 94,
       "percentage": 1.8
     },
     {
       "topic": "agents",
-      "repository_count": 92,
+      "repository_count": 94,
+      "percentage": 1.8
+    },
+    {
+      "topic": "claude",
+      "repository_count": 93,
+      "percentage": 1.8
+    },
+    {
+      "topic": "react",
+      "repository_count": 91,
       "percentage": 1.8
     },
     {
       "topic": "developer-tools",
       "repository_count": 89,
-      "percentage": 1.8
+      "percentage": 1.7
     },
     {
-      "topic": "react",
-      "repository_count": 89,
-      "percentage": 1.8
+      "topic": "ai-agent",
+      "repository_count": 88,
+      "percentage": 1.7
     },
     {
       "topic": "flutter",
@@ -163,22 +168,17 @@
       "percentage": 1.7
     },
     {
-      "topic": "ai-agent",
-      "repository_count": 87,
-      "percentage": 1.7
-    },
-    {
       "topic": "php",
       "repository_count": 84,
-      "percentage": 1.7
-    },
-    {
-      "topic": "machine-learning",
-      "repository_count": 81,
       "percentage": 1.6
     },
     {
       "topic": "openai",
+      "repository_count": 82,
+      "percentage": 1.6
+    },
+    {
+      "topic": "machine-learning",
       "repository_count": 81,
       "percentage": 1.6
     },
@@ -199,7 +199,7 @@
     },
     {
       "topic": "ruby",
-      "repository_count": 71,
+      "repository_count": 72,
       "percentage": 1.4
     },
     {
@@ -268,18 +268,18 @@
       "percentage": 1.1
     },
     {
+      "topic": "gemini",
+      "repository_count": 57,
+      "percentage": 1.1
+    },
+    {
       "topic": "csharp",
       "repository_count": 56,
       "percentage": 1.1
     },
     {
-      "topic": "gemini",
-      "repository_count": 56,
-      "percentage": 1.1
-    },
-    {
       "topic": "postgresql",
-      "repository_count": 52,
+      "repository_count": 53,
       "percentage": 1
     },
     {
@@ -298,27 +298,27 @@
       "percentage": 0.9
     },
     {
+      "topic": "objective-c",
+      "repository_count": 46,
+      "percentage": 0.9
+    },
+    {
+      "topic": "anthropic",
+      "repository_count": 46,
+      "percentage": 0.9
+    },
+    {
+      "topic": "deepseek",
+      "repository_count": 46,
+      "percentage": 0.9
+    },
+    {
       "topic": "framework",
       "repository_count": 45,
       "percentage": 0.9
     },
     {
-      "topic": "objective-c",
-      "repository_count": 45,
-      "percentage": 0.9
-    },
-    {
-      "topic": "anthropic",
-      "repository_count": 45,
-      "percentage": 0.9
-    },
-    {
       "topic": "deep-learning",
-      "repository_count": 45,
-      "percentage": 0.9
-    },
-    {
-      "topic": "deepseek",
       "repository_count": 45,
       "percentage": 0.9
     },
@@ -353,6 +353,11 @@
       "percentage": 0.8
     },
     {
+      "topic": "chatgpt",
+      "repository_count": 41,
+      "percentage": 0.8
+    },
+    {
       "topic": "scala",
       "repository_count": 40,
       "percentage": 0.8
@@ -369,11 +374,6 @@
     },
     {
       "topic": "awesome-list",
-      "repository_count": 40,
-      "percentage": 0.8
-    },
-    {
-      "topic": "chatgpt",
       "repository_count": 40,
       "percentage": 0.8
     },
@@ -428,6 +428,11 @@
       "percentage": 0.7
     },
     {
+      "topic": "desktop-app",
+      "repository_count": 38,
+      "percentage": 0.7
+    },
+    {
       "topic": "opencode",
       "repository_count": 38,
       "percentage": 0.7
@@ -438,12 +443,12 @@
       "percentage": 0.7
     },
     {
-      "topic": "desktop-app",
-      "repository_count": 37,
+      "topic": "elixir",
+      "repository_count": 36,
       "percentage": 0.7
     },
     {
-      "topic": "elixir",
+      "topic": "vpn",
       "repository_count": 36,
       "percentage": 0.7
     },
@@ -453,13 +458,13 @@
       "percentage": 0.7
     },
     {
-      "topic": "containers",
+      "topic": "streaming",
       "repository_count": 36,
       "percentage": 0.7
     },
     {
-      "topic": "vpn",
-      "repository_count": 35,
+      "topic": "containers",
+      "repository_count": 36,
       "percentage": 0.7
     },
     {
@@ -469,11 +474,6 @@
     },
     {
       "topic": "proxy",
-      "repository_count": 35,
-      "percentage": 0.7
-    },
-    {
-      "topic": "streaming",
       "repository_count": 35,
       "percentage": 0.7
     },

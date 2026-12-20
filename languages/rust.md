@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 266
+- **Total Repositories**: 267
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,22 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,612 | 2026-08-01 | 4 |
+| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,675 | 2026-08-01 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [huggingface/tokenizers](../repos/huggingface/tokenizers.md) | ⭐ 11,437 | 2026-09-22 | 3 |
+| [PrimeIntellect-ai/prime-agent](../repos/PrimeIntellect-ai/prime-agent.md) | ⭐ 23,238 | 2026-08-07 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 4,901 | 2026-12-16 | 4 |
+| [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 97,465 | 2026-08-11 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [degenview/degenview](../repos/degenview/degenview.md) | ⭐ 559 | 2026-12-17 | 2 |
+| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 5,091 | 2026-12-16 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FortoGraphy/prism-download-manager](../repos/FortoGraphy/prism-download-manager.md) | ⭐ 5,866 | 2026-12-17 | 2 |
+| [degenview/degenview](../repos/degenview/degenview.md) | ⭐ 601 | 2026-12-17 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [longbridge/nsh](../repos/longbridge/nsh.md) | ⭐ 5,198 | 2026-12-18 | 2 |
+| [shadijhade/glint](../repos/shadijhade/glint.md) | ⭐ 378 | 2026-12-20 | 1 |
 
 
 ---
@@ -81,7 +81,7 @@
 | [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 107,289 | 2026-08-09 | 27 |
-| [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 96,635 | 2026-08-11 | 10 |
+| [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 97,465 | 2026-08-11 | 11 |
 | [astral-sh/uv](../repos/astral-sh/uv.md) | ⭐ 92,198 | 2026-07-31 | 11 |
 | [storytold/photocraft](../repos/storytold/photocraft.md) | ⭐ 83,532 | 2026-12-07 | 1 |
 | [tauri-apps/tauri](../repos/tauri-apps/tauri.md) | ⭐ 76,500 | 2026-07-30 | 3 |
@@ -221,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.951Z*
+*Last updated: 2026-12-20T21:01:19.108Z*

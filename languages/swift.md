@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 173
+- **Total Repositories**: 174
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-14
+- **Last Updated**: 2026-12-20
 
 ---
 
@@ -16,25 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [modelcontextprotocol/swift-sdk](../repos/modelcontextprotocol/swift-sdk.md) | ⭐ 1,654 | 2026-08-03 | 2 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,732 | 2026-08-05 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | ⭐ 14,899 | 2026-08-17 | 21 |
+| [github/CopilotForXcode](../repos/github/CopilotForXcode.md) | ⭐ 6,450 | 2026-08-11 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ronitsingh10/FineTune](../repos/ronitsingh10/FineTune.md) | ⭐ 10,528 | 2026-08-22 | 14 |
+| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | ⭐ 15,233 | 2026-08-17 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [abue-ammar/tinycast](../repos/abue-ammar/tinycast.md) | ⭐ 10,607 | 2026-09-01 | 15 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 3,068 | 2026-09-13 | 29 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [YangJiiii/3105](../repos/YangJiiii/3105.md) | ⭐ 1,061 | 2026-10-25 | 8 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [simular-ai/Agent-S](../repos/simular-ai/Agent-S.md) | ⭐ 13,260 | 2026-12-16 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [cristipufu/strata-files](../repos/cristipufu/strata-files.md) | ⭐ 678 | 2026-12-20 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [driceroland/Search](../repos/driceroland/Search.md) | ⭐ 4,801 | 2026-11-20 | A small, fast WebKit browser for macOS, by Office Commun. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [youshen2/MeloX](../repos/youshen2/MeloX.md) | ⭐ 643 | 2026-12-04 | 专为 iOS 和 MacOS 原生开发的第三方网易云客户端，使用 SwiftUI 并基于液体玻璃设计，参考 iOS 26.6 &#x2F; MacOS 26.6 版 Apple Music 的 UI 并提... |
@@ -62,6 +68,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Mak5er/AirCard](../repos/Mak5er/AirCard.md) | ⭐ 7,348 | 2026-12-11 | Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required) |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [coteditor/CotEditor](../repos/coteditor/CotEditor.md) | ⭐ 8,779 | 2026-12-11 | Lightweight Plain Text Editor for macOS |
 
 
 ---
@@ -70,7 +79,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,704 | 2026-08-05 | 22 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,732 | 2026-08-05 | 23 |
 | [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 54,214 | 2026-09-04 | 6 |
 | [apple/container](../repos/apple/container.md) | ⭐ 52,425 | 2026-08-01 | 28 |
 | [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,352 | 2026-08-12 | 20 |
@@ -100,13 +109,13 @@
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 36 | ⭐ 15,499 | 2026-08-01 | 2026-12-14 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 32 | ⭐ 29,239 | 2026-08-01 | 2026-12-18 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 29 | ⭐ 3,068 | 2026-09-13 | 2026-12-20 |
 | [apple/container](../repos/apple/container.md) | 28 | ⭐ 52,425 | 2026-08-01 | 2026-12-17 |
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 28 | ⭐ 2,763 | 2026-09-13 | 2026-12-11 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 25 | ⭐ 15,047 | 2026-08-04 | 2026-12-17 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 24 | ⭐ 9,649 | 2026-08-02 | 2026-12-15 |
+| [swiftlang/swift](../repos/swiftlang/swift.md) | 23 | ⭐ 70,732 | 2026-08-05 | 2026-12-20 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | 23 | ⭐ 18,214 | 2026-09-21 | 2026-12-14 |
-| [swiftlang/swift](../repos/swiftlang/swift.md) | 22 | ⭐ 70,704 | 2026-08-05 | 2026-12-14 |
-| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 21 | ⭐ 14,899 | 2026-08-17 | 2026-12-19 |
+| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 22 | ⭐ 15,233 | 2026-08-17 | 2026-12-20 |
 
 ---
 
@@ -215,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.958Z*
+*Last updated: 2026-12-20T21:01:19.119Z*

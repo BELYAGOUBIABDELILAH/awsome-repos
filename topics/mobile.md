@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 692
+- **Total Repositories**: 700
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
-- **Average Stars**: 13774
+- **Average Stars**: 13669
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,612 | Rust |  |
+| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,675 | Rust |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [assimp/assimp](../repos/assimp/assimp.md) | ⭐ 13,398 | C++ |  |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,105 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,911 | Ruby |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,909 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,815 | Scala |  |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,375 | Kotlin |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,013 | Clojure |  |
+| [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,975 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | Objective-C |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,819 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,457 | Vim Script |  |
+| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 46,606 | Dart |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vlang/v](../repos/vlang/v.md) | ⭐ 38,285 | V |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,031 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [systemd/systemd](../repos/systemd/systemd.md) | ⭐ 17,142 | C |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,460 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [modelcontextprotocol/swift-sdk](../repos/modelcontextprotocol/swift-sdk.md) | ⭐ 1,654 | Swift |  |
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,981 | Groovy |  |
 
 
 ---
@@ -76,7 +76,7 @@
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | TypeScript | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,612 | Rust | 1 |
+| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,675 | Rust | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [assimp/assimp](../repos/assimp/assimp.md) | ⭐ 13,398 | C++ | 1 |
@@ -88,10 +88,10 @@
 | [fluent/fluent-bit](../repos/fluent/fluent-bit.md) | ⭐ 8,253 | C | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,100 | PHP | 2 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,105 | PHP | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,911 | Ruby | 7 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,909 | Ruby | 8 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [Beingpax/VoiceInk](../repos/Beingpax/VoiceInk.md) | ⭐ 7,409 | Swift | 1 |
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-20](../archive/2026/12/2026-12-20.md)
+- 50 repositories trending
+- Top: immich-app&#x2F;immich
+
 ### [2026-12-19](../archive/2026/12/2026-12-19.md)
 - 40 repositories trending
 - Top: react&#x2F;react-native
@@ -162,10 +166,6 @@
 - 62 repositories trending
 - Top: Genymobile&#x2F;scrcpy
 
-### [2026-12-13](../archive/2026/12/2026-12-13.md)
-- 54 repositories trending
-- Top: Genymobile&#x2F;scrcpy
-
 
 ---
 
@@ -175,14 +175,14 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 120 days | 2026-08-01 | 2026-12-19 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 117 days | 2026-08-01 | 2026-12-19 |
-| [vlang/v](../repos/vlang/v.md) | 113 days | 2026-08-01 | 2026-12-19 |
-| [gradle/gradle](../repos/gradle/gradle.md) | 111 days | 2026-08-01 | 2026-12-18 |
+| [apache/spark](../repos/apache/spark.md) | 121 days | 2026-08-01 | 2026-12-20 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 118 days | 2026-08-01 | 2026-12-20 |
+| [vlang/v](../repos/vlang/v.md) | 114 days | 2026-08-01 | 2026-12-20 |
+| [gradle/gradle](../repos/gradle/gradle.md) | 112 days | 2026-08-01 | 2026-12-20 |
+| [vim/vim](../repos/vim/vim.md) | 93 days | 2026-08-01 | 2026-12-20 |
 | [joernio/joern](../repos/joernio/joern.md) | 92 days | 2026-08-01 | 2026-12-17 |
-| [vim/vim](../repos/vim/vim.md) | 92 days | 2026-08-01 | 2026-12-19 |
 | [google/promises](../repos/google/promises.md) | 85 days | 2026-08-01 | 2026-12-19 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 75 days | 2026-08-01 | 2026-12-19 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 76 days | 2026-08-01 | 2026-12-20 |
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 71 days | 2026-08-01 | 2026-12-18 |
 | [apple/swift-crypto](../repos/apple/swift-crypto.md) | 70 days | 2026-08-01 | 2026-12-16 |
 
@@ -191,16 +191,16 @@
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Kotlin**: 128 repositories (18%)
-- **Swift**: 87 repositories (13%)
+- **Kotlin**: 129 repositories (18%)
+- **Swift**: 88 repositories (13%)
 - **Dart**: 82 repositories (12%)
-- **TypeScript**: 58 repositories (8%)
-- **Java**: 50 repositories (7%)
+- **TypeScript**: 59 repositories (8%)
+- **Java**: 51 repositories (7%)
 
 ### Trending Frequency
 - **Daily Average**: 51.4 repositories
 - **Peak Day**: 2026-08-19 (78 repositories)
-- **Growth Rate**: 10% this month
+- **Growth Rate**: 11% this month
 
 ---
 
@@ -296,7 +296,7 @@
 - [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) - Headunit App for displaying Android Auto and Apple CarPlay
 - [GrapheneOS/Camera](../repos/GrapheneOS/Camera.md) - Modern camera app focused on privacy and security with QR &amp; barcode scanning.
 - [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) - Painless E2E Automation for Mobile and Web
-- [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) - An open-source Android app to let you browse YouTube and other services freely. 
+- [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) - An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful c...
 - [jqssun/android-titanium-browser](../repos/jqssun/android-titanium-browser.md) - Secure open-source Android browser with support for extensions
 - [chen08209/FlClash](../repos/chen08209/FlClash.md) - A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.
 - [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) - PiliPlus
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.466Z*
+*Last updated: 2026-12-20T21:01:18.731Z*

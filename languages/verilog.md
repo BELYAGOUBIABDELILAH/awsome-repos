@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 24
+- **Total Repositories**: 25
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-10
 
@@ -16,10 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,413 | 2026-08-01 | 117 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,421 | 2026-08-01 | 118 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,806 | 2026-12-04 | 13 |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,807 | 2026-12-04 | 14 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [FeSens/openTPU](../repos/FeSens/openTPU.md) | ⭐ 1,101 | 2026-12-20 | 1 |
 
 
 ---
@@ -28,10 +31,13 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,806 | 2026-12-04 | Icarus Verilog |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,807 | 2026-12-04 | Icarus Verilog |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [lsils/benchmarks](../repos/lsils/benchmarks.md) | ⭐ 280 | 2026-12-09 | EPFL logic synthesis benchmarks |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [FeSens/openTPU](../repos/FeSens/openTPU.md) | ⭐ 1,101 | 2026-12-20 | An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one... |
 
 
 ---
@@ -41,8 +47,8 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | ⭐ 4,399 | 2026-08-01 | 81 |
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,806 | 2026-12-04 | 13 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,413 | 2026-08-01 | 117 |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,807 | 2026-12-04 | 14 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,421 | 2026-08-01 | 118 |
 | [alexforencich/verilog-ethernet](../repos/alexforencich/verilog-ethernet.md) | ⭐ 3,133 | 2026-08-02 | 10 |
 | [corundum/corundum](../repos/corundum/corundum.md) | ⭐ 2,508 | 2026-08-07 | 8 |
 | [nvdla/hw](../repos/nvdla/hw.md) | ⭐ 2,170 | 2026-09-25 | 1 |
@@ -53,13 +59,13 @@
 | [chili-chips-ba/wireguard-fpga](../repos/chili-chips-ba/wireguard-fpga.md) | ⭐ 1,352 | 2026-08-09 | 1 |
 | [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,324 | 2026-08-01 | 85 |
 | [Digital-EDA/Digital-IDE](../repos/Digital-EDA/Digital-IDE.md) | ⭐ 1,180 | 2026-09-19 | 1 |
+| [FeSens/openTPU](../repos/FeSens/openTPU.md) | ⭐ 1,101 | 2026-12-20 | 1 |
 | [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 858 | 2026-08-01 | 83 |
 | [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | ⭐ 661 | 2026-08-03 | 32 |
 | [sheldonucr/ucr-eecs168-lab](../repos/sheldonucr/ucr-eecs168-lab.md) | ⭐ 595 | 2026-10-01 | 11 |
 | [openecos-projects/icsprout55-pdk](../repos/openecos-projects/icsprout55-pdk.md) | ⭐ 392 | 2026-10-29 | 2 |
 | [MiSTle-Dev/NanoMig](../repos/MiSTle-Dev/NanoMig.md) | ⭐ 288 | 2026-09-28 | 7 |
 | [lsils/benchmarks](../repos/lsils/benchmarks.md) | ⭐ 280 | 2026-12-09 | 2 |
-| [nand2mario/z486_MiSTer](../repos/nand2mario/z486_MiSTer.md) | ⭐ 114 | 2026-10-01 | 2 |
 
 ---
 
@@ -67,7 +73,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 117 | ⭐ 3,413 | 2026-08-01 | 2026-12-19 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 118 | ⭐ 3,421 | 2026-08-01 | 2026-12-20 |
 | [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | 85 | ⭐ 1,324 | 2026-08-01 | 2026-12-18 |
 | [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 83 | ⭐ 858 | 2026-08-01 | 2026-12-18 |
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | 81 | ⭐ 4,399 | 2026-08-01 | 2026-12-10 |
@@ -75,7 +81,7 @@
 | [analogdevicesinc/hdl](../repos/analogdevicesinc/hdl.md) | 34 | ⭐ 2,014 | 2026-08-01 | 2026-09-12 |
 | [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | 32 | ⭐ 661 | 2026-08-03 | 2026-12-18 |
 | [OpenPOWERFoundation/a2o](../repos/OpenPOWERFoundation/a2o.md) | 16 | ⭐ 59 | 2026-08-12 | 2026-10-08 |
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | 13 | ⭐ 3,806 | 2026-12-04 | 2026-12-19 |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | 14 | ⭐ 3,807 | 2026-12-04 | 2026-12-20 |
 | [sheldonucr/ucr-eecs168-lab](../repos/sheldonucr/ucr-eecs168-lab.md) | 11 | ⭐ 595 | 2026-10-01 | 2026-10-19 |
 
 ---
@@ -106,7 +112,8 @@
 - [riscv-mcu/e203_hbirdv2](../repos/riscv-mcu/e203_hbirdv2.md) - The Ultra-Low Power RISC-V Core
 - [steveicarus/iverilog](../repos/steveicarus/iverilog.md) - Icarus Verilog
 - [lsils/benchmarks](../repos/lsils/benchmarks.md) - EPFL logic synthesis benchmarks
+- [FeSens/openTPU](../repos/FeSens/openTPU.md) - An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one...
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.965Z*
+*Last updated: 2026-12-20T21:01:19.129Z*

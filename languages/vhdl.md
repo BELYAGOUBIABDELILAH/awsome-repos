@@ -8,14 +8,16 @@
 
 - **Total Repositories**: 2
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-17
+- **Last Updated**: 2026-12-20
 
 ---
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,955 | 2026-08-01 | 52 |
 
-*No VHDL repositories trending today*
 
 ---
 
@@ -30,7 +32,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,953 | 2026-08-01 | 51 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,955 | 2026-08-01 | 52 |
 | [stnolting/neorv32](../repos/stnolting/neorv32.md) | ⭐ 2,294 | 2026-08-07 | 15 |
 
 ---
@@ -39,7 +41,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | 51 | ⭐ 2,953 | 2026-08-01 | 2026-12-17 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | 52 | ⭐ 2,955 | 2026-08-01 | 2026-12-20 |
 | [stnolting/neorv32](../repos/stnolting/neorv32.md) | 15 | ⭐ 2,294 | 2026-08-07 | 2026-10-13 |
 
 ---
@@ -51,4 +53,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.963Z*
+*Last updated: 2026-12-20T21:01:19.127Z*

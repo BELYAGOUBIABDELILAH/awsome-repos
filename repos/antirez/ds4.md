@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | MIT |
-| **Stars** | ⭐ 24,829 |
-| **Forks** | 🍴 2,447 |
-| **Trending Days** | 5 |
-| **Peak Rank** | #9 |
+| **Stars** | ⭐ 25,019 |
+| **Forks** | 🍴 2,458 |
+| **Trending Days** | 6 |
+| **Peak Rank** | #6 |
 
 | **First Seen** | Dec 10, 2026 |
-| **Last Seen** | Dec 19, 2026 |
+| **Last Seen** | Dec 20, 2026 |
 
 
 ---
@@ -44,12 +44,13 @@
 ## Trending Timeline
 
 **Dec 19, 2026** — Rank #9 (+95 ⭐)  
+**Dec 20, 2026** — Rank #6 (+202 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #9
-- **Trending Days**: 5
-- **Longest Streak**: 2 days
+- **Peak Rank**: #6
+- **Trending Days**: 6
+- **Longest Streak**: 3 days
 
 ---
 
@@ -85,12 +86,12 @@
 - Check similar projects in C
 
 #### Metrics
-- **Hidden Gem**: ✓ Yes
-- **Trending Score**: 85&#x2F;100
-- **Historical Rank**: Top 10 (Peak: #9)
+- **Hidden Gem**: ✗ No
+- **Trending Score**: 100&#x2F;100
+- **Historical Rank**: Top 10 (Peak: #6)
 
 
 ---
 
-*Last updated: 2026-12-19T21:01:12.126Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-20T21:01:30.517Z*  
+*Data from 6 trending reports*

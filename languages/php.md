@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 137
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-15
+- **Last Updated**: 2026-12-20
 
 ---
 
@@ -16,7 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DataDog/dd-trace-php](../repos/DataDog/dd-trace-php.md) | ⭐ 561 | 2026-10-28 | 11 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,105 | 2026-08-01 | 55 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,824 | 2026-08-02 | 34 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,918 | 2026-08-02 | 53 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,109 | 2026-08-05 | 16 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [kanboard/kanboard](../repos/kanboard/kanboard.md) | ⭐ 10,024 | 2026-08-20 | 17 |
 
 
 ---
@@ -52,7 +64,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,863 | 2026-08-02 | 52 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,918 | 2026-08-02 | 53 |
 | [laravel/framework](../repos/laravel/framework.md) | ⭐ 35,424 | 2026-08-01 | 60 |
 | [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,752 | 2026-08-02 | 38 |
 | [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,472 | 2026-08-02 | 51 |
@@ -61,15 +73,15 @@
 | [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | ⭐ 24,377 | 2026-08-07 | 44 |
 | [guzzle/guzzle](../repos/guzzle/guzzle.md) | ⭐ 23,440 | 2026-10-20 | 3 |
 | [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,361 | 2026-08-01 | 17 |
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,100 | 2026-08-01 | 54 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,105 | 2026-08-01 | 55 |
 | [koel/koel](../repos/koel/koel.md) | ⭐ 17,386 | 2026-09-28 | 6 |
 | [easychen/opc-methodology](../repos/easychen/opc-methodology.md) | ⭐ 17,034 | 2026-08-04 | 9 |
-| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,799 | 2026-08-02 | 33 |
+| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,824 | 2026-08-02 | 34 |
 | [getgrav/grav](../repos/getgrav/grav.md) | ⭐ 15,672 | 2026-08-12 | 7 |
 | [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,405 | 2026-08-01 | 60 |
 | [PHPOffice/PhpSpreadsheet](../repos/PHPOffice/PhpSpreadsheet.md) | ⭐ 14,011 | 2026-08-19 | 11 |
 | [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,580 | 2026-08-04 | 10 |
-| [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,095 | 2026-08-05 | 15 |
+| [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,109 | 2026-08-05 | 16 |
 | [SpartnerNL/Laravel-Excel](../repos/SpartnerNL/Laravel-Excel.md) | ⭐ 12,699 | 2026-08-09 | 1 |
 | [aureuserp/aureuserp](../repos/aureuserp/aureuserp.md) | ⭐ 12,467 | 2026-08-11 | 30 |
 
@@ -83,8 +95,8 @@
 | [laravel/framework](../repos/laravel/framework.md) | 60 | ⭐ 35,424 | 2026-08-01 | 2026-12-17 |
 | [glpi-project/glpi](../repos/glpi-project/glpi.md) | 56 | ⭐ 6,762 | 2026-08-01 | 2026-12-17 |
 | [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | 56 | ⭐ 3,534 | 2026-08-01 | 2026-12-18 |
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | 54 | ⭐ 22,100 | 2026-08-01 | 2026-12-15 |
-| [nextcloud/server](../repos/nextcloud/server.md) | 52 | ⭐ 37,863 | 2026-08-02 | 2026-12-15 |
+| [matomo-org/matomo](../repos/matomo-org/matomo.md) | 55 | ⭐ 22,105 | 2026-08-01 | 2026-12-20 |
+| [nextcloud/server](../repos/nextcloud/server.md) | 53 | ⭐ 37,918 | 2026-08-02 | 2026-12-20 |
 | [symfony/symfony](../repos/symfony/symfony.md) | 51 | ⭐ 31,472 | 2026-08-02 | 2026-12-18 |
 | [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | 50 | ⭐ 10,641 | 2026-08-06 | 2026-12-18 |
 | [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | 44 | ⭐ 24,377 | 2026-08-07 | 2026-12-18 |
@@ -197,4 +209,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.938Z*
+*Last updated: 2026-12-20T21:01:19.087Z*

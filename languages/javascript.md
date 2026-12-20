@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 217
+- **Total Repositories**: 218
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,16 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/plugins](../repos/openai/plugins.md) | ⭐ 12,256 | 2026-08-27 | 18 |
+| [node-red/node-red](../repos/node-red/node-red.md) | ⭐ 24,000 | 2026-08-01 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Neet-Nestor/Telegram-Media-Downloader](../repos/Neet-Nestor/Telegram-Media-Downloader.md) | ⭐ 7,118 | 2026-09-01 | 4 |
+| [maillab/cloud-mail](../repos/maillab/cloud-mail.md) | ⭐ 17,125 | 2026-09-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,880 | 2026-11-10 | 4 |
+| [helloyanis/age-verification-bypass](../repos/helloyanis/age-verification-bypass.md) | ⭐ 1,825 | 2026-12-19 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [helloyanis/age-verification-bypass](../repos/helloyanis/age-verification-bypass.md) | ⭐ 1,801 | 2026-12-19 | 1 |
+| [aston314/hongguo-tv-releases](../repos/aston314/hongguo-tv-releases.md) | ⭐ 2,185 | 2026-12-20 | 1 |
 
 
 ---
@@ -215,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.919Z*
+*Last updated: 2026-12-20T21:01:19.058Z*

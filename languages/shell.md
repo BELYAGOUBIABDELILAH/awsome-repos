@@ -16,28 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,478 | 2026-08-01 | 84 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,489 | 2026-08-01 | 85 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,477 | 2026-08-01 | 32 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,489 | 2026-08-01 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [1N3/Sn1per](../repos/1N3/Sn1per.md) | ⭐ 11,673 | 2026-08-06 | 9 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,145 | 2026-08-02 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ophub/fnnas](../repos/ophub/fnnas.md) | ⭐ 3,529 | 2026-08-22 | 8 |
+| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,508 | 2026-08-02 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [espressif/esp-csi](../repos/espressif/esp-csi.md) | ⭐ 1,808 | 2026-09-25 | 3 |
+| [juewuy/ShellCrash](../repos/juewuy/ShellCrash.md) | ⭐ 13,759 | 2026-08-27 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-saas-directory/awesome-native-macosx-apps](../repos/open-saas-directory/awesome-native-macosx-apps.md) | ⭐ 2,842 | 2026-10-23 | 3 |
+| [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../repos/Ryze-AI-Adgent/open-seo-mcp-claude-skills.md) | ⭐ 13,069 | 2026-12-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../repos/Ryze-AI-Adgent/open-seo-mcp-claude-skills.md) | ⭐ 12,904 | 2026-12-06 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [linuxkid473/gbos-x86](../repos/linuxkid473/gbos-x86.md) | ⭐ 353 | 2026-12-15 | 2 |
+| [linuxkid473/gbos-x86](../repos/linuxkid473/gbos-x86.md) | ⭐ 360 | 2026-12-15 | 3 |
 
 
 ---
@@ -55,7 +52,7 @@
 | [weicj/vLLM-2080Ti-Definitive](../repos/weicj/vLLM-2080Ti-Definitive.md) | ⭐ 1,303 | 2026-12-05 | The definitive vLLM runtime for dual RTX 2080 Ti 22GB + NVLink, delivering Qwen 27B local inferen... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../repos/Ryze-AI-Adgent/open-seo-mcp-claude-skills.md) | ⭐ 12,904 | 2026-12-06 | Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the... |
+| [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../repos/Ryze-AI-Adgent/open-seo-mcp-claude-skills.md) | ⭐ 13,069 | 2026-12-06 | Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. |
@@ -84,7 +81,7 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,478 | 2026-08-01 | 84 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,489 | 2026-08-01 | 85 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
@@ -99,7 +96,7 @@
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 26,982 | 2026-08-04 | 20 |
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
 | [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,684 | 2026-08-07 | 15 |
-| [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,085 | 2026-08-02 | 6 |
+| [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,145 | 2026-08-02 | 7 |
 | [lewagon/dotfiles](../repos/lewagon/dotfiles.md) | ⭐ 21,783 | 2026-08-25 | 1 |
 | [agarrharr/awesome-cli-apps](../repos/agarrharr/awesome-cli-apps.md) | ⭐ 20,681 | 2026-11-04 | 2 |
 
@@ -109,8 +106,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 84 | ⭐ 96,478 | 2026-08-01 | 2026-12-19 |
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 32 | ⭐ 2,477 | 2026-08-01 | 2026-12-19 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 85 | ⭐ 96,489 | 2026-08-01 | 2026-12-20 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 33 | ⭐ 2,489 | 2026-08-01 | 2026-12-20 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 32 | ⭐ 9,647 | 2026-08-12 | 2026-12-14 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 31 | ⭐ 3,737 | 2026-08-05 | 2026-12-18 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 29 | ⭐ 13,034 | 2026-08-04 | 2026-12-17 |
@@ -134,7 +131,7 @@
 - [basecamp/omarchy](../repos/basecamp/omarchy.md) - Beautiful, Modern &amp; Opinionated Linux
 - [eugr/spark-vllm-docker](../repos/eugr/spark-vllm-docker.md) - Docker configuration for running VLLM on dual DGX Sparks
 - [dockur/macos](../repos/dockur/macos.md) - macOS inside a Docker container.
-- [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) - An open-source Android app to let you browse YouTube and other services freely. 
+- [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) - An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful c...
 - [jqssun/android-titanium-browser](../repos/jqssun/android-titanium-browser.md) - Secure open-source Android browser with support for extensions
 - [HyDE-Project/HyDE](../repos/HyDE-Project/HyDE.md) - HyDE, your Development Environment 🖥️💻
 - [tracelabs/tlosint-vm](../repos/tracelabs/tlosint-vm.md) - Trace Labs OSINT VM
@@ -227,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:06.955Z*
+*Last updated: 2026-12-20T21:01:19.114Z*

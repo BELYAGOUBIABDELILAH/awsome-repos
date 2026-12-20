@@ -1,6 +1,6 @@
 # zzet&#x2F;gortex
 
-> High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cutting token usage up to 50x. 100% local. Discord: https:&#x2F;&#x2F;discord.gg&#x2F;39MFHu3J5d
+> Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;zzet&#x2F;gortex) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 2,003 |
-| **Forks** | 🍴 195 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 2,990 |
+| **Forks** | 🍴 357 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Nov 5, 2026 |
+| **Last Seen** | Dec 20, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 3 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`ai-tools`](../../topics/ai-tools.md) [`claude-code`](../../topics/claude-code.md) [`code-analysis`](../../topics/code-analysis.md) [`code-assistant`](../../topics/code-assistant.md) [`codex`](../../topics/codex.md) [`context-window`](../../topics/context-window.md) [`context-window-optimization`](../../topics/context-window-optimization.md) [`context-window-optimizer`](../../topics/context-window-optimizer.md) [`copilot`](../../topics/copilot.md) [`developer-tools`](../../topics/developer-tools.md) [`graphrag`](../../topics/graphrag.md) [`knowledge-graph`](../../topics/knowledge-graph.md) [`local-first`](../../topics/local-first.md) [`mcp-server`](../../topics/mcp-server.md) [`pi`](../../topics/pi.md) [`tokens`](../../topics/tokens.md) 
+[`ai-tools`](../../topics/ai-tools.md) [`code-analysis`](../../topics/code-analysis.md) [`code-assistant`](../../topics/code-assistant.md) [`codegraph`](../../topics/codegraph.md) [`context-window`](../../topics/context-window.md) [`context-window-optimization`](../../topics/context-window-optimization.md) [`graphrag`](../../topics/graphrag.md) [`knowledge-graph`](../../topics/knowledge-graph.md) [`local-first`](../../topics/local-first.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Backend Development` `Systems Programming` `Developer Tools` 
+`Artificial Intelligence` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-19T21:01:09.220Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-20T21:01:22.090Z*  
+*Data from 8 trending reports*
