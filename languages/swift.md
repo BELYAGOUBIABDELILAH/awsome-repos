@@ -16,25 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,732 | 2026-08-05 | 23 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,740 | 2026-08-01 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [github/CopilotForXcode](../repos/github/CopilotForXcode.md) | ⭐ 6,450 | 2026-08-11 | 16 |
+| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | ⭐ 15,275 | 2026-08-17 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | ⭐ 15,233 | 2026-08-17 | 22 |
+| [nightscout/Trio](../repos/nightscout/Trio.md) | ⭐ 451 | 2026-09-14 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 3,068 | 2026-09-13 | 29 |
+| [YangJiiii/3105](../repos/YangJiiii/3105.md) | ⭐ 1,062 | 2026-10-25 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [YangJiiii/3105](../repos/YangJiiii/3105.md) | ⭐ 1,061 | 2026-10-25 | 8 |
+| [lingyired/status-trio](../repos/lingyired/status-trio.md) | ⭐ 2,522 | 2026-12-15 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [simular-ai/Agent-S](../repos/simular-ai/Agent-S.md) | ⭐ 13,260 | 2026-12-16 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [cristipufu/strata-files](../repos/cristipufu/strata-files.md) | ⭐ 678 | 2026-12-20 | 1 |
+| [cristipufu/strata-files](../repos/cristipufu/strata-files.md) | ⭐ 727 | 2026-12-20 | 2 |
 
 
 ---
@@ -96,8 +93,8 @@
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,876 | 2026-11-17 | 18 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,740 | 2026-08-01 | 37 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,643 | 2026-08-24 | 15 |
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,499 | 2026-08-01 | 36 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
 
 ---
@@ -106,7 +103,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 36 | ⭐ 15,499 | 2026-08-01 | 2026-12-14 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 37 | ⭐ 15,740 | 2026-08-01 | 2026-12-21 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 32 | ⭐ 29,239 | 2026-08-01 | 2026-12-18 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
 | [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 29 | ⭐ 3,068 | 2026-09-13 | 2026-12-20 |
@@ -114,8 +111,8 @@
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 25 | ⭐ 15,047 | 2026-08-04 | 2026-12-17 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 24 | ⭐ 9,649 | 2026-08-02 | 2026-12-15 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 23 | ⭐ 70,732 | 2026-08-05 | 2026-12-20 |
+| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 23 | ⭐ 15,275 | 2026-08-17 | 2026-12-21 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | 23 | ⭐ 18,214 | 2026-09-21 | 2026-12-14 |
-| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 22 | ⭐ 15,233 | 2026-08-17 | 2026-12-20 |
 
 ---
 
@@ -224,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.119Z*
+*Last updated: 2026-12-21T21:01:14.894Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Assembly |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 6,582 |
+| **Stars** | ⭐ 6,583 |
 | **Forks** | 🍴 506 |
-| **Trending Days** | 73 |
+| **Trending Days** | 74 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 73
-- **Longest Streak**: 12 days
+- **Trending Days**: 74
+- **Longest Streak**: 13 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:21.543Z*  
-*Data from 73 trending reports*
+*Last updated: 2026-12-21T21:01:17.161Z*  
+*Data from 74 trending reports*

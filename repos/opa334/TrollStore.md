@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Objective-C |
 | **License** | Other |
-| **Stars** | ⭐ 22,968 |
-| **Forks** | 🍴 1,752 |
-| **Trending Days** | 51 |
+| **Stars** | ⭐ 22,995 |
+| **Forks** | 🍴 1,755 |
+| **Trending Days** | 52 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 18, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 51
+- **Trending Days**: 52
 - **Longest Streak**: 9 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:21.820Z*  
-*Data from 51 trending reports*
+*Last updated: 2026-12-21T21:01:17.422Z*  
+*Data from 52 trending reports*

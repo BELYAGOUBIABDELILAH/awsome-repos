@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 599
+- **Total Repositories**: 602
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
-- **Average Stars**: 21245
+- **Average Stars**: 21159
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,435 | C++ |  |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,850 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,105 | PHP |  |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,222 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,840 | Ruby |  |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,515 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,909 | Ruby |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,827 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,297 | Scala |  |
+| [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | ⭐ 2,968 | Haskell |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,819 | Scala |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,462 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,489 | Shell |  |
+| [vlang/v](../repos/vlang/v.md) | ⭐ 38,286 | V |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,460 | Vim Script |  |
+| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 81,389 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vlang/v](../repos/vlang/v.md) | ⭐ 38,283 | V |  |
+| [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,386 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,006 | CoffeeScript |  |
+| [status-im/status-legacy](../repos/status-im/status-legacy.md) | ⭐ 4,018 | Clojure |  |
 
 
 ---
@@ -88,16 +88,16 @@
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,105 | PHP | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,840 | Ruby | 1 |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,850 | Ruby | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,213 | Ruby | 1 |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,222 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,909 | Ruby | 8 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,445 | Ruby | 1 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,515 | Ruby | 1 |
 
 ---
 
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-21](../archive/2026/12/2026-12-21.md)
+- 27 repositories trending
+- Top: immich-app&#x2F;immich
+
 ### [2026-12-20](../archive/2026/12/2026-12-20.md)
 - 33 repositories trending
 - Top: electron&#x2F;electron
@@ -162,10 +166,6 @@
 - 47 repositories trending
 - Top: Genymobile&#x2F;scrcpy
 
-### [2026-12-14](../archive/2026/12/2026-12-14.md)
-- 30 repositories trending
-- Top: Genymobile&#x2F;scrcpy
-
 
 ---
 
@@ -175,13 +175,13 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 121 days | 2026-08-01 | 2026-12-20 |
-| [vlang/v](../repos/vlang/v.md) | 114 days | 2026-08-01 | 2026-12-20 |
-| [vim/vim](../repos/vim/vim.md) | 93 days | 2026-08-01 | 2026-12-20 |
+| [apache/spark](../repos/apache/spark.md) | 122 days | 2026-08-01 | 2026-12-21 |
+| [vlang/v](../repos/vlang/v.md) | 115 days | 2026-08-01 | 2026-12-21 |
+| [vim/vim](../repos/vim/vim.md) | 94 days | 2026-08-01 | 2026-12-21 |
 | [joernio/joern](../repos/joernio/joern.md) | 92 days | 2026-08-01 | 2026-12-17 |
 | [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 85 days | 2026-08-01 | 2026-12-20 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 84 days | 2026-08-03 | 2026-12-20 |
-| [opf/openproject](../repos/opf/openproject.md) | 83 days | 2026-08-01 | 2026-12-19 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 85 days | 2026-08-03 | 2026-12-21 |
+| [opf/openproject](../repos/opf/openproject.md) | 84 days | 2026-08-01 | 2026-12-21 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 76 days | 2026-08-01 | 2026-12-20 |
 | [frappe/crm](../repos/frappe/crm.md) | 72 days | 2026-08-01 | 2026-12-11 |
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 71 days | 2026-08-01 | 2026-12-18 |
@@ -191,14 +191,14 @@
 ## 📊 Statistics
 
 ### Language Breakdown
-- **TypeScript**: 106 repositories (18%)
+- **TypeScript**: 107 repositories (18%)
 - **JavaScript**: 58 repositories (10%)
 - **Vue**: 53 repositories (9%)
 - **Go**: 49 repositories (8%)
 - **C**: 44 repositories (7%)
 
 ### Trending Frequency
-- **Daily Average**: 43.1 repositories
+- **Daily Average**: 43 repositories
 - **Peak Day**: 2026-11-06 (79 repositories)
 - **Growth Rate**: 9% this month
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:18.689Z*
+*Last updated: 2026-12-21T21:01:14.516Z*

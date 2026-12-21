@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | MIT |
-| **Stars** | ⭐ 8,239 |
-| **Forks** | 🍴 1,036 |
-| **Trending Days** | 10 |
+| **Stars** | ⭐ 8,414 |
+| **Forks** | 🍴 1,074 |
+| **Trending Days** | 11 |
 | **Peak Rank** | #14 |
 
 | **First Seen** | Aug 10, 2026 |
-| **Last Seen** | Dec 7, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #14
-- **Trending Days**: 10
+- **Trending Days**: 11
 - **Longest Streak**: 2 days
 
 ---
@@ -73,7 +73,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:22.876Z*  
-*Data from 10 trending reports*
+*Last updated: 2026-12-21T21:01:19.246Z*  
+*Data from 11 trending reports*

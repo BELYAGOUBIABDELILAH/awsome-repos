@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 5,302 |
-| **Forks** | 🍴 517 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 5,313 |
+| **Forks** | 🍴 519 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 14, 2026 |
-| **Last Seen** | Dec 19, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 2 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:24.310Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-21T21:01:20.660Z*  
+*Data from 8 trending reports*

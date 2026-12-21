@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 10,942 |
-| **Forks** | 🍴 528 |
-| **Trending Days** | 23 |
+| **Stars** | ⭐ 11,190 |
+| **Forks** | 🍴 502 |
+| **Trending Days** | 24 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 23
+- **Trending Days**: 24
 - **Longest Streak**: 15 days
 
 ---
@@ -75,7 +75,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:22.416Z*  
-*Data from 23 trending reports*
+*Last updated: 2026-12-21T21:01:18.810Z*  
+*Data from 24 trending reports*

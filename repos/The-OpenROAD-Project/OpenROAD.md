@@ -13,12 +13,12 @@
 | **Language** | Verilog |
 | **License** | BSD-3-Clause |
 | **Stars** | ⭐ 3,421 |
-| **Forks** | 🍴 1,120 |
-| **Trending Days** | 118 |
+| **Forks** | 🍴 1,123 |
+| **Trending Days** | 119 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 118
+- **Trending Days**: 119
 - **Longest Streak**: 29 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:21.588Z*  
-*Data from 118 trending reports*
+*Last updated: 2026-12-21T21:01:17.205Z*  
+*Data from 119 trending reports*

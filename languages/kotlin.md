@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 208
+- **Total Repositories**: 209
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-06
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,375 | 2026-08-01 | 23 |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,409 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ZalithLauncher/ZalithLauncher2](../repos/ZalithLauncher/ZalithLauncher2.md) | ⭐ 2,477 | 2026-08-04 | 19 |
+| [AAswordman/Operit](../repos/AAswordman/Operit.md) | ⭐ 10,340 | 2026-08-03 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jellyfin/jellyfin-androidtv](../repos/jellyfin/jellyfin-androidtv.md) | ⭐ 4,836 | 2026-08-24 | 9 |
+| [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,614 | 2026-08-05 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [compose-miuix-ui/miuix](../repos/compose-miuix-ui/miuix.md) | ⭐ 2,055 | 2026-09-14 | 5 |
+| [xororz/local-dream](../repos/xororz/local-dream.md) | ⭐ 4,416 | 2026-08-07 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [subhra74/xdm](../repos/subhra74/xdm.md) | ⭐ 9,355 | 2026-10-25 | 6 |
+| [compose-miuix-ui/miuix](../repos/compose-miuix-ui/miuix.md) | ⭐ 2,082 | 2026-09-14 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mahmud0808/TeleDrive](../repos/Mahmud0808/TeleDrive.md) | ⭐ 1,200 | 2026-10-25 | 8 |
+| [Mahmud0808/TeleDrive](../repos/Mahmud0808/TeleDrive.md) | ⭐ 1,257 | 2026-10-25 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 7,922 | 2026-11-16 | 18 |
+| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 9,745 | 2026-10-28 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Varun7009/Obsidian-Music](../repos/Varun7009/Obsidian-Music.md) | ⭐ 590 | 2026-12-19 | 2 |
+| [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,940 | 2026-12-04 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [impin2rex/Laya](../repos/impin2rex/Laya.md) | ⭐ 286 | 2026-12-20 | 1 |
+| [impin2rex/Laya](../repos/impin2rex/Laya.md) | ⭐ 308 | 2026-12-20 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [droidrun/mobilerun-portal](../repos/droidrun/mobilerun-portal.md) | ⭐ 510 | 2026-12-20 | 1 |
+| [udhaykumarbala/cleanyourtv-app](../repos/udhaykumarbala/cleanyourtv-app.md) | ⭐ 2,890 | 2026-12-21 | 1 |
 
 
 ---
@@ -52,10 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [N3urda/hongguoTV](../repos/N3urda/hongguoTV.md) | ⭐ 2,741 | 2026-11-21 | 安卓 TV 红果短剧客户端 |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,768 | 2026-12-04 | 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client |
+| [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,940 | 2026-12-04 | 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [freestylefly/WeChatBridge](../repos/freestylefly/WeChatBridge.md) | ⭐ 2,649 | 2026-12-04 | 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,002 | 2026-12-08 | A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Mangi-11/Eta](../repos/Mangi-11/Eta.md) | ⭐ 3,720 | 2026-12-08 | System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终... |
 
 
 ---
@@ -97,9 +97,9 @@
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 36,795 | 2026-08-08 | 30 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,814 | 2026-08-05 | 10 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,523 | 2026-08-11 | 22 |
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,375 | 2026-08-01 | 23 |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,409 | 2026-08-01 | 24 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
-| [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,613 | 2026-08-05 | 7 |
+| [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,614 | 2026-08-05 | 8 |
 | [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,173 | 2026-08-02 | 6 |
 | [android/nowinandroid](../repos/android/nowinandroid.md) | ⭐ 22,074 | 2026-08-01 | 12 |
 | [open-ani/animeko](../repos/open-ani/animeko.md) | ⭐ 21,437 | 2026-09-07 | 11 |
@@ -121,7 +121,7 @@
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 27 | ⭐ 67,242 | 2026-08-02 | 2026-12-06 |
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 25 | ⭐ 3,795 | 2026-08-02 | 2026-12-15 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | 23 | ⭐ 26,375 | 2026-08-01 | 2026-12-20 |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | 24 | ⭐ 26,409 | 2026-08-01 | 2026-12-21 |
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 23 | ⭐ 3,291 | 2026-08-09 | 2026-12-16 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 22 | ⭐ 29,523 | 2026-08-11 | 2026-12-12 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.067Z*
+*Last updated: 2026-12-21T21:01:14.851Z*

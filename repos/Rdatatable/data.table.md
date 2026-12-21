@@ -13,12 +13,12 @@
 | **Language** | R |
 | **License** | MPL-2.0 |
 | **Stars** | ⭐ 3,934 |
-| **Forks** | 🍴 1,065 |
-| **Trending Days** | 45 |
+| **Forks** | 🍴 1,066 |
+| **Trending Days** | 46 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 45
+- **Trending Days**: 46
 - **Longest Streak**: 6 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:22.191Z*  
-*Data from 45 trending reports*
+*Last updated: 2026-12-21T21:01:17.791Z*  
+*Data from 46 trending reports*

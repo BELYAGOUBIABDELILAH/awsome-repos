@@ -16,19 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 74,392 | 2026-08-01 | 46 |
+| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | ⭐ 7,117 | 2026-08-11 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 146,156 | 2026-08-08 | 27 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 12,243 | 2026-08-19 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 11,617 | 2026-08-19 | 23 |
+| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 1,036 | 2026-10-25 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [github/opensource.guide](../repos/github/opensource.guide.md) | ⭐ 15,881 | 2026-09-19 | 8 |
+| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 838 | 2026-12-10 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rough-stuff/rough](../repos/rough-stuff/rough.md) | ⭐ 21,653 | 2026-12-20 | 1 |
+| [op7418/guizang-social-card-skill](../repos/op7418/guizang-social-card-skill.md) | ⭐ 8,606 | 2026-12-21 | 1 |
 
 
 ---
@@ -61,7 +61,7 @@
 | [Vincentwei1021/video-talkcraft](../repos/Vincentwei1021/video-talkcraft.md) | ⭐ 2,737 | 2026-12-08 | Agent skill that turns Claude Code &#x2F; Codex into a motion-design studio for voiceover-driven expla... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 739 | 2026-12-10 |  |
+| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 838 | 2026-12-10 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Vxtzq/CrowdGPT](../repos/Vxtzq/CrowdGPT.md) | ⭐ 641 | 2026-12-12 | CrowdGPT is an opensource framework that aims to train AI without any datacenters |
@@ -87,12 +87,12 @@
 | [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,067 | 2026-08-12 | 4 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | ⭐ 30,881 | 2026-08-04 | 20 |
 | [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,569 | 2026-08-19 | 16 |
-| [wilsonfreitas/awesome-quant](../repos/wilsonfreitas/awesome-quant.md) | ⭐ 30,478 | 2026-08-09 | 17 |
 | [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) | ⭐ 27,955 | 2026-10-09 | 7 |
 | [Tencent/weui](../repos/Tencent/weui.md) | ⭐ 27,434 | 2026-09-25 | 1 |
 | [liguodongiot/llm-action](../repos/liguodongiot/llm-action.md) | ⭐ 24,907 | 2026-08-19 | 1 |
 | [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 24,528 | 2026-08-01 | 14 |
 | [rough-stuff/rough](../repos/rough-stuff/rough.md) | ⭐ 21,653 | 2026-12-20 | 1 |
+| [google/fonts](../repos/google/fonts.md) | ⭐ 20,756 | 2026-08-03 | 9 |
 
 ---
 
@@ -105,7 +105,7 @@
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 27 | ⭐ 146,156 | 2026-08-08 | 2026-12-20 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
-| [MengTo/Skills](../repos/MengTo/Skills.md) | 23 | ⭐ 11,617 | 2026-08-19 | 2026-12-20 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | 24 | ⭐ 12,243 | 2026-08-19 | 2026-12-21 |
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 22 | ⭐ 6,341 | 2026-08-05 | 2026-12-11 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
 | [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 20 | ⭐ 10,376 | 2026-08-01 | 2026-12-14 |
@@ -148,7 +148,6 @@
 - [Sjj1024/PakePlus](../repos/Sjj1024/PakePlus.md) - Turn any webpage&#x2F;HTML&#x2F;Vue&#x2F;React and so on into desktop and mobile app under 5M with easy in few m...
 - [google/styleguide](../repos/google/styleguide.md) - Style guides for Google-originated open-source projects
 - [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
-- [wilsonfreitas/awesome-quant](../repos/wilsonfreitas/awesome-quant.md) - A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Fin...
 - [github/choosealicense.com](../repos/github/choosealicense.com.md) - A site to provide non-judgmental guidance on choosing a license for your open source project
 - [revfactory/harness](../repos/revfactory/harness.md) - A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates ...
 - [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) - UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
@@ -163,7 +162,7 @@
 - [nova-video-player/aos-AVP](../repos/nova-video-player/aos-AVP.md) - NOVA opeN sOurce Video plAyer: main repository to build them all
 - [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) - 计算机自学指南
 - [zhaochenyang20/Awesome-ML-SYS-Tutorial](../repos/zhaochenyang20/Awesome-ML-SYS-Tutorial.md) - My learning notes for ML SYS.
-- [MengTo/Skills](../repos/MengTo/Skills.md) - Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
+- [MengTo/Skills](../repos/MengTo/Skills.md) - Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. ...
 - [liguodongiot/llm-action](../repos/liguodongiot/llm-action.md) - 本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地）
 - [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) - A one stop repository for generative AI research updates, interview resources, notebooks and much...
 - [webmin/webmin](../repos/webmin/webmin.md) - Powerful and flexible web-based server management control panel
@@ -215,7 +214,8 @@
 - [gn-math/html](../repos/gn-math/html.md) - used for statistics https:&#x2F;&#x2F;data.jsdelivr.com&#x2F;v1&#x2F;stats&#x2F;packages&#x2F;gh&#x2F;gn-math&#x2F;html@main&#x2F;files?period...
 - [pedrohcgs/claude-code-my-workflow](../repos/pedrohcgs/claude-code-my-workflow.md) - A ready-to-fork Claude Code template for academics using LaTeX&#x2F;Beamer + R. Multi-agent review, qu...
 - [alchaincyf/darwin-skill](../repos/alchaincyf/darwin-skill.md) - 达尔文.skill —— 一个让你的Skill无限进化的系统：评估→改进→测试→保留或回滚 | Autoresearch-inspired autonomous skill optimizati...
+- [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) - Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 &#x2F; App 原型 &#x2F; 可编辑 PPTX &#x2F; 动画 &#x2F; 信息图 · 六个候选挑三个方向 · 84 种带样...
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.048Z*
+*Last updated: 2026-12-21T21:01:14.837Z*

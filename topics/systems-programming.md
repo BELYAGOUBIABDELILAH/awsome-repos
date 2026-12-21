@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 3272
+- **Total Repositories**: 3290
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-08-02
-- **Average Stars**: 15555
+- **Average Stars**: 15503
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 16,137 | Python |  |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,383 | C++ |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [node-red/node-red](../repos/node-red/node-red.md) | ⭐ 24,000 | JavaScript |  |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,443 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,675 | Rust |  |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,212 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,435 | C++ |  |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,850 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,105 | PHP |  |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,222 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,213 | Ruby |  |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,515 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,840 | Ruby |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,909 | Ruby |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,897 | Ruby |  |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,900 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [DataDog/dd-trace-rb](../repos/DataDog/dd-trace-rb.md) | ⭐ 420 | Ruby |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [github-linguist/linguist](../repos/github-linguist/linguist.md) | ⭐ 13,857 | Ruby |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | ⭐ 1,083 | Ruby |  |
 
 
 ---
@@ -105,9 +105,6 @@
 
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [AndrewDryga/emisar](../repos/AndrewDryga/emisar.md) | ⭐ 474 | Elixir | 2026-11-21 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
 | [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) | ⭐ 51 | PowerShell | 2026-11-22 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
@@ -133,10 +130,17 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [frappe/erpnext](../repos/frappe/erpnext.md) | ⭐ 41,877 | Python | 2026-12-04 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [PaddlePaddle/PaddleOCR](../repos/PaddlePaddle/PaddleOCR.md) | ⭐ 93,789 | Python | 2026-12-04 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-21](../archive/2026/12/2026-12-21.md)
+- 197 repositories trending
+- Top: TauricResearch&#x2F;TradingAgents
 
 ### [2026-12-20](../archive/2026/12/2026-12-20.md)
 - 204 repositories trending
@@ -162,10 +166,6 @@
 - 231 repositories trending
 - Top: NousResearch&#x2F;hermes-agent
 
-### [2026-12-14](../archive/2026/12/2026-12-14.md)
-- 217 repositories trending
-- Top: NousResearch&#x2F;hermes-agent
-
 
 ---
 
@@ -175,16 +175,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 121 days | 2026-08-01 | 2026-12-20 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 121 days | 2026-08-01 | 2026-12-20 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 118 days | 2026-08-01 | 2026-12-20 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 118 days | 2026-08-01 | 2026-12-20 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 117 days | 2026-08-01 | 2026-12-20 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 115 days | 2026-08-01 | 2026-12-20 |
-| [vlang/v](../repos/vlang/v.md) | 114 days | 2026-08-01 | 2026-12-20 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 108 days | 2026-08-01 | 2026-12-20 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 107 days | 2026-08-01 | 2026-12-20 |
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 106 days | 2026-08-01 | 2026-12-20 |
+| [apache/spark](../repos/apache/spark.md) | 122 days | 2026-08-01 | 2026-12-21 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 122 days | 2026-08-01 | 2026-12-21 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 119 days | 2026-08-01 | 2026-12-21 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 119 days | 2026-08-01 | 2026-12-21 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 118 days | 2026-08-01 | 2026-12-21 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 116 days | 2026-08-01 | 2026-12-21 |
+| [vlang/v](../repos/vlang/v.md) | 115 days | 2026-08-01 | 2026-12-21 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 109 days | 2026-08-01 | 2026-12-21 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 108 days | 2026-08-01 | 2026-12-21 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 107 days | 2026-08-01 | 2026-12-21 |
 
 ---
 
@@ -192,15 +192,15 @@
 
 ### Language Breakdown
 - **Go**: 315 repositories (10%)
-- **Python**: 270 repositories (8%)
-- **TypeScript**: 269 repositories (8%)
+- **Python**: 273 repositories (8%)
+- **TypeScript**: 270 repositories (8%)
 - **C++**: 221 repositories (7%)
-- **Rust**: 209 repositories (6%)
+- **Rust**: 211 repositories (6%)
 
 ### Trending Frequency
-- **Daily Average**: 228.6 repositories
+- **Daily Average**: 228.4 repositories
 - **Peak Day**: 2026-08-19 (384 repositories)
-- **Growth Rate**: 8% this month
+- **Growth Rate**: 9% this month
 
 ---
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:18.824Z*
+*Last updated: 2026-12-21T21:01:14.628Z*

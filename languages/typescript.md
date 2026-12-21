@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 380
+- **Total Repositories**: 381
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [angular/angular](../repos/angular/angular.md) | ⭐ 101,613 | 2026-08-04 | 10 |
+| [can1357/oh-my-pi](../repos/can1357/oh-my-pi.md) | ⭐ 41,686 | 2026-08-02 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 67,486 | 2026-08-07 | 25 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 160,023 | 2026-08-07 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CodebuffAI/freebuff](../repos/CodebuffAI/freebuff.md) | ⭐ 14,964 | 2026-08-07 | 10 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 67,838 | 2026-08-07 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,878 | 2026-08-08 | 20 |
+| [CodebuffAI/freebuff](../repos/CodebuffAI/freebuff.md) | ⭐ 15,015 | 2026-08-07 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yikart/AiToEarn](../repos/yikart/AiToEarn.md) | ⭐ 30,637 | 2026-08-09 | 8 |
+| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,970 | 2026-08-08 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 122,881 | 2026-08-17 | 8 |
+| [JimLiu/baoyu-skills](../repos/JimLiu/baoyu-skills.md) | ⭐ 28,602 | 2026-08-11 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cline/cline](../repos/cline/cline.md) | ⭐ 72,260 | 2026-08-20 | 5 |
+| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 123,411 | 2026-08-17 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pascalorg/editor](../repos/pascalorg/editor.md) | ⭐ 26,490 | 2026-09-07 | 7 |
+| [bookorbit/bookorbit](../repos/bookorbit/bookorbit.md) | ⭐ 8,735 | 2026-08-20 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [supermemoryai/supermemory](../repos/supermemoryai/supermemory.md) | ⭐ 32,267 | 2026-09-09 | 5 |
+| [pascalorg/editor](../repos/pascalorg/editor.md) | ⭐ 26,619 | 2026-09-07 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ag-ui-protocol/ag-ui](../repos/ag-ui-protocol/ag-ui.md) | ⭐ 23,281 | 2026-10-01 | 8 |
+| [ag-ui-protocol/ag-ui](../repos/ag-ui-protocol/ag-ui.md) | ⭐ 23,671 | 2026-10-01 | 9 |
 
 
 ---
@@ -94,13 +94,13 @@
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 211,009 | 2026-08-11 | 9 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 194,304 | 2026-08-11 | 32 |
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 159,076 | 2026-08-07 | 24 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 160,023 | 2026-08-07 | 25 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 144,843 | 2026-08-02 | 21 |
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | 2026-07-31 | 4 |
-| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,878 | 2026-08-08 | 20 |
+| [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,970 | 2026-08-08 | 21 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 125,467 | 2026-08-07 | 26 |
-| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 122,881 | 2026-08-17 | 8 |
+| [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 123,411 | 2026-08-17 | 9 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 109,574 | 2026-08-08 | 28 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
@@ -120,10 +120,10 @@
 | [stablyai/orca](../repos/stablyai/orca.md) | 32 | ⭐ 194,304 | 2026-08-11 | 2026-12-18 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 28 | ⭐ 109,574 | 2026-08-08 | 2026-12-17 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 26 | ⭐ 67,838 | 2026-08-07 | 2026-12-21 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 26 | ⭐ 125,467 | 2026-08-07 | 2026-12-03 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 25 | ⭐ 67,486 | 2026-08-07 | 2026-12-20 |
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | 24 | ⭐ 159,076 | 2026-08-07 | 2026-12-12 |
+| [anthropics/claude-code](../repos/anthropics/claude-code.md) | 25 | ⭐ 160,023 | 2026-08-07 | 2026-12-21 |
 | [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 24 | ⭐ 84,028 | 2026-08-10 | 2026-12-10 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.123Z*
+*Last updated: 2026-12-21T21:01:14.898Z*

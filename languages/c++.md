@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 338
+- **Total Repositories**: 339
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-19
 
@@ -16,28 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,435 | 2026-08-01 | 10 |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,383 | 2026-08-01 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [official-stockfish/Stockfish](../repos/official-stockfish/Stockfish.md) | ⭐ 17,873 | 2026-08-03 | 8 |
+| [doitsujin/dxvk](../repos/doitsujin/dxvk.md) | ⭐ 18,781 | 2026-08-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 11,086 | 2026-08-15 | 6 |
+| [leejet/stable-diffusion.cpp](../repos/leejet/stable-diffusion.cpp.md) | ⭐ 8,414 | 2026-08-10 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-ai-edge/LiteRT-LM](../repos/google-ai-edge/LiteRT-LM.md) | ⭐ 7,197 | 2026-09-10 | 5 |
+| [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,025 | 2026-08-12 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TranslucentTB/TranslucentTB](../repos/TranslucentTB/TranslucentTB.md) | ⭐ 21,243 | 2026-09-21 | 2 |
+| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 11,537 | 2026-08-15 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [synfig/synfig](../repos/synfig/synfig.md) | ⭐ 2,565 | 2026-11-06 | 2 |
+| [ClassicOldSong/Apollo](../repos/ClassicOldSong/Apollo.md) | ⭐ 12,131 | 2026-08-16 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [skizzophrenic/SquachWatch-CYD](../repos/skizzophrenic/SquachWatch-CYD.md) | ⭐ 660 | 2026-11-09 | 2 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,992 | 2026-10-06 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ARMSX2/ARMSX3](../repos/ARMSX2/ARMSX3.md) | ⭐ 1,261 | 2026-12-20 | 1 |
+| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 45,209 | 2026-11-15 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [incoai/splash](../repos/incoai/splash.md) | ⭐ 4,678 | 2026-11-18 | 22 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [IPADS-SAI/Mobiinfer-Android](../repos/IPADS-SAI/Mobiinfer-Android.md) | ⭐ 747 | 2026-12-21 | 1 |
 
 
 ---
@@ -89,16 +95,16 @@
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | 2026-08-01 | 15 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
+| [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,025 | 2026-08-12 | 8 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
-| [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 77,216 | 2026-08-12 | 7 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 28 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,690 | 2026-10-06 | 31 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,992 | 2026-10-06 | 32 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,596 | 2026-08-03 | 20 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,507 | 2026-08-02 | 12 |
-| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 44,881 | 2026-11-15 | 3 |
+| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 45,209 | 2026-11-15 | 4 |
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,029 | 2026-08-19 | 17 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,696 | 2026-08-09 | 31 |
@@ -116,8 +122,8 @@
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 35 | ⭐ 200,267 | 2026-07-30 | 2026-12-19 |
 | [google/googletest](../repos/google/googletest.md) | 35 | ⭐ 39,886 | 2026-08-04 | 2026-12-16 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 32 | ⭐ 63,992 | 2026-10-06 | 2026-12-21 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 31 | ⭐ 63,690 | 2026-10-06 | 2026-12-03 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 28 | ⭐ 72,244 | 2026-08-01 | 2026-12-18 |
 
 ---
@@ -227,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.010Z*
+*Last updated: 2026-12-21T21:01:14.804Z*

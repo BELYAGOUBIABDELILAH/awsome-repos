@@ -7,7 +7,7 @@
 ## October 2026
 
 **Period**: 2026-10-01 to 2026-10-28  
-**Gems Found**: 276
+**Gems Found**: 271
 
 ---
 
@@ -191,27 +191,7 @@
 
 ---
 
-### 10. [apache&#x2F;maka](../../repos/apache/maka.md)
-
-**Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,811 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 83/100 |
-| 📈 **Trending Days** | 9 |
-| 📅 **First Seen** | Aug 20, 2026 |
-
-**Why it's a gem**: High growth velocity (+363 stars&#x2F;day) • Trending 9 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/apache/maka.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;maka)
-
----
-
-### 11. [makecindy&#x2F;cindy](../../repos/makecindy/cindy.md)
+### 10. [makecindy&#x2F;cindy](../../repos/makecindy/cindy.md)
 
 **Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。**
 
@@ -231,7 +211,7 @@
 
 ---
 
-### 12. [uber&#x2F;ADR](../../repos/uber/ADR.md)
+### 11. [uber&#x2F;ADR](../../repos/uber/ADR.md)
 
 **ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.**
 
@@ -251,7 +231,7 @@
 
 ---
 
-### 13. [chenyme&#x2F;grok2api](../../repos/chenyme/grok2api.md)
+### 12. [chenyme&#x2F;grok2api](../../repos/chenyme/grok2api.md)
 
 **Multi-account API gateway for Grok Build, Grok Web, and Grok Console**
 
@@ -271,7 +251,7 @@
 
 ---
 
-### 14. [tbphp&#x2F;gpt-load](../../repos/tbphp/gpt-load.md)
+### 13. [tbphp&#x2F;gpt-load](../../repos/tbphp/gpt-load.md)
 
 **Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。**
 
@@ -291,7 +271,7 @@
 
 ---
 
-### 15. [BuilderIO&#x2F;agent-native](../../repos/BuilderIO/agent-native.md)
+### 14. [BuilderIO&#x2F;agent-native](../../repos/BuilderIO/agent-native.md)
 
 **A framework for building agentic apps**
 
@@ -311,7 +291,7 @@
 
 ---
 
-### 16. [mvschwarz&#x2F;openrig](../../repos/mvschwarz/openrig.md)
+### 15. [mvschwarz&#x2F;openrig](../../repos/mvschwarz/openrig.md)
 
 **Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.**
 
@@ -331,27 +311,7 @@
 
 ---
 
-### 17. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
-
-**给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 863 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 82/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Oct 12, 2026 |
-
-**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wuwangzhang1216&#x2F;ChinaTextbookStudyFree)
-
----
-
-### 18. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
+### 16. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
 
 **Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT**
 
@@ -371,7 +331,7 @@
 
 ---
 
-### 19. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
+### 17. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
 
 **LLM Inference Engine for Metal, CUDA and Vulkan.**
 
@@ -391,7 +351,27 @@
 
 ---
 
-### 20. [1lck&#x2F;Lithe-IDEA](../../repos/1lck/Lithe-IDEA.md)
+### 18. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
+
+**给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 863 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 81/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Oct 12, 2026 |
+
+**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wuwangzhang1216&#x2F;ChinaTextbookStudyFree)
+
+---
+
+### 19. [1lck&#x2F;Lithe-IDEA](../../repos/1lck/Lithe-IDEA.md)
 
 **A lightweight, cross-platform IDE for the AI era, with on-demand tools and services.**
 
@@ -411,6 +391,26 @@
 
 ---
 
+### 20. [0xShug0&#x2F;audio.cpp](../../repos/0xShug0/audio.cpp.md)
+
+**An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 3,850 |
+| 💻 **Language** | C++ |
+| 🏆 **Gem Score** | 80/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Sep 12, 2026 |
+
+**Why it's a gem**: Trending 6 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/0xShug0/audio.cpp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;0xShug0&#x2F;audio.cpp)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-20T21:01:31.014Z*  
+*Generated: 2026-12-21T21:01:22.449Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

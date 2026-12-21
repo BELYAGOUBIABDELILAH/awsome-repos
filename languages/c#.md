@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 229
+- **Total Repositories**: 231
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-17
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jackett/Jackett](../repos/Jackett/Jackett.md) | ⭐ 16,523 | 2026-08-02 | 13 |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,443 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 8,436 | 2026-08-02 | 35 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | ⭐ 8,471 | 2026-08-02 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,898 | 2026-08-02 | 17 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,770 | 2026-08-02 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 18,992 | 2026-08-02 | 34 |
+| [Sonarr/Sonarr](../repos/Sonarr/Sonarr.md) | ⭐ 18,120 | 2026-08-03 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sonarr/Sonarr](../repos/Sonarr/Sonarr.md) | ⭐ 18,108 | 2026-08-03 | 22 |
+| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | ⭐ 14,809 | 2026-08-04 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | ⭐ 14,758 | 2026-08-04 | 32 |
+| [PCL-Community/PCL-CE](../repos/PCL-Community/PCL-CE.md) | ⭐ 5,313 | 2026-09-14 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BepInEx/BepInEx](../repos/BepInEx/BepInEx.md) | ⭐ 9,267 | 2026-08-09 | 14 |
+| [builtbybel/Bloatynosy](../repos/builtbybel/Bloatynosy.md) | ⭐ 6,273 | 2026-11-07 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,513 | 2026-08-10 | 16 |
+| [dafny-lang/dafny](../repos/dafny-lang/dafny.md) | ⭐ 3,763 | 2026-12-12 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,469 | 2026-08-14 | 12 |
+| [VlcekM/MeitouClient](../repos/VlcekM/MeitouClient.md) | ⭐ 477 | 2026-12-15 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Orbmu2k/nvidiaProfileInspector](../repos/Orbmu2k/nvidiaProfileInspector.md) | ⭐ 7,847 | 2026-08-23 | 9 |
+| [bulaofen0036-coder/TIA_Portal_Openness_MCP](../repos/bulaofen0036-coder/TIA_Portal_Openness_MCP.md) | ⭐ 536 | 2026-12-21 | 1 |
 
 
 ---
@@ -89,9 +89,9 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 123,066 | 2026-08-02 | 53 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,702 | 2026-08-02 | 31 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,770 | 2026-08-02 | 32 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,585 | 2026-08-06 | 31 |
-| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,143 | 2026-08-01 | 21 |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,443 | 2026-08-01 | 22 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,469 | 2026-08-14 | 12 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,627 | 2026-08-03 | 19 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,586 | 2026-08-01 | 37 |
@@ -121,10 +121,10 @@
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 44 | ⭐ 33,988 | 2026-08-01 | 2026-12-12 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 37 | ⭐ 38,586 | 2026-08-01 | 2026-12-17 |
-| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 35 | ⭐ 8,436 | 2026-08-02 | 2026-12-20 |
+| [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 36 | ⭐ 8,471 | 2026-08-02 | 2026-12-21 |
 | [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 34 | ⭐ 18,992 | 2026-08-02 | 2026-12-20 |
-| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 32 | ⭐ 14,758 | 2026-08-04 | 2026-12-20 |
-| [dotnet/runtime](../repos/dotnet/runtime.md) | 32 | ⭐ 18,503 | 2026-08-04 | 2026-12-16 |
+| [itsfatduck/optimizerDuck](../repos/itsfatduck/optimizerDuck.md) | 33 | ⭐ 14,809 | 2026-08-04 | 2026-12-21 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 32 | ⭐ 60,770 | 2026-08-02 | 2026-12-21 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.006Z*
+*Last updated: 2026-12-21T21:01:14.800Z*

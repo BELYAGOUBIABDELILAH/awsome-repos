@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | MIT |
-| **Stars** | ⭐ 37,400 |
-| **Forks** | 🍴 2,442 |
-| **Trending Days** | 30 |
+| **Stars** | ⭐ 37,432 |
+| **Forks** | 🍴 2,440 |
+| **Trending Days** | 31 |
 | **Peak Rank** | #9 |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #9
-- **Trending Days**: 30
+- **Trending Days**: 31
 - **Longest Streak**: 5 days
 
 ---
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:22.097Z*  
-*Data from 30 trending reports*
+*Last updated: 2026-12-21T21:01:17.698Z*  
+*Data from 31 trending reports*

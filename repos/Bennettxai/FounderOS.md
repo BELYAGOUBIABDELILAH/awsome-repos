@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Elixir |
+| **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 1,977 |
-| **Forks** | 🍴 499 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 2,082 |
+| **Forks** | 🍴 525 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 12, 2026 |
-| **Last Seen** | Dec 18, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Elixir or ai-agents*
+*Similar: Check repositories in TypeScript or ai-agents*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 6 days
 
 ---
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Elixir
+- Check similar projects in TypeScript
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:29.670Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-21T21:01:21.166Z*  
+*Data from 10 trending reports*

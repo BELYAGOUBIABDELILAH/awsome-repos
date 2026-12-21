@@ -11,14 +11,14 @@
 | | |
 |---|---|
 | **Language** | Swift |
-| **License** | MIT |
-| **Stars** | ⭐ 389 |
-| **Forks** | 🍴 2,222 |
-| **Trending Days** | 2 |
+| **License** | AGPL-3.0 |
+| **Stars** | ⭐ 451 |
+| **Forks** | 🍴 2,842 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 14, 2026 |
-| **Last Seen** | Sep 21, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 389+ stars, strong contributor base |
+| **Community** | Very Active | 451+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-20T21:01:24.311Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-21T21:01:20.661Z*  
+*Data from 3 trending reports*

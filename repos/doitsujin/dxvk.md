@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Zlib |
-| **Stars** | ⭐ 18,413 |
-| **Forks** | 🍴 1,332 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 18,781 |
+| **Forks** | 🍴 1,405 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Nov 2, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:21.922Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-21T21:01:17.523Z*  
+*Data from 8 trending reports*

@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 700
+- **Total Repositories**: 705
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
-- **Average Stars**: 13669
+- **Average Stars**: 13604
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,675 | Rust |  |
+| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,409 | Kotlin |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,105 | PHP |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,827 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,909 | Ruby |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,043 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,375 | Kotlin |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,462 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,975 | Scala |  |
+| [vlang/v](../repos/vlang/v.md) | ⭐ 38,286 | V |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,819 | Scala |  |
+| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 81,389 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 46,606 | Dart |  |
+| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,524 | Shell |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,031 | Clojure |  |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,402 | Dart |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,460 | Vim Script |  |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 105,375 | Dart |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,981 | Groovy |  |
+| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | ⭐ 5,133 | Dart |  |
 
 
 ---
@@ -123,7 +123,7 @@
 | [Clipy/Clipy](../repos/Clipy/Clipy.md) | ⭐ 9,003 | Swift | 2026-12-04 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,768 | Kotlin | 2026-12-04 |
+| [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,940 | Kotlin | 2026-12-04 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [freestylefly/WeChatBridge](../repos/freestylefly/WeChatBridge.md) | ⭐ 2,649 | Kotlin | 2026-12-04 |
@@ -137,6 +137,10 @@
 ---
 
 ## 📅 Recent History
+
+### [2026-12-21](../archive/2026/12/2026-12-21.md)
+- 45 repositories trending
+- Top: immich-app&#x2F;immich
 
 ### [2026-12-20](../archive/2026/12/2026-12-20.md)
 - 50 repositories trending
@@ -162,10 +166,6 @@
 - 57 repositories trending
 - Top: Genymobile&#x2F;scrcpy
 
-### [2026-12-14](../archive/2026/12/2026-12-14.md)
-- 62 repositories trending
-- Top: Genymobile&#x2F;scrcpy
-
 
 ---
 
@@ -175,11 +175,11 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 121 days | 2026-08-01 | 2026-12-20 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 118 days | 2026-08-01 | 2026-12-20 |
-| [vlang/v](../repos/vlang/v.md) | 114 days | 2026-08-01 | 2026-12-20 |
+| [apache/spark](../repos/apache/spark.md) | 122 days | 2026-08-01 | 2026-12-21 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 119 days | 2026-08-01 | 2026-12-21 |
+| [vlang/v](../repos/vlang/v.md) | 115 days | 2026-08-01 | 2026-12-21 |
 | [gradle/gradle](../repos/gradle/gradle.md) | 112 days | 2026-08-01 | 2026-12-20 |
-| [vim/vim](../repos/vim/vim.md) | 93 days | 2026-08-01 | 2026-12-20 |
+| [vim/vim](../repos/vim/vim.md) | 94 days | 2026-08-01 | 2026-12-21 |
 | [joernio/joern](../repos/joernio/joern.md) | 92 days | 2026-08-01 | 2026-12-17 |
 | [google/promises](../repos/google/promises.md) | 85 days | 2026-08-01 | 2026-12-19 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 76 days | 2026-08-01 | 2026-12-20 |
@@ -191,14 +191,14 @@
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Kotlin**: 129 repositories (18%)
-- **Swift**: 88 repositories (13%)
+- **Kotlin**: 130 repositories (18%)
+- **Swift**: 88 repositories (12%)
 - **Dart**: 82 repositories (12%)
 - **TypeScript**: 59 repositories (8%)
-- **Java**: 51 repositories (7%)
+- **Java**: 52 repositories (7%)
 
 ### Trending Frequency
-- **Daily Average**: 51.4 repositories
+- **Daily Average**: 51.3 repositories
 - **Peak Day**: 2026-08-19 (78 repositories)
 - **Growth Rate**: 11% this month
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:18.731Z*
+*Last updated: 2026-12-21T21:01:14.546Z*

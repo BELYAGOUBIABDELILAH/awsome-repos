@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 85
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-20
+- **Last Updated**: 2026-12-21
 
 ---
 
@@ -16,13 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,514 | 2026-08-01 | 21 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 71,892 | 2026-08-02 | 67 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,894 | 2026-08-04 | 12 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,158 | 2026-08-06 | 50 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,153 | 2026-08-06 | 49 |
+| [GregTech-Odyssey/GregTech-Odyssey](../repos/GregTech-Odyssey/GregTech-Odyssey.md) | ⭐ 511 | 2026-08-07 | 8 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [jerrykuku/luci-theme-argon](../repos/jerrykuku/luci-theme-argon.md) | ⭐ 5,741 | 2026-10-17 | 10 |
 
 
 ---
@@ -52,8 +55,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,153 | 2026-08-06 | 49 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 71,290 | 2026-08-02 | 66 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,158 | 2026-08-06 | 50 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 71,892 | 2026-08-02 | 67 |
 | [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,480 | 2026-08-01 | 15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,532 | 2026-08-04 | 37 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
@@ -80,9 +83,9 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 73 | ⭐ 1,511 | 2026-08-01 | 2026-12-18 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 66 | ⭐ 71,290 | 2026-08-02 | 2026-12-18 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 67 | ⭐ 71,892 | 2026-08-02 | 2026-12-21 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 51 | ⭐ 12,688 | 2026-08-10 | 2026-12-13 |
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | 49 | ⭐ 83,153 | 2026-08-06 | 2026-12-20 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | 50 | ⭐ 83,158 | 2026-08-06 | 2026-12-21 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 42 | ⭐ 927 | 2026-08-01 | 2026-12-12 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 37 | ⭐ 45,532 | 2026-08-04 | 2026-12-10 |
 | [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 32 | ⭐ 1,442 | 2026-08-01 | 2026-12-16 |
@@ -182,4 +185,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.013Z*
+*Last updated: 2026-12-21T21:01:14.806Z*

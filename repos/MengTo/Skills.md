@@ -1,6 +1,6 @@
 # MengTo&#x2F;Skills
 
-> Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
+> Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;MengTo&#x2F;Skills) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | MIT |
-| **Stars** | ⭐ 11,617 |
-| **Forks** | 🍴 1,292 |
-| **Trending Days** | 23 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 12,243 |
+| **Forks** | 🍴 1,345 |
+| **Trending Days** | 24 |
+| **Peak Rank** | #15 |
 
 | **First Seen** | Aug 19, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 21, 2026** — Rank #15 (+550 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 23
+- **Peak Rank**: #15
+- **Trending Days**: 24
 - **Longest Streak**: 4 days
 
 ---
@@ -86,10 +87,10 @@
 #### Metrics
 - **Hidden Gem**: ✓ Yes
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: No ranking data
+- **Historical Rank**: Peak: #15
 
 
 ---
 
-*Last updated: 2026-12-20T21:01:23.411Z*  
-*Data from 23 trending reports*
+*Last updated: 2026-12-21T21:01:19.784Z*  
+*Data from 24 trending reports*

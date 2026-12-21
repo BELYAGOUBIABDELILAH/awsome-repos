@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Assembly |
 | **License** | Other |
-| **Stars** | ⭐ 3,259 |
-| **Forks** | 🍴 1,089 |
-| **Trending Days** | 65 |
+| **Stars** | ⭐ 3,261 |
+| **Forks** | 🍴 1,091 |
+| **Trending Days** | 66 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 19, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 65
-- **Longest Streak**: 19 days
+- **Trending Days**: 66
+- **Longest Streak**: 20 days
 
 ---
 
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 3,259+ stars, strong contributor base |
+| **Community** | Very Active | 3,261+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:24.623Z*  
-*Data from 65 trending reports*
+*Last updated: 2026-12-21T21:01:20.710Z*  
+*Data from 66 trending reports*

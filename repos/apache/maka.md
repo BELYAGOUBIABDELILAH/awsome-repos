@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | TypeScript |
+| **Language** | Rust |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 5,811 |
-| **Forks** | 🍴 551 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 6,113 |
+| **Forks** | 🍴 608 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Aug 20, 2026 |
-| **Last Seen** | Oct 16, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or agent-runtime*
+*Similar: Check repositories in Rust or agent-runtime*
 
 ---
 
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 7 days
 
 ---
@@ -58,10 +58,10 @@
 ## Categories
 
 ### Topics
-[`agent-runtime`](../../topics/agent-runtime.md) [`ai`](../../topics/ai.md) [`ai-agent`](../../topics/ai-agent.md) [`apache`](../../topics/apache.md) [`cli`](../../topics/cli.md) [`desktop`](../../topics/desktop.md) [`electron`](../../topics/electron.md) [`event-sourcing`](../../topics/event-sourcing.md) [`incubator`](../../topics/incubator.md) [`llm`](../../topics/llm.md) [`local-first`](../../topics/local-first.md) [`maka`](../../topics/maka.md) [`tool-use`](../../topics/tool-use.md) [`typescript`](../../topics/typescript.md) 
+[`agent-runtime`](../../topics/agent-runtime.md) [`ai`](../../topics/ai.md) [`ai-agent`](../../topics/ai-agent.md) [`apache`](../../topics/apache.md) [`cli`](../../topics/cli.md) [`desktop`](../../topics/desktop.md) [`event-sourcing`](../../topics/event-sourcing.md) [`incubator`](../../topics/incubator.md) [`llm`](../../topics/llm.md) [`local-first`](../../topics/local-first.md) [`maka`](../../topics/maka.md) [`rust`](../../topics/rust.md) [`tool-use`](../../topics/tool-use.md) [`tui`](../../topics/tui.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Systems Programming` `Developer Tools` 
+`Artificial Intelligence` `Large Language Models` `Frontend Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -71,12 +71,12 @@
 
 | Aspect | Rating | Details |
 |--------|--------|---------|
-| **Difficulty** | Beginner | Approachable with good examples |
+| **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
-| **Learning Curve** | Medium | Moderate learning investment |
+| **Maintenance** | Very Active | Updated within last week |
+| **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
 - General purpose
@@ -84,7 +84,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in TypeScript
+- Check similar projects in Rust
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:23.432Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-21T21:01:19.805Z*  
+*Data from 10 trending reports*

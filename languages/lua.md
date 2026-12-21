@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,938 | 2026-08-01 | 71 |
+| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,961 | 2026-08-01 | 72 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,517 | 2026-08-01 | 61 |
+| [AndyHazz/bookshelf.koplugin](../repos/AndyHazz/bookshelf.koplugin.md) | ⭐ 1,356 | 2026-08-01 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RLS-Modding/rls_career_overhaul](../repos/RLS-Modding/rls_career_overhaul.md) | ⭐ 309 | 2026-08-01 | 27 |
+| [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | ⭐ 5,425 | 2026-08-01 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [id577/FS25_AdvancedDamageSystem](../repos/id577/FS25_AdvancedDamageSystem.md) | ⭐ 375 | 2026-08-02 | 34 |
+| [RLS-Modding/rls_career_overhaul](../repos/RLS-Modding/rls_career_overhaul.md) | ⭐ 311 | 2026-08-01 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,761 | 2026-08-04 | 66 |
+| [id577/FS25_AdvancedDamageSystem](../repos/id577/FS25_AdvancedDamageSystem.md) | ⭐ 379 | 2026-08-02 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [folke/lazy.nvim](../repos/folke/lazy.nvim.md) | ⭐ 21,887 | 2026-08-06 | 31 |
+| [Stephan-S/FS25_AutoDrive](../repos/Stephan-S/FS25_AutoDrive.md) | ⭐ 702 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pd2-stuff/DLC-Unlocker-PD2](../repos/pd2-stuff/DLC-Unlocker-PD2.md) | ⭐ 293 | 2026-08-14 | 4 |
+| [Courseplay/Courseplay_FS25](../repos/Courseplay/Courseplay_FS25.md) | ⭐ 952 | 2026-08-02 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bol-van/zapret-win-bundle](../repos/bol-van/zapret-win-bundle.md) | ⭐ 1,997 | 2026-08-19 | 27 |
+| [PathOfBuildingCommunity/PathOfBuilding](../repos/PathOfBuildingCommunity/PathOfBuilding.md) | ⭐ 5,624 | 2026-08-09 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,388 | 2026-09-12 | 18 |
+| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,981 | 2026-08-11 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Steamodded/smods](../repos/Steamodded/smods.md) | ⭐ 1,035 | 2026-09-25 | 2 |
+| [pd2-stuff/DLC-Unlocker-PD2](../repos/pd2-stuff/DLC-Unlocker-PD2.md) | ⭐ 293 | 2026-08-14 | 5 |
 
 
 ---
@@ -89,15 +89,15 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,517 | 2026-08-01 | 61 |
-| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,388 | 2026-09-12 | 18 |
-| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,938 | 2026-08-01 | 71 |
+| [Flowseal/zapret-discord-youtube](../repos/Flowseal/zapret-discord-youtube.md) | ⭐ 38,432 | 2026-09-12 | 19 |
+| [koreader/koreader](../repos/koreader/koreader.md) | ⭐ 31,961 | 2026-08-01 | 72 |
 | [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | ⭐ 31,761 | 2026-08-04 | 66 |
 | [NvChad/NvChad](../repos/NvChad/NvChad.md) | ⭐ 28,507 | 2026-10-01 | 2 |
 | [nagadomi/waifu2x](../repos/nagadomi/waifu2x.md) | ⭐ 28,218 | 2026-08-01 | 2 |
 | [LazyVim/LazyVim](../repos/LazyVim/LazyVim.md) | ⭐ 28,009 | 2026-08-04 | 37 |
 | [folke/lazy.nvim](../repos/folke/lazy.nvim.md) | ⭐ 21,887 | 2026-08-06 | 31 |
 | [iDvel/rime-ice](../repos/iDvel/rime-ice.md) | ⭐ 20,769 | 2026-08-03 | 37 |
-| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,977 | 2026-08-11 | 38 |
+| [nvim-telescope/telescope.nvim](../repos/nvim-telescope/telescope.nvim.md) | ⭐ 19,981 | 2026-08-11 | 39 |
 | [LunarVim/LunarVim](../repos/LunarVim/LunarVim.md) | ⭐ 19,234 | 2026-10-23 | 2 |
 | [yetone/avante.nvim](../repos/yetone/avante.nvim.md) | ⭐ 18,120 | 2026-08-03 | 5 |
 | [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,451 | 2026-08-01 | 50 |
@@ -116,15 +116,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [forest0xia/dota2bot-OpenHyperAI](../repos/forest0xia/dota2bot-OpenHyperAI.md) | 77 | ⭐ 316 | 2026-08-01 | 2026-12-19 |
-| [koreader/koreader](../repos/koreader/koreader.md) | 71 | ⭐ 31,938 | 2026-08-01 | 2026-12-20 |
+| [koreader/koreader](../repos/koreader/koreader.md) | 72 | ⭐ 31,961 | 2026-08-01 | 2026-12-21 |
 | [nvim-lua/kickstart.nvim](../repos/nvim-lua/kickstart.nvim.md) | 66 | ⭐ 31,761 | 2026-08-04 | 2026-12-20 |
 | [Kong/kong](../repos/Kong/kong.md) | 61 | ⭐ 44,517 | 2026-08-01 | 2026-12-20 |
 | [folke/snacks.nvim](../repos/folke/snacks.nvim.md) | 51 | ⭐ 8,279 | 2026-08-08 | 2026-12-17 |
 | [apache/apisix](../repos/apache/apisix.md) | 50 | ⭐ 17,451 | 2026-08-01 | 2026-12-19 |
-| [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | 45 | ⭐ 5,391 | 2026-08-01 | 2026-12-17 |
+| [amzxyz/rime-wanxiang](../repos/amzxyz/rime-wanxiang.md) | 46 | ⭐ 5,425 | 2026-08-01 | 2026-12-21 |
 | [PathOfBuildingCommunity/PathOfBuilding-PoE2](../repos/PathOfBuildingCommunity/PathOfBuilding-PoE2.md) | 44 | ⭐ 2,293 | 2026-08-20 | 2026-12-15 |
 | [beyond-all-reason/Beyond-All-Reason](../repos/beyond-all-reason/Beyond-All-Reason.md) | 42 | ⭐ 4,388 | 2026-08-03 | 2026-12-16 |
-| [PathOfBuildingCommunity/PathOfBuilding](../repos/PathOfBuildingCommunity/PathOfBuilding.md) | 38 | ⭐ 5,600 | 2026-08-09 | 2026-12-13 |
+| [PathOfBuildingCommunity/PathOfBuilding](../repos/PathOfBuildingCommunity/PathOfBuilding.md) | 39 | ⭐ 5,624 | 2026-08-09 | 2026-12-21 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.070Z*
+*Last updated: 2026-12-21T21:01:14.854Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 267
+- **Total Repositories**: 269
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,22 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,675 | 2026-08-01 | 5 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 129,232 | 2026-08-05 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PrimeIntellect-ai/prime-agent](../repos/PrimeIntellect-ai/prime-agent.md) | ⭐ 23,238 | 2026-08-07 | 11 |
+| [apache/maka](../repos/apache/maka.md) | ⭐ 6,113 | 2026-08-20 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 97,465 | 2026-08-11 | 11 |
+| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 5,320 | 2026-12-16 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 5,091 | 2026-12-16 | 5 |
+| [shadijhade/glint](../repos/shadijhade/glint.md) | ⭐ 483 | 2026-12-20 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [degenview/degenview](../repos/degenview/degenview.md) | ⭐ 601 | 2026-12-17 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [shadijhade/glint](../repos/shadijhade/glint.md) | ⭐ 378 | 2026-12-20 | 1 |
+| [henjicc/say-it](../repos/henjicc/say-it.md) | ⭐ 550 | 2026-12-21 | 1 |
 
 
 ---
@@ -77,7 +74,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [openai/codex](../repos/openai/codex.md) | ⭐ 138,651 | 2026-08-01 | 22 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 128,114 | 2026-08-05 | 31 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 129,232 | 2026-08-05 | 32 |
 | [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 107,289 | 2026-08-09 | 27 |
@@ -104,7 +101,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [t8y2/dbx](../repos/t8y2/dbx.md) | 34 | ⭐ 33,773 | 2026-08-01 | 2026-12-17 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 31 | ⭐ 128,114 | 2026-08-05 | 2026-12-18 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 32 | ⭐ 129,232 | 2026-08-05 | 2026-12-21 |
 | [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 27 | ⭐ 107,289 | 2026-08-09 | 2026-12-13 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
@@ -221,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.108Z*
+*Last updated: 2026-12-21T21:01:14.885Z*

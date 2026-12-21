@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 402
+- **Total Repositories**: 406
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 16,137 | 2026-08-01 | 8 |
+| [jamiepine/voicebox](../repos/jamiepine/voicebox.md) | ⭐ 63,388 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [livekit/agents](../repos/livekit/agents.md) | ⭐ 15,888 | 2026-08-03 | 6 |
+| [microsoft/agent-governance-toolkit](../repos/microsoft/agent-governance-toolkit.md) | ⭐ 6,818 | 2026-08-08 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shy3130/tick-stock-panel](../repos/shy3130/tick-stock-panel.md) | ⭐ 9,232 | 2026-08-23 | 7 |
+| [wilsonfreitas/awesome-quant](../repos/wilsonfreitas/awesome-quant.md) | ⭐ 31,598 | 2026-08-09 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 41,022 | 2026-08-24 | 9 |
+| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 41,615 | 2026-08-24 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SnailSploit/Claude-Red](../repos/SnailSploit/Claude-Red.md) | ⭐ 12,880 | 2026-09-12 | 8 |
+| [p-e-w/heretic](../repos/p-e-w/heretic.md) | ⭐ 49,444 | 2026-08-29 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-gemini/gemini-skills](../repos/google-gemini/gemini-skills.md) | ⭐ 7,423 | 2026-09-12 | 6 |
+| [Zie619/n8n-workflows](../repos/Zie619/n8n-workflows.md) | ⭐ 57,669 | 2026-09-07 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-research/harness2](../repos/google-research/harness2.md) | ⭐ 30,810 | 2026-12-11 | 4 |
+| [scenario-labs/skills](../repos/scenario-labs/skills.md) | ⭐ 5,595 | 2026-11-04 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/physicsnemo](../repos/NVIDIA/physicsnemo.md) | ⭐ 4,303 | 2026-12-18 | 3 |
+| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 14,490 | 2026-12-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GNM](../repos/google/GNM.md) | ⭐ 4,024 | 2026-12-19 | 2 |
+| [google-research/harness2](../repos/google-research/harness2.md) | ⭐ 31,723 | 2026-12-11 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kalil0321/reverse-api-engineer](../repos/kalil0321/reverse-api-engineer.md) | ⭐ 6,392 | 2026-12-20 | 1 |
+| [google/GNM](../repos/google/GNM.md) | ⭐ 6,393 | 2026-12-19 | 3 |
 
 
 ---
@@ -76,7 +76,7 @@
 | [Jakeschincariol/instagram-agent-skill](../repos/Jakeschincariol/instagram-agent-skill.md) | ⭐ 12,209 | 2026-12-05 | Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 10,528 | 2026-12-06 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agen... |
+| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 14,490 | 2026-12-06 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agen... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 19,036 | 2026-12-06 | Autonomous Hacking Agent for Red Team |
@@ -120,7 +120,7 @@
 | [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | 28 | ⭐ 70,466 | 2026-08-15 | 2026-12-03 |
 | [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | 27 | ⭐ 80,166 | 2026-08-01 | 2026-12-03 |
 | [github/copilot-cli](../repos/github/copilot-cli.md) | 26 | ⭐ 11,544 | 2026-08-04 | 2026-12-09 |
-| [p-e-w/heretic](../repos/p-e-w/heretic.md) | 25 | ⭐ 47,956 | 2026-08-29 | 2026-12-19 |
+| [p-e-w/heretic](../repos/p-e-w/heretic.md) | 26 | ⭐ 49,444 | 2026-08-29 | 2026-12-21 |
 | [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 23 | ⭐ 80,438 | 2026-08-03 | 2026-12-15 |
 | [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 23 | ⭐ 60,374 | 2026-09-01 | 2026-12-10 |
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 22 | ⭐ 272,930 | 2026-08-01 | 2026-12-15 |
@@ -220,6 +220,7 @@
 - [MervinPraison/PraisonAI](../repos/MervinPraison/PraisonAI.md) - Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp...
 - [vectorize-io/hindsight](../repos/vectorize-io/hindsight.md) - Hindsight: Agent Memory That Learns
 - [stanfordnlp/dspy](../repos/stanfordnlp/dspy.md) - DSPy: The framework for programming—not prompting—language models
+- [wilsonfreitas/awesome-quant](../repos/wilsonfreitas/awesome-quant.md) - A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Fin...
 - [3b1b/manim](../repos/3b1b/manim.md) - Animation engine for explanatory math videos
 - [langchain-ai/open_deep_research](../repos/langchain-ai/open_deep_research.md) - 
 - [scrapy/scrapy](../repos/scrapy/scrapy.md) - Scrapy, a fast high-level web crawling &amp; scraping framework for Python.
@@ -229,8 +230,7 @@
 - [HKUDS/DeepTutor](../repos/HKUDS/DeepTutor.md) - DeepTutor: Lifelong Personalized Tutoring. https:&#x2F;&#x2F;deeptutor.info&#x2F;.
 - [LLMQuant/quant-mind](../repos/LLMQuant/quant-mind.md) - QuantMind is an agent-native knowledge extraction and retrieval framework for quantitative finance.
 - [AWeirdDev/flights](../repos/AWeirdDev/flights.md) - Fast, robust Google Flights scraper (API) for Python. (Probably)
-- [cactus-compute/needle](../repos/cactus-compute/needle.md) - Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, structured extraction a...
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.098Z*
+*Last updated: 2026-12-21T21:01:14.876Z*

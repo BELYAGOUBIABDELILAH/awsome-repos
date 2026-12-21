@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | HTML |
+| **Language** | Python |
 | **License** | Not specified |
-| **Stars** | ⭐ 30,478 |
-| **Forks** | 🍴 4,294 |
-| **Trending Days** | 17 |
+| **Stars** | ⭐ 31,598 |
+| **Forks** | 🍴 4,625 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Nov 4, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in HTML or algorithmic-trading-engine*
+*Similar: Check repositories in Python or algorithmic-trading-engine*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 17
+- **Trending Days**: 18
 - **Longest Streak**: 3 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in HTML
+- Check similar projects in Python
 
 #### Metrics
 - **Hidden Gem**: ✗ No
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:22.816Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-12-21T21:01:19.189Z*  
+*Data from 18 trending reports*

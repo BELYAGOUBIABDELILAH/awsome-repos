@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 218
+- **Total Repositories**: 219
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,16 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [node-red/node-red](../repos/node-red/node-red.md) | ⭐ 24,000 | 2026-08-01 | 4 |
+| [SillyTavern/SillyTavern](../repos/SillyTavern/SillyTavern.md) | ⭐ 37,019 | 2026-08-02 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [maillab/cloud-mail](../repos/maillab/cloud-mail.md) | ⭐ 17,125 | 2026-09-06 | 5 |
+| [is-a-dev/register](../repos/is-a-dev/register.md) | ⭐ 12,200 | 2026-08-03 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [helloyanis/age-verification-bypass](../repos/helloyanis/age-verification-bypass.md) | ⭐ 1,825 | 2026-12-19 | 2 |
+| [remoteintech/remote-jobs](../repos/remoteintech/remote-jobs.md) | ⭐ 41,440 | 2026-08-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aston314/hongguo-tv-releases](../repos/aston314/hongguo-tv-releases.md) | ⭐ 2,185 | 2026-12-20 | 1 |
+| [InukaAsith/TwinDesk](../repos/InukaAsith/TwinDesk.md) | ⭐ 7,404 | 2026-12-21 | 1 |
 
 
 ---
@@ -215,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.058Z*
+*Last updated: 2026-12-21T21:01:14.845Z*

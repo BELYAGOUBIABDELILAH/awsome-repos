@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:01:31.242Z",
+  "generated_at": "2026-12-21T21:01:22.761Z",
   "total_count": 100,
   "repositories": [
     {
@@ -217,10 +217,10 @@
       "full_name": "ollama/ollama",
       "owner": "ollama",
       "name": "ollama",
-      "stars": 190862,
+      "stars": 190964,
       "language": "Go",
       "first_seen": "2026-08-01",
-      "trending_days": 32
+      "trending_days": 33
     },
     {
       "rank": 23,
@@ -264,6 +264,16 @@
     },
     {
       "rank": 27,
+      "full_name": "anthropics/claude-code",
+      "owner": "anthropics",
+      "name": "claude-code",
+      "stars": 160023,
+      "language": "TypeScript",
+      "first_seen": "2026-08-07",
+      "trending_days": 25
+    },
+    {
+      "rank": 28,
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
       "name": "ui-ux-pro-max-skill",
@@ -273,7 +283,7 @@
       "trending_days": 3
     },
     {
-      "rank": 28,
+      "rank": 29,
       "full_name": "Graphify-Labs/graphify",
       "owner": "Graphify-Labs",
       "name": "graphify",
@@ -281,16 +291,6 @@
       "language": "Python",
       "first_seen": "2026-08-03",
       "trending_days": 13
-    },
-    {
-      "rank": 29,
-      "full_name": "anthropics/claude-code",
-      "owner": "anthropics",
-      "name": "claude-code",
-      "stars": 159076,
-      "language": "TypeScript",
-      "first_seen": "2026-08-07",
-      "trending_days": 24
     },
     {
       "rank": 30,
@@ -464,6 +464,16 @@
     },
     {
       "rank": 47,
+      "full_name": "pbakaus/impeccable",
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "stars": 129232,
+      "language": "Rust",
+      "first_seen": "2026-08-05",
+      "trending_days": 32
+    },
+    {
+      "rank": 48,
       "full_name": "kubernetes/kubernetes",
       "owner": "kubernetes",
       "name": "kubernetes",
@@ -471,16 +481,6 @@
       "language": "Go",
       "first_seen": "2026-08-04",
       "trending_days": 18
-    },
-    {
-      "rank": 48,
-      "full_name": "pbakaus/impeccable",
-      "owner": "pbakaus",
-      "name": "impeccable",
-      "stars": 128114,
-      "language": "Rust",
-      "first_seen": "2026-08-05",
-      "trending_days": 31
     },
     {
       "rank": 49,
@@ -497,10 +497,10 @@
       "full_name": "TauricResearch/TradingAgents",
       "owner": "TauricResearch",
       "name": "TradingAgents",
-      "stars": 126878,
+      "stars": 126970,
       "language": "TypeScript",
       "first_seen": "2026-08-08",
-      "trending_days": 20
+      "trending_days": 21
     },
     {
       "rank": 51,
@@ -534,6 +534,16 @@
     },
     {
       "rank": 54,
+      "full_name": "immich-app/immich",
+      "owner": "immich-app",
+      "name": "immich",
+      "stars": 123411,
+      "language": "TypeScript",
+      "first_seen": "2026-08-17",
+      "trending_days": 9
+    },
+    {
+      "rank": 55,
       "full_name": "2dust/v2rayN",
       "owner": "2dust",
       "name": "v2rayN",
@@ -541,16 +551,6 @@
       "language": "C#",
       "first_seen": "2026-08-02",
       "trending_days": 53
-    },
-    {
-      "rank": 55,
-      "full_name": "immich-app/immich",
-      "owner": "immich-app",
-      "name": "immich",
-      "stars": 122881,
-      "language": "TypeScript",
-      "first_seen": "2026-08-17",
-      "trending_days": 8
     },
     {
       "rank": 56,
@@ -714,6 +714,16 @@
     },
     {
       "rank": 72,
+      "full_name": "localsend/localsend",
+      "owner": "localsend",
+      "name": "localsend",
+      "stars": 105375,
+      "language": "Dart",
+      "first_seen": "2026-08-02",
+      "trending_days": 70
+    },
+    {
+      "rank": 73,
       "full_name": "microsoft/terminal",
       "owner": "microsoft",
       "name": "terminal",
@@ -721,16 +731,6 @@
       "language": "C++",
       "first_seen": "2026-08-06",
       "trending_days": 8
-    },
-    {
-      "rank": 73,
-      "full_name": "localsend/localsend",
-      "owner": "localsend",
-      "name": "localsend",
-      "stars": 105129,
-      "language": "Dart",
-      "first_seen": "2026-08-02",
-      "trending_days": 69
     },
     {
       "rank": 74,

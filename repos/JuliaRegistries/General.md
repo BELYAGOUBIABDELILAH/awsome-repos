@@ -13,12 +13,12 @@
 | **Language** | Julia |
 | **License** | MIT |
 | **Stars** | ⭐ 746 |
-| **Forks** | 🍴 642 |
-| **Trending Days** | 86 |
+| **Forks** | 🍴 643 |
+| **Trending Days** | 87 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 86
-- **Longest Streak**: 17 days
+- **Trending Days**: 87
+- **Longest Streak**: 18 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:21.377Z*  
-*Data from 86 trending reports*
+*Last updated: 2026-12-21T21:01:17.011Z*  
+*Data from 87 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 122,881 |
-| **Forks** | 🍴 7,975 |
-| **Trending Days** | 8 |
+| **Stars** | ⭐ 123,411 |
+| **Forks** | 🍴 8,011 |
+| **Trending Days** | 9 |
 | **Peak Rank** | #9 |
 
 | **First Seen** | Aug 17, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -50,8 +50,8 @@
 ### Highlights
 
 - **Peak Rank**: #9
-- **Trending Days**: 8
-- **Longest Streak**: 2 days
+- **Trending Days**: 9
+- **Longest Streak**: 3 days
 
 ---
 
@@ -73,7 +73,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 122,881+ stars, strong contributor base |
+| **Community** | Very Active | 123,411+ stars, strong contributor base |
 | **Maturity** | Stable | Mature with proven track record |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:23.268Z*  
-*Data from 8 trending reports*
+*Last updated: 2026-12-21T21:01:19.643Z*  
+*Data from 9 trending reports*

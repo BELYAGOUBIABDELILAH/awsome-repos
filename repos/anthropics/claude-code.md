@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Not specified |
-| **Stars** | ⭐ 159,076 |
-| **Forks** | 🍴 25,139 |
-| **Trending Days** | 24 |
+| **Stars** | ⭐ 160,023 |
+| **Forks** | 🍴 24,821 |
+| **Trending Days** | 25 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -53,7 +53,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 24
+- **Trending Days**: 25
 - **Longest Streak**: 6 days
 
 ---
@@ -76,9 +76,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 159,076+ stars, strong contributor base |
+| **Community** | Very Active | 160,023+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -97,5 +97,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:22.539Z*  
-*Data from 24 trending reports*
+*Last updated: 2026-12-21T21:01:18.921Z*  
+*Data from 25 trending reports*

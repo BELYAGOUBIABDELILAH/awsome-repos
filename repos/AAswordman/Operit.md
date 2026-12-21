@@ -11,14 +11,14 @@
 | | |
 |---|---|
 | **Language** | Kotlin |
-| **License** | LGPL-3.0 |
-| **Stars** | ⭐ 10,235 |
-| **Forks** | 🍴 914 |
-| **Trending Days** | 12 |
+| **License** | Other |
+| **Stars** | ⭐ 10,340 |
+| **Forks** | 🍴 927 |
+| **Trending Days** | 13 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 3, 2026 |
-| **Last Seen** | Dec 16, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 12
+- **Trending Days**: 13
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:21.976Z*  
-*Data from 12 trending reports*
+*Last updated: 2026-12-21T21:01:17.584Z*  
+*Data from 13 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PowerShell |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 1,123 |
-| **Forks** | 🍴 70 |
-| **Trending Days** | 23 |
+| **Stars** | ⭐ 1,140 |
+| **Forks** | 🍴 72 |
+| **Trending Days** | 24 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 23
+- **Trending Days**: 24
 - **Longest Streak**: 6 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:21.517Z*  
-*Data from 23 trending reports*
+*Last updated: 2026-12-21T21:01:17.137Z*  
+*Data from 24 trending reports*

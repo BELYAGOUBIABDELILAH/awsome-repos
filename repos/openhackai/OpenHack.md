@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 2,790 |
-| **Forks** | 🍴 524 |
-| **Trending Days** | 1 |
-| **Peak Rank** | #12 |
+| **Stars** | ⭐ 3,935 |
+| **Forks** | 🍴 651 |
+| **Trending Days** | 2 |
+| **Peak Rank** | #3 |
 
 | **First Seen** | Dec 20, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 21, 2026 |
 
 
 ---
@@ -43,12 +43,13 @@
 
 ## Trending Timeline
 
+**Dec 21, 2026** — Rank #3 (+1189 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #12
-- **Trending Days**: 1
-- **Longest Streak**: 1 days
+- **Peak Rank**: #3
+- **Trending Days**: 2
+- **Longest Streak**: 2 days
 
 ---
 
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
-- **Historical Rank**: Peak: #12
+- **Trending Score**: 40&#x2F;100
+- **Historical Rank**: Top 5 (Peak: #3)
 
 
 ---
 
-*Last updated: 2026-12-20T21:01:30.717Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-21T21:01:22.157Z*  
+*Data from 2 trending reports*

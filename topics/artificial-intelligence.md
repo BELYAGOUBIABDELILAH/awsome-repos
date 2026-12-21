@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 1255
+- **Total Repositories**: 1265
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
-- **Average Stars**: 18198
+- **Average Stars**: 18099
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 16,137 | Python |  |
+| [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,443 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,675 | Rust |  |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,212 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,435 | C++ |  |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,222 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,213 | Ruby |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,909 | Ruby |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,897 | Ruby |  |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,900 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | ⭐ 1,083 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,819 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,827 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,517 | Lua |  |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 45,971 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,254 | Haskell |  |
+| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,958 | OCaml |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | ⭐ 1,552 | OCaml |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,682 | OCaml |  |
 
 
 ---
@@ -105,9 +105,6 @@
 
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [AndrewDryga/emisar](../repos/AndrewDryga/emisar.md) | ⭐ 474 | Elixir | 2026-11-21 |
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
 | [CroqueMr/libreelec-CB1](../repos/CroqueMr/libreelec-CB1.md) | ⭐ 481 | Python | 2026-11-26 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
@@ -133,10 +130,17 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [Hao0321/Editkin](../repos/Hao0321/Editkin.md) | ⭐ 1,224 | TypeScript | 2026-12-04 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [freestylefly/WeChatBridge](../repos/freestylefly/WeChatBridge.md) | ⭐ 2,649 | Kotlin | 2026-12-04 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-21](../archive/2026/12/2026-12-21.md)
+- 76 repositories trending
+- Top: pbakaus&#x2F;impeccable
 
 ### [2026-12-20](../archive/2026/12/2026-12-20.md)
 - 82 repositories trending
@@ -162,10 +166,6 @@
 - 79 repositories trending
 - Top: NousResearch&#x2F;hermes-agent
 
-### [2026-12-14](../archive/2026/12/2026-12-14.md)
-- 82 repositories trending
-- Top: NousResearch&#x2F;hermes-agent
-
 
 ---
 
@@ -175,26 +175,26 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 121 days | 2026-08-01 | 2026-12-20 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 115 days | 2026-08-01 | 2026-12-20 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 107 days | 2026-08-01 | 2026-12-20 |
-| [vim/vim](../repos/vim/vim.md) | 93 days | 2026-08-01 | 2026-12-20 |
+| [apache/spark](../repos/apache/spark.md) | 122 days | 2026-08-01 | 2026-12-21 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 116 days | 2026-08-01 | 2026-12-21 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 108 days | 2026-08-01 | 2026-12-21 |
+| [vim/vim](../repos/vim/vim.md) | 94 days | 2026-08-01 | 2026-12-21 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 93 days | 2026-08-01 | 2026-12-21 |
 | [joernio/joern](../repos/joernio/joern.md) | 92 days | 2026-08-01 | 2026-12-17 |
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 92 days | 2026-08-01 | 2026-12-20 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 77 days | 2026-08-02 | 2026-12-21 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 76 days | 2026-08-01 | 2026-12-20 |
 | [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 76 days | 2026-08-01 | 2026-12-20 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 76 days | 2026-08-02 | 2026-12-17 |
-| [rails/rails](../repos/rails/rails.md) | 72 days | 2026-08-02 | 2026-12-20 |
+| [rails/rails](../repos/rails/rails.md) | 73 days | 2026-08-02 | 2026-12-21 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Python**: 194 repositories (15%)
-- **TypeScript**: 157 repositories (13%)
+- **Python**: 196 repositories (15%)
+- **TypeScript**: 158 repositories (12%)
 - **Go**: 150 repositories (12%)
-- **Rust**: 76 repositories (6%)
+- **Rust**: 78 repositories (6%)
 - **JavaScript**: 73 repositories (6%)
 
 ### Trending Frequency
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:18.602Z*
+*Last updated: 2026-12-21T21:01:14.459Z*

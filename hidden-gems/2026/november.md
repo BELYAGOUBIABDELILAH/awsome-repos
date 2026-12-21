@@ -7,7 +7,7 @@
 ## November 2026
 
 **Period**: 2026-11-01 to 2026-11-28  
-**Gems Found**: 240
+**Gems Found**: 234
 
 ---
 
@@ -131,27 +131,7 @@
 
 ---
 
-### 7. [Jakubantalik&#x2F;transitions.dev](../../repos/Jakubantalik/transitions.dev.md)
-
-**UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 6,316 |
-| 💻 **Language** | HTML |
-| 🏆 **Gem Score** | 87/100 |
-| 📈 **Trending Days** | 18 |
-| 📅 **First Seen** | Aug 11, 2026 |
-
-**Why it's a gem**: High growth velocity (+83 stars&#x2F;day) • Trending 18 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/Jakubantalik/transitions.dev.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Jakubantalik&#x2F;transitions.dev)
-
----
-
-### 8. [darkzOGx&#x2F;youtube-automation-agent](../../repos/darkzOGx/youtube-automation-agent.md)
+### 7. [darkzOGx&#x2F;youtube-automation-agent](../../repos/darkzOGx/youtube-automation-agent.md)
 
 **🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from analytics. Works with Gemini, OpenAI, OpenRouter, DeepSeek and more.**
 
@@ -171,7 +151,7 @@
 
 ---
 
-### 9. [AdventDevInc&#x2F;kudu](../../repos/AdventDevInc/kudu.md)
+### 8. [AdventDevInc&#x2F;kudu](../../repos/AdventDevInc/kudu.md)
 
 **Free Windows, Mac and Linux cleaner, scanner, and more.**
 
@@ -191,7 +171,7 @@
 
 ---
 
-### 10. [rorkai&#x2F;App-Store-Connect-CLI](../../repos/rorkai/App-Store-Connect-CLI.md)
+### 9. [rorkai&#x2F;App-Store-Connect-CLI](../../repos/rorkai/App-Store-Connect-CLI.md)
 
 **Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more**
 
@@ -211,7 +191,7 @@
 
 ---
 
-### 11. [elie222&#x2F;rakazo](../../repos/elie222/rakazo.md)
+### 10. [elie222&#x2F;rakazo](../../repos/elie222/rakazo.md)
 
 **Open-source Grok Bot alternative. Choose your own model and sandbox.**
 
@@ -231,27 +211,7 @@
 
 ---
 
-### 12. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
-
-**内容聚合 Android 客户端：小说&#x2F;短剧&#x2F;漫剧&#x2F;听书&#x2F;漫画，Flutter UI + 进程内 Rust 核心，无自建服务器、无需 root**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,321 |
-| 💻 **Language** | Dart |
-| 🏆 **Gem Score** | 85/100 |
-| 📈 **Trending Days** | 8 |
-| 📅 **First Seen** | Nov 2, 2026 |
-
-**Why it's a gem**: High growth velocity (+36 stars&#x2F;day) • Trending 8 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/ch6vip/fqapp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ch6vip&#x2F;fqapp)
-
----
-
-### 13. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
+### 11. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
 
 **⚚ The ultrawork agent with AI coworkers wired into you**
 
@@ -271,7 +231,27 @@
 
 ---
 
-### 14. [antithesishq&#x2F;bombadil](../../repos/antithesishq/bombadil.md)
+### 12. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
+
+**内容聚合 Android 客户端：小说&#x2F;短剧&#x2F;漫剧&#x2F;听书&#x2F;漫画，Flutter UI + 进程内 Rust 核心，无自建服务器、无需 root**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,321 |
+| 💻 **Language** | Dart |
+| 🏆 **Gem Score** | 84/100 |
+| 📈 **Trending Days** | 8 |
+| 📅 **First Seen** | Nov 2, 2026 |
+
+**Why it's a gem**: High growth velocity (+36 stars&#x2F;day) • Trending 8 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/ch6vip/fqapp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ch6vip&#x2F;fqapp)
+
+---
+
+### 13. [antithesishq&#x2F;bombadil](../../repos/antithesishq/bombadil.md)
 
 **Property-based testing for web and terminal UIs**
 
@@ -291,7 +271,7 @@
 
 ---
 
-### 15. [YuKongA&#x2F;ghostlock-app](../../repos/YuKongA/ghostlock-app.md)
+### 14. [YuKongA&#x2F;ghostlock-app](../../repos/YuKongA/ghostlock-app.md)
 
 **GhostLock One-Tap Execution App (CVE-2026-43499)**
 
@@ -311,7 +291,7 @@
 
 ---
 
-### 16. [aws&#x2F;agent-toolkit-for-aws](../../repos/aws/agent-toolkit-for-aws.md)
+### 15. [aws&#x2F;agent-toolkit-for-aws](../../repos/aws/agent-toolkit-for-aws.md)
 
 **Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS**
 
@@ -331,7 +311,7 @@
 
 ---
 
-### 17. [MakazhanAlpamys&#x2F;Soup](../../repos/MakazhanAlpamys/Soup.md)
+### 16. [MakazhanAlpamys&#x2F;Soup](../../repos/MakazhanAlpamys/Soup.md)
 
 **Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
+### 17. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
 
 **An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.**
 
@@ -371,7 +351,7 @@
 
 ---
 
-### 19. [yynxxxxx&#x2F;Codex-X](../../repos/yynxxxxx/Codex-X.md)
+### 18. [yynxxxxx&#x2F;Codex-X](../../repos/yynxxxxx/Codex-X.md)
 
 **OpenAI Codex 桌面端&#x2F;CLI 的可视化管理工具，具有Provider&#x2F;API 切换、会话同步、提示词注入、Skills&#x2F;MCP 管理、TOML 配置可视化的跨平台工具。**
 
@@ -391,7 +371,7 @@
 
 ---
 
-### 20. [iFurySt&#x2F;open-computer-use](../../repos/iFurySt/open-computer-use.md)
+### 19. [iFurySt&#x2F;open-computer-use](../../repos/iFurySt/open-computer-use.md)
 
 **👾 Open Computer Use – Open-Source Alternative to Codex Computer Use**
 
@@ -411,6 +391,26 @@
 
 ---
 
+### 20. [liguobao&#x2F;ds-harness-remote](../../repos/liguobao/ds-harness-remote.md)
+
+**基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,934 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 82/100 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Oct 23, 2026 |
+
+**Why it's a gem**: High growth velocity (+230 stars&#x2F;day) • Trending 4 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/liguobao/ds-harness-remote.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;liguobao&#x2F;ds-harness-remote)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-20T21:01:31.012Z*  
+*Generated: 2026-12-21T21:01:22.447Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

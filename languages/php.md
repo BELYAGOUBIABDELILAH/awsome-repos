@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 137
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-20
+- **Last Updated**: 2026-12-21
 
 ---
 
@@ -16,19 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,105 | 2026-08-01 | 55 |
+| [cedar2025/Xboard](../repos/cedar2025/Xboard.md) | ⭐ 4,986 | 2026-08-02 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,824 | 2026-08-02 | 34 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,918 | 2026-08-02 | 53 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,109 | 2026-08-05 | 16 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [kanboard/kanboard](../repos/kanboard/kanboard.md) | ⭐ 10,024 | 2026-08-20 | 17 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,947 | 2026-08-02 | 54 |
 
 
 ---
@@ -64,7 +55,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,918 | 2026-08-02 | 53 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 37,947 | 2026-08-02 | 54 |
 | [laravel/framework](../repos/laravel/framework.md) | ⭐ 35,424 | 2026-08-01 | 60 |
 | [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,752 | 2026-08-02 | 38 |
 | [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,472 | 2026-08-02 | 51 |
@@ -96,11 +87,11 @@
 | [glpi-project/glpi](../repos/glpi-project/glpi.md) | 56 | ⭐ 6,762 | 2026-08-01 | 2026-12-17 |
 | [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | 56 | ⭐ 3,534 | 2026-08-01 | 2026-12-18 |
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | 55 | ⭐ 22,105 | 2026-08-01 | 2026-12-20 |
-| [nextcloud/server](../repos/nextcloud/server.md) | 53 | ⭐ 37,918 | 2026-08-02 | 2026-12-20 |
+| [nextcloud/server](../repos/nextcloud/server.md) | 54 | ⭐ 37,947 | 2026-08-02 | 2026-12-21 |
 | [symfony/symfony](../repos/symfony/symfony.md) | 51 | ⭐ 31,472 | 2026-08-02 | 2026-12-18 |
 | [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | 50 | ⭐ 10,641 | 2026-08-06 | 2026-12-18 |
 | [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | 44 | ⭐ 24,377 | 2026-08-07 | 2026-12-18 |
-| [nextcloud/all-in-one](../repos/nextcloud/all-in-one.md) | 43 | ⭐ 10,967 | 2026-08-09 | 2026-12-18 |
+| [cedar2025/Xboard](../repos/cedar2025/Xboard.md) | 43 | ⭐ 4,986 | 2026-08-02 | 2026-12-21 |
 
 ---
 
@@ -209,4 +200,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.087Z*
+*Last updated: 2026-12-21T21:01:14.868Z*

@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 66
+**Gems Found**: 59
 
 ---
 
@@ -19,7 +19,7 @@
 |---|---|
 | ⭐ **Stars** | 1,024 |
 | 💻 **Language** | C++ |
-| 🏆 **Gem Score** | 85/100 |
+| 🏆 **Gem Score** | 84/100 |
 | 📈 **Trending Days** | 5 |
 | 📅 **First Seen** | Sep 3, 2026 |
 
@@ -131,27 +131,7 @@
 
 ---
 
-### 7. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
-
-**Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,477 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 70/100 |
-| 📈 **Trending Days** | 11 |
-| 📅 **First Seen** | Aug 2, 2026 |
-
-**Why it's a gem**: Trending 11 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/embabel/embabel-agent.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;embabel&#x2F;embabel-agent)
-
----
-
-### 8. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
+### 7. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
 
 **Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
 
@@ -171,7 +151,7 @@
 
 ---
 
-### 9. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
+### 8. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
 
 **洛雪音乐源**
 
@@ -188,6 +168,26 @@
 **Best for**: 
 
 [View Passport](../../repos/pdone/lx-music-source.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;pdone&#x2F;lx-music-source)
+
+---
+
+### 9. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+
+**Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,477 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 69/100 |
+| 📈 **Trending Days** | 11 |
+| 📅 **First Seen** | Aug 2, 2026 |
+
+**Why it's a gem**: Trending 11 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/embabel/embabel-agent.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;embabel&#x2F;embabel-agent)
 
 ---
 
@@ -231,27 +231,7 @@
 
 ---
 
-### 12. [HelixDB&#x2F;helix-db](../../repos/HelixDB/helix-db.md)
-
-**HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 6,077 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 67/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 20, 2026 |
-
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/HelixDB/helix-db.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;HelixDB&#x2F;helix-db)
-
----
-
-### 13. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
+### 12. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
 
 **An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
 
@@ -271,7 +251,7 @@
 
 ---
 
-### 14. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
+### 13. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
 
 **Achieve state of the art inference performance with modern accelerators on Kubernetes**
 
@@ -291,7 +271,7 @@
 
 ---
 
-### 15. [Arrow-air&#x2F;project-quiver](../../repos/Arrow-air/project-quiver.md)
+### 14. [Arrow-air&#x2F;project-quiver](../../repos/Arrow-air/project-quiver.md)
 
 **Project Quiver documentation, designs, and project artifacts.**
 
@@ -311,7 +291,7 @@
 
 ---
 
-### 16. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
+### 15. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
 
 **Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python &amp; TypeScript - any model, any cloud.**
 
@@ -331,7 +311,7 @@
 
 ---
 
-### 17. [WinNative-Emu&#x2F;WinNative](../../repos/WinNative-Emu/WinNative.md)
+### 16. [WinNative-Emu&#x2F;WinNative](../../repos/WinNative-Emu/WinNative.md)
 
 **An Android app for playing Windows games from Steam, Epic Games, GOG, and more on your device.**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [Themaister&#x2F;pyrowave](../../repos/Themaister/pyrowave.md)
+### 17. [Themaister&#x2F;pyrowave](../../repos/Themaister/pyrowave.md)
 
 **No description**
 
@@ -359,7 +339,7 @@
 |---|---|
 | ⭐ **Stars** | 544 |
 | 💻 **Language** | C++ |
-| 🏆 **Gem Score** | 63/100 |
+| 🏆 **Gem Score** | 62/100 |
 | 📈 **Trending Days** | 2 |
 | 📅 **First Seen** | Sep 24, 2026 |
 
@@ -371,6 +351,26 @@
 
 ---
 
+### 18. [thsnkhn&#x2F;harbor](../../repos/thsnkhn/harbor.md)
+
+**Beautiful native macOS download manager for direct links, magnets, and torrents.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 538 |
+| 💻 **Language** | Swift |
+| 🏆 **Gem Score** | 62/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 27, 2026 |
+
+**Why it's a gem**: Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/thsnkhn/harbor.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;thsnkhn&#x2F;harbor)
+
+---
+
 ### 19. [Axorax&#x2F;awesome-free-apps](../../repos/Axorax/awesome-free-apps.md)
 
 **Curated list of the best free apps for PC and mobile**
@@ -379,7 +379,7 @@
 |---|---|
 | ⭐ **Stars** | 7,781 |
 | 💻 **Language** | JavaScript |
-| 🏆 **Gem Score** | 62/100 |
+| 🏆 **Gem Score** | 61/100 |
 | 📈 **Trending Days** | 4 |
 | 📅 **First Seen** | Aug 3, 2026 |
 
@@ -391,23 +391,23 @@
 
 ---
 
-### 20. [smol-machines&#x2F;smolvm](../../repos/smol-machines/smolvm.md)
+### 20. [0Chencc&#x2F;clawgod](../../repos/0Chencc/clawgod.md)
 
-**An embeddable, portable, branchable virtual machine to safely run Agents locally.**
+**ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6,273 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 62/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 20, 2026 |
+| ⭐ **Stars** | 2,063 |
+| 💻 **Language** | PowerShell |
+| 🏆 **Gem Score** | 61/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Sep 9, 2026 |
 
-**Why it's a gem**: High growth velocity (+40 stars&#x2F;day) • Strong community engagement
+**Why it's a gem**: Trending 5 times • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/smol-machines/smolvm.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;smol-machines&#x2F;smolvm)
+[View Passport](../../repos/0Chencc/clawgod.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;0Chencc&#x2F;clawgod)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-20T21:01:31.016Z*  
+*Generated: 2026-12-21T21:01:22.451Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

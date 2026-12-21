@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) | ⭐ 806 | 2026-08-02 | 39 |
+| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,092 | 2026-08-01 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,514 | 2026-08-02 | 39 |
+| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,995 | 2026-08-02 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,068 | 2026-08-03 | 41 |
+| [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) | ⭐ 806 | 2026-08-02 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NeoFreeBird/app](../repos/NeoFreeBird/app.md) | ⭐ 2,294 | 2026-10-13 | 14 |
+| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,523 | 2026-08-02 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [skopevoj/spoti.pw](../repos/skopevoj/spoti.pw.md) | ⭐ 1,064 | 2026-11-08 | 13 |
+| [PojavLauncherTeam/PojavLauncher_iOS](../repos/PojavLauncherTeam/PojavLauncher_iOS.md) | ⭐ 3,303 | 2026-08-02 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pookjw/HermesEnabler](../repos/pookjw/HermesEnabler.md) | ⭐ 2,954 | 2026-11-11 | 10 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,074 | 2026-08-03 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [moonlight-stream/moonlight-ios](../repos/moonlight-stream/moonlight-ios.md) | ⭐ 1,756 | 2026-12-11 | 3 |
+| [Sequel-Ace/Sequel-Ace](../repos/Sequel-Ace/Sequel-Ace.md) | ⭐ 7,573 | 2026-08-04 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,899 | 2026-12-13 | 4 |
+| [NeoFreeBird/app](../repos/NeoFreeBird/app.md) | ⭐ 2,301 | 2026-10-13 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [material-components/material-components-ios](../repos/material-components/material-components-ios.md) | ⭐ 4,759 | 2026-12-20 | 1 |
+| [pookjw/HermesEnabler](../repos/pookjw/HermesEnabler.md) | ⭐ 2,968 | 2026-11-11 | 11 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,969 | 2026-12-13 | 5 |
 
 
 ---
@@ -55,13 +58,13 @@
 | [moonlight-stream/moonlight-ios](../repos/moonlight-stream/moonlight-ios.md) | ⭐ 1,756 | 2026-12-11 | GameStream client for iOS&#x2F;tvOS |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,899 | 2026-12-13 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO... |
+| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,969 | 2026-12-13 | Switch games running natively on iPhone, iPad and Mac: an NSP folder becomes an unsigned IPA (NSO... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Thijs2004/CyPort](../repos/Thijs2004/CyPort.md) | ⭐ 152 | 2026-12-15 | Run your own copy of Cyberpunk 2077 for Mac natively on iPhone and iPad (no game files included) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [material-components/material-components-ios](../repos/material-components/material-components-ios.md) | ⭐ 4,759 | 2026-12-20 | [In maintenance mode] Modular and customizable Material Design UI components for iOS |
+| [material-components/material-components-ios](../repos/material-components/material-components-ios.md) | ⭐ 4,757 | 2026-12-20 | [In maintenance mode] Modular and customizable Material Design UI components for iOS |
 
 
 ---
@@ -73,16 +76,16 @@
 | [dcloudio/uni-app](../repos/dcloudio/uni-app.md) | ⭐ 41,600 | 2026-08-12 | 1 |
 | [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) | ⭐ 33,302 | 2026-08-02 | 8 |
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,609 | 2026-08-01 | 71 |
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,968 | 2026-08-02 | 51 |
+| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,995 | 2026-08-02 | 52 |
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
-| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,899 | 2026-12-13 | 4 |
+| [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 17,969 | 2026-12-13 | 5 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,610 | 2026-08-04 | 58 |
 | [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,579 | 2026-08-04 | 27 |
 | [jdg/MBProgressHUD](../repos/jdg/MBProgressHUD.md) | ⭐ 15,889 | 2026-08-04 | 17 |
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
 | [FLEXTool/FLEX](../repos/FLEXTool/FLEX.md) | ⭐ 14,650 | 2026-08-04 | 6 |
 | [marcuswestin/WebViewJavascriptBridge](../repos/marcuswestin/WebViewJavascriptBridge.md) | ⭐ 14,308 | 2026-09-13 | 1 |
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,068 | 2026-08-03 | 41 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,074 | 2026-08-03 | 42 |
 | [ccgus/fmdb](../repos/ccgus/fmdb.md) | ⭐ 13,815 | 2026-08-28 | 3 |
 | [CoderMJLee/MJRefresh](../repos/CoderMJLee/MJRefresh.md) | ⭐ 13,810 | 2026-09-01 | 1 |
 | [eczarny/spectacle](../repos/eczarny/spectacle.md) | ⭐ 13,632 | 2026-09-19 | 1 |
@@ -104,7 +107,7 @@
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 71 | ⭐ 25,609 | 2026-08-01 | 2026-12-18 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | 58 | ⭐ 16,610 | 2026-08-04 | 2026-12-18 |
 | [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 53 | ⭐ 2,052 | 2026-08-08 | 2026-12-16 |
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | 51 | ⭐ 22,968 | 2026-08-02 | 2026-12-18 |
+| [opa334/TrollStore](../repos/opa334/TrollStore.md) | 52 | ⭐ 22,995 | 2026-08-02 | 2026-12-21 |
 | [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 49 | ⭐ 4,517 | 2026-08-05 | 2026-12-19 |
 | [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 48 | ⭐ 680 | 2026-08-04 | 2026-12-19 |
 
@@ -215,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.084Z*
+*Last updated: 2026-12-21T21:01:14.865Z*

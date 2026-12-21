@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,307 | 2026-08-01 | 32 |
+| [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,738 | 2026-08-02 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 46,606 | 2026-08-01 | 50 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,402 | 2026-08-02 | 55 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [UnboundTechCo/defyxVPN](../repos/UnboundTechCo/defyxVPN.md) | ⭐ 1,007 | 2026-08-01 | 12 |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 105,375 | 2026-08-02 | 70 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,374 | 2026-08-02 | 54 |
+| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | ⭐ 5,133 | 2026-08-02 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 105,129 | 2026-08-02 | 69 |
+| [jiangtian616/JHenTai](../repos/jiangtian616/JHenTai.md) | ⭐ 6,026 | 2026-08-03 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 35,256 | 2026-08-02 | 58 |
+| [Anxcye/anx-reader](../repos/Anxcye/anx-reader.md) | ⭐ 9,486 | 2026-08-04 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | ⭐ 5,108 | 2026-08-02 | 50 |
+| [wanghongenpin/proxypin](../repos/wanghongenpin/proxypin.md) | ⭐ 14,704 | 2026-08-06 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shiyi-0x7f/olib-mobile](../repos/shiyi-0x7f/olib-mobile.md) | ⭐ 1,686 | 2026-08-03 | 10 |
+| [Predidit/KazumiRules](../repos/Predidit/KazumiRules.md) | ⭐ 2,867 | 2026-08-10 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TNT-Likely/BeeCount](../repos/TNT-Likely/BeeCount.md) | ⭐ 3,097 | 2026-08-06 | 31 |
+| [ch6vip/novel-sound](../repos/ch6vip/novel-sound.md) | ⭐ 2,186 | 2026-11-13 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ch6vip/novel-sound](../repos/ch6vip/novel-sound.md) | ⭐ 2,177 | 2026-11-13 | 25 |
+| [rusty4444/ares](../repos/rusty4444/ares.md) | ⭐ 704 | 2026-11-19 | 18 |
 
 
 ---
@@ -58,13 +58,13 @@
 | [Leadaxe/LxBox](../repos/Leadaxe/LxBox.md) | ⭐ 838 | 2026-12-04 | L×Box — Android VPN client for VLESS, REALITY, XHTTP, Cloudflare WARP, Tailscale and AmneziaWG, p... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Moonfin-Client/Moonfin-Core](../repos/Moonfin-Client/Moonfin-Core.md) | ⭐ 1,404 | 2026-12-07 | A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows |
+| [Moonfin-Client/Moonfin-Core](../repos/Moonfin-Client/Moonfin-Core.md) | ⭐ 1,430 | 2026-12-07 | A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [KometTeam/Komet](../repos/KometTeam/Komet.md) | ⭐ 265 | 2026-12-13 | Multifunctional Max client written in Dart &#x2F; Мультифункциональный клиент Max написанный на Dart |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [lollipopkit/ServerBox](../repos/lollipopkit/ServerBox.md) | ⭐ 9,274 | 2026-12-19 | ServerBox — Cross-platform server monitor &amp; management app (SSH&#x2F;Mosh, SFTP, Docker&#x2F;Podman, Proxmo... |
+| [lollipopkit/ServerBox](../repos/lollipopkit/ServerBox.md) | ⭐ 9,322 | 2026-12-19 | ServerBox — Cross-platform server monitor &amp; management app (SSH&#x2F;Mosh, SFTP, Docker&#x2F;Podman, Proxmo... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Begzar/BegzarApp](../repos/Begzar/BegzarApp.md) | ⭐ 728 | 2026-12-19 | Begzar, is a vpn software made for internet freedom. |
@@ -77,7 +77,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,668 | 2026-08-01 | 61 |
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 105,129 | 2026-08-02 | 69 |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 105,375 | 2026-08-02 | 70 |
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,604 | 2026-08-01 | 57 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | ⭐ 65,672 | 2026-08-02 | 55 |
 | [KRTirtho/spotube](../repos/KRTirtho/spotube.md) | ⭐ 49,303 | 2026-08-04 | 20 |
@@ -85,11 +85,11 @@
 | [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 35,256 | 2026-08-02 | 58 |
 | [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | ⭐ 33,897 | 2026-08-01 | 41 |
 | [mitesh77/Best-Flutter-UI-Templates](../repos/mitesh77/Best-Flutter-UI-Templates.md) | ⭐ 22,819 | 2026-08-01 | 2 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,374 | 2026-08-02 | 54 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,402 | 2026-08-02 | 55 |
 | [flutter/samples](../repos/flutter/samples.md) | ⭐ 19,271 | 2026-08-06 | 6 |
-| [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,649 | 2026-08-02 | 51 |
+| [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,738 | 2026-08-02 | 52 |
 | [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,307 | 2026-08-01 | 32 |
-| [wanghongenpin/proxypin](../repos/wanghongenpin/proxypin.md) | ⭐ 14,683 | 2026-08-06 | 25 |
+| [wanghongenpin/proxypin](../repos/wanghongenpin/proxypin.md) | ⭐ 14,704 | 2026-08-06 | 26 |
 | [guozhigq/pilipala](../repos/guozhigq/pilipala.md) | ⭐ 13,848 | 2026-08-20 | 2 |
 | [Notsfsssf/pixez-flutter](../repos/Notsfsssf/pixez-flutter.md) | ⭐ 13,699 | 2026-08-09 | 27 |
 | [cfug/dio](../repos/cfug/dio.md) | ⭐ 12,840 | 2026-09-05 | 1 |
@@ -103,15 +103,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [localsend/localsend](../repos/localsend/localsend.md) | 69 | ⭐ 105,129 | 2026-08-02 | 2026-12-20 |
+| [localsend/localsend](../repos/localsend/localsend.md) | 70 | ⭐ 105,375 | 2026-08-02 | 2026-12-21 |
 | [flutter/flutter](../repos/flutter/flutter.md) | 61 | ⭐ 181,668 | 2026-08-01 | 2026-12-17 |
 | [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | 58 | ⭐ 35,256 | 2026-08-02 | 2026-12-20 |
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | 57 | ⭐ 80,604 | 2026-08-01 | 2026-12-17 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | 55 | ⭐ 65,672 | 2026-08-02 | 2026-11-26 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 54 | ⭐ 22,374 | 2026-08-02 | 2026-12-20 |
-| [KaringX/karing](../repos/KaringX/karing.md) | 51 | ⭐ 16,649 | 2026-08-02 | 2026-12-15 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 55 | ⭐ 22,402 | 2026-08-02 | 2026-12-21 |
+| [KaringX/karing](../repos/KaringX/karing.md) | 52 | ⭐ 16,738 | 2026-08-02 | 2026-12-21 |
+| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | 51 | ⭐ 5,133 | 2026-08-02 | 2026-12-21 |
 | [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | 50 | ⭐ 46,606 | 2026-08-01 | 2026-12-20 |
-| [Chevey339/kelivo](../repos/Chevey339/kelivo.md) | 50 | ⭐ 5,108 | 2026-08-02 | 2026-12-20 |
 | [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | 41 | ⭐ 33,897 | 2026-08-01 | 2026-12-05 |
 
 ---
@@ -221,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.032Z*
+*Last updated: 2026-12-21T21:01:14.822Z*

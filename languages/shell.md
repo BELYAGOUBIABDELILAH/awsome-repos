@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 170
+- **Total Repositories**: 171
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,25 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,489 | 2026-08-01 | 85 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,495 | 2026-08-01 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,489 | 2026-08-01 | 33 |
+| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,524 | 2026-08-02 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,145 | 2026-08-02 | 7 |
+| [PapirusDevelopmentTeam/papirus-icon-theme](../repos/PapirusDevelopmentTeam/papirus-icon-theme.md) | ⭐ 8,286 | 2026-08-03 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,508 | 2026-08-02 | 18 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,860 | 2026-08-29 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [juewuy/ShellCrash](../repos/juewuy/ShellCrash.md) | ⭐ 13,759 | 2026-08-27 | 5 |
+| [omacom/omarchy-pkgs](../repos/omacom/omarchy-pkgs.md) | ⭐ 183 | 2026-09-02 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ryze-AI-Adgent/open-seo-mcp-claude-skills](../repos/Ryze-AI-Adgent/open-seo-mcp-claude-skills.md) | ⭐ 13,069 | 2026-12-06 | 5 |
+| [CachyOS/linux-cachyos](../repos/CachyOS/linux-cachyos.md) | ⭐ 5,080 | 2026-09-14 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [linuxkid473/gbos-x86](../repos/linuxkid473/gbos-x86.md) | ⭐ 360 | 2026-12-15 | 3 |
+| [espressif/esp-csi](../repos/espressif/esp-csi.md) | ⭐ 1,829 | 2026-09-25 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,201 | 2026-10-11 | 16 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [linuxkid473/gbos-x86](../repos/linuxkid473/gbos-x86.md) | ⭐ 370 | 2026-12-15 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [VivaLaVent/ps5-bazzite-deck](../repos/VivaLaVent/ps5-bazzite-deck.md) | ⭐ 696 | 2026-12-21 | 1 |
 
 
 ---
@@ -86,7 +95,7 @@
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
 | [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,596 | 2026-08-06 | 18 |
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,466 | 2026-08-29 | 21 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,860 | 2026-08-29 | 22 |
 | [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,045 | 2026-08-04 | 18 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,463 | 2026-08-20 | 17 |
@@ -107,14 +116,14 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 85 | ⭐ 96,489 | 2026-08-01 | 2026-12-20 |
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 33 | ⭐ 2,489 | 2026-08-01 | 2026-12-20 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 34 | ⭐ 2,495 | 2026-08-01 | 2026-12-21 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 32 | ⭐ 9,647 | 2026-08-12 | 2026-12-14 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 31 | ⭐ 3,737 | 2026-08-05 | 2026-12-18 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 29 | ⭐ 13,034 | 2026-08-04 | 2026-12-17 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | 23 | ⭐ 29,980 | 2026-09-02 | 2026-12-12 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | 22 | ⭐ 48,860 | 2026-08-29 | 2026-12-21 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
-| [omacom/omarchy](../repos/omacom/omarchy.md) | 21 | ⭐ 48,466 | 2026-08-29 | 2026-12-11 |
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | 20 | ⭐ 26,982 | 2026-08-04 | 2026-12-16 |
 
 ---
@@ -224,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.114Z*
+*Last updated: 2026-12-21T21:01:14.890Z*

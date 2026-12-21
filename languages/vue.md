@@ -16,10 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 490 | 2026-08-02 | 64 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,565 | 2026-10-06 | 51 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 490 | 2026-08-02 | 65 |
 
 
 ---
@@ -76,7 +73,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 64 | ⭐ 490 | 2026-08-02 | 2026-12-20 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 65 | ⭐ 490 | 2026-08-02 | 2026-12-21 |
 | [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 59 | ⭐ 22,745 | 2026-08-01 | 2026-12-18 |
 | [frappe/helpdesk](../repos/frappe/helpdesk.md) | 56 | ⭐ 3,554 | 2026-08-01 | 2026-12-18 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | 56 | ⭐ 12,693 | 2026-08-04 | 2026-12-19 |
@@ -194,4 +191,4 @@
 
 ---
 
-*Last updated: 2026-12-20T21:01:19.137Z*
+*Last updated: 2026-12-21T21:01:14.911Z*
