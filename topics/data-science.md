@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 152
+- **Total Repositories**: 154
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-16
-- **Average Stars**: 15530
+- **Average Stars**: 15358
 
 ---
 
@@ -17,25 +17,31 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,827 | Scala |  |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,727 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,043 | Clojure |  |
+| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,264 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,462 | Vim Script |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,860 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 81,389 | C |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,086 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [meta/infer](../repos/meta/infer.md) | ⭐ 15,799 | OCaml |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,489 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [sparklyr/sparklyr](../repos/sparklyr/sparklyr.md) | ⭐ 972 | R |  |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,282 | Vue |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [r-hub/cransays](../repos/r-hub/cransays.md) | ⭐ 84 | R |  |
+| [K-Dense-AI/scientific-agent-skills](../repos/K-Dense-AI/scientific-agent-skills.md) | ⭐ 61,381 | Python |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [git/git](../repos/git/git.md) | ⭐ 64,907 | C |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | R |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | R |  |
@@ -50,12 +56,12 @@
 | [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,302 | C | 2026-08-07 | 24 |
 | [pytorch/pytorch](../repos/pytorch/pytorch.md) | ⭐ 104,706 | Python | 2026-07-30 | 6 |
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 81,389 | C | 2026-08-02 | 24 |
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 80,166 | Python | 2026-08-01 | 27 |
 | [apache/superset](../repos/apache/superset.md) | ⭐ 76,005 | Python | 2026-12-08 | 3 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | Go | 2026-08-07 | 2 |
-| [git/git](../repos/git/git.md) | ⭐ 64,639 | C | 2026-08-05 | 11 |
+| [git/git](../repos/git/git.md) | ⭐ 64,907 | C | 2026-08-05 | 12 |
+| [sansan0/TrendRadar](../repos/sansan0/TrendRadar.md) | ⭐ 64,658 | TypeScript | 2026-12-22 | 1 |
+| [K-Dense-AI/scientific-agent-skills](../repos/K-Dense-AI/scientific-agent-skills.md) | ⭐ 61,381 | Python | 2026-08-03 | 17 |
 | [chinese-poetry/chinese-poetry](../repos/chinese-poetry/chinese-poetry.md) | ⭐ 54,880 | JavaScript | 2026-11-10 | 4 |
-| [K-Dense-AI/scientific-agent-skills](../repos/K-Dense-AI/scientific-agent-skills.md) | ⭐ 52,636 | Python | 2026-08-03 | 16 |
 | [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,279 | JavaScript | 2026-12-11 | 2 |
 
 ---
@@ -70,7 +76,7 @@
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,909 | Ruby | 8 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,720 | Scala | 3 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,727 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,264 | Scala | 1 |
@@ -79,13 +85,13 @@
 | [apache/texera](../repos/apache/texera.md) | ⭐ 346 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,827 | Scala | 20 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,860 | Scala | 21 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,043 | Clojure | 20 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,086 | Clojure | 21 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,462 | Vim Script | 18 |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,489 | Vim Script | 19 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [fieldtrip/fieldtrip](../repos/fieldtrip/fieldtrip.md) | ⭐ 995 | MATLAB | 1 |
@@ -132,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-22](../archive/2026/12/2026-12-22.md)
+- 13 repositories trending
+- Top: git&#x2F;git
+
 ### [2026-12-21](../archive/2026/12/2026-12-21.md)
 - 8 repositories trending
 - Top: obsproject&#x2F;obs-studio
@@ -156,10 +166,6 @@
 - 13 repositories trending
 - Top: Genymobile&#x2F;scrcpy
 
-### [2026-12-15](../archive/2026/12/2026-12-15.md)
-- 12 repositories trending
-- Top: Genymobile&#x2F;scrcpy
-
 
 ---
 
@@ -169,15 +175,15 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 122 days | 2026-08-01 | 2026-12-21 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 119 days | 2026-08-01 | 2026-12-21 |
-| [vim/vim](../repos/vim/vim.md) | 94 days | 2026-08-01 | 2026-12-21 |
-| [joernio/joern](../repos/joernio/joern.md) | 92 days | 2026-08-01 | 2026-12-17 |
+| [apache/spark](../repos/apache/spark.md) | 123 days | 2026-08-01 | 2026-12-22 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 120 days | 2026-08-01 | 2026-12-22 |
+| [vim/vim](../repos/vim/vim.md) | 95 days | 2026-08-01 | 2026-12-22 |
+| [joernio/joern](../repos/joernio/joern.md) | 93 days | 2026-08-01 | 2026-12-22 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 76 days | 2026-08-01 | 2026-12-20 |
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 57 days | 2026-08-01 | 2026-12-03 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 57 days | 2026-08-02 | 2026-12-17 |
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 55 days | 2026-08-04 | 2026-12-15 |
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 53 days | 2026-08-02 | 2026-12-15 |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 54 days | 2026-08-02 | 2026-12-22 |
 | [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 44 days | 2026-08-04 | 2026-12-15 |
 
 ---
@@ -185,16 +191,16 @@
 ## 📊 Statistics
 
 ### Language Breakdown
-- **C**: 39 repositories (26%)
-- **Python**: 17 repositories (11%)
+- **C**: 40 repositories (26%)
 - **R**: 17 repositories (11%)
+- **Python**: 16 repositories (10%)
 - **Go**: 8 repositories (5%)
 - **Scala**: 7 repositories (5%)
 
 ### Trending Frequency
-- **Daily Average**: 13.7 repositories
+- **Daily Average**: 13.5 repositories
 - **Peak Day**: 2026-11-06 (36 repositories)
-- **Growth Rate**: 7% this month
+- **Growth Rate**: 8% this month
 
 ---
 
@@ -206,7 +212,6 @@
 ## 🔍 Browse All Repositories
 
 - [pytorch/pytorch](../repos/pytorch/pytorch.md) - Tensors and Dynamic neural networks in Python with strong GPU acceleration
-- [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) - The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, Y...
 - [fluent/fluent-bit](../repos/fluent/fluent-bit.md) - Fast and Lightweight Logs, Metrics and Traces processor for Linux, BSD, OSX and Windows
 - [glfw/glfw](../repos/glfw/glfw.md) - A multi-platform library for OpenGL, OpenGL ES, Vulkan, window and input
 - [pret/pokeemerald](../repos/pret/pokeemerald.md) - Decompilation of Pokémon Emerald
@@ -305,7 +310,8 @@
 - [aipoch/open-science](../repos/aipoch/open-science.md) - The open-source AI research workbench for scientific research and agent workflows. Local-first, m...
 - [spotify/scio](../repos/spotify/scio.md) - A Scala API for Apache Beam and Google Cloud Dataflow.
 - [numpy/numpy](../repos/numpy/numpy.md) - The fundamental package for scientific computing with Python.
+- [munificent/craftinginterpreters](../repos/munificent/craftinginterpreters.md) - Repository for the book &quot;Crafting Interpreters&quot;
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.500Z*
+*Last updated: 2026-12-22T21:01:06.352Z*

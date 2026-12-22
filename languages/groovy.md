@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 15
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-20
+- **Last Updated**: 2026-12-22
 
 ---
 
@@ -16,10 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openboxes/openboxes](../repos/openboxes/openboxes.md) | ⭐ 948 | 2026-08-01 | 13 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,939 | 2026-08-03 | 65 |
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,980 | 2026-08-01 | 113 |
 
 
 ---
@@ -35,7 +32,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,981 | 2026-08-01 | 112 |
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,980 | 2026-08-01 | 113 |
 | [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,399 | 2026-08-02 | 79 |
 | [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,508 | 2026-09-13 | 47 |
 | [ben-manes/gradle-versions-plugin](../repos/ben-manes/gradle-versions-plugin.md) | ⭐ 4,078 | 2026-08-10 | 1 |
@@ -57,7 +54,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [gradle/gradle](../repos/gradle/gradle.md) | 112 | ⭐ 18,981 | 2026-08-01 | 2026-12-20 |
+| [gradle/gradle](../repos/gradle/gradle.md) | 113 | ⭐ 18,980 | 2026-08-01 | 2026-12-22 |
 | [rundeck/rundeck](../repos/rundeck/rundeck.md) | 79 | ⭐ 6,399 | 2026-08-02 | 2026-12-19 |
 | [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | 65 | ⭐ 3,555 | 2026-08-02 | 2026-12-18 |
 | [apache/grails-core](../repos/apache/grails-core.md) | 65 | ⭐ 2,939 | 2026-08-03 | 2026-12-21 |
@@ -90,4 +87,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.834Z*
+*Last updated: 2026-12-22T21:01:06.658Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | MIT |
-| **Stars** | ⭐ 96 |
-| **Forks** | 🍴 39 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 174 |
+| **Forks** | 🍴 104 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 5, 2026 |
-| **Last Seen** | Sep 5, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 96+ stars, strong contributor base |
+| **Community** | Very Active | 174+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Inactive | No recent updates |
+| **Maintenance** | Slow | Occasional updates |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -84,12 +84,12 @@
 - Check similar projects in Dart
 
 #### Metrics
-- **Hidden Gem**: ✗ No
-- **Trending Score**: 20&#x2F;100
+- **Hidden Gem**: ✓ Yes
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-21T21:01:20.368Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-22T21:01:12.077Z*  
+*Data from 2 trending reports*

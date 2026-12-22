@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 129
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-21
+- **Last Updated**: 2026-12-22
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,212 | 2026-08-01 | 69 |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,217 | 2026-08-01 | 70 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,850 | 2026-08-01 | 58 |
+| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,222 | 2026-08-01 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zammad/zammad](../repos/zammad/zammad.md) | ⭐ 6,222 | 2026-08-01 | 53 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,535 | 2026-08-01 | 85 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,515 | 2026-08-01 | 84 |
+| [ruby/gem_rbs_collection](../repos/ruby/gem_rbs_collection.md) | ⭐ 303 | 2026-08-01 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,900 | 2026-08-01 | 54 |
+| [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | ⭐ 1,083 | 2026-08-01 | 58 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DataDog/dd-trace-rb](../repos/DataDog/dd-trace-rb.md) | ⭐ 420 | 2026-08-01 | 40 |
+| [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 19,677 | 2026-08-02 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [antiwork/gumroad](../repos/antiwork/gumroad.md) | ⭐ 10,335 | 2026-08-01 | 56 |
+| [rails/rails](../repos/rails/rails.md) | ⭐ 59,158 | 2026-08-02 | 74 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [github-linguist/linguist](../repos/github-linguist/linguist.md) | ⭐ 13,857 | 2026-08-01 | 37 |
+| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,845 | 2026-08-03 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | ⭐ 1,083 | 2026-08-01 | 57 |
+| [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,690 | 2026-08-04 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 19,644 | 2026-08-02 | 52 |
+| [ruby/rubygems](../repos/ruby/rubygems.md) | ⭐ 4,002 | 2026-08-04 | 31 |
 
 
 ---
@@ -88,21 +88,21 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rails/rails](../repos/rails/rails.md) | ⭐ 59,140 | 2026-08-02 | 73 |
-| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,842 | 2026-08-03 | 37 |
+| [rails/rails](../repos/rails/rails.md) | ⭐ 59,158 | 2026-08-02 | 74 |
+| [jekyll/jekyll](../repos/jekyll/jekyll.md) | ⭐ 51,845 | 2026-08-03 | 38 |
 | [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,850 | 2026-08-01 | 58 |
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,212 | 2026-08-01 | 69 |
-| [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,685 | 2026-08-04 | 58 |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,217 | 2026-08-01 | 70 |
+| [fastlane/fastlane](../repos/fastlane/fastlane.md) | ⭐ 42,690 | 2026-08-04 | 59 |
 | [rapid7/metasploit-framework](../repos/rapid7/metasploit-framework.md) | ⭐ 39,855 | 2026-08-01 | 54 |
 | [hashicorp/vagrant](../repos/hashicorp/vagrant.md) | ⭐ 27,231 | 2026-08-05 | 17 |
-| [matteocrippa/awesome-swift](../repos/matteocrippa/awesome-swift.md) | ⭐ 26,412 | 2026-09-27 | 10 |
+| [matteocrippa/awesome-swift](../repos/matteocrippa/awesome-swift.md) | ⭐ 26,437 | 2026-09-27 | 11 |
 | [gitlabhq/gitlabhq](../repos/gitlabhq/gitlabhq.md) | ⭐ 24,539 | 2026-08-01 | 22 |
 | [heartcombo/devise](../repos/heartcombo/devise.md) | ⭐ 24,355 | 2026-09-08 | 5 |
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,909 | 2026-08-01 | 76 |
 | [forem/forem](../repos/forem/forem.md) | ⭐ 22,857 | 2026-08-04 | 43 |
-| [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 19,644 | 2026-08-02 | 52 |
+| [we-promise/sure](../repos/we-promise/sure.md) | ⭐ 19,677 | 2026-08-02 | 53 |
 | [docusealco/docuseal](../repos/docusealco/docuseal.md) | ⭐ 19,386 | 2026-08-02 | 60 |
-| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,515 | 2026-08-01 | 84 |
+| [opf/openproject](../repos/opf/openproject.md) | ⭐ 18,535 | 2026-08-01 | 85 |
 | [postalserver/postal](../repos/postalserver/postal.md) | ⭐ 17,042 | 2026-08-04 | 28 |
 | [spree/spree](../repos/spree/spree.md) | ⭐ 15,900 | 2026-08-01 | 54 |
 | [neutraltone/awesome-stock-resources](../repos/neutraltone/awesome-stock-resources.md) | ⭐ 14,939 | 2026-09-04 | 13 |
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [opf/openproject](../repos/opf/openproject.md) | 84 | ⭐ 18,515 | 2026-08-01 | 2026-12-21 |
+| [opf/openproject](../repos/opf/openproject.md) | 85 | ⭐ 18,535 | 2026-08-01 | 2026-12-22 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 76 | ⭐ 23,909 | 2026-08-01 | 2026-12-20 |
-| [rails/rails](../repos/rails/rails.md) | 73 | ⭐ 59,140 | 2026-08-02 | 2026-12-21 |
-| [discourse/discourse](../repos/discourse/discourse.md) | 69 | ⭐ 48,212 | 2026-08-01 | 2026-12-21 |
+| [rails/rails](../repos/rails/rails.md) | 74 | ⭐ 59,158 | 2026-08-02 | 2026-12-22 |
+| [discourse/discourse](../repos/discourse/discourse.md) | 70 | ⭐ 48,217 | 2026-08-01 | 2026-12-22 |
 | [docusealco/docuseal](../repos/docusealco/docuseal.md) | 60 | ⭐ 19,386 | 2026-08-02 | 2026-12-21 |
+| [fastlane/fastlane](../repos/fastlane/fastlane.md) | 59 | ⭐ 42,690 | 2026-08-04 | 2026-12-22 |
 | [huginn/huginn](../repos/huginn/huginn.md) | 58 | ⭐ 50,850 | 2026-08-01 | 2026-12-21 |
-| [fastlane/fastlane](../repos/fastlane/fastlane.md) | 58 | ⭐ 42,685 | 2026-08-04 | 2026-12-21 |
+| [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | 58 | ⭐ 1,083 | 2026-08-01 | 2026-12-22 |
 | [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | 57 | ⭐ 5,908 | 2026-08-01 | 2026-12-18 |
-| [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | 57 | ⭐ 1,083 | 2026-08-01 | 2026-12-21 |
 | [antiwork/gumroad](../repos/antiwork/gumroad.md) | 56 | ⭐ 10,335 | 2026-08-01 | 2026-12-21 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.883Z*
+*Last updated: 2026-12-22T21:01:06.707Z*

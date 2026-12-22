@@ -16,19 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | ⭐ 7,117 | 2026-08-11 | 19 |
+| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | ⭐ 7,392 | 2026-08-11 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 12,243 | 2026-08-19 | 24 |
+| [nova-video-player/aos-AVP](../repos/nova-video-player/aos-AVP.md) | ⭐ 4,904 | 2026-08-16 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 1,036 | 2026-10-25 | 8 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 13,079 | 2026-08-19 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 838 | 2026-12-10 | 3 |
+| [datawhalechina/Agent-Learning-Hub](../repos/datawhalechina/Agent-Learning-Hub.md) | ⭐ 10,268 | 2026-09-03 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [op7418/guizang-social-card-skill](../repos/op7418/guizang-social-card-skill.md) | ⭐ 8,606 | 2026-12-21 | 1 |
+| [EricTechPro/super-board](../repos/EricTechPro/super-board.md) | ⭐ 950 | 2026-10-09 | 10 |
 
 
 ---
@@ -103,9 +103,9 @@
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 46 | ⭐ 74,392 | 2026-08-01 | 2026-12-20 |
 | [ossu/computer-science](../repos/ossu/computer-science.md) | 43 | ⭐ 213,373 | 2026-08-03 | 2026-12-14 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 27 | ⭐ 146,156 | 2026-08-08 | 2026-12-20 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | 25 | ⭐ 13,079 | 2026-08-19 | 2026-12-22 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
-| [MengTo/Skills](../repos/MengTo/Skills.md) | 24 | ⭐ 12,243 | 2026-08-19 | 2026-12-21 |
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 22 | ⭐ 6,341 | 2026-08-05 | 2026-12-11 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
 | [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 20 | ⭐ 10,376 | 2026-08-01 | 2026-12-14 |
@@ -218,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.837Z*
+*Last updated: 2026-12-22T21:01:06.661Z*

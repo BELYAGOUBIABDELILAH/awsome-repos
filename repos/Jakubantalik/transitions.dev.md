@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | Other |
-| **Stars** | ⭐ 7,117 |
-| **Forks** | 🍴 347 |
-| **Trending Days** | 19 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 7,392 |
+| **Forks** | 🍴 354 |
+| **Trending Days** | 20 |
+| **Peak Rank** | #17 |
 
 | **First Seen** | Aug 11, 2026 |
-| **Last Seen** | Dec 21, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 22, 2026** — Rank #17 (+110 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 19
+- **Peak Rank**: #17
+- **Trending Days**: 20
 - **Longest Streak**: 4 days
 
 ---
@@ -86,10 +87,10 @@
 #### Metrics
 - **Hidden Gem**: ✓ Yes
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: No ranking data
+- **Historical Rank**: Peak: #17
 
 
 ---
 
-*Last updated: 2026-12-21T21:01:19.357Z*  
-*Data from 19 trending reports*
+*Last updated: 2026-12-22T21:01:11.121Z*  
+*Data from 20 trending reports*

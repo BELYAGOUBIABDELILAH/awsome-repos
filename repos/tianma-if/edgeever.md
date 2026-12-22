@@ -1,6 +1,6 @@
 # tianma-if&#x2F;edgeever
 
-> AI-native note-taking app &amp; Evernote&#x2F;Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper &amp; MCP. 100% free on Cloudflare or Docker.
+> AI-native note-taking app &amp; Notion&#x2F;Obsidian&#x2F;Evernote alternative. Instant all-platform sync, rich notes (tables, whiteboards, mind maps, diagrams, posters), web clipper &amp; MCP. 100% free on Cloudflare or Docker.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;tianma-if&#x2F;edgeever) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 3,931 |
-| **Forks** | 🍴 2,022 |
-| **Trending Days** | 16 |
+| **Stars** | ⭐ 4,601 |
+| **Forks** | 🍴 2,450 |
+| **Trending Days** | 17 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 27, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 16
+- **Trending Days**: 17
 - **Longest Streak**: 12 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`ai-agent`](../../topics/ai-agent.md) [`cloudflare`](../../topics/cloudflare.md) [`cloudflare-workers`](../../topics/cloudflare-workers.md) [`diagrams`](../../topics/diagrams.md) [`docker`](../../topics/docker.md) [`evernote`](../../topics/evernote.md) [`evernote-alternative`](../../topics/evernote-alternative.md) [`knowledge-base`](../../topics/knowledge-base.md) [`markdown`](../../topics/markdown.md) [`mcp`](../../topics/mcp.md) [`mindmap`](../../topics/mindmap.md) [`note-taking`](../../topics/note-taking.md) [`obsidian`](../../topics/obsidian.md) [`obsidian-alternative`](../../topics/obsidian-alternative.md) [`offline-first`](../../topics/offline-first.md) [`pkm`](../../topics/pkm.md) [`second-brain`](../../topics/second-brain.md) [`self-hosted`](../../topics/self-hosted.md) [`sqlite`](../../topics/sqlite.md) [`web-clipper`](../../topics/web-clipper.md) 
+[`ai-agent`](../../topics/ai-agent.md) [`cloudflare`](../../topics/cloudflare.md) [`cloudflare-workers`](../../topics/cloudflare-workers.md) [`diagrams`](../../topics/diagrams.md) [`docker`](../../topics/docker.md) [`evernote`](../../topics/evernote.md) [`evernote-alternative`](../../topics/evernote-alternative.md) [`knowledge-base`](../../topics/knowledge-base.md) [`markdown`](../../topics/markdown.md) [`mcp`](../../topics/mcp.md) [`mindmap`](../../topics/mindmap.md) [`note-taking`](../../topics/note-taking.md) [`notion-alternative`](../../topics/notion-alternative.md) [`obsidian`](../../topics/obsidian.md) [`obsidian-alternative`](../../topics/obsidian-alternative.md) [`offline-first`](../../topics/offline-first.md) [`pkm`](../../topics/pkm.md) [`second-brain`](../../topics/second-brain.md) [`self-hosted`](../../topics/self-hosted.md) [`web-clipper`](../../topics/web-clipper.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Web Development` `Cloud &amp; Infrastructure` `Containers &amp; Orchestration` `Databases` `Systems Programming` `Developer Tools` `Documentation` 
+`Artificial Intelligence` `Web Development` `Cloud &amp; Infrastructure` `Containers &amp; Orchestration` `Systems Programming` `Developer Tools` `Documentation` 
 
 ---
 
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 3,931+ stars, strong contributor base |
+| **Community** | Very Active | 4,601+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:20.103Z*  
-*Data from 16 trending reports*
+*Last updated: 2026-12-22T21:01:11.820Z*  
+*Data from 17 trending reports*

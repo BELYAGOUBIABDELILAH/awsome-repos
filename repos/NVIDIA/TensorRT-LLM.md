@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Other |
-| **Stars** | ⭐ 15,030 |
-| **Forks** | 🍴 2,913 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 15,341 |
+| **Forks** | 🍴 3,064 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 19, 2026 |
-| **Last Seen** | Nov 6, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`blackwell`](../../topics/blackwell.md) [`cuda`](../../topics/cuda.md) [`llm-serving`](../../topics/llm-serving.md) [`moe`](../../topics/moe.md) [`pytorch`](../../topics/pytorch.md) 
+[`blackwell`](../../topics/blackwell.md) [`cuda`](../../topics/cuda.md) [`llm-serving`](../../topics/llm-serving.md) [`moe`](../../topics/moe.md) [`pytorch`](../../topics/pytorch.md) [`rubin`](../../topics/rubin.md) 
 
 ### Curated Categories
 `Large Language Models` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-21T21:01:20.671Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-22T21:01:12.353Z*  
+*Data from 3 trending reports*

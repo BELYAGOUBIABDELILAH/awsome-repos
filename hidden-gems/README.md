@@ -7,7 +7,7 @@
 ## All Time
 
 **Period**: Beginning to Present  
-**Gems Found**: 1165
+**Gems Found**: 1166
 
 ---
 
@@ -19,7 +19,7 @@
 |---|---|
 | ⭐ **Stars** | 1,257 |
 | 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 99/100 |
+| 🏆 **Gem Score** | 98/100 |
 | 📈 **Trending Days** | 9 |
 | 📅 **First Seen** | Oct 25, 2026 |
 
@@ -33,17 +33,17 @@
 
 ### 2. [HuskerMinion&#x2F;techo5](../../repos/HuskerMinion/techo5.md)
 
-**Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A&#x2F;B over-the-air updates.**
+**Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A&#x2F;B updates.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1,671 |
+| ⭐ **Stars** | 1,897 |
 | 💻 **Language** | Go |
 | 🏆 **Gem Score** | 98/100 |
-| 📈 **Trending Days** | 5 |
+| 📈 **Trending Days** | 6 |
 | 📅 **First Seen** | Nov 15, 2026 |
 
-**Why it's a gem**: High growth velocity (+85 stars&#x2F;day) • Trending 5 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+130 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -77,13 +77,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,769 |
+| ⭐ **Stars** | 2,888 |
 | 💻 **Language** | C |
 | 🏆 **Gem Score** | 97/100 |
-| 📈 **Trending Days** | 10 |
+| 📈 **Trending Days** | 11 |
 | 📅 **First Seen** | Dec 4, 2026 |
 
-**Why it's a gem**: High growth velocity (+74 stars&#x2F;day) • Trending 10 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+78 stars&#x2F;day) • Trending 11 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -151,7 +151,27 @@
 
 ---
 
-### 8. [zzet&#x2F;gortex](../../repos/zzet/gortex.md)
+### 8. [rushiranpise&#x2F;Shizuku-Next](../../repos/rushiranpise/Shizuku-Next.md)
+
+**A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,165 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 96/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Dec 8, 2026 |
+
+**Why it's a gem**: High growth velocity (+127 stars&#x2F;day) • Trending 5 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/rushiranpise/Shizuku-Next.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rushiranpise&#x2F;Shizuku-Next)
+
+---
+
+### 9. [zzet&#x2F;gortex](../../repos/zzet/gortex.md)
 
 **Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.**
 
@@ -171,7 +191,7 @@
 
 ---
 
-### 9. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
+### 10. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
 
 **An an app that installs Sidestore on iOS 27, fully on-device **
 
@@ -191,19 +211,19 @@
 
 ---
 
-### 10. [incoai&#x2F;splash](../../repos/incoai/splash.md)
+### 11. [incoai&#x2F;splash](../../repos/incoai/splash.md)
 
 **A local inference engine for Apple silicon, built around the model.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4,678 |
+| ⭐ **Stars** | 4,753 |
 | 💻 **Language** | C++ |
 | 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 22 |
+| 📈 **Trending Days** | 23 |
 | 📅 **First Seen** | Nov 18, 2026 |
 
-**Why it's a gem**: High growth velocity (+71 stars&#x2F;day) • Trending 22 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+71 stars&#x2F;day) • Trending 23 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -211,7 +231,7 @@
 
 ---
 
-### 11. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
+### 12. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
 
 **A free Windows-compatible Operating System**
 
@@ -231,7 +251,7 @@
 
 ---
 
-### 12. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
+### 13. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
 
 **Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.**
 
@@ -248,26 +268,6 @@
 **Best for**: 
 
 [View Passport](../../repos/sudiptacmd/homedroid.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;sudiptacmd&#x2F;homedroid)
-
----
-
-### 13. [ardia-browser&#x2F;ardia](../../repos/ardia-browser/ardia.md)
-
-**Free, open-source Chromium browser with Arc&#39;s sidebar, Dia&#39;s polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,320 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Dec 16, 2026 |
-
-**Why it's a gem**: High growth velocity (+170 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/ardia-browser/ardia.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ardia-browser&#x2F;ardia)
 
 ---
 
@@ -371,7 +371,27 @@
 
 ---
 
-### 19. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
+### 19. [ardia-browser&#x2F;ardia](../../repos/ardia-browser/ardia.md)
+
+**Free, open-source Chromium browser with Arc&#39;s sidebar, Dia&#39;s polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 5,604 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 94/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Dec 16, 2026 |
+
+**Why it's a gem**: High growth velocity (+188 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/ardia-browser/ardia.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ardia-browser&#x2F;ardia)
+
+---
+
+### 20. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
 
 **Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
 
@@ -391,7 +411,7 @@
 
 ---
 
-### 20. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
+### 21. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
 
 **The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0&#x2F;query. Public beta.**
 
@@ -408,26 +428,6 @@
 **Best for**: 
 
 [View Passport](../../repos/KnockOutEZ/wigolo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;KnockOutEZ&#x2F;wigolo)
-
----
-
-### 21. [Jakubantalik&#x2F;transitions.dev](../../repos/Jakubantalik/transitions.dev.md)
-
-**UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 7,117 |
-| 💻 **Language** | HTML |
-| 🏆 **Gem Score** | 93/100 |
-| 📈 **Trending Days** | 19 |
-| 📅 **First Seen** | Aug 11, 2026 |
-
-**Why it's a gem**: High growth velocity (+84 stars&#x2F;day) • Trending 19 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/Jakubantalik/transitions.dev.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Jakubantalik&#x2F;transitions.dev)
 
 ---
 
@@ -491,23 +491,23 @@
 
 ---
 
-### 25. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
+### 25. [Jakubantalik&#x2F;transitions.dev](../../repos/Jakubantalik/transitions.dev.md)
 
-**A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X&#x2F;Twitter account.**
+**UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6,964 |
-| 💻 **Language** | Go |
+| ⭐ **Stars** | 7,392 |
+| 💻 **Language** | HTML |
 | 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 8 |
-| 📅 **First Seen** | Aug 19, 2026 |
+| 📈 **Trending Days** | 20 |
+| 📅 **First Seen** | Aug 11, 2026 |
 
-**Why it's a gem**: High growth velocity (+106 stars&#x2F;day) • Trending 8 times • Very active development • Strong community engagement
+**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 20 times • Very active development • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/Gaurav-Gosain/tuios.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gaurav-Gosain&#x2F;tuios)
+[View Passport](../../repos/Jakubantalik/transitions.dev.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Jakubantalik&#x2F;transitions.dev)
 
 ---
 
@@ -563,7 +563,7 @@
 | 📈 **Trending Days** | 20 |
 | 📅 **First Seen** | Oct 16, 2026 |
 
-**Why it's a gem**: High growth velocity (+82 stars&#x2F;day) • Trending 20 times • Very active development • Strong community engagement
+**Why it's a gem**: High growth velocity (+82 stars&#x2F;day) • Trending 20 times • Strong community engagement
 
 **Best for**: 
 
@@ -627,5 +627,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-21T21:01:22.574Z*  
+*Generated: 2026-12-22T21:01:14.065Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

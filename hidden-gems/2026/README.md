@@ -7,7 +7,7 @@
 ## 2026
 
 **Period**: 2026-01-01 to 2026-12-31  
-**Gems Found**: 1165
+**Gems Found**: 1166
 
 ---
 
@@ -19,7 +19,7 @@
 |---|---|
 | ⭐ **Stars** | 1,257 |
 | 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 99/100 |
+| 🏆 **Gem Score** | 98/100 |
 | 📈 **Trending Days** | 9 |
 | 📅 **First Seen** | Oct 25, 2026 |
 
@@ -33,17 +33,17 @@
 
 ### 2. [HuskerMinion&#x2F;techo5](../../repos/HuskerMinion/techo5.md)
 
-**Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A&#x2F;B over-the-air updates.**
+**Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A&#x2F;B updates.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1,671 |
+| ⭐ **Stars** | 1,897 |
 | 💻 **Language** | Go |
 | 🏆 **Gem Score** | 98/100 |
-| 📈 **Trending Days** | 5 |
+| 📈 **Trending Days** | 6 |
 | 📅 **First Seen** | Nov 15, 2026 |
 
-**Why it's a gem**: High growth velocity (+85 stars&#x2F;day) • Trending 5 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+130 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -77,13 +77,13 @@
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,769 |
+| ⭐ **Stars** | 2,888 |
 | 💻 **Language** | C |
 | 🏆 **Gem Score** | 97/100 |
-| 📈 **Trending Days** | 10 |
+| 📈 **Trending Days** | 11 |
 | 📅 **First Seen** | Dec 4, 2026 |
 
-**Why it's a gem**: High growth velocity (+74 stars&#x2F;day) • Trending 10 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+78 stars&#x2F;day) • Trending 11 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -151,7 +151,27 @@
 
 ---
 
-### 8. [zzet&#x2F;gortex](../../repos/zzet/gortex.md)
+### 8. [rushiranpise&#x2F;Shizuku-Next](../../repos/rushiranpise/Shizuku-Next.md)
+
+**A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,165 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 96/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Dec 8, 2026 |
+
+**Why it's a gem**: High growth velocity (+127 stars&#x2F;day) • Trending 5 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/rushiranpise/Shizuku-Next.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rushiranpise&#x2F;Shizuku-Next)
+
+---
+
+### 9. [zzet&#x2F;gortex](../../repos/zzet/gortex.md)
 
 **Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.**
 
@@ -171,7 +191,7 @@
 
 ---
 
-### 9. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
+### 10. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
 
 **An an app that installs Sidestore on iOS 27, fully on-device **
 
@@ -191,19 +211,19 @@
 
 ---
 
-### 10. [incoai&#x2F;splash](../../repos/incoai/splash.md)
+### 11. [incoai&#x2F;splash](../../repos/incoai/splash.md)
 
 **A local inference engine for Apple silicon, built around the model.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4,678 |
+| ⭐ **Stars** | 4,753 |
 | 💻 **Language** | C++ |
 | 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 22 |
+| 📈 **Trending Days** | 23 |
 | 📅 **First Seen** | Nov 18, 2026 |
 
-**Why it's a gem**: High growth velocity (+71 stars&#x2F;day) • Trending 22 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+71 stars&#x2F;day) • Trending 23 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
@@ -211,7 +231,7 @@
 
 ---
 
-### 11. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
+### 12. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
 
 **A free Windows-compatible Operating System**
 
@@ -231,7 +251,7 @@
 
 ---
 
-### 12. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
+### 13. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
 
 **Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.**
 
@@ -248,26 +268,6 @@
 **Best for**: 
 
 [View Passport](../../repos/sudiptacmd/homedroid.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;sudiptacmd&#x2F;homedroid)
-
----
-
-### 13. [ardia-browser&#x2F;ardia](../../repos/ardia-browser/ardia.md)
-
-**Free, open-source Chromium browser with Arc&#39;s sidebar, Dia&#39;s polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,320 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Dec 16, 2026 |
-
-**Why it's a gem**: High growth velocity (+170 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/ardia-browser/ardia.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ardia-browser&#x2F;ardia)
 
 ---
 
@@ -371,7 +371,27 @@
 
 ---
 
-### 19. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
+### 19. [ardia-browser&#x2F;ardia](../../repos/ardia-browser/ardia.md)
+
+**Free, open-source Chromium browser with Arc&#39;s sidebar, Dia&#39;s polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 5,604 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 94/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Dec 16, 2026 |
+
+**Why it's a gem**: High growth velocity (+188 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/ardia-browser/ardia.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ardia-browser&#x2F;ardia)
+
+---
+
+### 20. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
 
 **Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
 
@@ -391,7 +411,7 @@
 
 ---
 
-### 20. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
+### 21. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
 
 **The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0&#x2F;query. Public beta.**
 
@@ -408,26 +428,6 @@
 **Best for**: 
 
 [View Passport](../../repos/KnockOutEZ/wigolo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;KnockOutEZ&#x2F;wigolo)
-
----
-
-### 21. [Jakubantalik&#x2F;transitions.dev](../../repos/Jakubantalik/transitions.dev.md)
-
-**UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 7,117 |
-| 💻 **Language** | HTML |
-| 🏆 **Gem Score** | 93/100 |
-| 📈 **Trending Days** | 19 |
-| 📅 **First Seen** | Aug 11, 2026 |
-
-**Why it's a gem**: High growth velocity (+84 stars&#x2F;day) • Trending 19 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/Jakubantalik/transitions.dev.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Jakubantalik&#x2F;transitions.dev)
 
 ---
 
@@ -491,23 +491,23 @@
 
 ---
 
-### 25. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
+### 25. [Jakubantalik&#x2F;transitions.dev](../../repos/Jakubantalik/transitions.dev.md)
 
-**A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X&#x2F;Twitter account.**
+**UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 6,964 |
-| 💻 **Language** | Go |
+| ⭐ **Stars** | 7,392 |
+| 💻 **Language** | HTML |
 | 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 8 |
-| 📅 **First Seen** | Aug 19, 2026 |
+| 📈 **Trending Days** | 20 |
+| 📅 **First Seen** | Aug 11, 2026 |
 
-**Why it's a gem**: High growth velocity (+106 stars&#x2F;day) • Trending 8 times • Very active development • Strong community engagement
+**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 20 times • Very active development • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/Gaurav-Gosain/tuios.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gaurav-Gosain&#x2F;tuios)
+[View Passport](../../repos/Jakubantalik/transitions.dev.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Jakubantalik&#x2F;transitions.dev)
 
 ---
 
@@ -563,7 +563,7 @@
 | 📈 **Trending Days** | 20 |
 | 📅 **First Seen** | Oct 16, 2026 |
 
-**Why it's a gem**: High growth velocity (+82 stars&#x2F;day) • Trending 20 times • Very active development • Strong community engagement
+**Why it's a gem**: High growth velocity (+82 stars&#x2F;day) • Trending 20 times • Strong community engagement
 
 **Best for**: 
 
@@ -631,47 +631,7 @@
 
 ---
 
-### 32. [datazip-inc&#x2F;olake-go](../../repos/datazip-inc/olake-go.md)
-
-**OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc&#x2F;olake. Table maintenance lives in datazip-inc&#x2F;olake-fusion.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,575 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Nov 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 14 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/datazip-inc/olake-go.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;datazip-inc&#x2F;olake-go)
-
----
-
-### 33. [rushiranpise&#x2F;Shizuku-Next](../../repos/rushiranpise/Shizuku-Next.md)
-
-**A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,002 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Dec 8, 2026 |
-
-**Why it's a gem**: High growth velocity (+145 stars&#x2F;day) • Trending 4 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/rushiranpise/Shizuku-Next.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rushiranpise&#x2F;Shizuku-Next)
-
----
-
-### 34. [HelixDB&#x2F;helix-foundry](../../repos/HelixDB/helix-foundry.md)
+### 32. [HelixDB&#x2F;helix-foundry](../../repos/HelixDB/helix-foundry.md)
 
 **Connect your company&#39;s data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.**
 
@@ -691,7 +651,27 @@
 
 ---
 
-### 35. [bookorbit&#x2F;bookorbit](../../repos/bookorbit/bookorbit.md)
+### 33. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
+
+**A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X&#x2F;Twitter account.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 6,964 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 91/100 |
+| 📈 **Trending Days** | 8 |
+| 📅 **First Seen** | Aug 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+106 stars&#x2F;day) • Trending 8 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/Gaurav-Gosain/tuios.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gaurav-Gosain&#x2F;tuios)
+
+---
+
+### 34. [bookorbit&#x2F;bookorbit](../../repos/bookorbit/bookorbit.md)
 
 **BookOrbit: Your Reading Space**
 
@@ -711,27 +691,7 @@
 
 ---
 
-### 36. [shy3130&#x2F;tick-stock-panel](../../repos/shy3130/tick-stock-panel.md)
-
-**TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 9,232 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 91/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Aug 23, 2026 |
-
-**Why it's a gem**: High growth velocity (+86 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/shy3130/tick-stock-panel.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;shy3130&#x2F;tick-stock-panel)
-
----
-
-### 37. [harry0703&#x2F;MangoDisk](../../repos/harry0703/MangoDisk.md)
+### 35. [harry0703&#x2F;MangoDisk](../../repos/harry0703/MangoDisk.md)
 
 **Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.**
 
@@ -751,7 +711,27 @@
 
 ---
 
-### 38. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
+### 36. [Christ9038&#x2F;Ydisks-Xianyu-Helper](../../repos/Christ9038/Ydisks-Xianyu-Helper.md)
+
+**闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,918 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 91/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Oct 14, 2026 |
+
+**Why it's a gem**: High growth velocity (+38 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/Christ9038/Ydisks-Xianyu-Helper.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Christ9038&#x2F;Ydisks-Xianyu-Helper)
+
+---
+
+### 37. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
 
 **Object-storage native graph database with branching and typed ontology**
 
@@ -771,7 +751,7 @@
 
 ---
 
-### 39. [NVIDIA&#x2F;SkillEvaluator](../../repos/NVIDIA/SkillEvaluator.md)
+### 38. [NVIDIA&#x2F;SkillEvaluator](../../repos/NVIDIA/SkillEvaluator.md)
 
 **Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.**
 
@@ -791,7 +771,7 @@
 
 ---
 
-### 40. [ravindu644&#x2F;Droidspaces-OSS](../../repos/ravindu644/Droidspaces-OSS.md)
+### 39. [ravindu644&#x2F;Droidspaces-OSS](../../repos/ravindu644/Droidspaces-OSS.md)
 
 **A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty**
 
@@ -808,6 +788,26 @@
 **Best for**: 
 
 [View Passport](../../repos/ravindu644/Droidspaces-OSS.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ravindu644&#x2F;Droidspaces-OSS)
+
+---
+
+### 40. [datazip-inc&#x2F;olake-go](../../repos/datazip-inc/olake-go.md)
+
+**OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc&#x2F;olake. Table maintenance lives in datazip-inc&#x2F;olake-fusion.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,575 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 91/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Nov 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 14 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/datazip-inc/olake-go.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;datazip-inc&#x2F;olake-go)
 
 ---
 
@@ -851,7 +851,47 @@
 
 ---
 
-### 43. [guohuiyuan&#x2F;go-music-dl](../../repos/guohuiyuan/go-music-dl.md)
+### 43. [shadijhade&#x2F;glint](../../repos/shadijhade/glint.md)
+
+**A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 535 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 91/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Dec 20, 2026 |
+
+**Why it's a gem**: High growth velocity (+87 stars&#x2F;day) • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/shadijhade/glint.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;shadijhade&#x2F;glint)
+
+---
+
+### 44. [shy3130&#x2F;tick-stock-panel](../../repos/shy3130/tick-stock-panel.md)
+
+**TSP自托管、零运维的 A 股「自建策略 + 监控 + 回测」量化工作台引擎 | LLM能力驱使策略定制+个股分析+复盘 | 自由接入第三方数据源与个性化扩展数据 | 能力插件化可自由扩展开发**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 9,232 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 90/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Aug 23, 2026 |
+
+**Why it's a gem**: High growth velocity (+86 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/shy3130/tick-stock-panel.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;shy3130&#x2F;tick-stock-panel)
+
+---
+
+### 45. [guohuiyuan&#x2F;go-music-dl](../../repos/guohuiyuan/go-music-dl.md)
 
 **一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443**
 
@@ -871,27 +911,7 @@
 
 ---
 
-### 44. [Bennettxai&#x2F;FounderOS](../../repos/Bennettxai/FounderOS.md)
-
-**An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,082 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 10 |
-| 📅 **First Seen** | Oct 12, 2026 |
-
-**Why it's a gem**: Trending 10 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/Bennettxai/FounderOS.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Bennettxai&#x2F;FounderOS)
-
----
-
-### 45. [beenuar&#x2F;AiSOC](../../repos/beenuar/AiSOC.md)
+### 46. [beenuar&#x2F;AiSOC](../../repos/beenuar/AiSOC.md)
 
 **Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&amp;CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.**
 
@@ -911,7 +931,7 @@
 
 ---
 
-### 46. [realidkroo&#x2F;Mochy-Music](../../repos/realidkroo/Mochy-Music.md)
+### 47. [realidkroo&#x2F;Mochy-Music](../../repos/realidkroo/Mochy-Music.md)
 
 **A modern, cool, sleek music player. made with &lt;3**
 
@@ -931,7 +951,7 @@
 
 ---
 
-### 47. [pookjw&#x2F;HermesEnabler](../../repos/pookjw/HermesEnabler.md)
+### 48. [pookjw&#x2F;HermesEnabler](../../repos/pookjw/HermesEnabler.md)
 
 **Enable Hermès Watch Faces on any Apple Watch devices**
 
@@ -951,7 +971,7 @@
 
 ---
 
-### 48. [FlashML-org&#x2F;FreeVideo](../../repos/FlashML-org/FreeVideo.md)
+### 49. [FlashML-org&#x2F;FreeVideo](../../repos/FlashML-org/FreeVideo.md)
 
 **Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.**
 
@@ -968,26 +988,6 @@
 **Best for**: 
 
 [View Passport](../../repos/FlashML-org/FreeVideo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;FlashML-org&#x2F;FreeVideo)
-
----
-
-### 49. [phone-harness&#x2F;phone-harness](../../repos/phone-harness/phone-harness.md)
-
-**let your agent control your phone**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 6,694 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Nov 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+111 stars&#x2F;day) • Trending 14 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/phone-harness/phone-harness.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;phone-harness&#x2F;phone-harness)
 
 ---
 
@@ -1027,5 +1027,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-21T21:01:22.463Z*  
+*Generated: 2026-12-22T21:01:14.062Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

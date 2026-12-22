@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 393
+- **Total Repositories**: 395
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-21
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 190,964 | 2026-08-01 | 33 |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,016 | 2026-08-01 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,613 | 2026-08-03 | 6 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 39,843 | 2026-08-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [github/github-mcp-server](../repos/github/github-mcp-server.md) | ⭐ 35,453 | 2026-08-05 | 11 |
+| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | ⭐ 47,958 | 2026-08-07 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [getarcaneapp/arcane](../repos/getarcaneapp/arcane.md) | ⭐ 11,190 | 2026-08-06 | 24 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 59,938 | 2026-08-20 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,483 | 2026-08-11 | 13 |
+| [juanfont/headscale](../repos/juanfont/headscale.md) | ⭐ 47,204 | 2026-08-29 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,795 | 2026-08-22 | 9 |
+| [crowdsecurity/crowdsec](../repos/crowdsecurity/crowdsec.md) | ⭐ 16,257 | 2026-09-03 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Christ9038/Ydisks-Xianyu-Helper](../repos/Christ9038/Ydisks-Xianyu-Helper.md) | ⭐ 2,864 | 2026-10-14 | 6 |
+| [Christ9038/Ydisks-Xianyu-Helper](../repos/Christ9038/Ydisks-Xianyu-Helper.md) | ⭐ 2,918 | 2026-10-14 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [benbjohnson/litestream](../repos/benbjohnson/litestream.md) | ⭐ 14,834 | 2026-10-26 | 2 |
+| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 1,897 | 2026-11-15 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-gemini/gemini-api-cli](../repos/google-gemini/gemini-api-cli.md) | ⭐ 5,581 | 2026-11-07 | 3 |
+| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 49,697 | 2026-12-11 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HuskerMinion/techo5](../repos/HuskerMinion/techo5.md) | ⭐ 1,671 | 2026-11-15 | 5 |
+| [aoci-spec/aoci-code](../repos/aoci-spec/aoci-code.md) | ⭐ 3,398 | 2026-12-22 | 1 |
 
 
 ---
@@ -104,8 +104,8 @@
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
 | [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 60,164 | 2026-08-01 | 47 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 59,070 | 2026-08-20 | 27 |
-| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 53,783 | 2026-08-01 | 26 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 59,938 | 2026-08-20 | 28 |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,016 | 2026-08-01 | 27 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,795 | 2026-08-22 | 9 |
 | [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) | ⭐ 51,305 | 2026-08-04 | 3 |
 
@@ -120,11 +120,11 @@
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 37 | ⭐ 36,564 | 2026-08-06 | 2026-12-19 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 33 | ⭐ 41,212 | 2026-08-01 | 2026-12-19 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 33 | ⭐ 190,964 | 2026-08-01 | 2026-12-21 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 32 | ⭐ 39,843 | 2026-08-01 | 2026-12-22 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 32 | ⭐ 29,582 | 2026-08-04 | 2026-12-11 |
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 31 | ⭐ 39,686 | 2026-08-01 | 2026-12-18 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 27 | ⭐ 59,070 | 2026-08-20 | 2026-12-09 |
-| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 26 | ⭐ 53,783 | 2026-08-01 | 2026-12-19 |
-| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | 26 | ⭐ 47,731 | 2026-08-07 | 2026-12-18 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 28 | ⭐ 59,938 | 2026-08-20 | 2026-12-22 |
+| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 27 | ⭐ 54,016 | 2026-08-01 | 2026-12-22 |
+| [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | 27 | ⭐ 47,958 | 2026-08-07 | 2026-12-22 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.832Z*
+*Last updated: 2026-12-22T21:01:06.656Z*

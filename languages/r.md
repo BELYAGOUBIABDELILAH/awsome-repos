@@ -16,16 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,934 | 2026-08-04 | 46 |
+| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | 2026-09-08 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sparklyr/sparklyr](../repos/sparklyr/sparklyr.md) | ⭐ 972 | 2026-12-19 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [r-hub/cransays](../repos/r-hub/cransays.md) | ⭐ 84 | 2026-12-21 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | 2026-12-21 | 1 |
+| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | 2026-12-21 | 2 |
 
 
 ---
@@ -67,7 +61,7 @@
 | [jokergoo/ComplexHeatmap](../repos/jokergoo/ComplexHeatmap.md) | ⭐ 1,554 | 2026-09-01 | 1 |
 | [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 37 |
 | [tidyverse/tidyr](../repos/tidyverse/tidyr.md) | ⭐ 1,446 | 2026-11-06 | 2 |
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | 2026-12-21 | 1 |
+| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | 2026-12-21 | 2 |
 | [rstudio/renv](../repos/rstudio/renv.md) | ⭐ 1,166 | 2026-08-06 | 2 |
 | [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | 2026-11-06 | 1 |
 | [allisonhorst/palmerpenguins](../repos/allisonhorst/palmerpenguins.md) | ⭐ 1,020 | 2026-10-06 | 3 |
@@ -139,4 +133,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.879Z*
+*Last updated: 2026-12-22T21:01:06.704Z*

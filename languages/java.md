@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 264
+- **Total Repositories**: 265
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-14
+- **Last Updated**: 2026-12-22
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MojoLauncher/MojoLauncher](../repos/MojoLauncher/MojoLauncher.md) | ⭐ 1,149 | 2026-08-02 | 14 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,658 | 2026-08-02 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [comet-ml/opik](../repos/comet-ml/opik.md) | ⭐ 23,687 | 2026-08-03 | 4 |
+| [opendataloader-project/opendataloader-pdf](../repos/opendataloader-project/opendataloader-pdf.md) | ⭐ 30,750 | 2026-08-03 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opendataloader-project/opendataloader-pdf](../repos/opendataloader-project/opendataloader-pdf.md) | ⭐ 30,740 | 2026-08-03 | 20 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,744 | 2026-08-03 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,432 | 2026-08-04 | 31 |
+| [iflytek/skillhub](../repos/iflytek/skillhub.md) | ⭐ 5,606 | 2026-08-04 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,775 | 2026-08-04 | 32 |
+| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 44,049 | 2026-08-05 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [eddyizm/tempus](../repos/eddyizm/tempus.md) | ⭐ 1,500 | 2026-08-17 | 3 |
+| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | ⭐ 6,716 | 2026-08-05 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/Sui](../repos/RikkaApps/Sui.md) | ⭐ 4,509 | 2026-09-13 | 5 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,368 | 2026-08-05 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AbdurazaaqMohammed/MP-Manager](../repos/AbdurazaaqMohammed/MP-Manager.md) | ⭐ 1,103 | 2026-09-27 | 25 |
+| [apache/kafka](../repos/apache/kafka.md) | ⭐ 34,554 | 2026-08-12 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TelegramMessenger/Telegram-Android](../repos/TelegramMessenger/Telegram-Android.md) | ⭐ 30,767 | 2026-11-16 | 5 |
+| [Suwayomi/Suwayomi-Server](../repos/Suwayomi/Suwayomi-Server.md) | ⭐ 8,234 | 2026-09-08 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yashoncode/meetube](../repos/yashoncode/meetube.md) | ⭐ 740 | 2026-12-18 | 3 |
+| [niedev/RTranslator](../repos/niedev/RTranslator.md) | ⭐ 10,837 | 2026-09-20 | 6 |
 
 
 ---
@@ -88,9 +88,9 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,053 | 2026-08-03 | 37 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,744 | 2026-08-03 | 38 |
 | [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,014 | 2026-08-04 | 32 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,625 | 2026-08-02 | 35 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,658 | 2026-08-02 | 36 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,617 | 2026-08-04 | 19 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
@@ -100,7 +100,7 @@
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
 | [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,841 | 2026-08-07 | 17 |
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
-| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 43,968 | 2026-08-05 | 24 |
+| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 44,049 | 2026-08-05 | 25 |
 | [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,394 | 2026-08-02 | 18 |
 | [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,963 | 2026-08-06 | 20 |
 | [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,749 | 2026-08-22 | 9 |
@@ -117,10 +117,10 @@
 |------------|---------------|-------|------------|-----------|
 | [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 46 | ⭐ 9,694 | 2026-08-05 | 2026-12-03 |
 | [kestra-io/kestra](../repos/kestra-io/kestra.md) | 42 | ⭐ 30,536 | 2026-08-04 | 2026-12-16 |
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 37 | ⭐ 103,053 | 2026-08-03 | 2026-12-14 |
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 36 | ⭐ 12,351 | 2026-08-05 | 2026-12-16 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 35 | ⭐ 79,625 | 2026-08-02 | 2026-12-20 |
-| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 35 | ⭐ 6,693 | 2026-08-05 | 2026-12-18 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 38 | ⭐ 103,744 | 2026-08-03 | 2026-12-22 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 37 | ⭐ 12,368 | 2026-08-05 | 2026-12-22 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 36 | ⭐ 79,658 | 2026-08-02 | 2026-12-22 |
+| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 36 | ⭐ 6,716 | 2026-08-05 | 2026-12-22 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 33 | ⭐ 4,640 | 2026-08-01 | 2026-12-19 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 32 | ⭐ 52,775 | 2026-08-04 | 2026-12-21 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.842Z*
+*Last updated: 2026-12-22T21:01:06.666Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 159,871 |
-| **Forks** | 🍴 16,825 |
-| **Trending Days** | 3 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 167,156 |
+| **Forks** | 🍴 17,491 |
+| **Trending Days** | 4 |
+| **Peak Rank** | #14 |
 
 | **First Seen** | Dec 4, 2026 |
-| **Last Seen** | Dec 6, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 22, 2026** — Rank #14 (+415 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Peak Rank**: #14
+- **Trending Days**: 4
 - **Longest Streak**: 3 days
 
 ---
@@ -70,9 +71,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 159,871+ stars, strong contributor base |
+| **Community** | Very Active | 167,156+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 60&#x2F;100
-- **Historical Rank**: No ranking data
+- **Trending Score**: 65&#x2F;100
+- **Historical Rank**: Peak: #14
 
 
 ---
 
-*Last updated: 2026-12-21T21:01:21.815Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-22T21:01:13.441Z*  
+*Data from 4 trending reports*

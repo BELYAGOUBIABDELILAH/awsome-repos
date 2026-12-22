@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 80,166 |
-| **Forks** | 🍴 7,379 |
-| **Trending Days** | 27 |
+| **Stars** | ⭐ 86,763 |
+| **Forks** | 🍴 7,731 |
+| **Trending Days** | 28 |
 | **Peak Rank** | #2 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 3, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -57,7 +57,7 @@
 ### Highlights
 
 - **Peak Rank**: #2
-- **Trending Days**: 27
+- **Trending Days**: 28
 - **Longest Streak**: 15 days
 
 ---
@@ -65,10 +65,10 @@
 ## Categories
 
 ### Topics
-[`agent-skills`](../../topics/agent-skills.md) [`artificial-intelligence`](../../topics/artificial-intelligence.md) [`automation`](../../topics/automation.md) [`bot`](../../topics/bot.md) [`command-line`](../../topics/command-line.md) [`data-science`](../../topics/data-science.md) [`dsh`](../../topics/dsh.md) [`dsh-plugin`](../../topics/dsh-plugin.md) [`golang`](../../topics/golang.md) [`instagram`](../../topics/instagram.md) [`llms`](../../topics/llms.md) [`nlp`](../../topics/nlp.md) [`osint`](../../topics/osint.md) [`polymarket`](../../topics/polymarket.md) [`python3`](../../topics/python3.md) [`reddit`](../../topics/reddit.md) [`terminal`](../../topics/terminal.md) [`tiktok`](../../topics/tiktok.md) [`twitter`](../../topics/twitter.md) [`youtube`](../../topics/youtube.md) 
+[`agent-skills`](../../topics/agent-skills.md) [`ai-agents`](../../topics/ai-agents.md) [`artificial-intelligence`](../../topics/artificial-intelligence.md) [`automation`](../../topics/automation.md) [`claude-code`](../../topics/claude-code.md) [`claude-code-plugin`](../../topics/claude-code-plugin.md) [`claude-code-skills`](../../topics/claude-code-skills.md) [`claude-skills`](../../topics/claude-skills.md) [`codex`](../../topics/codex.md) [`cursor`](../../topics/cursor.md) [`instagram`](../../topics/instagram.md) [`llms`](../../topics/llms.md) [`mcp-server`](../../topics/mcp-server.md) [`openclaw`](../../topics/openclaw.md) [`osint`](../../topics/osint.md) [`python3`](../../topics/python3.md) [`reddit`](../../topics/reddit.md) [`tiktok`](../../topics/tiktok.md) [`twitter`](../../topics/twitter.md) [`youtube`](../../topics/youtube.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Data Science` `DevOps &amp; CI&#x2F;CD` `Systems Programming` `Automation` 
+`Artificial Intelligence` `Large Language Models` `Backend Development` `DevOps &amp; CI&#x2F;CD` `Systems Programming` `Automation` 
 
 ---
 
@@ -82,7 +82,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:16.767Z*  
-*Data from 27 trending reports*
+*Last updated: 2026-12-22T21:01:09.068Z*  
+*Data from 28 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Zig |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 17,647 |
-| **Forks** | 🍴 963 |
-| **Trending Days** | 111 |
+| **Stars** | ⭐ 17,653 |
+| **Forks** | 🍴 964 |
+| **Trending Days** | 112 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 21, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 111
+- **Trending Days**: 112
 - **Longest Streak**: 29 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:17.117Z*  
-*Data from 111 trending reports*
+*Last updated: 2026-12-22T21:01:09.397Z*  
+*Data from 112 trending reports*

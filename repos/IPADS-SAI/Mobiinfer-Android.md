@@ -1,6 +1,6 @@
 # IPADS-SAI&#x2F;Mobiinfer-Android
 
-> MobiInfer runs 35B-A3B-class MoE models fully on-device on the Qualcomm Hexagon NPU, streaming experts from flash with prefetch scheduling and speculative speculation.
+> An on-device AI inference engine for Android, supporting large-scale MoE and multimodal models across NPU, GPU, and CPU backends, optimized for Qualcomm Hexagon NPUs.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;IPADS-SAI&#x2F;Mobiinfer-Android) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 747 |
-| **Forks** | 🍴 82 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 898 |
+| **Forks** | 🍴 97 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 21, 2026 |
-| **Last Seen** | Dec 21, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in C++ or similar-topics*
+*Similar: Check repositories in C++ or hexagon-npu*
 
 ---
 
@@ -47,18 +47,18 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
-- **Longest Streak**: 1 days
+- **Trending Days**: 2
+- **Longest Streak**: 2 days
 
 ---
 
 ## Categories
 
 ### Topics
-
+[`hexagon-npu`](../../topics/hexagon-npu.md) [`local-llm`](../../topics/local-llm.md) [`snapdragon`](../../topics/snapdragon.md) 
 
 ### Curated Categories
-`General` 
+`Large Language Models` `Systems Programming` 
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 40&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-21T21:01:22.184Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-22T21:01:13.782Z*  
+*Data from 2 trending reports*

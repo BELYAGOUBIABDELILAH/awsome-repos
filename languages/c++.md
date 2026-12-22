@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,383 | 2026-08-01 | 9 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 140,259 | 2026-08-01 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [doitsujin/dxvk](../repos/doitsujin/dxvk.md) | ⭐ 18,781 | 2026-08-03 | 8 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [leejet/stable-diffusion.cpp](../repos/leejet/stable-diffusion.cpp.md) | ⭐ 8,414 | 2026-08-10 | 11 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,025 | 2026-08-12 | 8 |
+| [google/googletest](../repos/google/googletest.md) | ⭐ 39,916 | 2026-08-04 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 11,537 | 2026-08-15 | 7 |
+| [ml-explore/mlx](../repos/ml-explore/mlx.md) | ⭐ 29,591 | 2026-08-06 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ClassicOldSong/Apollo](../repos/ClassicOldSong/Apollo.md) | ⭐ 12,131 | 2026-08-16 | 4 |
+| [google/perfetto](../repos/google/perfetto.md) | ⭐ 6,983 | 2026-08-07 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,992 | 2026-10-06 | 32 |
+| [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,044 | 2026-08-12 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 45,209 | 2026-11-15 | 4 |
+| [apache/arrow](../repos/apache/arrow.md) | ⭐ 17,469 | 2026-08-12 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [incoai/splash](../repos/incoai/splash.md) | ⭐ 4,678 | 2026-11-18 | 22 |
+| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 12,072 | 2026-08-15 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IPADS-SAI/Mobiinfer-Android](../repos/IPADS-SAI/Mobiinfer-Android.md) | ⭐ 747 | 2026-12-21 | 1 |
+| [NVIDIA/cutlass](../repos/NVIDIA/cutlass.md) | ⭐ 10,866 | 2026-08-25 | 15 |
 
 
 ---
@@ -89,18 +89,18 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,267 | 2026-07-30 | 35 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 138,411 | 2026-08-01 | 44 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 140,259 | 2026-08-01 | 45 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 127,170 | 2026-08-04 | 9 |
 | [electron/electron](../repos/electron/electron.md) | ⭐ 124,435 | 2026-08-01 | 10 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | 2026-08-01 | 15 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
-| [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,025 | 2026-08-12 | 8 |
+| [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,044 | 2026-08-12 | 9 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,244 | 2026-08-01 | 28 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,992 | 2026-10-06 | 32 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,596 | 2026-08-03 | 20 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,507 | 2026-08-02 | 12 |
@@ -118,13 +118,13 @@
 | [espressif/esp-dl](../repos/espressif/esp-dl.md) | 56 | ⭐ 1,250 | 2026-08-01 | 2026-12-03 |
 | [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | 54 | ⭐ 2,472 | 2026-08-04 | 2026-12-07 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 44 | ⭐ 138,411 | 2026-08-01 | 2026-12-09 |
+| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 45 | ⭐ 140,259 | 2026-08-01 | 2026-12-22 |
+| [google/googletest](../repos/google/googletest.md) | 36 | ⭐ 39,916 | 2026-08-04 | 2026-12-22 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 35 | ⭐ 200,267 | 2026-07-30 | 2026-12-19 |
-| [google/googletest](../repos/google/googletest.md) | 35 | ⭐ 39,886 | 2026-08-04 | 2026-12-16 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 32 | ⭐ 63,992 | 2026-10-06 | 2026-12-21 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 28 | ⭐ 72,244 | 2026-08-01 | 2026-12-18 |
+| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 29 | ⭐ 72,259 | 2026-08-01 | 2026-12-22 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.804Z*
+*Last updated: 2026-12-22T21:01:06.629Z*

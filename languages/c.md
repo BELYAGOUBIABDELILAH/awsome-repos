@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 265
+- **Total Repositories**: 268
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-16
 
@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 81,389 | 2026-08-02 | 24 |
+| [HandBrake/HandBrake](../repos/HandBrake/HandBrake.md) | ⭐ 25,496 | 2026-08-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [betaflight/betaflight](../repos/betaflight/betaflight.md) | ⭐ 11,933 | 2026-08-05 | 7 |
+| [darktable-org/darktable](../repos/darktable-org/darktable.md) | ⭐ 13,753 | 2026-08-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [veracrypt/VeraCrypt](../repos/veracrypt/VeraCrypt.md) | ⭐ 12,419 | 2026-08-09 | 7 |
+| [microsoft/mimalloc](../repos/microsoft/mimalloc.md) | ⭐ 13,654 | 2026-08-04 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [duixcom/Duix-Avatar](../repos/duixcom/Duix-Avatar.md) | ⭐ 16,871 | 2026-08-15 | 14 |
+| [git/git](../repos/git/git.md) | ⭐ 64,907 | 2026-08-05 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aircrack-ng/aircrack-ng](../repos/aircrack-ng/aircrack-ng.md) | ⭐ 8,098 | 2026-11-17 | 2 |
+| [wolfSSL/wolfssl](../repos/wolfSSL/wolfssl.md) | ⭐ 3,026 | 2026-08-07 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ESPARGOS/esp-sdr](../repos/ESPARGOS/esp-sdr.md) | ⭐ 1,832 | 2026-11-28 | 8 |
+| [veracrypt/VeraCrypt](../repos/veracrypt/VeraCrypt.md) | ⭐ 12,435 | 2026-08-09 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,769 | 2026-12-04 | 10 |
+| [openwrt/openwrt](../repos/openwrt/openwrt.md) | ⭐ 29,823 | 2026-08-09 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [antirez/ds4](../repos/antirez/ds4.md) | ⭐ 25,185 | 2026-12-10 | 7 |
+| [V4bel/dirtyfrag](../repos/V4bel/dirtyfrag.md) | ⭐ 5,441 | 2026-10-19 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [onomondo/onomondo-uicc](../repos/onomondo/onomondo-uicc.md) | ⭐ 198 | 2026-12-21 | 1 |
+| [ESPARGOS/esp-sdr](../repos/ESPARGOS/esp-sdr.md) | ⭐ 1,910 | 2026-11-28 | 9 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,888 | 2026-12-04 | 11 |
 
 
 ---
@@ -49,13 +52,13 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [ESPARGOS/esp-sdr](../repos/ESPARGOS/esp-sdr.md) | ⭐ 1,832 | 2026-11-28 | ESP-SDR uses the undocumented raw I&#x2F;Q capture functionality of ESP32 family chips to turn them in... |
+| [ESPARGOS/esp-sdr](../repos/ESPARGOS/esp-sdr.md) | ⭐ 1,910 | 2026-11-28 | ESP-SDR uses the undocumented raw I&#x2F;Q capture functionality of ESP32 family chips to turn them in... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,200 | 2026-12-04 | Open source SDK to build Muse gadgets |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,769 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 2,888 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [OISF/suricata](../repos/OISF/suricata.md) | ⭐ 6,987 | 2026-12-05 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Securit... |
@@ -90,7 +93,7 @@
 | [ventoy/Ventoy](../repos/ventoy/Ventoy.md) | ⭐ 82,002 | 2026-08-24 | 8 |
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 81,389 | 2026-08-02 | 24 |
 | [redis/redis](../repos/redis/redis.md) | ⭐ 78,057 | 2026-08-04 | 15 |
-| [git/git](../repos/git/git.md) | ⭐ 64,639 | 2026-08-05 | 11 |
+| [git/git](../repos/git/git.md) | ⭐ 64,907 | 2026-08-05 | 12 |
 | [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,973 | 2026-09-01 | 34 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | ⭐ 50,178 | 2026-08-07 | 30 |
 | [php/php-src](../repos/php/php-src.md) | ⭐ 42,020 | 2026-08-01 | 35 |
@@ -104,7 +107,7 @@
 | [lizongying/my-tv](../repos/lizongying/my-tv.md) | ⭐ 31,960 | 2026-08-17 | 2 |
 | [coolsnowwolf/lede](../repos/coolsnowwolf/lede.md) | ⭐ 31,620 | 2026-08-16 | 5 |
 | [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) | ⭐ 30,405 | 2026-08-02 | 17 |
-| [openwrt/openwrt](../repos/openwrt/openwrt.md) | ⭐ 29,726 | 2026-08-09 | 18 |
+| [openwrt/openwrt](../repos/openwrt/openwrt.md) | ⭐ 29,823 | 2026-08-09 | 19 |
 
 ---
 
@@ -230,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.797Z*
+*Last updated: 2026-12-22T21:01:06.621Z*

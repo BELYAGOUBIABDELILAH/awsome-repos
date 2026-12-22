@@ -16,16 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,421 | 2026-08-01 | 119 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,424 | 2026-08-01 | 120 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvdla/hw](../repos/nvdla/hw.md) | ⭐ 2,231 | 2026-09-25 | 2 |
+| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 863 | 2026-08-01 | 84 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,808 | 2026-12-04 | 15 |
+| [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | ⭐ 665 | 2026-08-03 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FeSens/openTPU](../repos/FeSens/openTPU.md) | ⭐ 1,104 | 2026-12-20 | 2 |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,814 | 2026-12-04 | 16 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [FeSens/openTPU](../repos/FeSens/openTPU.md) | ⭐ 1,104 | 2026-12-20 | 3 |
 
 
 ---
@@ -34,7 +37,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,808 | 2026-12-04 | Icarus Verilog |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,814 | 2026-12-04 | Icarus Verilog |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [lsils/benchmarks](../repos/lsils/benchmarks.md) | ⭐ 280 | 2026-12-09 | EPFL logic synthesis benchmarks |
@@ -50,8 +53,8 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | ⭐ 4,399 | 2026-08-01 | 81 |
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,808 | 2026-12-04 | 15 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,421 | 2026-08-01 | 119 |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,814 | 2026-12-04 | 16 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,424 | 2026-08-01 | 120 |
 | [alexforencich/verilog-ethernet](../repos/alexforencich/verilog-ethernet.md) | ⭐ 3,133 | 2026-08-02 | 10 |
 | [corundum/corundum](../repos/corundum/corundum.md) | ⭐ 2,508 | 2026-08-07 | 8 |
 | [nvdla/hw](../repos/nvdla/hw.md) | ⭐ 2,231 | 2026-09-25 | 2 |
@@ -62,9 +65,9 @@
 | [chili-chips-ba/wireguard-fpga](../repos/chili-chips-ba/wireguard-fpga.md) | ⭐ 1,352 | 2026-08-09 | 1 |
 | [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | ⭐ 1,324 | 2026-08-01 | 85 |
 | [Digital-EDA/Digital-IDE](../repos/Digital-EDA/Digital-IDE.md) | ⭐ 1,180 | 2026-09-19 | 1 |
-| [FeSens/openTPU](../repos/FeSens/openTPU.md) | ⭐ 1,104 | 2026-12-20 | 2 |
-| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 858 | 2026-08-01 | 83 |
-| [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | ⭐ 661 | 2026-08-03 | 32 |
+| [FeSens/openTPU](../repos/FeSens/openTPU.md) | ⭐ 1,104 | 2026-12-20 | 3 |
+| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | ⭐ 863 | 2026-08-01 | 84 |
+| [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | ⭐ 665 | 2026-08-03 | 33 |
 | [sheldonucr/ucr-eecs168-lab](../repos/sheldonucr/ucr-eecs168-lab.md) | ⭐ 595 | 2026-10-01 | 11 |
 | [openecos-projects/icsprout55-pdk](../repos/openecos-projects/icsprout55-pdk.md) | ⭐ 392 | 2026-10-29 | 2 |
 | [MiSTle-Dev/NanoMig](../repos/MiSTle-Dev/NanoMig.md) | ⭐ 288 | 2026-09-28 | 7 |
@@ -76,15 +79,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 119 | ⭐ 3,421 | 2026-08-01 | 2026-12-21 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 120 | ⭐ 3,424 | 2026-08-01 | 2026-12-22 |
 | [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | 85 | ⭐ 1,324 | 2026-08-01 | 2026-12-18 |
-| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 83 | ⭐ 858 | 2026-08-01 | 2026-12-18 |
+| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 84 | ⭐ 863 | 2026-08-01 | 2026-12-22 |
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | 81 | ⭐ 4,399 | 2026-08-01 | 2026-12-10 |
 | [TinyTapeout/ttsky-verilog-template](../repos/TinyTapeout/ttsky-verilog-template.md) | 41 | ⭐ 74 | 2026-08-14 | 2026-12-08 |
 | [analogdevicesinc/hdl](../repos/analogdevicesinc/hdl.md) | 34 | ⭐ 2,014 | 2026-08-01 | 2026-09-12 |
-| [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | 32 | ⭐ 661 | 2026-08-03 | 2026-12-18 |
+| [The-OpenROAD-Project/OpenSTA](../repos/The-OpenROAD-Project/OpenSTA.md) | 33 | ⭐ 665 | 2026-08-03 | 2026-12-22 |
 | [OpenPOWERFoundation/a2o](../repos/OpenPOWERFoundation/a2o.md) | 16 | ⭐ 59 | 2026-08-12 | 2026-10-08 |
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | 15 | ⭐ 3,808 | 2026-12-04 | 2026-12-21 |
+| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | 16 | ⭐ 3,814 | 2026-12-04 | 2026-12-22 |
 | [sheldonucr/ucr-eecs168-lab](../repos/sheldonucr/ucr-eecs168-lab.md) | 11 | ⭐ 595 | 2026-10-01 | 2026-10-19 |
 
 ---
@@ -119,4 +122,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.903Z*
+*Last updated: 2026-12-22T21:01:06.729Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 209
+- **Total Repositories**: 210
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-06
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,409 | 2026-08-01 | 24 |
+| [nextcloud/android](../repos/nextcloud/android.md) | ⭐ 5,809 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AAswordman/Operit](../repos/AAswordman/Operit.md) | ⭐ 10,340 | 2026-08-03 | 13 |
+| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | ⭐ 3,898 | 2026-08-02 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,614 | 2026-08-05 | 8 |
+| [RetroMusicPlayer/RetroMusicPlayer](../repos/RetroMusicPlayer/RetroMusicPlayer.md) | ⭐ 5,451 | 2026-08-14 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xororz/local-dream](../repos/xororz/local-dream.md) | ⭐ 4,416 | 2026-08-07 | 6 |
+| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,621 | 2026-09-12 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [compose-miuix-ui/miuix](../repos/compose-miuix-ui/miuix.md) | ⭐ 2,082 | 2026-09-14 | 6 |
+| [compose-miuix-ui/miuix](../repos/compose-miuix-ui/miuix.md) | ⭐ 2,096 | 2026-09-14 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Mahmud0808/TeleDrive](../repos/Mahmud0808/TeleDrive.md) | ⭐ 1,257 | 2026-10-25 | 9 |
+| [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 7,968 | 2026-11-16 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realidkroo/Mochy-Music](../repos/realidkroo/Mochy-Music.md) | ⭐ 9,745 | 2026-10-28 | 19 |
+| [freestylefly/WeChatBridge](../repos/freestylefly/WeChatBridge.md) | ⭐ 2,964 | 2026-12-04 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,940 | 2026-12-04 | 3 |
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,165 | 2026-12-08 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [impin2rex/Laya](../repos/impin2rex/Laya.md) | ⭐ 308 | 2026-12-20 | 2 |
+| [impin2rex/Laya](../repos/impin2rex/Laya.md) | ⭐ 324 | 2026-12-20 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [udhaykumarbala/cleanyourtv-app](../repos/udhaykumarbala/cleanyourtv-app.md) | ⭐ 2,890 | 2026-12-21 | 1 |
+| [ModinMobileSTS/SlayTheAmethystModded](../repos/ModinMobileSTS/SlayTheAmethystModded.md) | ⭐ 610 | 2026-12-22 | 1 |
 
 
 ---
@@ -55,7 +55,7 @@
 | [NihilDigit/piko](../repos/NihilDigit/piko.md) | ⭐ 1,940 | 2026-12-04 | 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [freestylefly/WeChatBridge](../repos/freestylefly/WeChatBridge.md) | ⭐ 2,649 | 2026-12-04 | 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 |
+| [freestylefly/WeChatBridge](../repos/freestylefly/WeChatBridge.md) | ⭐ 2,964 | 2026-12-04 | 微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 3,302 | 2026-12-04 | Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcodin... |
@@ -76,7 +76,7 @@
 | [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 401 | 2026-12-07 | On-device, ComfyUI-style node graph for image&#x2F;video diffusion on Android. Run MiniMax H3 and WAN ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,002 | 2026-12-08 | A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods. |
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,165 | 2026-12-08 | A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Mangi-11/Eta](../repos/Mangi-11/Eta.md) | ⭐ 3,720 | 2026-12-08 | System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终... |
@@ -107,7 +107,7 @@
 | [JetBrains/compose-multiplatform](../repos/JetBrains/compose-multiplatform.md) | ⭐ 19,354 | 2026-08-12 | 4 |
 | [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 19,263 | 2026-08-17 | 10 |
 | [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,769 | 2026-08-02 | 15 |
-| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,600 | 2026-09-12 | 3 |
+| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,621 | 2026-09-12 | 4 |
 
 ---
 
@@ -119,7 +119,7 @@
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 30 | ⭐ 36,795 | 2026-08-08 | 2026-12-15 |
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 27 | ⭐ 67,242 | 2026-08-02 | 2026-12-06 |
-| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 25 | ⭐ 3,795 | 2026-08-02 | 2026-12-15 |
+| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 26 | ⭐ 3,898 | 2026-08-02 | 2026-12-22 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 24 | ⭐ 26,409 | 2026-08-01 | 2026-12-21 |
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 23 | ⭐ 3,291 | 2026-08-09 | 2026-12-16 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.851Z*
+*Last updated: 2026-12-22T21:01:06.675Z*

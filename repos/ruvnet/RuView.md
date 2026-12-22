@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | MIT |
-| **Stars** | ⭐ 107,289 |
-| **Forks** | 🍴 13,970 |
-| **Trending Days** | 27 |
+| **Stars** | ⭐ 109,574 |
+| **Forks** | 🍴 14,139 |
+| **Trending Days** | 28 |
 | **Peak Rank** | #8 |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Dec 13, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -51,7 +51,7 @@
 ### Highlights
 
 - **Peak Rank**: #8
-- **Trending Days**: 27
+- **Trending Days**: 28
 - **Longest Streak**: 4 days
 
 ---
@@ -74,9 +74,9 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 107,289+ stars, strong contributor base |
+| **Community** | Very Active | 109,574+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -95,5 +95,5 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:19.124Z*  
-*Data from 27 trending reports*
+*Last updated: 2026-12-22T21:01:10.910Z*  
+*Data from 28 trending reports*

@@ -1,6 +1,6 @@
 # wolfSSL&#x2F;wolfssl
 
-> The wolfSSL library is a small, fast, portable implementation of TLS&#x2F;SSL for embedded devices to the cloud.  wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.1 for the latest CVE fixes.
+> The wolfSSL library is a small, fast, portable implementation of TLS&#x2F;SSL for embedded devices to the cloud.  wolfSSL supports up to TLS 1.3 and DTLS 1.3! Update to wolfSSL 5.9.6 for the latest CVE fixes.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;wolfSSL&#x2F;wolfssl) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 3,016 |
-| **Forks** | 🍴 1,091 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 3,026 |
+| **Forks** | 🍴 1,078 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Dec 16, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 3,016+ stars, strong contributor base |
+| **Community** | Very Active | 3,026+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-21T21:01:18.967Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-22T21:01:10.756Z*  
+*Data from 3 trending reports*

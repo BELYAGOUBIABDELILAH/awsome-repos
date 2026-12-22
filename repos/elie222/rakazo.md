@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 9,012 |
-| **Forks** | 🍴 1,617 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 12,408 |
+| **Forks** | 🍴 2,219 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 17, 2026 |
-| **Last Seen** | Nov 17, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`ai-agents`](../../topics/ai-agents.md) [`chatgpt`](../../topics/chatgpt.md) [`docker`](../../topics/docker.md) [`electron`](../../topics/electron.md) [`expo`](../../topics/expo.md) [`grok`](../../topics/grok.md) [`llm`](../../topics/llm.md) [`self-hosted`](../../topics/self-hosted.md) [`typescript`](../../topics/typescript.md) 
+[`ai-agents`](../../topics/ai-agents.md) [`ai-assistant`](../../topics/ai-assistant.md) [`autonomous-agents`](../../topics/autonomous-agents.md) [`chatgpt`](../../topics/chatgpt.md) [`claude`](../../topics/claude.md) [`docker`](../../topics/docker.md) [`electron`](../../topics/electron.md) [`exact`](../../topics/exact.md) [`expo`](../../topics/expo.md) [`grok`](../../topics/grok.md) [`grok-bot`](../../topics/grok-bot.md) [`grok-bot-alternative`](../../topics/grok-bot-alternative.md) [`hermes-agent`](../../topics/hermes-agent.md) [`llm`](../../topics/llm.md) [`mcp`](../../topics/mcp.md) [`open-source`](../../topics/open-source.md) [`openclaw-alternative`](../../topics/openclaw-alternative.md) [`personal-assistant`](../../topics/personal-assistant.md) [`self-hosted`](../../topics/self-hosted.md) [`typescript`](../../topics/typescript.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Containers &amp; Orchestration` `Systems Programming` 
+`Artificial Intelligence` `Large Language Models` `Containers &amp; Orchestration` `Systems Programming` `Automation` `Robotics` 
 
 ---
 
@@ -69,10 +69,10 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:21.263Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-22T21:01:12.913Z*  
+*Data from 10 trending reports*

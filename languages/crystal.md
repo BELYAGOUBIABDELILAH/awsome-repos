@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 6
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-21
+- **Last Updated**: 2026-12-22
 
 ---
 
@@ -16,7 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,429 | 2026-08-01 | 71 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,434 | 2026-08-01 | 72 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,683 | 2026-08-06 | 19 |
 
 
 ---
@@ -34,9 +37,9 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,429 | 2026-08-01 | 71 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,434 | 2026-08-01 | 72 |
 | [amberframework/amber](../repos/amberframework/amber.md) | ⭐ 2,604 | 2026-10-19 | 2 |
-| [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,672 | 2026-08-06 | 18 |
+| [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,683 | 2026-08-06 | 19 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | ⭐ 1,030 | 2026-10-02 | 8 |
 | [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 131 | 2026-11-13 | 3 |
 | [shardbox/catalog](../repos/shardbox/catalog.md) | ⭐ 34 | 2026-12-19 | 1 |
@@ -47,8 +50,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | 71 | ⭐ 26,429 | 2026-08-01 | 2026-12-21 |
-| [owasp-noir/noir](../repos/owasp-noir/noir.md) | 18 | ⭐ 1,672 | 2026-08-06 | 2026-12-18 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | 72 | ⭐ 26,434 | 2026-08-01 | 2026-12-22 |
+| [owasp-noir/noir](../repos/owasp-noir/noir.md) | 19 | ⭐ 1,683 | 2026-08-06 | 2026-12-22 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | 8 | ⭐ 1,030 | 2026-10-02 | 2026-10-13 |
 | [iyilang/iyi](../repos/iyilang/iyi.md) | 3 | ⭐ 131 | 2026-11-13 | 2026-11-18 |
 | [amberframework/amber](../repos/amberframework/amber.md) | 2 | ⭐ 2,604 | 2026-10-19 | 2026-12-18 |
@@ -67,4 +70,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.817Z*
+*Last updated: 2026-12-22T21:01:06.642Z*

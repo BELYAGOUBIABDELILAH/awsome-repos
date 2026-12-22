@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 406
+- **Total Repositories**: 407
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jamiepine/voicebox](../repos/jamiepine/voicebox.md) | ⭐ 63,388 | 2026-08-02 | 13 |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 86,763 | 2026-08-01 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/agent-governance-toolkit](../repos/microsoft/agent-governance-toolkit.md) | ⭐ 6,818 | 2026-08-08 | 2 |
+| [K-Dense-AI/scientific-agent-skills](../repos/K-Dense-AI/scientific-agent-skills.md) | ⭐ 61,381 | 2026-08-03 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wilsonfreitas/awesome-quant](../repos/wilsonfreitas/awesome-quant.md) | ⭐ 31,598 | 2026-08-09 | 18 |
+| [usestrix/strix](../repos/usestrix/strix.md) | ⭐ 81,714 | 2026-08-04 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 41,615 | 2026-08-24 | 10 |
+| [google/skills](../repos/google/skills.md) | ⭐ 26,668 | 2026-08-07 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [p-e-w/heretic](../repos/p-e-w/heretic.md) | ⭐ 49,444 | 2026-08-29 | 26 |
+| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 42,338 | 2026-08-24 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Zie619/n8n-workflows](../repos/Zie619/n8n-workflows.md) | ⭐ 57,669 | 2026-09-07 | 4 |
+| [NVIDIA/TensorRT-LLM](../repos/NVIDIA/TensorRT-LLM.md) | ⭐ 15,341 | 2026-09-19 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [scenario-labs/skills](../repos/scenario-labs/skills.md) | ⭐ 5,595 | 2026-11-04 | 3 |
+| [MDX-Tom/gpt-instruct](../repos/MDX-Tom/gpt-instruct.md) | ⭐ 13,055 | 2026-10-07 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 14,490 | 2026-12-06 | 5 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 167,156 | 2026-12-04 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-research/harness2](../repos/google-research/harness2.md) | ⭐ 31,723 | 2026-12-11 | 5 |
+| [google-research/harness2](../repos/google-research/harness2.md) | ⭐ 32,269 | 2026-12-11 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GNM](../repos/google/GNM.md) | ⭐ 6,393 | 2026-12-19 | 3 |
+| [google/GNM](../repos/google/GNM.md) | ⭐ 8,112 | 2026-12-19 | 4 |
 
 
 ---
@@ -58,7 +58,7 @@
 | [CroqueMr/libreelec-CB1](../repos/CroqueMr/libreelec-CB1.md) | ⭐ 481 | 2026-11-26 | LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR&#x2F;HDR rendering and Blu-ray menus for Intel... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | An AI skill that provides design intelligence for building professional UI&#x2F;UX across multiple pla... |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 167,156 | 2026-12-04 | An AI skill that provides design intelligence for building professional UI&#x2F;UX across multiple pla... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [1c7/chinese-independent-developer](../repos/1c7/chinese-independent-developer.md) | ⭐ 62,503 | 2026-12-04 | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 |
@@ -99,8 +99,8 @@
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 193,049 | 2026-08-11 | 13 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 167,156 | 2026-12-04 | 4 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 163,291 | 2026-09-01 | 5 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 159,871 | 2026-12-04 | 3 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 159,487 | 2026-08-03 | 13 |
 | [github/spec-kit](../repos/github/spec-kit.md) | ⭐ 154,791 | 2026-08-14 | 28 |
 | [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 148,582 | 2026-08-04 | 13 |
@@ -116,9 +116,9 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [expo/skills](../repos/expo/skills.md) | 56 | ⭐ 4,355 | 2026-08-07 | 2026-12-08 |
+| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | 28 | ⭐ 86,763 | 2026-08-01 | 2026-12-22 |
 | [github/spec-kit](../repos/github/spec-kit.md) | 28 | ⭐ 154,791 | 2026-08-14 | 2026-12-09 |
 | [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | 28 | ⭐ 70,466 | 2026-08-15 | 2026-12-03 |
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | 27 | ⭐ 80,166 | 2026-08-01 | 2026-12-03 |
 | [github/copilot-cli](../repos/github/copilot-cli.md) | 26 | ⭐ 11,544 | 2026-08-04 | 2026-12-09 |
 | [p-e-w/heretic](../repos/p-e-w/heretic.md) | 26 | ⭐ 49,444 | 2026-08-29 | 2026-12-21 |
 | [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 23 | ⭐ 80,438 | 2026-08-03 | 2026-12-15 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.876Z*
+*Last updated: 2026-12-22T21:01:06.701Z*

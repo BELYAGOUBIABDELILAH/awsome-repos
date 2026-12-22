@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Crystal |
 | **License** | MIT |
-| **Stars** | ⭐ 1,672 |
-| **Forks** | 🍴 231 |
-| **Trending Days** | 18 |
+| **Stars** | ⭐ 1,683 |
+| **Forks** | 🍴 235 |
+| **Trending Days** | 19 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Dec 18, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 18
+- **Trending Days**: 19
 - **Longest Streak**: 3 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:18.910Z*  
-*Data from 18 trending reports*
+*Last updated: 2026-12-22T21:01:10.701Z*  
+*Data from 19 trending reports*

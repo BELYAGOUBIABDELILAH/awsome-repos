@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 59
+**Gems Found**: 49
 
 ---
 
@@ -39,7 +39,7 @@
 |---|---|
 | ⭐ **Stars** | 4,130 |
 | 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 82/100 |
+| 🏆 **Gem Score** | 81/100 |
 | 📈 **Trending Days** | 6 |
 | 📅 **First Seen** | Aug 5, 2026 |
 
@@ -99,7 +99,7 @@
 |---|---|
 | ⭐ **Stars** | 1,761 |
 | 💻 **Language** | Python |
-| 🏆 **Gem Score** | 76/100 |
+| 🏆 **Gem Score** | 75/100 |
 | 📈 **Trending Days** | 3 |
 | 📅 **First Seen** | Sep 21, 2026 |
 
@@ -111,47 +111,7 @@
 
 ---
 
-### 6. [cactus-compute&#x2F;needle](../../repos/cactus-compute/needle.md)
-
-**Automation foundation model for tiny devices: 2-bit, 8-29 MB, tool calls, structured extraction and embeddings on phones, wearables, smart homes, robots, cars and microcontrollers.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 12,523 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 73/100 |
-| 📈 **Trending Days** | 10 |
-| 📅 **First Seen** | Aug 11, 2026 |
-
-**Why it's a gem**: High growth velocity (+626 stars&#x2F;day) • Trending 10 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/cactus-compute/needle.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;cactus-compute&#x2F;needle)
-
----
-
-### 7. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
-
-**Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 8,403 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 70/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 27, 2026 |
-
-**Why it's a gem**: High growth velocity (+408 stars&#x2F;day) • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/mobile-next/mobile-mcp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;mobile-next&#x2F;mobile-mcp)
-
----
-
-### 8. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
+### 6. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
 
 **洛雪音乐源**
 
@@ -171,7 +131,7 @@
 
 ---
 
-### 9. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 7. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
 
 **Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
 
@@ -191,7 +151,7 @@
 
 ---
 
-### 10. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
+### 8. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
 
 **Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK.**
 
@@ -211,7 +171,27 @@
 
 ---
 
-### 11. [timhartmann7&#x2F;omnyssh](../../repos/timhartmann7/omnyssh.md)
+### 9. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
+
+**Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 8,403 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 69/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 27, 2026 |
+
+**Why it's a gem**: High growth velocity (+408 stars&#x2F;day) • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/mobile-next/mobile-mcp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;mobile-next&#x2F;mobile-mcp)
+
+---
+
+### 10. [timhartmann7&#x2F;omnyssh](../../repos/timhartmann7/omnyssh.md)
 
 **Fast, open-source SSH client and server manager for macOS, Windows and Linux. Desktop GUI and terminal TUI with a live metrics dashboard, tabbed terminal, SFTP file manager, port forwarding, one-click SSH keys and snippets. Built in Rust.**
 
@@ -231,7 +211,7 @@
 
 ---
 
-### 12. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
+### 11. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
 
 **An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
 
@@ -251,7 +231,7 @@
 
 ---
 
-### 13. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
+### 12. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
 
 **Achieve state of the art inference performance with modern accelerators on Kubernetes**
 
@@ -271,7 +251,7 @@
 
 ---
 
-### 14. [Arrow-air&#x2F;project-quiver](../../repos/Arrow-air/project-quiver.md)
+### 13. [Arrow-air&#x2F;project-quiver](../../repos/Arrow-air/project-quiver.md)
 
 **Project Quiver documentation, designs, and project artifacts.**
 
@@ -279,7 +259,7 @@
 |---|---|
 | ⭐ **Stars** | 501 |
 | 💻 **Language** | HTML |
-| 🏆 **Gem Score** | 66/100 |
+| 🏆 **Gem Score** | 65/100 |
 | 📈 **Trending Days** | 6 |
 | 📅 **First Seen** | Aug 15, 2026 |
 
@@ -291,7 +271,7 @@
 
 ---
 
-### 15. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
+### 14. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
 
 **Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python &amp; TypeScript - any model, any cloud.**
 
@@ -311,7 +291,7 @@
 
 ---
 
-### 16. [WinNative-Emu&#x2F;WinNative](../../repos/WinNative-Emu/WinNative.md)
+### 15. [WinNative-Emu&#x2F;WinNative](../../repos/WinNative-Emu/WinNative.md)
 
 **An Android app for playing Windows games from Steam, Epic Games, GOG, and more on your device.**
 
@@ -331,7 +311,7 @@
 
 ---
 
-### 17. [Themaister&#x2F;pyrowave](../../repos/Themaister/pyrowave.md)
+### 16. [Themaister&#x2F;pyrowave](../../repos/Themaister/pyrowave.md)
 
 **No description**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [thsnkhn&#x2F;harbor](../../repos/thsnkhn/harbor.md)
+### 17. [thsnkhn&#x2F;harbor](../../repos/thsnkhn/harbor.md)
 
 **Beautiful native macOS download manager for direct links, magnets, and torrents.**
 
@@ -371,27 +351,7 @@
 
 ---
 
-### 19. [Axorax&#x2F;awesome-free-apps](../../repos/Axorax/awesome-free-apps.md)
-
-**Curated list of the best free apps for PC and mobile**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 7,781 |
-| 💻 **Language** | JavaScript |
-| 🏆 **Gem Score** | 61/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Aug 3, 2026 |
-
-**Why it's a gem**: Trending 4 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/Axorax/awesome-free-apps.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Axorax&#x2F;awesome-free-apps)
-
----
-
-### 20. [0Chencc&#x2F;clawgod](../../repos/0Chencc/clawgod.md)
+### 18. [0Chencc&#x2F;clawgod](../../repos/0Chencc/clawgod.md)
 
 **ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update.**
 
@@ -411,6 +371,46 @@
 
 ---
 
+### 19. [eugr&#x2F;spark-vllm-docker](../../repos/eugr/spark-vllm-docker.md)
+
+**Docker configuration for running VLLM on dual DGX Sparks**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,316 |
+| 💻 **Language** | Shell |
+| 🏆 **Gem Score** | 57/100 |
+| 📈 **Trending Days** | 12 |
+| 📅 **First Seen** | Aug 2, 2026 |
+
+**Why it's a gem**: Trending 12 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/eugr/spark-vllm-docker.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;eugr&#x2F;spark-vllm-docker)
+
+---
+
+### 20. [zarazhangrui&#x2F;follow-builders](../../repos/zarazhangrui/follow-builders.md)
+
+**AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 6,793 |
+| 💻 **Language** | JavaScript |
+| 🏆 **Gem Score** | 57/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Aug 10, 2026 |
+
+**Why it's a gem**: High growth velocity (+36 stars&#x2F;day)
+
+**Best for**: 
+
+[View Passport](../../repos/zarazhangrui/follow-builders.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;zarazhangrui&#x2F;follow-builders)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-21T21:01:22.451Z*  
+*Generated: 2026-12-22T21:01:14.048Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

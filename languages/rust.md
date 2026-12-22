@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 269
+- **Total Repositories**: 271
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,19 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 129,232 | 2026-08-05 | 32 |
+| [wezterm/wezterm](../repos/wezterm/wezterm.md) | ⭐ 30,036 | 2026-08-02 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/maka](../repos/apache/maka.md) | ⭐ 6,113 | 2026-08-20 | 10 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 129,705 | 2026-08-05 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 5,320 | 2026-12-16 | 6 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 109,574 | 2026-08-09 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shadijhade/glint](../repos/shadijhade/glint.md) | ⭐ 483 | 2026-12-20 | 2 |
+| [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 97,571 | 2026-08-11 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [henjicc/say-it](../repos/henjicc/say-it.md) | ⭐ 550 | 2026-12-21 | 1 |
+| [Ray-lea/Argus](../repos/Ray-lea/Argus.md) | ⭐ 32,755 | 2026-12-12 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 5,604 | 2026-12-16 | 7 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [grapedjuice/ytm-rs](../repos/grapedjuice/ytm-rs.md) | ⭐ 6,068 | 2026-12-18 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [shadijhade/glint](../repos/shadijhade/glint.md) | ⭐ 535 | 2026-12-20 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [storytold/effectcraft](../repos/storytold/effectcraft.md) | ⭐ 10,091 | 2026-12-22 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [NVIDIA/hyperflare-inference](../repos/NVIDIA/hyperflare-inference.md) | ⭐ 1,069 | 2026-12-22 | 1 |
 
 
 ---
@@ -58,7 +73,7 @@
 | [horizon-rust/horizon](../repos/horizon-rust/horizon.md) | ⭐ 15,128 | 2026-12-12 | Minecraft 26.3 rewritten in Rust. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Ray-lea/Argus](../repos/Ray-lea/Argus.md) | ⭐ 19,699 | 2026-12-12 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
+| [Ray-lea/Argus](../repos/Ray-lea/Argus.md) | ⭐ 32,755 | 2026-12-12 | 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [danieldaeschle/rusty-teams](../repos/danieldaeschle/rusty-teams.md) | ⭐ 1,751 | 2026-12-15 | A fast, native Microsoft Teams chat client. |
@@ -74,11 +89,11 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [openai/codex](../repos/openai/codex.md) | ⭐ 138,651 | 2026-08-01 | 22 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 129,232 | 2026-08-05 | 32 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 129,705 | 2026-08-05 | 33 |
 | [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 109,574 | 2026-08-09 | 28 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 107,289 | 2026-08-09 | 27 |
-| [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 97,465 | 2026-08-11 | 11 |
+| [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 97,571 | 2026-08-11 | 12 |
 | [astral-sh/uv](../repos/astral-sh/uv.md) | ⭐ 92,198 | 2026-07-31 | 11 |
 | [storytold/photocraft](../repos/storytold/photocraft.md) | ⭐ 83,532 | 2026-12-07 | 1 |
 | [tauri-apps/tauri](../repos/tauri-apps/tauri.md) | ⭐ 76,500 | 2026-07-30 | 3 |
@@ -101,9 +116,9 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [t8y2/dbx](../repos/t8y2/dbx.md) | 34 | ⭐ 33,773 | 2026-08-01 | 2026-12-17 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 32 | ⭐ 129,232 | 2026-08-05 | 2026-12-21 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 33 | ⭐ 129,705 | 2026-08-05 | 2026-12-22 |
 | [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | 27 | ⭐ 107,289 | 2026-08-09 | 2026-12-13 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | 28 | ⭐ 109,574 | 2026-08-09 | 2026-12-22 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
 | [openai/codex](../repos/openai/codex.md) | 22 | ⭐ 138,651 | 2026-08-01 | 2026-12-15 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
@@ -218,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.885Z*
+*Last updated: 2026-12-22T21:01:06.710Z*

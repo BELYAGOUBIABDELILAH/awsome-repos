@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [hoglet67/BeebFpga](../repos/hoglet67/BeebFpga.md) | ⭐ 79 | 2026-12-21 | 1 |
 
+*No VHDL repositories trending today*
 
 ---
 
@@ -58,4 +56,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.901Z*
+*Last updated: 2026-12-22T21:01:06.728Z*

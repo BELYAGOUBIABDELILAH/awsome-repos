@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 76
+- **Total Repositories**: 78
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-21
 
@@ -16,37 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Euro-Office/DesktopEditors](../repos/Euro-Office/DesktopEditors.md) | ⭐ 1,140 | 2026-08-01 | 24 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,666 | 2026-08-01 | 93 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meetrevision/playbook](../repos/meetrevision/playbook.md) | ⭐ 2,177 | 2026-08-02 | 14 |
+| [Euro-Office/DesktopEditors](../repos/Euro-Office/DesktopEditors.md) | ⭐ 1,143 | 2026-08-01 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | ⭐ 1,774 | 2026-08-03 | 39 |
+| [Kiterlin/anti-defensive-writing](../repos/Kiterlin/anti-defensive-writing.md) | ⭐ 2,761 | 2026-10-13 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,452 | 2026-08-06 | 29 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,743 | 2026-11-05 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,791 | 2026-08-09 | 3 |
+| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 21 | 2026-12-16 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Kiterlin/anti-defensive-writing](../repos/Kiterlin/anti-defensive-writing.md) | ⭐ 2,738 | 2026-10-13 | 5 |
+| [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) | ⭐ 238 | 2026-12-22 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,726 | 2026-11-05 | 15 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 21 | 2026-12-16 | 3 |
+| [Sitecore/docker-images](../repos/Sitecore/docker-images.md) | ⭐ 181 | 2026-12-22 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Dunterbabochka/zapret2-next](../repos/Dunterbabochka/zapret2-next.md) | ⭐ 51 | 2026-11-22 | Windows-friendly Zapret 2 bundle with familiar batch launchers |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [EhTagTranslation/Database](../repos/EhTagTranslation/Database.md) | ⭐ 1,103 | 2026-12-07 | EhTagTranslation 项目的翻译数据。 |
@@ -71,6 +65,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [EmpireProject/Empire](../repos/EmpireProject/Empire.md) | ⭐ 7,853 | 2026-12-20 | Empire is a PowerShell and Python post-exploitation agent. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) | ⭐ 238 | 2026-12-22 | Personal Shovel bucket with a wide variety of applications of all kinds. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Sitecore/docker-images](../repos/Sitecore/docker-images.md) | ⭐ 181 | 2026-12-22 | Build docker images for Sitecore |
 
 
 ---
@@ -80,10 +80,10 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,726 | 2026-11-05 | 15 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,743 | 2026-11-05 | 16 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,791 | 2026-08-09 | 3 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,663 | 2026-08-01 | 92 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,666 | 2026-08-01 | 93 |
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | 3 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
@@ -106,7 +106,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 92 | ⭐ 13,663 | 2026-08-01 | 2026-12-20 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 93 | ⭐ 13,666 | 2026-08-01 | 2026-12-22 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 71 | ⭐ 962 | 2026-08-01 | 2026-12-18 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 55 | ⭐ 8,865 | 2026-08-01 | 2026-12-17 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 43 | ⭐ 2,869 | 2026-08-11 | 2026-12-20 |
@@ -197,7 +197,9 @@
 - [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) - Package Registry for Nuclear Option Mod Manager Applications
 - [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) - Exchange Server support tools and scripts
 - [EmpireProject/Empire](../repos/EmpireProject/Empire.md) - Empire is a PowerShell and Python post-exploitation agent.
+- [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) - Personal Shovel bucket with a wide variety of applications of all kinds.
+- [Sitecore/docker-images](../repos/Sitecore/docker-images.md) - Build docker images for Sitecore
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.873Z*
+*Last updated: 2026-12-22T21:01:06.698Z*

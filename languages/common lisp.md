@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,703 | 2026-08-03 | 69 |
 
+*No Common Lisp repositories trending today*
 
 ---
 
@@ -68,4 +66,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.816Z*
+*Last updated: 2026-12-22T21:01:06.640Z*

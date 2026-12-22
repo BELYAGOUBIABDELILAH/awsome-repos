@@ -16,16 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SillyTavern/SillyTavern](../repos/SillyTavern/SillyTavern.md) | ⭐ 37,019 | 2026-08-02 | 3 |
+| [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | ⭐ 36,116 | 2026-08-02 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [is-a-dev/register](../repos/is-a-dev/register.md) | ⭐ 12,200 | 2026-08-03 | 12 |
+| [citrolabs/ego-lite](../repos/citrolabs/ego-lite.md) | ⭐ 29,307 | 2026-08-14 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [remoteintech/remote-jobs](../repos/remoteintech/remote-jobs.md) | ⭐ 41,440 | 2026-08-19 | 4 |
+| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 816 | 2026-12-12 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [InukaAsith/TwinDesk](../repos/InukaAsith/TwinDesk.md) | ⭐ 7,404 | 2026-12-21 | 1 |
+| [InukaAsith/TwinDesk](../repos/InukaAsith/TwinDesk.md) | ⭐ 7,539 | 2026-12-21 | 2 |
 
 
 ---
@@ -52,7 +52,7 @@
 | [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,279 | 2026-12-11 | 🚀 Awesome list of open source applications for macOS. https:&#x2F;&#x2F;serhii-londar.github.io&#x2F;open-sourc... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 585 | 2026-12-12 | Unofficial community study wiki for Stanford&#39;s CS 329Z: lecture guides, field notes, and study pa... |
+| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 816 | 2026-12-12 | Unofficial community study wiki for Stanford&#39;s CS 329Z: lecture guides, field notes, and study pa... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [piotrmocko/mzd-v74-tweaks](../repos/piotrmocko/mzd-v74-tweaks.md) | ⭐ 81 | 2026-12-12 | A free USB installer for safely customizing the Mazda MZD Connect infotainment system, including ... |
@@ -102,7 +102,7 @@
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | 28 | ⭐ 110,265 | 2026-08-04 | 2026-12-14 |
-| [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | 25 | ⭐ 35,669 | 2026-08-02 | 2026-12-03 |
+| [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | 26 | ⭐ 36,116 | 2026-08-02 | 2026-12-22 |
 | [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | 24 | ⭐ 35,413 | 2026-08-19 | 2026-12-03 |
 | [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | 23 | ⭐ 87,609 | 2026-08-28 | 2026-12-14 |
 | [byoungd/up](../repos/byoungd/up.md) | 22 | ⭐ 70,623 | 2026-08-01 | 2026-11-16 |
@@ -215,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.845Z*
+*Last updated: 2026-12-22T21:01:06.669Z*

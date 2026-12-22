@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 174
+- **Total Repositories**: 176
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-20
 
@@ -16,22 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,740 | 2026-08-01 | 37 |
+| [apple/container](../repos/apple/container.md) | ⭐ 52,750 | 2026-08-01 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | ⭐ 15,275 | 2026-08-17 | 23 |
+| [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,372 | 2026-12-18 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nightscout/Trio](../repos/nightscout/Trio.md) | ⭐ 451 | 2026-09-14 | 3 |
+| [TelegramMessenger/telegram-macos](../repos/TelegramMessenger/telegram-macos.md) | ⭐ 253 | 2026-12-22 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [YangJiiii/3105](../repos/YangJiiii/3105.md) | ⭐ 1,062 | 2026-10-25 | 9 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [lingyired/status-trio](../repos/lingyired/status-trio.md) | ⭐ 2,522 | 2026-12-15 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [cristipufu/strata-files](../repos/cristipufu/strata-files.md) | ⭐ 727 | 2026-12-20 | 2 |
+| [zfdang/remote-buddy](../repos/zfdang/remote-buddy.md) | ⭐ 441 | 2026-12-22 | 1 |
 
 
 ---
@@ -78,7 +72,7 @@
 |------------|-------|------------|---------------|
 | [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,732 | 2026-08-05 | 23 |
 | [vsouza/awesome-ios](../repos/vsouza/awesome-ios.md) | ⭐ 54,214 | 2026-09-04 | 6 |
-| [apple/container](../repos/apple/container.md) | ⭐ 52,425 | 2026-08-01 | 28 |
+| [apple/container](../repos/apple/container.md) | ⭐ 52,750 | 2026-08-01 | 29 |
 | [permissionlesstech/bitchat](../repos/permissionlesstech/bitchat.md) | ⭐ 37,352 | 2026-08-12 | 20 |
 | [MonitorControl/MonitorControl](../repos/MonitorControl/MonitorControl.md) | ⭐ 34,763 | 2026-09-01 | 6 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 29,239 | 2026-08-01 | 32 |
@@ -89,7 +83,7 @@
 | [JohnCoates/Aerial](../repos/JohnCoates/Aerial.md) | ⭐ 21,122 | 2026-10-23 | 4 |
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,822 | 2026-08-01 | 5 |
-| [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,278 | 2026-12-18 | 1 |
+| [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,372 | 2026-12-18 | 2 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,876 | 2026-11-17 | 18 |
@@ -106,8 +100,8 @@
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 37 | ⭐ 15,740 | 2026-08-01 | 2026-12-21 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 32 | ⭐ 29,239 | 2026-08-01 | 2026-12-18 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
+| [apple/container](../repos/apple/container.md) | 29 | ⭐ 52,750 | 2026-08-01 | 2026-12-22 |
 | [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 29 | ⭐ 3,068 | 2026-09-13 | 2026-12-20 |
-| [apple/container](../repos/apple/container.md) | 28 | ⭐ 52,425 | 2026-08-01 | 2026-12-17 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 25 | ⭐ 15,047 | 2026-08-04 | 2026-12-17 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 24 | ⭐ 9,649 | 2026-08-02 | 2026-12-15 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 23 | ⭐ 70,732 | 2026-08-05 | 2026-12-20 |
@@ -221,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.894Z*
+*Last updated: 2026-12-22T21:01:06.721Z*

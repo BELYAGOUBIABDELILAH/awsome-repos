@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Nim |
 | **License** | Other |
-| **Stars** | ⭐ 18,367 |
-| **Forks** | 🍴 1,587 |
-| **Trending Days** | 102 |
+| **Stars** | ⭐ 18,368 |
+| **Forks** | 🍴 1,589 |
+| **Trending Days** | 103 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 21, 2026 |
+| **Last Seen** | Dec 22, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 102
-- **Longest Streak**: 20 days
+- **Trending Days**: 103
+- **Longest Streak**: 21 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-21T21:01:17.169Z*  
-*Data from 102 trending reports*
+*Last updated: 2026-12-22T21:01:09.449Z*  
+*Data from 103 trending reports*

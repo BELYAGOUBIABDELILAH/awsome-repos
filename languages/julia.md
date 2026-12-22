@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 29
+- **Total Repositories**: 30
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-10-29
 
@@ -16,7 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 746 | 2026-08-01 | 87 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 745 | 2026-08-01 | 88 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Sienna-Platform/PowerSimulations.jl](../repos/Sienna-Platform/PowerSimulations.jl.md) | ⭐ 320 | 2026-12-22 | 1 |
 
 
 ---
@@ -32,6 +35,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [FermiQC/Fermi.jl](../repos/FermiQC/Fermi.jl.md) | ⭐ 168 | 2026-12-17 | Fermi quantum chemistry program |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [Sienna-Platform/PowerSimulations.jl](../repos/Sienna-Platform/PowerSimulations.jl.md) | ⭐ 320 | 2026-12-22 | Julia for optimization simulation and modeling of PowerSystems.  |
 
 
 ---
@@ -47,19 +53,19 @@
 | [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,467 | 2026-08-02 | 47 |
 | [JuliaGPU/CUDA.jl](../repos/JuliaGPU/CUDA.jl.md) | ⭐ 1,443 | 2026-08-12 | 2 |
 | [JuliaStats/Distributions.jl](../repos/JuliaStats/Distributions.jl.md) | ⭐ 1,196 | 2026-08-12 | 1 |
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 746 | 2026-08-01 | 87 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 745 | 2026-08-01 | 88 |
 | [trixi-framework/Trixi.jl](../repos/trixi-framework/Trixi.jl.md) | ⭐ 736 | 2026-08-07 | 3 |
 | [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 721 | 2026-08-12 | 1 |
 | [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 586 | 2026-09-09 | 2 |
 | [JuliaGPU/KernelAbstractions.jl](../repos/JuliaGPU/KernelAbstractions.jl.md) | ⭐ 537 | 2026-10-11 | 5 |
 | [EnzymeAD/Reactant.jl](../repos/EnzymeAD/Reactant.jl.md) | ⭐ 355 | 2026-08-07 | 3 |
 | [aviatesk/JETLS.jl](../repos/aviatesk/JETLS.jl.md) | ⭐ 326 | 2026-10-25 | 3 |
+| [Sienna-Platform/PowerSimulations.jl](../repos/Sienna-Platform/PowerSimulations.jl.md) | ⭐ 320 | 2026-12-22 | 1 |
 | [JuliaGraphs/GraphNeuralNetworks.jl](../repos/JuliaGraphs/GraphNeuralNetworks.jl.md) | ⭐ 315 | 2026-12-07 | 2 |
 | [FourierFlows/FourierFlows.jl](../repos/FourierFlows/FourierFlows.jl.md) | ⭐ 219 | 2026-11-11 | 2 |
 | [Evovest/EvoTrees.jl](../repos/Evovest/EvoTrees.jl.md) | ⭐ 200 | 2026-09-02 | 1 |
 | [FermiQC/Fermi.jl](../repos/FermiQC/Fermi.jl.md) | ⭐ 168 | 2026-12-17 | 4 |
 | [JuliaLLVM/LLVM.jl](../repos/JuliaLLVM/LLVM.jl.md) | ⭐ 145 | 2026-10-02 | 2 |
-| [JuliaPy/CondaPkg.jl](../repos/JuliaPy/CondaPkg.jl.md) | ⭐ 145 | 2026-12-06 | 1 |
 
 ---
 
@@ -67,7 +73,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 87 | ⭐ 746 | 2026-08-01 | 2026-12-21 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 88 | ⭐ 745 | 2026-08-01 | 2026-12-22 |
 | [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 47 | ⭐ 1,467 | 2026-08-02 | 2026-12-20 |
 | [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 18 | ⭐ 56 | 2026-11-09 | 2026-12-03 |
 | [CliMA/ClimaCoupler.jl](../repos/CliMA/ClimaCoupler.jl.md) | 15 | ⭐ 46 | 2026-08-02 | 2026-08-25 |
@@ -111,7 +117,8 @@
 - [JuliaPy/CondaPkg.jl](../repos/JuliaPy/CondaPkg.jl.md) - Add Conda dependencies to your Julia project
 - [JuliaGraphs/GraphNeuralNetworks.jl](../repos/JuliaGraphs/GraphNeuralNetworks.jl.md) - Graph Neural Networks in Julia
 - [FermiQC/Fermi.jl](../repos/FermiQC/Fermi.jl.md) - Fermi quantum chemistry program
+- [Sienna-Platform/PowerSimulations.jl](../repos/Sienna-Platform/PowerSimulations.jl.md) - Julia for optimization simulation and modeling of PowerSystems. 
 
 ---
 
-*Last updated: 2026-12-21T21:01:14.847Z*
+*Last updated: 2026-12-22T21:01:06.671Z*
