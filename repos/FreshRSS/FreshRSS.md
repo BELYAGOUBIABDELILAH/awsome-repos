@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PHP |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 16,824 |
-| **Forks** | 🍴 1,415 |
-| **Trending Days** | 34 |
+| **Stars** | ⭐ 16,851 |
+| **Forks** | 🍴 1,432 |
+| **Trending Days** | 35 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 34
+- **Trending Days**: 35
 - **Longest Streak**: 4 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:09.949Z*  
-*Data from 34 trending reports*
+*Last updated: 2026-12-24T16:43:55.338Z*  
+*Data from 35 trending reports*

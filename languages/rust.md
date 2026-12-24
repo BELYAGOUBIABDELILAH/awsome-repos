@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 271
+- **Total Repositories**: 273
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,34 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wezterm/wezterm](../repos/wezterm/wezterm.md) | ⭐ 30,036 | 2026-08-02 | 2 |
+| [nautechsystems/nautilus_trader](../repos/nautechsystems/nautilus_trader.md) | ⭐ 32,750 | 2026-08-03 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 129,705 | 2026-08-05 | 33 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 130,493 | 2026-08-05 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 109,574 | 2026-08-09 | 28 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,885 | 2026-08-05 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 97,571 | 2026-08-11 | 12 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 110,337 | 2026-08-09 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ray-lea/Argus](../repos/Ray-lea/Argus.md) | ⭐ 32,755 | 2026-12-12 | 4 |
+| [storytold/effectcraft](../repos/storytold/effectcraft.md) | ⭐ 10,152 | 2026-12-22 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ardia-browser/ardia](../repos/ardia-browser/ardia.md) | ⭐ 5,604 | 2026-12-16 | 7 |
+| [jazzenchen/agent-hud-open](../repos/jazzenchen/agent-hud-open.md) | ⭐ 1,857 | 2026-12-24 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [grapedjuice/ytm-rs](../repos/grapedjuice/ytm-rs.md) | ⭐ 6,068 | 2026-12-18 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [shadijhade/glint](../repos/shadijhade/glint.md) | ⭐ 535 | 2026-12-20 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [storytold/effectcraft](../repos/storytold/effectcraft.md) | ⭐ 10,091 | 2026-12-22 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [NVIDIA/hyperflare-inference](../repos/NVIDIA/hyperflare-inference.md) | ⭐ 1,069 | 2026-12-22 | 1 |
+| [mozilla/sccache](../repos/mozilla/sccache.md) | ⭐ 8,180 | 2026-12-24 | 1 |
 
 
 ---
@@ -89,9 +80,9 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [openai/codex](../repos/openai/codex.md) | ⭐ 138,651 | 2026-08-01 | 22 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 129,705 | 2026-08-05 | 33 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 130,493 | 2026-08-05 | 34 |
 | [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 109,574 | 2026-08-09 | 28 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 110,337 | 2026-08-09 | 29 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
 | [oven-sh/bun](../repos/oven-sh/bun.md) | ⭐ 97,571 | 2026-08-11 | 12 |
 | [astral-sh/uv](../repos/astral-sh/uv.md) | ⭐ 92,198 | 2026-07-31 | 11 |
@@ -116,13 +107,13 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [t8y2/dbx](../repos/t8y2/dbx.md) | 34 | ⭐ 33,773 | 2026-08-01 | 2026-12-17 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 33 | ⭐ 129,705 | 2026-08-05 | 2026-12-22 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 34 | ⭐ 130,493 | 2026-08-05 | 2026-12-24 |
+| [ruvnet/RuView](../repos/ruvnet/RuView.md) | 29 | ⭐ 110,337 | 2026-08-09 | 2026-12-24 |
 | [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | 28 | ⭐ 109,574 | 2026-08-09 | 2026-12-22 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
 | [openai/codex](../repos/openai/codex.md) | 22 | ⭐ 138,651 | 2026-08-01 | 2026-12-15 |
+| [pola-rs/polars](../repos/pola-rs/polars.md) | 22 | ⭐ 40,885 | 2026-08-05 | 2026-12-24 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
-| [pola-rs/polars](../repos/pola-rs/polars.md) | 21 | ⭐ 40,692 | 2026-08-05 | 2026-12-03 |
 | [malisper/pgrust](../repos/malisper/pgrust.md) | 21 | ⭐ 6,685 | 2026-08-08 | 2026-12-15 |
 | [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | 21 | ⭐ 13,052 | 2026-08-26 | 2026-12-16 |
 
@@ -233,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.710Z*
+*Last updated: 2026-12-24T16:43:52.893Z*

@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 49
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-22
+- **Last Updated**: 2026-12-24
 
 ---
 
@@ -16,28 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | ⭐ 65,391 | 2026-08-01 | 117 |
+| [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | ⭐ 1,345 | 2026-08-01 | 81 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | ⭐ 17,653 | 2026-08-01 | 112 |
+| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | ⭐ 65,451 | 2026-08-01 | 118 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Loongphy/codex-auth](../repos/Loongphy/codex-auth.md) | ⭐ 2,946 | 2026-08-01 | 60 |
+| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | ⭐ 17,658 | 2026-08-01 | 113 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | ⭐ 43,680 | 2026-08-02 | 88 |
+| [Loongphy/codex-auth](../repos/Loongphy/codex-auth.md) | ⭐ 2,951 | 2026-08-01 | 61 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel-labs/fx](../repos/vercel-labs/fx.md) | ⭐ 4,405 | 2026-10-11 | 59 |
+| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | ⭐ 43,825 | 2026-08-02 | 89 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [blackboardsh/electrobun](../repos/blackboardsh/electrobun.md) | ⭐ 13,163 | 2026-10-29 | 29 |
+| [blackboardsh/electrobun](../repos/blackboardsh/electrobun.md) | ⭐ 13,166 | 2026-10-29 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [beamivalice/sushi](../repos/beamivalice/sushi.md) | ⭐ 748 | 2026-11-20 | 28 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [crane-casa/crane](../repos/crane-casa/crane.md) | ⭐ 55 | 2026-12-21 | 2 |
+| [beamivalice/sushi](../repos/beamivalice/sushi.md) | ⭐ 764 | 2026-11-20 | 29 |
 
 
 ---
@@ -61,10 +58,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | ⭐ 65,391 | 2026-08-01 | 117 |
-| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | ⭐ 43,680 | 2026-08-02 | 88 |
-| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | ⭐ 17,653 | 2026-08-01 | 112 |
-| [blackboardsh/electrobun](../repos/blackboardsh/electrobun.md) | ⭐ 13,163 | 2026-10-29 | 29 |
+| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | ⭐ 65,451 | 2026-08-01 | 118 |
+| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | ⭐ 43,825 | 2026-08-02 | 89 |
+| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | ⭐ 17,658 | 2026-08-01 | 113 |
+| [blackboardsh/electrobun](../repos/blackboardsh/electrobun.md) | ⭐ 13,166 | 2026-10-29 | 30 |
 | [nullclaw/nullclaw](../repos/nullclaw/nullclaw.md) | ⭐ 8,260 | 2026-08-04 | 45 |
 | [vercel-labs/native](../repos/vercel-labs/native.md) | ⭐ 7,879 | 2026-08-02 | 77 |
 | [zml/zml](../repos/zml/zml.md) | ⭐ 4,540 | 2026-08-01 | 45 |
@@ -73,7 +70,7 @@
 | [PixelGuys/Cubyz](../repos/PixelGuys/Cubyz.md) | ⭐ 3,801 | 2026-08-01 | 25 |
 | [mitchellh/libxev](../repos/mitchellh/libxev.md) | ⭐ 3,632 | 2026-08-23 | 28 |
 | [jstrieb/github-stats](../repos/jstrieb/github-stats.md) | ⭐ 3,559 | 2026-08-01 | 21 |
-| [Loongphy/codex-auth](../repos/Loongphy/codex-auth.md) | ⭐ 2,946 | 2026-08-01 | 60 |
+| [Loongphy/codex-auth](../repos/Loongphy/codex-auth.md) | ⭐ 2,951 | 2026-08-01 | 61 |
 | [pedropark99/zig-book](../repos/pedropark99/zig-book.md) | ⭐ 2,679 | 2026-08-02 | 3 |
 | [neurocyte/flow](../repos/neurocyte/flow.md) | ⭐ 2,549 | 2026-08-02 | 34 |
 | [ZigEmbeddedGroup/microzig](../repos/ZigEmbeddedGroup/microzig.md) | ⭐ 2,363 | 2026-08-03 | 9 |
@@ -88,12 +85,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | 117 | ⭐ 65,391 | 2026-08-01 | 2026-12-22 |
-| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | 112 | ⭐ 17,653 | 2026-08-01 | 2026-12-22 |
-| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | 88 | ⭐ 43,680 | 2026-08-02 | 2026-12-22 |
-| [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | 80 | ⭐ 1,336 | 2026-08-01 | 2026-12-21 |
+| [ghostty-org/ghostty](../repos/ghostty-org/ghostty.md) | 118 | ⭐ 65,451 | 2026-08-01 | 2026-12-24 |
+| [tigerbeetle/tigerbeetle](../repos/tigerbeetle/tigerbeetle.md) | 113 | ⭐ 17,658 | 2026-08-01 | 2026-12-24 |
+| [lightpanda-io/browser](../repos/lightpanda-io/browser.md) | 89 | ⭐ 43,825 | 2026-08-02 | 2026-12-24 |
+| [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | 81 | ⭐ 1,345 | 2026-08-01 | 2026-12-24 |
 | [vercel-labs/native](../repos/vercel-labs/native.md) | 77 | ⭐ 7,879 | 2026-08-02 | 2026-12-10 |
-| [Loongphy/codex-auth](../repos/Loongphy/codex-auth.md) | 60 | ⭐ 2,946 | 2026-08-01 | 2026-12-22 |
+| [Loongphy/codex-auth](../repos/Loongphy/codex-auth.md) | 61 | ⭐ 2,951 | 2026-08-01 | 2026-12-24 |
 | [vercel-labs/fx](../repos/vercel-labs/fx.md) | 59 | ⭐ 4,405 | 2026-10-11 | 2026-12-22 |
 | [neurosnap/zmx](../repos/neurosnap/zmx.md) | 58 | ⭐ 2,322 | 2026-08-01 | 2026-12-05 |
 | [sleep3r/mtproto.zig](../repos/sleep3r/mtproto.zig.md) | 56 | ⭐ 2,014 | 2026-09-05 | 2026-12-04 |
@@ -155,4 +152,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.738Z*
+*Last updated: 2026-12-24T16:43:52.916Z*

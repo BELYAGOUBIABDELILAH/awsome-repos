@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 89
+- **Total Repositories**: 90
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-21
+- **Last Updated**: 2026-12-24
 
 ---
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,727 | 2026-08-01 | 93 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,116 | 2026-08-01 | 102 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,116 | 2026-08-01 | 101 |
+| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | ⭐ 1,026 | 2026-08-01 | 72 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | ⭐ 1,026 | 2026-08-01 | 71 |
+| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,153 | 2026-08-01 | 80 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/gluten](../repos/apache/gluten.md) | ⭐ 1,643 | 2026-08-01 | 94 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,495 | 2026-08-01 | 102 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,490 | 2026-08-01 | 101 |
+| [canton-network/splice](../repos/canton-network/splice.md) | ⭐ 128 | 2026-08-01 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,264 | 2026-08-01 | 19 |
+| [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,978 | 2026-08-01 | 54 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,860 | 2026-08-01 | 123 |
+| [apache/texera](../repos/apache/texera.md) | ⭐ 345 | 2026-08-01 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,186 | 2026-08-02 | 106 |
+| [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,433 | 2026-08-01 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Netflix/atlas](../repos/Netflix/atlas.md) | ⭐ 3,590 | 2026-08-02 | 2 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,846 | 2026-08-01 | 124 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TheHive-Project/TheHive](../repos/TheHive-Project/TheHive.md) | ⭐ 3,952 | 2026-08-03 | 30 |
+| [apache/kyuubi](../repos/apache/kyuubi.md) | ⭐ 2,384 | 2026-08-03 | 52 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [NotProtonNot/NotProton](../repos/NotProtonNot/NotProton.md) | ⭐ 3,083 | 2026-11-23 | Steam Play for macOS |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [starlake-ai/qod](../repos/starlake-ai/qod.md) | ⭐ 161 | 2026-12-04 | Production-grade SQL gateway in front of DuckDB Quack + DuckLake + Iceberg. Multi-tenant pools, p... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [raster-foundry/raster-foundry](../repos/raster-foundry/raster-foundry.md) | ⭐ 140 | 2026-12-21 | The Raster Foundry web application. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [scala-js/scala-js](../repos/scala-js/scala-js.md) | ⭐ 4,714 | 2026-12-21 | Scala.js, the Scala to JavaScript compiler |
 
 
 ---
@@ -88,19 +88,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,144 | 2026-08-01 | 79 |
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,860 | 2026-08-01 | 123 |
+| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,153 | 2026-08-01 | 80 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,846 | 2026-08-01 | 124 |
 | [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,186 | 2026-08-02 | 106 |
 | [scala/scala](../repos/scala/scala.md) | ⭐ 14,510 | 2026-08-01 | 68 |
 | [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,297 | 2026-08-01 | 38 |
 | [apache/predictionio](../repos/apache/predictionio.md) | ⭐ 12,518 | 2026-09-02 | 13 |
 | [yahoo/CMAK](../repos/yahoo/CMAK.md) | ⭐ 11,918 | 2026-09-07 | 2 |
-| [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,434 | 2026-08-01 | 47 |
-| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,116 | 2026-08-01 | 101 |
+| [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,433 | 2026-08-01 | 48 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,116 | 2026-08-01 | 102 |
 | [twitter/finagle](../repos/twitter/finagle.md) | ⭐ 8,869 | 2026-08-20 | 9 |
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,490 | 2026-08-01 | 101 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,495 | 2026-08-01 | 102 |
 | [snowplow/snowplow](../repos/snowplow/snowplow.md) | ⭐ 7,053 | 2026-08-11 | 13 |
-| [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,975 | 2026-08-01 | 53 |
+| [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,978 | 2026-08-01 | 54 |
 | [apache/openwhisk](../repos/apache/openwhisk.md) | ⭐ 6,805 | 2026-08-05 | 9 |
 | [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,347 | 2026-08-01 | 73 |
 | [guardian/frontend](../repos/guardian/frontend.md) | ⭐ 5,899 | 2026-08-03 | 31 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [apache/spark](../repos/apache/spark.md) | 123 | ⭐ 44,860 | 2026-08-01 | 2026-12-22 |
+| [apache/spark](../repos/apache/spark.md) | 124 | ⭐ 44,846 | 2026-08-01 | 2026-12-24 |
 | [lichess-org/lila](../repos/lichess-org/lila.md) | 106 | ⭐ 19,186 | 2026-08-02 | 2026-12-22 |
-| [delta-io/delta](../repos/delta-io/delta.md) | 101 | ⭐ 9,116 | 2026-08-01 | 2026-12-22 |
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | 101 | ⭐ 7,490 | 2026-08-01 | 2026-12-22 |
+| [delta-io/delta](../repos/delta-io/delta.md) | 102 | ⭐ 9,116 | 2026-08-01 | 2026-12-24 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | 102 | ⭐ 7,495 | 2026-08-01 | 2026-12-24 |
 | [apache/gluten](../repos/apache/gluten.md) | 94 | ⭐ 1,643 | 2026-08-01 | 2026-12-22 |
 | [joernio/joern](../repos/joernio/joern.md) | 93 | ⭐ 3,727 | 2026-08-01 | 2026-12-22 |
 | [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | 83 | ⭐ 1,334 | 2026-08-02 | 2026-12-17 |
-| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | 79 | ⭐ 74,144 | 2026-08-01 | 2026-12-21 |
+| [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | 80 | ⭐ 74,153 | 2026-08-01 | 2026-12-24 |
 | [scala/scala3](../repos/scala/scala3.md) | 73 | ⭐ 6,347 | 2026-08-01 | 2026-12-20 |
-| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | 71 | ⭐ 1,026 | 2026-08-01 | 2026-12-22 |
+| [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | 72 | ⭐ 1,026 | 2026-08-01 | 2026-12-24 |
 
 ---
 
@@ -219,7 +219,8 @@
 - [raymondchins/Bridgeplay](../repos/raymondchins/Bridgeplay.md) - Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers&#39; Wine and Apple&#39;s Game P...
 - [raster-foundry/raster-foundry](../repos/raster-foundry/raster-foundry.md) - The Raster Foundry web application.
 - [scala-js/scala-js](../repos/scala-js/scala-js.md) - Scala.js, the Scala to JavaScript compiler
+- [scala-steward-org/scala-steward](../repos/scala-steward-org/scala-steward.md) - :robot: A bot that helps you keep your projects up-to-date
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.712Z*
+*Last updated: 2026-12-24T16:43:52.894Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 78
+- **Total Repositories**: 80
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-21
 
@@ -16,25 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,666 | 2026-08-01 | 93 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,669 | 2026-08-01 | 94 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Euro-Office/DesktopEditors](../repos/Euro-Office/DesktopEditors.md) | ⭐ 1,143 | 2026-08-01 | 25 |
+| [Kiterlin/anti-defensive-writing](../repos/Kiterlin/anti-defensive-writing.md) | ⭐ 2,804 | 2026-10-13 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Kiterlin/anti-defensive-writing](../repos/Kiterlin/anti-defensive-writing.md) | ⭐ 2,761 | 2026-10-13 | 6 |
+| [pester/Pester](../repos/pester/Pester.md) | ⭐ 3,410 | 2026-10-29 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,743 | 2026-11-05 | 16 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,811 | 2026-11-05 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 21 | 2026-12-16 | 4 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,665 | 2026-12-13 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) | ⭐ 238 | 2026-12-22 | 1 |
+| [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,288 | 2026-12-20 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sitecore/docker-images](../repos/Sitecore/docker-images.md) | ⭐ 181 | 2026-12-22 | 1 |
+| [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) | ⭐ 238 | 2026-12-22 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [openhab/openhab-distro](../repos/openhab/openhab-distro.md) | ⭐ 1,385 | 2026-12-24 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Azure/ResourceModules](../repos/Azure/ResourceModules.md) | ⭐ 738 | 2026-12-24 | 1 |
 
 
 ---
@@ -55,13 +61,13 @@
 | [Cloud-Architekt/EntraOps](../repos/Cloud-Architekt/EntraOps.md) | ⭐ 366 | 2026-12-12 | Community project to classify, identify and protect your privileges based on Enterprise Access Mo... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,665 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 21 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,287 | 2026-12-20 | Exchange Server support tools and scripts |
+| [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,288 | 2026-12-20 | Exchange Server support tools and scripts |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [EmpireProject/Empire](../repos/EmpireProject/Empire.md) | ⭐ 7,853 | 2026-12-20 | Empire is a PowerShell and Python post-exploitation agent. |
@@ -80,11 +86,11 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,743 | 2026-11-05 | 16 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,811 | 2026-11-05 | 17 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,791 | 2026-08-09 | 3 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,666 | 2026-08-01 | 93 |
-| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,628 | 2026-12-13 | 3 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,669 | 2026-08-01 | 94 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,665 | 2026-12-13 | 4 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,647 | 2026-08-06 | 2 |
@@ -106,7 +112,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 93 | ⭐ 13,666 | 2026-08-01 | 2026-12-22 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 94 | ⭐ 13,669 | 2026-08-01 | 2026-12-24 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 71 | ⭐ 962 | 2026-08-01 | 2026-12-18 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 55 | ⭐ 8,865 | 2026-08-01 | 2026-12-17 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 43 | ⭐ 2,869 | 2026-08-11 | 2026-12-20 |
@@ -199,7 +205,9 @@
 - [EmpireProject/Empire](../repos/EmpireProject/Empire.md) - Empire is a PowerShell and Python post-exploitation agent.
 - [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) - Personal Shovel bucket with a wide variety of applications of all kinds.
 - [Sitecore/docker-images](../repos/Sitecore/docker-images.md) - Build docker images for Sitecore
+- [openhab/openhab-distro](../repos/openhab/openhab-distro.md) - The binary distribution of openHAB
+- [Azure/ResourceModules](../repos/Azure/ResourceModules.md) - This repository includes a CI platform for and collection of mature and curated Bicep modules. Th...
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.698Z*
+*Last updated: 2026-12-24T16:43:52.883Z*

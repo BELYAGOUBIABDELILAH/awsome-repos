@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 42
+- **Total Repositories**: 43
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-15
 
@@ -16,10 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | 2026-09-08 | 8 |
+| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 901 | 2026-08-01 | 64 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | 2026-12-21 | 2 |
+| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,933 | 2026-08-04 | 47 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [hadley/r4ds](../repos/hadley/r4ds.md) | ⭐ 5,226 | 2026-08-04 | 24 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | 2026-09-08 | 9 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | 2026-12-21 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [pharmaverse/admiral](../repos/pharmaverse/admiral.md) | ⭐ 331 | 2026-12-24 | 1 |
 
 
 ---
@@ -38,6 +50,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | 2026-12-21 | Static Code Analysis for R |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [pharmaverse/admiral](../repos/pharmaverse/admiral.md) | ⭐ 331 | 2026-12-24 | ADaM in R Asset Library |
 
 
 ---
@@ -48,11 +63,11 @@
 |------------|-------|------------|---------------|
 | [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,045 | 2026-08-04 | 44 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,709 | 2026-08-02 | 57 |
-| [hadley/r4ds](../repos/hadley/r4ds.md) | ⭐ 5,187 | 2026-08-04 | 23 |
+| [hadley/r4ds](../repos/hadley/r4ds.md) | ⭐ 5,226 | 2026-08-04 | 24 |
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,093 | 2026-08-04 | 55 |
 | [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | ⭐ 4,632 | 2026-08-01 | 76 |
 | [briatte/awesome-network-analysis](../repos/briatte/awesome-network-analysis.md) | ⭐ 4,134 | 2026-10-18 | 2 |
-| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,934 | 2026-08-04 | 46 |
+| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,933 | 2026-08-04 | 47 |
 | [rstudio/rmarkdown](../repos/rstudio/rmarkdown.md) | ⭐ 3,072 | 2026-08-08 | 29 |
 | [satijalab/seurat](../repos/satijalab/seurat.md) | ⭐ 2,830 | 2026-08-01 | 72 |
 | [r-lib/devtools](../repos/r-lib/devtools.md) | ⭐ 2,525 | 2026-11-06 | 1 |
@@ -61,7 +76,7 @@
 | [jokergoo/ComplexHeatmap](../repos/jokergoo/ComplexHeatmap.md) | ⭐ 1,554 | 2026-09-01 | 1 |
 | [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 37 |
 | [tidyverse/tidyr](../repos/tidyverse/tidyr.md) | ⭐ 1,446 | 2026-11-06 | 2 |
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | 2026-12-21 | 2 |
+| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,301 | 2026-12-21 | 3 |
 | [rstudio/renv](../repos/rstudio/renv.md) | ⭐ 1,166 | 2026-08-06 | 2 |
 | [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | 2026-11-06 | 1 |
 | [allisonhorst/palmerpenguins](../repos/allisonhorst/palmerpenguins.md) | ⭐ 1,020 | 2026-10-06 | 3 |
@@ -77,10 +92,10 @@
 | [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 76 | ⭐ 4,632 | 2026-08-01 | 2026-12-17 |
 | [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 76 | ⭐ 456 | 2026-08-08 | 2026-12-07 |
 | [satijalab/seurat](../repos/satijalab/seurat.md) | 72 | ⭐ 2,830 | 2026-08-01 | 2026-12-19 |
-| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 63 | ⭐ 901 | 2026-08-01 | 2026-12-19 |
+| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 64 | ⭐ 901 | 2026-08-01 | 2026-12-24 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 57 | ⭐ 5,709 | 2026-08-02 | 2026-12-17 |
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 55 | ⭐ 5,093 | 2026-08-04 | 2026-12-15 |
-| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 46 | ⭐ 3,934 | 2026-08-04 | 2026-12-21 |
+| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 47 | ⭐ 3,933 | 2026-08-04 | 2026-12-24 |
 | [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 44 | ⭐ 7,045 | 2026-08-04 | 2026-12-15 |
 | [r-spatial/sf](../repos/r-spatial/sf.md) | 37 | ⭐ 1,461 | 2026-08-04 | 2026-12-06 |
 
@@ -130,7 +145,8 @@
 - [sparklyr/sparklyr](../repos/sparklyr/sparklyr.md) - R interface for Apache Spark
 - [r-hub/cransays](../repos/r-hub/cransays.md) - Creates an Overview of CRAN Incoming Submissions :mailbox_with_mail:
 - [r-lib/lintr](../repos/r-lib/lintr.md) - Static Code Analysis for R
+- [pharmaverse/admiral](../repos/pharmaverse/admiral.md) - ADaM in R Asset Library
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.704Z*
+*Last updated: 2026-12-24T16:43:52.888Z*

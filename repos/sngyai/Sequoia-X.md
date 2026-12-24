@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Not specified |
-| **Stars** | ⭐ 6,724 |
-| **Forks** | 🍴 1,357 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 9,527 |
+| **Forks** | 🍴 1,831 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Sep 2, 2026 |
-| **Last Seen** | Sep 5, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 4 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`a-shares`](../../topics/a-shares.md) [`akshare`](../../topics/akshare.md) [`baostock`](../../topics/baostock.md) [`pandas`](../../topics/pandas.md) [`python`](../../topics/python.md) [`stock-screening`](../../topics/stock-screening.md) [`ta-lib`](../../topics/ta-lib.md) [`trading`](../../topics/trading.md) [`turtle-trade`](../../topics/turtle-trade.md) 
+[`a-shares`](../../topics/a-shares.md) [`akshare`](../../topics/akshare.md) [`baostock`](../../topics/baostock.md) [`pandas`](../../topics/pandas.md) [`python`](../../topics/python.md) [`stock-screening`](../../topics/stock-screening.md) [`ta-lib`](../../topics/ta-lib.md) [`tickflow`](../../topics/tickflow.md) [`trading`](../../topics/trading.md) [`turtle-trade`](../../topics/turtle-trade.md) 
 
 ### Curated Categories
 `Data Science` `Systems Programming` 
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Active | Regular contributions and discussions |
+| **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:11.945Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-24T16:43:59.589Z*  
+*Data from 5 trending reports*

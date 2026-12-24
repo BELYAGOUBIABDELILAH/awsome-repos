@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 219
+- **Total Repositories**: 222
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,16 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | ⭐ 36,116 | 2026-08-02 | 26 |
+| [projectdiscovery/nuclei-templates](../repos/projectdiscovery/nuclei-templates.md) | ⭐ 13,608 | 2026-08-04 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [citrolabs/ego-lite](../repos/citrolabs/ego-lite.md) | ⭐ 29,307 | 2026-08-14 | 14 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 126,593 | 2026-08-05 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 816 | 2026-12-12 | 2 |
+| [laoma528/awesome-zhuiju-free](../repos/laoma528/awesome-zhuiju-free.md) | ⭐ 19,256 | 2026-10-15 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [InukaAsith/TwinDesk](../repos/InukaAsith/TwinDesk.md) | ⭐ 7,539 | 2026-12-21 | 2 |
+| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 883 | 2026-12-12 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [google-gemini/demolab](../repos/google-gemini/demolab.md) | ⭐ 9,174 | 2026-12-24 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [RxinnotRstar/Rxinns-video-museum](../repos/RxinnotRstar/Rxinns-video-museum.md) | ⭐ 3,806 | 2026-12-24 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [elvisc06/antigravity-context-viewer](../repos/elvisc06/antigravity-context-viewer.md) | ⭐ 3,788 | 2026-12-24 | 1 |
 
 
 ---
@@ -52,7 +61,7 @@
 | [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,279 | 2026-12-11 | 🚀 Awesome list of open source applications for macOS. https:&#x2F;&#x2F;serhii-londar.github.io&#x2F;open-sourc... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 816 | 2026-12-12 | Unofficial community study wiki for Stanford&#39;s CS 329Z: lecture guides, field notes, and study pa... |
+| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 883 | 2026-12-12 | Unofficial community study wiki for Stanford&#39;s CS 329Z: lecture guides, field notes, and study pa... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [piotrmocko/mzd-v74-tweaks](../repos/piotrmocko/mzd-v74-tweaks.md) | ⭐ 81 | 2026-12-12 | A free USB installer for safely customizing the Mazda MZD Connect infotainment system, including ... |
@@ -75,7 +84,7 @@
 | [Snailclimb/JavaGuide](../repos/Snailclimb/JavaGuide.md) | ⭐ 158,907 | 2026-08-06 | 4 |
 | [airbnb/javascript](../repos/airbnb/javascript.md) | ⭐ 148,139 | 2026-08-12 | 2 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 144,071 | 2026-07-30 | 16 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 125,476 | 2026-08-05 | 46 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 126,593 | 2026-08-05 | 47 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 110,265 | 2026-08-04 | 28 |
 | [react/create-react-app](../repos/react/create-react-app.md) | ⭐ 103,296 | 2026-08-06 | 1 |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft/Web-Dev-For-Beginners.md) | ⭐ 97,290 | 2026-08-06 | 4 |
@@ -98,7 +107,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [frappe/crm](../repos/frappe/crm.md) | 72 | ⭐ 4,120 | 2026-08-01 | 2026-12-11 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 46 | ⭐ 125,476 | 2026-08-05 | 2026-12-17 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 47 | ⭐ 126,593 | 2026-08-05 | 2026-12-24 |
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | 28 | ⭐ 110,265 | 2026-08-04 | 2026-12-14 |
@@ -215,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.669Z*
+*Last updated: 2026-12-24T16:43:52.858Z*

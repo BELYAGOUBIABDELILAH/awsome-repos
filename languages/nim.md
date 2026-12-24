@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 10
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-22
+- **Last Updated**: 2026-12-24
 
 ---
 
@@ -16,13 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/packages](../repos/nim-lang/packages.md) | ⭐ 503 | 2026-08-01 | 21 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,368 | 2026-08-01 | 103 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | ⭐ 249 | 2026-08-05 | 20 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,370 | 2026-08-01 | 104 |
 
 
 ---
@@ -38,7 +32,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,368 | 2026-08-01 | 103 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,370 | 2026-08-01 | 104 |
 | [metacraft-labs/codetracer](../repos/metacraft-labs/codetracer.md) | ⭐ 1,301 | 2026-08-14 | 2 |
 | [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 670 | 2026-08-02 | 39 |
 | [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 634 | 2026-08-05 | 3 |
@@ -55,7 +49,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 103 | ⭐ 18,368 | 2026-08-01 | 2026-12-22 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 104 | ⭐ 18,370 | 2026-08-01 | 2026-12-24 |
 | [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | 39 | ⭐ 670 | 2026-08-02 | 2026-12-18 |
 | [nim-lang/packages](../repos/nim-lang/packages.md) | 21 | ⭐ 503 | 2026-08-01 | 2026-12-22 |
 | [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | 20 | ⭐ 249 | 2026-08-05 | 2026-12-22 |
@@ -83,4 +77,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.686Z*
+*Last updated: 2026-12-24T16:43:52.873Z*

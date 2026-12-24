@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 176
+- **Total Repositories**: 177
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-20
 
@@ -16,16 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apple/container](../repos/apple/container.md) | ⭐ 52,750 | 2026-08-01 | 29 |
+| [Ranchero-Software/NetNewsWire](../repos/Ranchero-Software/NetNewsWire.md) | ⭐ 10,637 | 2026-08-03 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,372 | 2026-12-18 | 2 |
+| [momenbasel/PureMac](../repos/momenbasel/PureMac.md) | ⭐ 8,807 | 2026-08-04 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TelegramMessenger/telegram-macos](../repos/TelegramMessenger/telegram-macos.md) | ⭐ 253 | 2026-12-22 | 1 |
+| [firebase/firebase-ios-sdk](../repos/firebase/firebase-ios-sdk.md) | ⭐ 7,018 | 2026-08-12 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zfdang/remote-buddy](../repos/zfdang/remote-buddy.md) | ⭐ 441 | 2026-12-22 | 1 |
+| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,731 | 2026-08-24 | 16 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [frs0n/GestaltEdit](../repos/frs0n/GestaltEdit.md) | ⭐ 1,512 | 2026-11-11 | 7 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [element-hq/element-x-ios](../repos/element-hq/element-x-ios.md) | ⭐ 988 | 2026-12-17 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [TelegramMessenger/telegram-macos](../repos/TelegramMessenger/telegram-macos.md) | ⭐ 278 | 2026-12-22 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [wuwangzhang1216/congcong-school](../repos/wuwangzhang1216/congcong-school.md) | ⭐ 1,775 | 2026-12-24 | 1 |
 
 
 ---
@@ -88,7 +100,7 @@
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,876 | 2026-11-17 | 18 |
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,740 | 2026-08-01 | 37 |
-| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,643 | 2026-08-24 | 15 |
+| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,731 | 2026-08-24 | 16 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
 
 ---
@@ -196,7 +208,7 @@
 - [ronitsingh10/FineTune](../repos/ronitsingh10/FineTune.md) - FineTune, a macOS menu bar app for per-app volume control, multi-device output, audio routing, an...
 - [ob-f/OpenBot](../repos/ob-f/OpenBot.md) - OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric ve...
 - [Meeep1/EeveeSpotifyRevivedPublic](../repos/Meeep1/EeveeSpotifyRevivedPublic.md) - 
-- [tisfeng/Easydict](../repos/tisfeng/Easydict.md) - 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing...
+- [tisfeng/Easydict](../repos/tisfeng/Easydict.md) - 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Olla...
 - [awaseem/foqos](../repos/awaseem/foqos.md) - Foqos allows you to lock apps behind the tap of a NFC tag or scan of a QR code. Free and open sou...
 - [kitknox/rootshell](../repos/kitknox/rootshell.md) - rootshell - The terminal, reimagined for Apple platforms
 - [Nanako0129/TokenBar](../repos/Nanako0129/TokenBar.md) - AI token usage &amp; quota monitor for the macOS menu bar — native Swift, Liquid Glass, 3D contributi...
@@ -215,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.721Z*
+*Last updated: 2026-12-24T16:43:52.901Z*

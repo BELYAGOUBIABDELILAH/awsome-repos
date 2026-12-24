@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 15
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-22
+- **Last Updated**: 2026-12-24
 
 ---
 
@@ -16,7 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,980 | 2026-08-01 | 113 |
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,983 | 2026-08-01 | 114 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,401 | 2026-08-02 | 80 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | ⭐ 3,557 | 2026-08-02 | 66 |
 
 
 ---
@@ -32,11 +38,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,980 | 2026-08-01 | 113 |
-| [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,399 | 2026-08-02 | 79 |
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,983 | 2026-08-01 | 114 |
+| [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,401 | 2026-08-02 | 80 |
 | [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,508 | 2026-09-13 | 47 |
 | [ben-manes/gradle-versions-plugin](../repos/ben-manes/gradle-versions-plugin.md) | ⭐ 4,078 | 2026-08-10 | 1 |
-| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | ⭐ 3,555 | 2026-08-02 | 65 |
+| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | ⭐ 3,557 | 2026-08-02 | 66 |
 | [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,939 | 2026-08-03 | 65 |
 | [jenkinsci/job-dsl-plugin](../repos/jenkinsci/job-dsl-plugin.md) | ⭐ 1,922 | 2026-11-02 | 6 |
 | [openboxes/openboxes](../repos/openboxes/openboxes.md) | ⭐ 948 | 2026-08-01 | 13 |
@@ -54,9 +60,9 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [gradle/gradle](../repos/gradle/gradle.md) | 113 | ⭐ 18,980 | 2026-08-01 | 2026-12-22 |
-| [rundeck/rundeck](../repos/rundeck/rundeck.md) | 79 | ⭐ 6,399 | 2026-08-02 | 2026-12-19 |
-| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | 65 | ⭐ 3,555 | 2026-08-02 | 2026-12-18 |
+| [gradle/gradle](../repos/gradle/gradle.md) | 114 | ⭐ 18,983 | 2026-08-01 | 2026-12-24 |
+| [rundeck/rundeck](../repos/rundeck/rundeck.md) | 80 | ⭐ 6,401 | 2026-08-02 | 2026-12-24 |
+| [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | 66 | ⭐ 3,557 | 2026-08-02 | 2026-12-24 |
 | [apache/grails-core](../repos/apache/grails-core.md) | 65 | ⭐ 2,939 | 2026-08-03 | 2026-12-21 |
 | [apache/groovy](../repos/apache/groovy.md) | 47 | ⭐ 5,508 | 2026-09-13 | 2026-12-20 |
 | [apache/bigtop](../repos/apache/bigtop.md) | 33 | ⭐ 684 | 2026-10-03 | 2026-12-14 |
@@ -87,4 +93,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.658Z*
+*Last updated: 2026-12-24T16:43:52.848Z*

@@ -1,6 +1,6 @@
 # kortix-ai&#x2F;CompanyOS
 
-> Kortix CompanyOS – the open-source operating system for your company. Multiplayer AI agents, your company as code, sovereign on your infrastructure or ours.
+> Kortix CompanyOS – the open-source operating system for the AI-native company. Connect every data source, orchestrate agents, and keep their skills, memory and connectors in one git repo you own. Any model, in our cloud or yours.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;kortix-ai&#x2F;CompanyOS) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Other |
-| **Stars** | ⭐ 20,597 |
-| **Forks** | 🍴 3,468 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 20,963 |
+| **Forks** | 🍴 3,485 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 8, 2026 |
-| **Last Seen** | Nov 9, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in TypeScript or ai*
+*Similar: Check repositories in TypeScript or agent-orchestration*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`ai`](../../topics/ai.md) [`ai-agents`](../../topics/ai-agents.md) [`company-as-code`](../../topics/company-as-code.md) [`company-operating-system`](../../topics/company-operating-system.md) [`company-os`](../../topics/company-os.md) [`companyos`](../../topics/companyos.md) [`llm`](../../topics/llm.md) [`open-source`](../../topics/open-source.md) [`self-hosted`](../../topics/self-hosted.md) 
+[`agent-orchestration`](../../topics/agent-orchestration.md) [`agent-platform`](../../topics/agent-platform.md) [`agentic-ai`](../../topics/agentic-ai.md) [`ai`](../../topics/ai.md) [`ai-agents`](../../topics/ai-agents.md) [`ai-assistant`](../../topics/ai-assistant.md) [`ai-workspace`](../../topics/ai-workspace.md) [`claude-cowork-alternative`](../../topics/claude-cowork-alternative.md) [`company-as-code`](../../topics/company-as-code.md) [`company-operating-system`](../../topics/company-operating-system.md) [`company-os`](../../topics/company-os.md) [`companyos`](../../topics/companyos.md) [`enterprise-ai`](../../topics/enterprise-ai.md) [`llm`](../../topics/llm.md) [`mcp`](../../topics/mcp.md) [`multi-agent`](../../topics/multi-agent.md) [`open-source`](../../topics/open-source.md) [`open-source-alternative`](../../topics/open-source-alternative.md) [`self-hosted`](../../topics/self-hosted.md) [`self-hosted-ai`](../../topics/self-hosted-ai.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Systems Programming` 
+`Artificial Intelligence` `Large Language Models` `Containers &amp; Orchestration` `Systems Programming` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-22T21:01:13.242Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-24T16:44:00.862Z*  
+*Data from 3 trending reports*

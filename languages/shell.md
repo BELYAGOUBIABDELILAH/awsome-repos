@@ -16,28 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,534 | 2026-08-01 | 86 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,626 | 2026-08-01 | 87 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [InfinityLoop1308/PipePipe](../repos/InfinityLoop1308/PipePipe.md) | ⭐ 7,538 | 2026-08-02 | 20 |
+| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | ⭐ 10,490 | 2026-08-03 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 27,049 | 2026-08-04 | 21 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,992 | 2026-08-29 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 3,746 | 2026-08-14 | 13 |
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,241 | 2026-10-11 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rawfilejson/awesome-osint-arsenal](../repos/rawfilejson/awesome-osint-arsenal.md) | ⭐ 4,809 | 2026-08-19 | 21 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,905 | 2026-08-29 | 23 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [linuxkid473/gbos-x86](../repos/linuxkid473/gbos-x86.md) | ⭐ 382 | 2026-12-15 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [actions/upload-pages-artifact](../repos/actions/upload-pages-artifact.md) | ⭐ 540 | 2026-12-22 | 1 |
+| [yetone/magpie-releases](../repos/yetone/magpie-releases.md) | ⭐ 496 | 2026-12-11 | 3 |
 
 
 ---
@@ -67,7 +58,7 @@
 | [lewisdoesstuff/lifesgoodwithoutspying](../repos/lewisdoesstuff/lifesgoodwithoutspying.md) | ⭐ 166 | 2026-12-11 | A webOS homebrew app to reduce surveillance on rooted LG TVs |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [yetone/magpie-releases](../repos/yetone/magpie-releases.md) | ⭐ 435 | 2026-12-11 | Signed builds of magpie |
+| [yetone/magpie-releases](../repos/yetone/magpie-releases.md) | ⭐ 496 | 2026-12-11 | Signed builds of magpie |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [actionbook/rust-skills](../repos/actionbook/rust-skills.md) | ⭐ 1,748 | 2026-12-12 | Rust Developer AI Assistance System — Meta-Problem-Driven Knowledge Indexing |
@@ -84,12 +75,12 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,534 | 2026-08-01 | 86 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,626 | 2026-08-01 | 87 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
 | [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,596 | 2026-08-06 | 18 |
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,905 | 2026-08-29 | 23 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 48,992 | 2026-08-29 | 24 |
 | [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,045 | 2026-08-04 | 18 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,463 | 2026-08-20 | 17 |
@@ -109,12 +100,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 86 | ⭐ 96,534 | 2026-08-01 | 2026-12-22 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 87 | ⭐ 96,626 | 2026-08-01 | 2026-12-24 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 34 | ⭐ 2,495 | 2026-08-01 | 2026-12-21 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 32 | ⭐ 9,647 | 2026-08-12 | 2026-12-14 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 31 | ⭐ 3,737 | 2026-08-05 | 2026-12-18 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 29 | ⭐ 13,034 | 2026-08-04 | 2026-12-17 |
-| [omacom/omarchy](../repos/omacom/omarchy.md) | 23 | ⭐ 48,905 | 2026-08-29 | 2026-12-22 |
+| [omacom/omarchy](../repos/omacom/omarchy.md) | 24 | ⭐ 48,992 | 2026-08-29 | 2026-12-24 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | 23 | ⭐ 29,980 | 2026-09-02 | 2026-12-12 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
@@ -227,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.716Z*
+*Last updated: 2026-12-24T16:43:52.897Z*

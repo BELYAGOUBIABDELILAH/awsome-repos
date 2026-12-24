@@ -1,6 +1,6 @@
 # fleetdm&#x2F;fleet
 
-> Open device management
+> AI-native device management for every OS
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;fleetdm&#x2F;fleet) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Other |
-| **Stars** | ⭐ 7,355 |
-| **Forks** | 🍴 1,231 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 7,430 |
+| **Forks** | 🍴 1,263 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 23, 2026 |
-| **Last Seen** | Dec 12, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 65&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-22T21:01:12.998Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-24T16:44:00.637Z*  
+*Data from 5 trending reports*

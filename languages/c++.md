@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 339
+- **Total Repositories**: 341
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-19
+- **Last Updated**: 2026-12-24
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 140,259 | 2026-08-01 | 45 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,247 | 2026-07-30 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
+| [PX4/PX4-Autopilot](../repos/PX4/PX4-Autopilot.md) | ⭐ 13,315 | 2026-08-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
+| [k2-fsa/sherpa-onnx](../repos/k2-fsa/sherpa-onnx.md) | ⭐ 16,856 | 2026-08-07 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/googletest](../repos/google/googletest.md) | ⭐ 39,916 | 2026-08-04 | 36 |
+| [mavlink/qgroundcontrol](../repos/mavlink/qgroundcontrol.md) | ⭐ 5,215 | 2026-08-11 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ml-explore/mlx](../repos/ml-explore/mlx.md) | ⭐ 29,591 | 2026-08-06 | 10 |
+| [google-deepmind/mujoco](../repos/google-deepmind/mujoco.md) | ⭐ 19,236 | 2026-08-11 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/perfetto](../repos/google/perfetto.md) | ⭐ 6,983 | 2026-08-07 | 22 |
+| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 12,671 | 2026-08-15 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,044 | 2026-08-12 | 9 |
+| [0xShug0/audio.cpp](../repos/0xShug0/audio.cpp.md) | ⭐ 5,115 | 2026-09-12 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/arrow](../repos/apache/arrow.md) | ⭐ 17,469 | 2026-08-12 | 8 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,028 | 2026-10-06 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 12,072 | 2026-08-15 | 8 |
+| [zeux/meshoptimizer](../repos/zeux/meshoptimizer.md) | ⭐ 9,649 | 2026-10-23 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/cutlass](../repos/NVIDIA/cutlass.md) | ⭐ 10,866 | 2026-08-25 | 15 |
+| [incoai/splash](../repos/incoai/splash.md) | ⭐ 4,911 | 2026-11-18 | 24 |
 
 
 ---
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,267 | 2026-07-30 | 35 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,247 | 2026-07-30 | 36 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 140,259 | 2026-08-01 | 45 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 127,170 | 2026-08-04 | 9 |
 | [electron/electron](../repos/electron/electron.md) | ⭐ 124,435 | 2026-08-01 | 10 |
@@ -98,7 +98,7 @@
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,044 | 2026-08-12 | 9 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 63,992 | 2026-10-06 | 32 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,028 | 2026-10-06 | 33 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
@@ -119,10 +119,10 @@
 | [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | 54 | ⭐ 2,472 | 2026-08-04 | 2026-12-07 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 45 | ⭐ 140,259 | 2026-08-01 | 2026-12-22 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 36 | ⭐ 200,247 | 2026-07-30 | 2026-12-24 |
 | [google/googletest](../repos/google/googletest.md) | 36 | ⭐ 39,916 | 2026-08-04 | 2026-12-22 |
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 35 | ⭐ 200,267 | 2026-07-30 | 2026-12-19 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 32 | ⭐ 63,992 | 2026-10-06 | 2026-12-21 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 33 | ⭐ 64,028 | 2026-10-06 | 2026-12-24 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 29 | ⭐ 72,259 | 2026-08-01 | 2026-12-22 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.629Z*
+*Last updated: 2026-12-24T16:43:52.821Z*

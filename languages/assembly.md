@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | ⭐ 502 | 2026-08-01 | 106 |
+| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | ⭐ 501 | 2026-08-01 | 107 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aws/aws-lc](../repos/aws/aws-lc.md) | ⭐ 907 | 2026-08-01 | 98 |
+| [aws/aws-lc](../repos/aws/aws-lc.md) | ⭐ 908 | 2026-08-01 | 99 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,753 | 2026-08-01 | 71 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,754 | 2026-08-01 | 72 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hiteshchoudhary/open-source-contribution](../repos/hiteshchoudhary/open-source-contribution.md) | ⭐ 551 | 2026-08-01 | 54 |
+| [riscv-software-src/riscv-tests](../repos/riscv-software-src/riscv-tests.md) | ⭐ 1,281 | 2026-08-01 | 60 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,583 | 2026-08-01 | 75 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,585 | 2026-08-01 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,208 | 2026-08-04 | 72 |
+| [supranational/blst](../repos/supranational/blst.md) | ⭐ 584 | 2026-08-03 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/arrow-go](../repos/apache/arrow-go.md) | ⭐ 434 | 2026-08-07 | 66 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,210 | 2026-08-04 | 73 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Multicorewareinc/x265](../repos/Multicorewareinc/x265.md) | ⭐ 80 | 2026-09-01 | 3 |
+| [apache/arrow-go](../repos/apache/arrow-go.md) | ⭐ 434 | 2026-08-07 | 67 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,262 | 2026-09-19 | 67 |
+| [joaorb64/smashremix-plus-extra](../repos/joaorb64/smashremix-plus-extra.md) | ⭐ 154 | 2026-08-24 | 31 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [netwide-assembler/nasm](../repos/netwide-assembler/nasm.md) | ⭐ 3,399 | 2026-09-01 | 9 |
 
 
 ---
@@ -71,20 +74,20 @@
 | [leachim6/hello-world](../repos/leachim6/hello-world.md) | ⭐ 12,065 | 2026-08-02 | 44 |
 | [kanaka/mal](../repos/kanaka/mal.md) | ⭐ 10,761 | 2026-08-11 | 22 |
 | [jmechner/Prince-of-Persia-Apple-II](../repos/jmechner/Prince-of-Persia-Apple-II.md) | ⭐ 6,906 | 2026-09-28 | 3 |
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,583 | 2026-08-01 | 75 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,585 | 2026-08-01 | 76 |
 | [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,065 | 2026-08-01 | 66 |
 | [below/HelloSilicon](../repos/below/HelloSilicon.md) | ⭐ 4,994 | 2026-09-02 | 2 |
 | [briansmith/ring](../repos/briansmith/ring.md) | ⭐ 4,216 | 2026-08-01 | 24 |
-| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,208 | 2026-08-04 | 72 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,210 | 2026-08-04 | 73 |
 | [virtualagc/virtualagc](../repos/virtualagc/virtualagc.md) | ⭐ 3,407 | 2026-08-01 | 13 |
-| [netwide-assembler/nasm](../repos/netwide-assembler/nasm.md) | ⭐ 3,322 | 2026-09-01 | 8 |
+| [netwide-assembler/nasm](../repos/netwide-assembler/nasm.md) | ⭐ 3,399 | 2026-09-01 | 9 |
 | [SpinalHDL/VexRiscv](../repos/SpinalHDL/VexRiscv.md) | ⭐ 3,265 | 2026-09-19 | 1 |
-| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,262 | 2026-09-19 | 67 |
+| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,264 | 2026-09-19 | 68 |
 | [openhwgroup/cva6](../repos/openhwgroup/cva6.md) | ⭐ 3,111 | 2026-08-01 | 34 |
 | [SheerSt/pokewilds](../repos/SheerSt/pokewilds.md) | ⭐ 2,921 | 2026-08-03 | 17 |
 | [pret/pokecrystal](../repos/pret/pokecrystal.md) | ⭐ 2,578 | 2026-08-01 | 50 |
 | [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | ⭐ 2,250 | 2026-08-01 | 66 |
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,753 | 2026-08-01 | 71 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,754 | 2026-08-01 | 72 |
 | [PlummersSoftwareLLC/TinyRetroPad](../repos/PlummersSoftwareLLC/TinyRetroPad.md) | ⭐ 1,750 | 2026-08-04 | 15 |
 | [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,713 | 2026-08-01 | 87 |
 
@@ -94,16 +97,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | 106 | ⭐ 502 | 2026-08-01 | 2026-12-22 |
-| [aws/aws-lc](../repos/aws/aws-lc.md) | 98 | ⭐ 907 | 2026-08-01 | 2026-12-22 |
+| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | 107 | ⭐ 501 | 2026-08-01 | 2026-12-24 |
+| [aws/aws-lc](../repos/aws/aws-lc.md) | 99 | ⭐ 908 | 2026-08-01 | 2026-12-24 |
 | [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 87 | ⭐ 1,713 | 2026-08-01 | 2026-12-21 |
 | [vxunderground/MalwareSourceCode](../repos/vxunderground/MalwareSourceCode.md) | 82 | ⭐ 19,017 | 2026-08-01 | 2026-12-19 |
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | 75 | ⭐ 6,583 | 2026-08-01 | 2026-12-22 |
-| [ebitengine/purego](../repos/ebitengine/purego.md) | 72 | ⭐ 4,208 | 2026-08-04 | 2026-12-22 |
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 71 | ⭐ 1,753 | 2026-08-01 | 2026-12-22 |
-| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | 67 | ⭐ 3,262 | 2026-09-19 | 2026-12-22 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | 76 | ⭐ 6,585 | 2026-08-01 | 2026-12-24 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | 73 | ⭐ 4,210 | 2026-08-04 | 2026-12-24 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 72 | ⭐ 1,754 | 2026-08-01 | 2026-12-24 |
+| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | 68 | ⭐ 3,264 | 2026-09-19 | 2026-12-24 |
+| [apache/arrow-go](../repos/apache/arrow-go.md) | 67 | ⭐ 434 | 2026-08-07 | 2026-12-24 |
 | [pret/pokered](../repos/pret/pokered.md) | 66 | ⭐ 5,065 | 2026-08-01 | 2026-12-19 |
-| [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | 66 | ⭐ 2,250 | 2026-08-01 | 2026-12-18 |
 
 ---
 
@@ -169,4 +172,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.616Z*
+*Last updated: 2026-12-24T16:43:52.811Z*

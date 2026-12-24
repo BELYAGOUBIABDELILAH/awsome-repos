@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 128,479 |
-| **Forks** | 🍴 16,705 |
-| **Trending Days** | 27 |
-| **Peak Rank** | #10 |
+| **Stars** | ⭐ 129,274 |
+| **Forks** | 🍴 16,798 |
+| **Trending Days** | 28 |
+| **Peak Rank** | #5 |
 
 | **First Seen** | Aug 7, 2026 |
-| **Last Seen** | Dec 22, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -46,11 +46,12 @@
 **Oct 1, 2026** — Rank #10 (+294 ⭐)  
 **Oct 3, 2026** — Rank #14 (+408 ⭐)  
 **Dec 22, 2026** — Rank #16 (+310 ⭐)  
+**Dec 24, 2026** — Rank #5 (+424 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #10
-- **Trending Days**: 27
+- **Peak Rank**: #5
+- **Trending Days**: 28
 - **Longest Streak**: 12 days
 
 ---
@@ -73,7 +74,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 128,479+ stars, strong contributor base |
+| **Community** | Very Active | 129,274+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -89,10 +90,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: Top 10 (Peak: #10)
+- **Historical Rank**: Top 5 (Peak: #5)
 
 
 ---
 
-*Last updated: 2026-12-22T21:01:10.720Z*  
-*Data from 27 trending reports*
+*Last updated: 2026-12-24T16:43:58.453Z*  
+*Data from 28 trending reports*

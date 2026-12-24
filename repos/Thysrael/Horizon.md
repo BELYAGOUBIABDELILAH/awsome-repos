@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 12,858 |
-| **Forks** | 🍴 1,844 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 16,720 |
+| **Forks** | 🍴 2,445 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #15 |
 
 | **First Seen** | Nov 4, 2026 |
-| **Last Seen** | Nov 5, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 24, 2026** — Rank #17 (+360 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #15
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 2 days
 
 ---
@@ -55,7 +56,7 @@
 ## Categories
 
 ### Topics
-[`aggregator`](../../topics/aggregator.md) [`feishu-bot`](../../topics/feishu-bot.md) [`llm`](../../topics/llm.md) [`mcp`](../../topics/mcp.md) [`news`](../../topics/news.md) [`openclaw`](../../topics/openclaw.md) [`python`](../../topics/python.md) [`webhook`](../../topics/webhook.md) 
+[`aggregator`](../../topics/aggregator.md) [`feishu-bot`](../../topics/feishu-bot.md) [`llm`](../../topics/llm.md) [`mcp`](../../topics/mcp.md) [`news`](../../topics/news.md) [`openclaw`](../../topics/openclaw.md) [`personal-assistant`](../../topics/personal-assistant.md) [`python`](../../topics/python.md) [`webhook`](../../topics/webhook.md) 
 
 ### Curated Categories
 `Large Language Models` `Web Development` `Systems Programming` `Automation` 
@@ -72,7 +73,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: Peak: #15
 
 
 ---
 
-*Last updated: 2026-12-22T21:01:13.148Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-24T16:44:00.769Z*  
+*Data from 3 trending reports*

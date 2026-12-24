@@ -7,31 +7,11 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 49
+**Gems Found**: 29
 
 ---
 
-### 1. [harry7557558&#x2F;spirula-studio](../../repos/harry7557558/spirula-studio.md)
-
-**Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,024 |
-| 💻 **Language** | C++ |
-| 🏆 **Gem Score** | 84/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Sep 3, 2026 |
-
-**Why it's a gem**: High growth velocity (+97 stars&#x2F;day) • Trending 5 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/harry7557558/spirula-studio.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;harry7557558&#x2F;spirula-studio)
-
----
-
-### 2. [melgarafael&#x2F;DeskcommCRM](../../repos/melgarafael/DeskcommCRM.md)
+### 1. [melgarafael&#x2F;DeskcommCRM](../../repos/melgarafael/DeskcommCRM.md)
 
 **Open-source AI sales OS — self-hosted CRM with native AI agents + WhatsApp (WAHA). Open alternative to Kommo, Octadesk &amp; Intercom for any business that sells by chat. MCP-ready, multi-tenant, LGPD.**
 
@@ -51,7 +31,7 @@
 
 ---
 
-### 3. [pacifio&#x2F;atlas](../../repos/pacifio/atlas.md)
+### 2. [pacifio&#x2F;atlas](../../repos/pacifio/atlas.md)
 
 **Source control for agents. Use multiple coding agents, track their changes and query them in one place**
 
@@ -59,7 +39,7 @@
 |---|---|
 | ⭐ **Stars** | 8,197 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 78/100 |
+| 🏆 **Gem Score** | 77/100 |
 | 📈 **Trending Days** | 8 |
 | 📅 **First Seen** | Aug 14, 2026 |
 
@@ -71,7 +51,7 @@
 
 ---
 
-### 4. [feigeCode&#x2F;navop](../../repos/feigeCode/navop.md)
+### 3. [feigeCode&#x2F;navop](../../repos/feigeCode/navop.md)
 
 **A native, all-in-one workspace for databases, SSH, SFTP, terminals, remote desktop, monitoring, and AI.**
 
@@ -91,47 +71,7 @@
 
 ---
 
-### 5. [TNT-Likely&#x2F;PanWatch](../../repos/TNT-Likely/PanWatch.md)
-
-**盯盘侠 PanWatch · 自托管 AI 盯盘助手，集成 TradingAgents 多 Agent 投资决策 | A股&#x2F;港股&#x2F;美股实时监控、持仓管理、智能分析、全渠道推送**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,761 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 75/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 21, 2026 |
-
-**Why it's a gem**: High growth velocity (+202 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/TNT-Likely/PanWatch.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;TNT-Likely&#x2F;PanWatch)
-
----
-
-### 6. [pdone&#x2F;lx-music-source](../../repos/pdone/lx-music-source.md)
-
-**洛雪音乐源**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 9,160 |
-| 💻 **Language** | JavaScript |
-| 🏆 **Gem Score** | 69/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Aug 2, 2026 |
-
-**Why it's a gem**: High growth velocity (+41 stars&#x2F;day) • Trending 5 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/pdone/lx-music-source.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;pdone&#x2F;lx-music-source)
-
----
-
-### 7. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
+### 4. [embabel&#x2F;embabel-agent](../../repos/embabel/embabel-agent.md)
 
 **Agent framework for the JVM. Pronounced Em-BAY-bel &#x2F;ɛmˈbeɪbəl&#x2F;**
 
@@ -151,27 +91,7 @@
 
 ---
 
-### 8. [aayushch&#x2F;laya](../../repos/aayushch/laya.md)
-
-**Laya is an open-source, local-first AI notification command center that aggregates Slack, Gmail, GitHub, Jira, Notion, Outlook,  Calendar (and more) notifications using local LLMs via Ollama and LM Studio. Supports cloud models via BYOK.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 275 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 69/100 |
-| 📈 **Trending Days** | 1 |
-| 📅 **First Seen** | Sep 24, 2026 |
-
-**Why it's a gem**: High growth velocity (+79 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/aayushch/laya.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;aayushch&#x2F;laya)
-
----
-
-### 9. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
+### 5. [mobile-next&#x2F;mobile-mcp](../../repos/mobile-next/mobile-mcp.md)
 
 **Model Context Protocol Server for Mobile Automation and Scraping (iOS, Android, Emulators, Simulators and Real Devices)**
 
@@ -191,7 +111,7 @@
 
 ---
 
-### 10. [timhartmann7&#x2F;omnyssh](../../repos/timhartmann7/omnyssh.md)
+### 6. [timhartmann7&#x2F;omnyssh](../../repos/timhartmann7/omnyssh.md)
 
 **Fast, open-source SSH client and server manager for macOS, Windows and Linux. Desktop GUI and terminal TUI with a live metrics dashboard, tabbed terminal, SFTP file manager, port forwarding, one-click SSH keys and snippets. Built in Rust.**
 
@@ -199,7 +119,7 @@
 |---|---|
 | ⭐ **Stars** | 1,068 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 69/100 |
+| 🏆 **Gem Score** | 68/100 |
 | 📈 **Trending Days** | 1 |
 | 📅 **First Seen** | Sep 29, 2026 |
 
@@ -211,7 +131,7 @@
 
 ---
 
-### 11. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
+### 7. [samugit83&#x2F;redamon](../../repos/samugit83/redamon.md)
 
 **An AI-powered agentic red team framework that automates offensive security operations, from reconnaissance to exploitation to post-exploitation, with zero human intervention.**
 
@@ -231,27 +151,7 @@
 
 ---
 
-### 12. [llm-d&#x2F;llm-d](../../repos/llm-d/llm-d.md)
-
-**Achieve state of the art inference performance with modern accelerators on Kubernetes**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,651 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 66/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Aug 1, 2026 |
-
-**Why it's a gem**: Trending 14 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/llm-d/llm-d.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;llm-d&#x2F;llm-d)
-
----
-
-### 13. [Arrow-air&#x2F;project-quiver](../../repos/Arrow-air/project-quiver.md)
+### 8. [Arrow-air&#x2F;project-quiver](../../repos/Arrow-air/project-quiver.md)
 
 **Project Quiver documentation, designs, and project artifacts.**
 
@@ -271,7 +171,7 @@
 
 ---
 
-### 14. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
+### 9. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
 
 **Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python &amp; TypeScript - any model, any cloud.**
 
@@ -291,7 +191,7 @@
 
 ---
 
-### 15. [WinNative-Emu&#x2F;WinNative](../../repos/WinNative-Emu/WinNative.md)
+### 10. [WinNative-Emu&#x2F;WinNative](../../repos/WinNative-Emu/WinNative.md)
 
 **An Android app for playing Windows games from Steam, Epic Games, GOG, and more on your device.**
 
@@ -299,7 +199,7 @@
 |---|---|
 | ⭐ **Stars** | 638 |
 | 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 63/100 |
+| 🏆 **Gem Score** | 62/100 |
 | 📈 **Trending Days** | 6 |
 | 📅 **First Seen** | Aug 8, 2026 |
 
@@ -311,27 +211,7 @@
 
 ---
 
-### 16. [Themaister&#x2F;pyrowave](../../repos/Themaister/pyrowave.md)
-
-**No description**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 544 |
-| 💻 **Language** | C++ |
-| 🏆 **Gem Score** | 62/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 24, 2026 |
-
-**Why it's a gem**: High growth velocity (+43 stars&#x2F;day) • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/Themaister/pyrowave.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Themaister&#x2F;pyrowave)
-
----
-
-### 17. [thsnkhn&#x2F;harbor](../../repos/thsnkhn/harbor.md)
+### 11. [thsnkhn&#x2F;harbor](../../repos/thsnkhn/harbor.md)
 
 **Beautiful native macOS download manager for direct links, magnets, and torrents.**
 
@@ -339,7 +219,7 @@
 |---|---|
 | ⭐ **Stars** | 538 |
 | 💻 **Language** | Swift |
-| 🏆 **Gem Score** | 62/100 |
+| 🏆 **Gem Score** | 61/100 |
 | 📈 **Trending Days** | 2 |
 | 📅 **First Seen** | Sep 27, 2026 |
 
@@ -351,63 +231,183 @@
 
 ---
 
-### 18. [0Chencc&#x2F;clawgod](../../repos/0Chencc/clawgod.md)
+### 12. [AminMGMT&#x2F;BackPack](../../repos/AminMGMT/BackPack.md)
 
-**ClawGod is a runtime patch applied to the official Claude Code. It continues to be supported with each version update.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,063 |
-| 💻 **Language** | PowerShell |
-| 🏆 **Gem Score** | 61/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Sep 9, 2026 |
-
-**Why it's a gem**: Trending 5 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/0Chencc/clawgod.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;0Chencc&#x2F;clawgod)
-
----
-
-### 19. [eugr&#x2F;spark-vllm-docker](../../repos/eugr/spark-vllm-docker.md)
-
-**Docker configuration for running VLLM on dual DGX Sparks**
+**High Performance reverse tunnel engine in Go, built for edge ⇄ origin server setups**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,316 |
-| 💻 **Language** | Shell |
-| 🏆 **Gem Score** | 57/100 |
-| 📈 **Trending Days** | 12 |
-| 📅 **First Seen** | Aug 2, 2026 |
-
-**Why it's a gem**: Trending 12 times • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/eugr/spark-vllm-docker.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;eugr&#x2F;spark-vllm-docker)
-
----
-
-### 20. [zarazhangrui&#x2F;follow-builders](../../repos/zarazhangrui/follow-builders.md)
-
-**AI builders digest — monitors top AI builders on X and YouTube podcasts, remixes their content into digestible summaries. Follow builders, not influencers.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 6,793 |
-| 💻 **Language** | JavaScript |
+| ⭐ **Stars** | 407 |
+| 💻 **Language** | Go |
 | 🏆 **Gem Score** | 57/100 |
 | 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Aug 10, 2026 |
+| 📅 **First Seen** | Sep 21, 2026 |
 
-**Why it's a gem**: High growth velocity (+36 stars&#x2F;day)
+**Why it's a gem**: Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/zarazhangrui/follow-builders.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;zarazhangrui&#x2F;follow-builders)
+[View Passport](../../repos/AminMGMT/BackPack.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;AminMGMT&#x2F;BackPack)
+
+---
+
+### 13. [deepfates&#x2F;imp](../../repos/deepfates/imp.md)
+
+**declarative self-improving language-model programs for Elixir 😇**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 233 |
+| 💻 **Language** | Elixir |
+| 🏆 **Gem Score** | 57/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 29, 2026 |
+
+**Why it's a gem**: Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/deepfates/imp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;deepfates&#x2F;imp)
+
+---
+
+### 14. [marlboro-advance&#x2F;mpvEx](../../repos/marlboro-advance/mpvEx.md)
+
+**A beautiful media player for android, based on mpv-android and built with Jetpack Compose. Forked from mpvKt**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,585 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 55/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Aug 28, 2026 |
+
+**Why it's a gem**: Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/marlboro-advance/mpvEx.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;marlboro-advance&#x2F;mpvEx)
+
+---
+
+### 15. [agentjido&#x2F;req_llm](../../repos/agentjido/req_llm.md)
+
+**Composable Elixir library for LLM interactions built on Req and Finch**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 589 |
+| 💻 **Language** | Elixir |
+| 🏆 **Gem Score** | 53/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 22, 2026 |
+
+**Why it's a gem**: Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/agentjido/req_llm.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;agentjido&#x2F;req_llm)
+
+---
+
+### 16. [ZeroLu&#x2F;awesome-seedance](../../repos/ZeroLu/awesome-seedance.md)
+
+**The ultimate collection of high-fidelity Seedance 2.0 prompts and Seedance AI resources. Discover Seedance 2.0 how to use for cinematic film, anime, UGC, social media, meme and advertising. Includes Seedance API guides and advanced video generation workflows.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,560 |
+| 💻 **Language** | Shell |
+| 🏆 **Gem Score** | 52/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 24, 2026 |
+
+**Why it's a gem**: Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/ZeroLu/awesome-seedance.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ZeroLu&#x2F;awesome-seedance)
+
+---
+
+### 17. [Codename-11&#x2F;hermes-relay](../../repos/Codename-11/hermes-relay.md)
+
+**Hermes-Relay — Your Hermes AI agent, in your pocket — chat, voice, and control.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 281 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 51/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 28, 2026 |
+
+**Why it's a gem**: Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/Codename-11/hermes-relay.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Codename-11&#x2F;hermes-relay)
+
+---
+
+### 18. [obot-platform&#x2F;obot](../../repos/obot-platform/obot.md)
+
+**Complete AI Governance Platform from Obot AI**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,071 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 50/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 12, 2026 |
+
+**Why it's a gem**: Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/obot-platform/obot.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;obot-platform&#x2F;obot)
+
+---
+
+### 19. [The412Banner&#x2F;winlator-contents](../../repos/The412Banner/winlator-contents.md)
+
+**Component catalog index for BannerHub &#x2F; Winlator clients. Hosts contents.json (mirror of nightlies_components.json). Component binaries live on The412Banner&#x2F;Nightlies releases.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 112 |
+| 💻 **Language** | C++ |
+| 🏆 **Gem Score** | 50/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 27, 2026 |
+
+**Why it's a gem**: Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/The412Banner/winlator-contents.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;The412Banner&#x2F;winlator-contents)
+
+---
+
+### 20. [huilang-me&#x2F;CF-Server-Monitor](../../repos/huilang-me/CF-Server-Monitor.md)
+
+**一个基于 Cloudflare Workers + D1 + Durable Objects 的免费多服务器监控探针系统，支持实时监控、离线告警，到期通知，历史数据查看、延迟追踪、地图展示等功能。兼容主流Linux系统，Alpine Linux，OpenWrt，macOS，群晖 DSM、飞牛 fnOS、Windows系统。**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,302 |
+| 💻 **Language** | JavaScript |
+| 🏆 **Gem Score** | 50/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 28, 2026 |
+
+**Why it's a gem**: Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/huilang-me/CF-Server-Monitor.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;huilang-me&#x2F;CF-Server-Monitor)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-22T21:01:14.048Z*  
+*Generated: 2026-12-24T16:44:01.618Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

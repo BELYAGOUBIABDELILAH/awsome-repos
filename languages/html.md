@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 138
+- **Total Repositories**: 139
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,19 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | ⭐ 7,392 | 2026-08-11 | 20 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | ⭐ 10,458 | 2026-08-01 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nova-video-player/aos-AVP](../repos/nova-video-player/aos-AVP.md) | ⭐ 4,904 | 2026-08-16 | 5 |
+| [google/fonts](../repos/google/fonts.md) | ⭐ 20,960 | 2026-08-03 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 13,079 | 2026-08-19 | 25 |
+| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 16,024 | 2026-08-05 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [datawhalechina/Agent-Learning-Hub](../repos/datawhalechina/Agent-Learning-Hub.md) | ⭐ 10,268 | 2026-09-03 | 16 |
+| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | ⭐ 7,949 | 2026-08-11 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EricTechPro/super-board](../repos/EricTechPro/super-board.md) | ⭐ 950 | 2026-10-09 | 10 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 13,862 | 2026-08-19 | 26 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ZWD11/house-plan-designer](../repos/ZWD11/house-plan-designer.md) | ⭐ 1,315 | 2026-12-08 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Moh4696/300-free-resource-websites](../repos/Moh4696/300-free-resource-websites.md) | ⭐ 2,899 | 2026-12-24 | 1 |
 
 
 ---
@@ -55,7 +61,7 @@
 | [frank890417/taiwan-md](../repos/frank890417/taiwan-md.md) | ⭐ 1,293 | 2026-12-07 | 🇹🇼 讓全世界完整認識台灣 | An open-source, AI-friendly knowledge base about Taiwan |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [ZWD11/house-plan-designer](../repos/ZWD11/house-plan-designer.md) | ⭐ 1,121 | 2026-12-08 | 一张户型图，一句话，Agent 就把它还原成可 2D&#x2F;3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如... |
+| [ZWD11/house-plan-designer](../repos/ZWD11/house-plan-designer.md) | ⭐ 1,315 | 2026-12-08 | 一张户型图，一句话，Agent 就把它还原成可 2D&#x2F;3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Vincentwei1021/video-talkcraft](../repos/Vincentwei1021/video-talkcraft.md) | ⭐ 2,737 | 2026-12-08 | Agent skill that turns Claude Code &#x2F; Codex into a motion-design studio for voiceover-driven expla... |
@@ -92,7 +98,7 @@
 | [liguodongiot/llm-action](../repos/liguodongiot/llm-action.md) | ⭐ 24,907 | 2026-08-19 | 1 |
 | [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 24,528 | 2026-08-01 | 14 |
 | [rough-stuff/rough](../repos/rough-stuff/rough.md) | ⭐ 21,653 | 2026-12-20 | 1 |
-| [google/fonts](../repos/google/fonts.md) | ⭐ 20,756 | 2026-08-03 | 9 |
+| [google/fonts](../repos/google/fonts.md) | ⭐ 20,960 | 2026-08-03 | 10 |
 
 ---
 
@@ -103,13 +109,13 @@
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 46 | ⭐ 74,392 | 2026-08-01 | 2026-12-20 |
 | [ossu/computer-science](../repos/ossu/computer-science.md) | 43 | ⭐ 213,373 | 2026-08-03 | 2026-12-14 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 27 | ⭐ 146,156 | 2026-08-08 | 2026-12-20 |
-| [MengTo/Skills](../repos/MengTo/Skills.md) | 25 | ⭐ 13,079 | 2026-08-19 | 2026-12-22 |
+| [MengTo/Skills](../repos/MengTo/Skills.md) | 26 | ⭐ 13,862 | 2026-08-19 | 2026-12-24 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 22 | ⭐ 6,341 | 2026-08-05 | 2026-12-11 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
-| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 20 | ⭐ 10,376 | 2026-08-01 | 2026-12-14 |
-| [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | 20 | ⭐ 30,881 | 2026-08-04 | 2026-12-04 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 21 | ⭐ 10,458 | 2026-08-01 | 2026-12-24 |
+| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | 21 | ⭐ 7,949 | 2026-08-11 | 2026-12-24 |
 
 ---
 
@@ -150,7 +156,7 @@
 - [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 - [github/choosealicense.com](../repos/github/choosealicense.com.md) - A site to provide non-judgmental guidance on choosing a license for your open source project
 - [revfactory/harness](../repos/revfactory/harness.md) - A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates ...
-- [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) - UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.
+- [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) - UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.
 - [cathrynlavery/diagram-design](../repos/cathrynlavery/diagram-design.md) - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 42 diagra...
 - [alpinejs/alpine](../repos/alpinejs/alpine.md) - A rugged, minimal framework for composing JavaScript behavior in your markup. 
 - [D-Ogi/WatermarkRemover-AI](../repos/D-Ogi/WatermarkRemover-AI.md) - AI-Powered Watermark Remover using Florence-2 and LaMA: Remove watermarks from images and videos,...
@@ -218,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.661Z*
+*Last updated: 2026-12-24T16:43:52.851Z*

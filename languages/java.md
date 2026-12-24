@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 265
+- **Total Repositories**: 266
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-22
+- **Last Updated**: 2026-12-24
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,658 | 2026-08-02 | 36 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,900 | 2026-08-03 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opendataloader-project/opendataloader-pdf](../repos/opendataloader-project/opendataloader-pdf.md) | ⭐ 30,750 | 2026-08-03 | 21 |
+| [apache/druid](../repos/apache/druid.md) | ⭐ 14,109 | 2026-08-03 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,744 | 2026-08-03 | 38 |
+| [apache/doris](../repos/apache/doris.md) | ⭐ 16,346 | 2026-08-05 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iflytek/skillhub](../repos/iflytek/skillhub.md) | ⭐ 5,606 | 2026-08-04 | 21 |
+| [apache/camel](../repos/apache/camel.md) | ⭐ 6,455 | 2026-08-05 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 44,049 | 2026-08-05 | 25 |
+| [checkstyle/checkstyle](../repos/checkstyle/checkstyle.md) | ⭐ 9,696 | 2026-08-09 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | ⭐ 6,716 | 2026-08-05 | 36 |
+| [alibaba/spring-ai-alibaba](../repos/alibaba/spring-ai-alibaba.md) | ⭐ 11,284 | 2026-08-11 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,368 | 2026-08-05 | 37 |
+| [zaproxy/zaproxy](../repos/zaproxy/zaproxy.md) | ⭐ 16,565 | 2026-08-12 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/kafka](../repos/apache/kafka.md) | ⭐ 34,554 | 2026-08-12 | 21 |
+| [apache/kafka](../repos/apache/kafka.md) | ⭐ 34,538 | 2026-08-12 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Suwayomi/Suwayomi-Server](../repos/Suwayomi/Suwayomi-Server.md) | ⭐ 8,234 | 2026-09-08 | 5 |
+| [niedev/RTranslator](../repos/niedev/RTranslator.md) | ⭐ 10,848 | 2026-09-20 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [niedev/RTranslator](../repos/niedev/RTranslator.md) | ⭐ 10,837 | 2026-09-20 | 6 |
+| [apache/pulsar](../repos/apache/pulsar.md) | ⭐ 15,403 | 2026-10-25 | 3 |
 
 
 ---
@@ -73,7 +73,7 @@
 | [exteraSquad/exteraGram](../repos/exteraSquad/exteraGram.md) | ⭐ 2,035 | 2026-12-14 | Telegram client based on Android sources with new features |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [SysAdminDoc/HushFacebook](../repos/SysAdminDoc/HushFacebook.md) | ⭐ 667 | 2026-12-15 | Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune... |
+| [SysAdminDoc/HushFacebook](../repos/SysAdminDoc/HushFacebook.md) | ⭐ 697 | 2026-12-15 | Hushfacebook Morphe patches for Facebook. Hide ads, suggested posts, save videos and photos, tune... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [sparrowwallet/sparrow](../repos/sparrowwallet/sparrow.md) | ⭐ 2,224 | 2026-12-15 | Desktop Bitcoin Wallet focused on security and privacy. Free and open source. |
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,744 | 2026-08-03 | 38 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,900 | 2026-08-03 | 39 |
 | [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,014 | 2026-08-04 | 32 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,658 | 2026-08-02 | 36 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
@@ -117,7 +117,7 @@
 |------------|---------------|-------|------------|-----------|
 | [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 46 | ⭐ 9,694 | 2026-08-05 | 2026-12-03 |
 | [kestra-io/kestra](../repos/kestra-io/kestra.md) | 42 | ⭐ 30,536 | 2026-08-04 | 2026-12-16 |
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 38 | ⭐ 103,744 | 2026-08-03 | 2026-12-22 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 39 | ⭐ 103,900 | 2026-08-03 | 2026-12-24 |
 | [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 37 | ⭐ 12,368 | 2026-08-05 | 2026-12-22 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 36 | ⭐ 79,658 | 2026-08-02 | 2026-12-22 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 36 | ⭐ 6,716 | 2026-08-05 | 2026-12-22 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.666Z*
+*Last updated: 2026-12-24T16:43:52.856Z*

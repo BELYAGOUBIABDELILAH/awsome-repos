@@ -16,13 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,516 | 2026-08-01 | 70 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,832 | 2026-08-01 | 107 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,437 | 2026-08-02 | 106 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,442 | 2026-08-02 | 107 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,071 | 2026-08-05 | 30 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,229 | 2026-08-02 | 78 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,243 | 2026-08-03 | 86 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,099 | 2026-08-05 | 31 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,515 | 2026-08-06 | 10 |
 
 
 ---
@@ -63,15 +72,15 @@
 |------------|-------|------------|---------------|
 | [anoma/anoma](../repos/anoma/anoma.md) | ⭐ 33,620 | 2026-09-04 | 4 |
 | [openai/symphony](../repos/openai/symphony.md) | ⭐ 27,756 | 2026-08-01 | 57 |
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,795 | 2026-08-01 | 106 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,243 | 2026-08-03 | 85 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,832 | 2026-08-01 | 107 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,243 | 2026-08-03 | 86 |
 | [h4cc/awesome-elixir](../repos/h4cc/awesome-elixir.md) | ⭐ 13,166 | 2026-09-08 | 1 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,437 | 2026-08-02 | 106 |
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,224 | 2026-08-02 | 77 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,442 | 2026-08-02 | 107 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,229 | 2026-08-02 | 78 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | ⭐ 6,842 | 2026-08-01 | 30 |
-| [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,513 | 2026-08-06 | 9 |
+| [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,515 | 2026-08-06 | 10 |
 | [papercups-io/papercups](../repos/papercups-io/papercups.md) | ⭐ 6,113 | 2026-09-21 | 2 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,071 | 2026-08-05 | 30 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,099 | 2026-08-05 | 31 |
 | [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,516 | 2026-08-01 | 70 |
 | [rrrene/credo](../repos/rrrene/credo.md) | ⭐ 5,237 | 2026-12-11 | 1 |
 | [ash-project/ash](../repos/ash-project/ash.md) | ⭐ 2,580 | 2026-09-01 | 26 |
@@ -88,14 +97,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 106 | ⭐ 26,795 | 2026-08-01 | 2026-12-21 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 106 | ⭐ 9,437 | 2026-08-02 | 2026-12-22 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 85 | ⭐ 23,243 | 2026-08-03 | 2026-12-21 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 77 | ⭐ 9,224 | 2026-08-02 | 2026-12-21 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 107 | ⭐ 26,832 | 2026-08-01 | 2026-12-24 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 107 | ⭐ 9,442 | 2026-08-02 | 2026-12-24 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 86 | ⭐ 23,243 | 2026-08-03 | 2026-12-24 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 78 | ⭐ 9,229 | 2026-08-02 | 2026-12-24 |
 | [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 70 | ⭐ 5,516 | 2026-08-01 | 2026-12-22 |
 | [openai/symphony](../repos/openai/symphony.md) | 57 | ⭐ 27,756 | 2026-08-01 | 2026-10-20 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 31 | ⭐ 6,099 | 2026-08-05 | 2026-12-24 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | 30 | ⭐ 6,842 | 2026-08-01 | 2026-12-18 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 30 | ⭐ 6,071 | 2026-08-05 | 2026-12-22 |
 | [open-telemetry/opentelemetry-erlang-contrib](../repos/open-telemetry/opentelemetry-erlang-contrib.md) | 26 | ⭐ 220 | 2026-08-01 | 2026-11-14 |
 | [ash-project/ash](../repos/ash-project/ash.md) | 26 | ⭐ 2,580 | 2026-09-01 | 2026-12-17 |
 
@@ -165,4 +174,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.649Z*
+*Last updated: 2026-12-24T16:43:52.839Z*

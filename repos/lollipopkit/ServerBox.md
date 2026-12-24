@@ -1,6 +1,6 @@
 # lollipopkit&#x2F;ServerBox
 
-> ServerBox — Cross-platform server monitor &amp; management app (SSH&#x2F;Mosh, SFTP, Docker&#x2F;Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter &amp; Rust.
+> 💚 ServerBox — Cross-platform server monitor &amp; management app (SSH&#x2F;Mosh, SFTP, Docker&#x2F;Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter &amp; Rust.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;lollipopkit&#x2F;ServerBox) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 9,349 |
-| **Forks** | 🍴 619 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 9,392 |
+| **Forks** | 🍴 625 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 19, 2026 |
-| **Last Seen** | Dec 22, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 4 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:13.749Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-24T16:44:01.346Z*  
+*Data from 5 trending reports*

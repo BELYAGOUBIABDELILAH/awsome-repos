@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 210
+- **Total Repositories**: 213
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-06
+- **Last Updated**: 2026-12-24
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/android](../repos/nextcloud/android.md) | ⭐ 5,809 | 2026-08-02 | 9 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,406 | 2026-08-02 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | ⭐ 3,898 | 2026-08-02 | 26 |
+| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 5,958 | 2026-08-03 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RetroMusicPlayer/RetroMusicPlayer](../repos/RetroMusicPlayer/RetroMusicPlayer.md) | ⭐ 5,451 | 2026-08-14 | 3 |
+| [LegadoTeam/legado](../repos/LegadoTeam/legado.md) | ⭐ 2,331 | 2026-08-04 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,621 | 2026-09-12 | 4 |
+| [capcom6/android-sms-gateway](../repos/capcom6/android-sms-gateway.md) | ⭐ 6,254 | 2026-08-11 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [compose-miuix-ui/miuix](../repos/compose-miuix-ui/miuix.md) | ⭐ 2,096 | 2026-09-14 | 7 |
+| [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 20,047 | 2026-08-17 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 7,968 | 2026-11-16 | 19 |
+| [JetBrains/intellij-community](../repos/JetBrains/intellij-community.md) | ⭐ 20,823 | 2026-08-25 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [freestylefly/WeChatBridge](../repos/freestylefly/WeChatBridge.md) | ⭐ 2,964 | 2026-12-04 | 3 |
+| [MuwMx/YumaPlayer](../repos/MuwMx/YumaPlayer.md) | ⭐ 1,658 | 2026-10-13 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,165 | 2026-12-08 | 5 |
+| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,948 | 2026-12-04 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [impin2rex/Laya](../repos/impin2rex/Laya.md) | ⭐ 324 | 2026-12-20 | 3 |
+| [prototux/AARE](../repos/prototux/AARE.md) | ⭐ 898 | 2026-12-24 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ModinMobileSTS/SlayTheAmethystModded](../repos/ModinMobileSTS/SlayTheAmethystModded.md) | ⭐ 610 | 2026-12-22 | 1 |
+| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,065 | 2026-12-24 | 1 |
 
 
 ---
@@ -61,7 +61,7 @@
 | [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 3,302 | 2026-12-04 | Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcodin... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,471 | 2026-12-04 | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. |
+| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,948 | 2026-12-04 | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 11,600 | 2026-12-05 | Morphe app patcher for Android |
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 67,242 | 2026-08-02 | 27 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,406 | 2026-08-02 | 28 |
 | [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,805 | 2026-08-04 | 16 |
@@ -103,11 +103,11 @@
 | [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,173 | 2026-08-02 | 6 |
 | [android/nowinandroid](../repos/android/nowinandroid.md) | ⭐ 22,074 | 2026-08-01 | 12 |
 | [open-ani/animeko](../repos/open-ani/animeko.md) | ⭐ 21,437 | 2026-09-07 | 11 |
-| [JetBrains/intellij-community](../repos/JetBrains/intellij-community.md) | ⭐ 20,811 | 2026-08-25 | 9 |
+| [JetBrains/intellij-community](../repos/JetBrains/intellij-community.md) | ⭐ 20,823 | 2026-08-25 | 10 |
+| [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 20,047 | 2026-08-17 | 11 |
 | [JetBrains/compose-multiplatform](../repos/JetBrains/compose-multiplatform.md) | ⭐ 19,354 | 2026-08-12 | 4 |
-| [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 19,263 | 2026-08-17 | 10 |
 | [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,769 | 2026-08-02 | 15 |
-| [ktorio/ktor](../repos/ktorio/ktor.md) | ⭐ 14,621 | 2026-09-12 | 4 |
+| [pengchujin/aerial-tv](../repos/pengchujin/aerial-tv.md) | ⭐ 15,370 | 2026-12-24 | 1 |
 
 ---
 
@@ -118,7 +118,7 @@
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 37 | ⭐ 58,959 | 2026-08-06 | 2026-12-11 |
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 30 | ⭐ 36,795 | 2026-08-08 | 2026-12-15 |
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 27 | ⭐ 67,242 | 2026-08-02 | 2026-12-06 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 28 | ⭐ 68,406 | 2026-08-02 | 2026-12-24 |
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 26 | ⭐ 3,898 | 2026-08-02 | 2026-12-22 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 24 | ⭐ 26,409 | 2026-08-01 | 2026-12-21 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:06.675Z*
+*Last updated: 2026-12-24T16:43:52.864Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | Other |
-| **Stars** | ⭐ 3,850 |
-| **Forks** | 🍴 466 |
-| **Trending Days** | 6 |
+| **Stars** | ⭐ 5,115 |
+| **Forks** | 🍴 676 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 12, 2026 |
-| **Last Seen** | Oct 29, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in C++ or ai*
+*Similar: Check repositories in C++ or ace-music*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 6
+- **Trending Days**: 7
 - **Longest Streak**: 2 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`ai`](../../topics/ai.md) [`amd-gpu`](../../topics/amd-gpu.md) [`apple-silicon`](../../topics/apple-silicon.md) [`asr`](../../topics/asr.md) [`audio`](../../topics/audio.md) [`cpp`](../../topics/cpp.md) [`edge-ai`](../../topics/edge-ai.md) [`ggml`](../../topics/ggml.md) [`minimax-music3`](../../topics/minimax-music3.md) [`music-generation`](../../topics/music-generation.md) [`speech-analysis`](../../topics/speech-analysis.md) [`speech-to-speech`](../../topics/speech-to-speech.md) [`speech-to-text`](../../topics/speech-to-text.md) [`text-to-speech`](../../topics/text-to-speech.md) [`tts`](../../topics/tts.md) [`voice-ai`](../../topics/voice-ai.md) [`voice-cloning`](../../topics/voice-cloning.md) [`voice-conversion`](../../topics/voice-conversion.md) [`vulkan`](../../topics/vulkan.md) [`yue2`](../../topics/yue2.md) 
+[`ace-music`](../../topics/ace-music.md) [`ai`](../../topics/ai.md) [`amd-gpu`](../../topics/amd-gpu.md) [`apple-silicon`](../../topics/apple-silicon.md) [`asr`](../../topics/asr.md) [`audio`](../../topics/audio.md) [`cpp`](../../topics/cpp.md) [`ggml`](../../topics/ggml.md) [`minimax-music3`](../../topics/minimax-music3.md) [`music-generation`](../../topics/music-generation.md) [`speech-analysis`](../../topics/speech-analysis.md) [`speech-to-speech`](../../topics/speech-to-speech.md) [`speech-to-text`](../../topics/speech-to-text.md) [`text-to-speech`](../../topics/text-to-speech.md) [`tts`](../../topics/tts.md) [`voice-ai`](../../topics/voice-ai.md) [`voice-cloning`](../../topics/voice-cloning.md) [`voice-conversion`](../../topics/voice-conversion.md) [`vulkan`](../../topics/vulkan.md) [`yue2`](../../topics/yue2.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Game Development` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:12.274Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-24T16:43:59.900Z*  
+*Data from 7 trending reports*

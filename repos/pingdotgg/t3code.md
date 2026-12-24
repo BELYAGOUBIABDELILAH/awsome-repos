@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 96,917 |
-| **Forks** | 🍴 16,487 |
-| **Trending Days** | 22 |
+| **Stars** | ⭐ 110,615 |
+| **Forks** | 🍴 18,307 |
+| **Trending Days** | 23 |
 | **Peak Rank** | #7 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 11, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -47,11 +47,12 @@
 **Aug 10, 2026** — Rank #14 (+388 ⭐)  
 **Oct 3, 2026** — Rank #7 (+251 ⭐)  
 **Nov 2, 2026** — Rank #7 (+3216 ⭐)  
+**Dec 24, 2026** — Rank #14 (+1050 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #7
-- **Trending Days**: 22
+- **Trending Days**: 23
 - **Longest Streak**: 4 days
 
 ---
@@ -73,10 +74,10 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
-| **Documentation** | Good | Well-maintained documentation |
-| **Community** | Active | Regular contributions and discussions |
+| **Documentation** | Excellent | Comprehensive guides and examples |
+| **Community** | Very Active | 110,615+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -95,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:09.107Z*  
-*Data from 22 trending reports*
+*Last updated: 2026-12-24T16:43:54.538Z*  
+*Data from 23 trending reports*

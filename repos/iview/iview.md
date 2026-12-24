@@ -13,12 +13,12 @@
 | **Language** | Vue |
 | **License** | Other |
 | **Stars** | ⭐ 23,729 |
-| **Forks** | 🍴 4,030 |
-| **Trending Days** | 5 |
+| **Forks** | 🍴 4,029 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 22, 2026 |
-| **Last Seen** | Dec 18, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
+- **Trending Days**: 6
 - **Longest Streak**: 1 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 80&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-22T21:01:11.632Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-24T16:43:59.302Z*  
+*Data from 6 trending reports*

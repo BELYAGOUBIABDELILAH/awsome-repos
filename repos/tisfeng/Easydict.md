@@ -1,6 +1,6 @@
 # tisfeng&#x2F;Easydict
 
-> 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text. 
+> 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;tisfeng&#x2F;Easydict) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 15,643 |
-| **Forks** | 🍴 848 |
-| **Trending Days** | 15 |
+| **Stars** | ⭐ 15,731 |
+| **Forks** | 🍴 858 |
+| **Trending Days** | 16 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 24, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 24, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Swift or app*
+*Similar: Check repositories in Swift or ai-translation*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 15
+- **Trending Days**: 16
 - **Longest Streak**: 3 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`app`](../../topics/app.md) [`baidu`](../../topics/baidu.md) [`bing`](../../topics/bing.md) [`deepl`](../../topics/deepl.md) [`dictionary`](../../topics/dictionary.md) [`gemini`](../../topics/gemini.md) [`google`](../../topics/google.md) [`macos`](../../topics/macos.md) [`ocr`](../../topics/ocr.md) [`openai`](../../topics/openai.md) [`shortcuts`](../../topics/shortcuts.md) [`tencent`](../../topics/tencent.md) [`translate`](../../topics/translate.md) [`translator`](../../topics/translator.md) [`youdao`](../../topics/youdao.md) 
+[`ai-translation`](../../topics/ai-translation.md) [`codex`](../../topics/codex.md) [`deepl`](../../topics/deepl.md) [`deepseek`](../../topics/deepseek.md) [`dictionary`](../../topics/dictionary.md) [`gemini`](../../topics/gemini.md) [`google`](../../topics/google.md) [`macos`](../../topics/macos.md) [`mdict`](../../topics/mdict.md) [`ocr`](../../topics/ocr.md) [`ollama`](../../topics/ollama.md) [`openai`](../../topics/openai.md) [`shortcuts`](../../topics/shortcuts.md) [`translate`](../../topics/translate.md) [`translator`](../../topics/translator.md) [`youdao`](../../topics/youdao.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-22T21:01:11.698Z*  
-*Data from 15 trending reports*
+*Last updated: 2026-12-24T16:43:59.362Z*  
+*Data from 16 trending reports*
