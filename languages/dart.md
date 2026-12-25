@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 127
+- **Total Repositories**: 130
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-24
+- **Last Updated**: 2026-12-25
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,744 | 2026-08-01 | 62 |
+| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,785 | 2026-08-01 | 63 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flutter/packages](../repos/flutter/packages.md) | ⭐ 5,364 | 2026-08-01 | 38 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,672 | 2026-08-02 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 46,899 | 2026-08-01 | 51 |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 106,276 | 2026-08-02 | 73 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,780 | 2026-08-02 | 53 |
+| [pichillilorenzo/flutter_inappwebview](../repos/pichillilorenzo/flutter_inappwebview.md) | ⭐ 3,800 | 2026-08-05 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,582 | 2026-08-02 | 56 |
+| [TNT-Likely/BeeCount](../repos/TNT-Likely/BeeCount.md) | ⭐ 3,143 | 2026-08-06 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 106,044 | 2026-08-02 | 72 |
+| [Xanerix/guoapp](../repos/Xanerix/guoapp.md) | ⭐ 5,106 | 2026-12-02 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Anxcye/anx-reader](../repos/Anxcye/anx-reader.md) | ⭐ 9,526 | 2026-08-04 | 25 |
+| [lollipopkit/ServerBox](../repos/lollipopkit/ServerBox.md) | ⭐ 9,407 | 2026-12-19 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [krille-chan/fluffychat](../repos/krille-chan/fluffychat.md) | ⭐ 3,383 | 2026-08-05 | 20 |
+| [ccch1mneyyy/dsh-Go](../repos/ccch1mneyyy/dsh-Go.md) | ⭐ 77,476 | 2026-12-25 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TNT-Likely/BeeCount](../repos/TNT-Likely/BeeCount.md) | ⭐ 3,131 | 2026-08-06 | 33 |
+| [looplj/reveric](../repos/looplj/reveric.md) | ⭐ 1,251 | 2026-12-25 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cake-tech/cake_wallet](../repos/cake-tech/cake_wallet.md) | ⭐ 2,103 | 2026-08-10 | 9 |
+| [fossasia/pslab-app](../repos/fossasia/pslab-app.md) | ⭐ 2,148 | 2026-12-25 | 1 |
 
 
 ---
@@ -52,7 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Xanerix/guoapp](../repos/Xanerix/guoapp.md) | ⭐ 5,045 | 2026-12-02 | Flutter 多端独立影视应用 |
+| [Xanerix/guoapp](../repos/Xanerix/guoapp.md) | ⭐ 5,106 | 2026-12-02 | Flutter 多端独立影视应用 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Leadaxe/LxBox](../repos/Leadaxe/LxBox.md) | ⭐ 838 | 2026-12-04 | L×Box — Android VPN client for VLESS, REALITY, XHTTP, Cloudflare WARP, Tailscale and AmneziaWG, p... |
@@ -64,13 +64,22 @@
 | [KometTeam/Komet](../repos/KometTeam/Komet.md) | ⭐ 265 | 2026-12-13 | Multifunctional Max client written in Dart &#x2F; Мультифункциональный клиент Max написанный на Dart |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [lollipopkit/ServerBox](../repos/lollipopkit/ServerBox.md) | ⭐ 9,392 | 2026-12-19 | 💚 ServerBox — Cross-platform server monitor &amp; management app (SSH&#x2F;Mosh, SFTP, Docker&#x2F;Podman, Pro... |
+| [lollipopkit/ServerBox](../repos/lollipopkit/ServerBox.md) | ⭐ 9,407 | 2026-12-19 | 💚 ServerBox — Cross-platform server monitor &amp; management app (SSH&#x2F;Mosh, SFTP, Docker&#x2F;Podman, Pro... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Begzar/BegzarApp](../repos/Begzar/BegzarApp.md) | ⭐ 728 | 2026-12-19 | Begzar, is a vpn software made for internet freedom. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [qfw66/xiugou-tv](../repos/qfw66/xiugou-tv.md) | ⭐ 710 | 2026-12-22 | 修狗TV · Tvbox电脑版 Windows 桌面端影视聚合播放器 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ccch1mneyyy/dsh-Go](../repos/ccch1mneyyy/dsh-Go.md) | ⭐ 77,476 | 2026-12-25 | dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [looplj/reveric](../repos/looplj/reveric.md) | ⭐ 1,251 | 2026-12-25 | Agent Native 一站式 AI 小说，短剧桌面创作工作台 |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [fossasia/pslab-app](../repos/fossasia/pslab-app.md) | ⭐ 2,148 | 2026-12-25 | PSLab App for Android, iOS, desktop and web https:&#x2F;&#x2F;play.google.com&#x2F;store&#x2F;apps&#x2F;details?id&#x3D;io.pslab |
 
 
 ---
@@ -79,16 +88,17 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,744 | 2026-08-01 | 62 |
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 106,044 | 2026-08-02 | 72 |
+| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,785 | 2026-08-01 | 63 |
+| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 106,276 | 2026-08-02 | 73 |
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,786 | 2026-08-01 | 58 |
+| [ccch1mneyyy/dsh-Go](../repos/ccch1mneyyy/dsh-Go.md) | ⭐ 77,476 | 2026-12-25 | 1 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | ⭐ 65,672 | 2026-08-02 | 55 |
 | [KRTirtho/spotube](../repos/KRTirtho/spotube.md) | ⭐ 49,303 | 2026-08-04 | 20 |
 | [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 46,899 | 2026-08-01 | 51 |
 | [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 35,316 | 2026-08-02 | 59 |
 | [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | ⭐ 33,897 | 2026-08-01 | 41 |
 | [mitesh77/Best-Flutter-UI-Templates](../repos/mitesh77/Best-Flutter-UI-Templates.md) | ⭐ 22,819 | 2026-08-01 | 2 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,582 | 2026-08-02 | 56 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,672 | 2026-08-02 | 57 |
 | [flutter/samples](../repos/flutter/samples.md) | ⭐ 19,271 | 2026-08-06 | 6 |
 | [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,780 | 2026-08-02 | 53 |
 | [xiaoyaocz/dart_simple_live](../repos/xiaoyaocz/dart_simple_live.md) | ⭐ 16,307 | 2026-08-01 | 32 |
@@ -98,7 +108,6 @@
 | [cfug/dio](../repos/cfug/dio.md) | ⭐ 12,840 | 2026-09-05 | 1 |
 | [venera-app/venera](../repos/venera-app/venera.md) | ⭐ 11,663 | 2026-08-02 | 33 |
 | [dart-lang/sdk](../repos/dart-lang/sdk.md) | ⭐ 11,379 | 2026-08-01 | 29 |
-| [KaringX/clashmi](../repos/KaringX/clashmi.md) | ⭐ 11,244 | 2026-08-02 | 36 |
 
 ---
 
@@ -106,11 +115,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [localsend/localsend](../repos/localsend/localsend.md) | 72 | ⭐ 106,044 | 2026-08-02 | 2026-12-24 |
-| [flutter/flutter](../repos/flutter/flutter.md) | 62 | ⭐ 181,744 | 2026-08-01 | 2026-12-24 |
+| [localsend/localsend](../repos/localsend/localsend.md) | 73 | ⭐ 106,276 | 2026-08-02 | 2026-12-25 |
+| [flutter/flutter](../repos/flutter/flutter.md) | 63 | ⭐ 181,785 | 2026-08-01 | 2026-12-25 |
 | [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | 59 | ⭐ 35,316 | 2026-08-02 | 2026-12-22 |
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | 58 | ⭐ 80,786 | 2026-08-01 | 2026-12-22 |
-| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 56 | ⭐ 22,582 | 2026-08-02 | 2026-12-24 |
+| [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 57 | ⭐ 22,672 | 2026-08-02 | 2026-12-25 |
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | 55 | ⭐ 65,672 | 2026-08-02 | 2026-11-26 |
 | [KaringX/karing](../repos/KaringX/karing.md) | 53 | ⭐ 16,780 | 2026-08-02 | 2026-12-24 |
 | [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | 51 | ⭐ 46,899 | 2026-08-01 | 2026-12-24 |
@@ -224,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.838Z*
+*Last updated: 2026-12-25T21:01:10.456Z*

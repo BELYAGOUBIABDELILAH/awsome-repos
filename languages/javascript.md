@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 222
+- **Total Repositories**: 223
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,25 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [projectdiscovery/nuclei-templates](../repos/projectdiscovery/nuclei-templates.md) | ⭐ 13,608 | 2026-08-04 | 10 |
+| [WorldFlowAI/everything-claude-code](../repos/WorldFlowAI/everything-claude-code.md) | ⭐ 7,814 | 2026-08-07 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 126,593 | 2026-08-05 | 47 |
+| [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,911 | 2026-12-08 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [laoma528/awesome-zhuiju-free](../repos/laoma528/awesome-zhuiju-free.md) | ⭐ 19,256 | 2026-10-15 | 7 |
+| [google-gemini/demolab](../repos/google-gemini/demolab.md) | ⭐ 10,103 | 2026-12-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 883 | 2026-12-12 | 3 |
+| [RxinnotRstar/Rxinns-video-museum](../repos/RxinnotRstar/Rxinns-video-museum.md) | ⭐ 5,458 | 2026-12-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-gemini/demolab](../repos/google-gemini/demolab.md) | ⭐ 9,174 | 2026-12-24 | 1 |
+| [elvisc06/antigravity-context-viewer](../repos/elvisc06/antigravity-context-viewer.md) | ⭐ 3,990 | 2026-12-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RxinnotRstar/Rxinns-video-museum](../repos/RxinnotRstar/Rxinns-video-museum.md) | ⭐ 3,806 | 2026-12-24 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [elvisc06/antigravity-context-viewer](../repos/elvisc06/antigravity-context-viewer.md) | ⭐ 3,788 | 2026-12-24 | 1 |
+| [lemomo-ai/lemo-opuscar](../repos/lemomo-ai/lemo-opuscar.md) | ⭐ 33,292 | 2026-12-25 | 1 |
 
 
 ---
@@ -43,16 +40,13 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [qqxpee/antigravity2-cn](../repos/qqxpee/antigravity2-cn.md) | ⭐ 2,467 | 2026-11-25 | 🚀 Antigravity 2.0 Chinese Localization Suite &amp; Injector. 专为 2.0 新版 Electron 架构量身定制的零依赖中文汉化包。基于 A... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
 | [Parcha-ai/agentrun](../repos/Parcha-ai/agentrun.md) | ⭐ 1,359 | 2026-12-04 | AgentRun is an open-source agent operating system that supercharges your agents. It adds self-imp... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [CesiumGS/cesium](../repos/CesiumGS/cesium.md) | ⭐ 16,017 | 2026-12-05 | An open-source JavaScript library for world-class 3D globes and maps :earth_americas: |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,871 | 2026-12-08 | Simple HTML5 Charts using the &lt;canvas&gt; tag |
+| [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,911 | 2026-12-08 | Simple HTML5 Charts using the &lt;canvas&gt; tag |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [rorygallagher2024/glasshouse](../repos/rorygallagher2024/glasshouse.md) | ⭐ 2,608 | 2026-12-10 | For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad &amp; telemetry blocker... |
@@ -71,6 +65,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [S4YN3X/F_ckCensor](../repos/S4YN3X/F_ckCensor.md) | ⭐ 549 | 2026-12-14 | Обход цензуры Яндекс Музыки: оригинальные версии треков и удалённые альбомы |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [pacocartones/free-llm-api-hub](../repos/pacocartones/free-llm-api-hub.md) | ⭐ 192 | 2026-12-14 | A continuously-verified dataset of free-tier &amp; trial-credit LLM APIs for developers. Every entry ... |
 
 
 ---
@@ -94,7 +91,7 @@
 | [byoungd/up](../repos/byoungd/up.md) | ⭐ 70,623 | 2026-08-01 | 22 |
 | [expressjs/express](../repos/expressjs/express.md) | ⭐ 69,707 | 2026-08-04 | 6 |
 | [bilawalsidhu/gods-eye-view](../repos/bilawalsidhu/gods-eye-view.md) | ⭐ 68,942 | 2026-08-27 | 18 |
-| [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,871 | 2026-12-08 | 1 |
+| [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,911 | 2026-12-08 | 2 |
 | [webpack/webpack](../repos/webpack/webpack.md) | ⭐ 65,980 | 2026-08-04 | 4 |
 | [jgraph/drawio-desktop](../repos/jgraph/drawio-desktop.md) | ⭐ 63,817 | 2026-11-04 | 1 |
 | [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,362 | 2026-08-11 | 6 |
@@ -224,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.858Z*
+*Last updated: 2026-12-25T21:01:10.486Z*

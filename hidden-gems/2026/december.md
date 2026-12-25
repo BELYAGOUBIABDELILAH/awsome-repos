@@ -7,7 +7,7 @@
 ## December 2026
 
 **Period**: 2026-12-01 to 2026-12-28  
-**Gems Found**: 639
+**Gems Found**: 656
 
 ---
 
@@ -51,27 +51,7 @@
 
 ---
 
-### 3. [Gamer92000&#x2F;echo-dot-assist](../../repos/Gamer92000/echo-dot-assist.md)
-
-**Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#39;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,309 |
-| 💻 **Language** | C |
-| 🏆 **Gem Score** | 97/100 |
-| 📈 **Trending Days** | 12 |
-| 📅 **First Seen** | Dec 4, 2026 |
-
-**Why it's a gem**: High growth velocity (+97 stars&#x2F;day) • Trending 12 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/Gamer92000/echo-dot-assist.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gamer92000&#x2F;echo-dot-assist)
-
----
-
-### 4. [GeorgeXie2333&#x2F;usque-app](../../repos/GeorgeXie2333/usque-app.md)
+### 3. [GeorgeXie2333&#x2F;usque-app](../../repos/GeorgeXie2333/usque-app.md)
 
 **Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.**
 
@@ -91,7 +71,7 @@
 
 ---
 
-### 5. [aquamarine5&#x2F;ChaoxingSignFaker](../../repos/aquamarine5/ChaoxingSignFaker.md)
+### 4. [aquamarine5&#x2F;ChaoxingSignFaker](../../repos/aquamarine5/ChaoxingSignFaker.md)
 
 **伪造学习通的签到活动🙋学习通签到神器。支持滑动验证码签到、签退、人脸识别功能，支持自定义位置签到、动态二维码签到、自选照片进行拍照签到等全部签到形式以及给其他用户无限代签的功能 Falsifying the signing activity of Chaoxing, supporting slide captcha and signing out, and location-signing by custom position, selecting a picture from gallery for photo-signing and all types. Also supported signing for infinite accounts in only one device**
 
@@ -111,7 +91,7 @@
 
 ---
 
-### 6. [PimpinPumpkin&#x2F;Vela](../../repos/PimpinPumpkin/Vela.md)
+### 5. [PimpinPumpkin&#x2F;Vela](../../repos/PimpinPumpkin/Vela.md)
 
 **Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras**
 
@@ -131,27 +111,27 @@
 
 ---
 
-### 7. [rushiranpise&#x2F;Shizuku-Next](../../repos/rushiranpise/Shizuku-Next.md)
+### 6. [Gamer92000&#x2F;echo-dot-assist](../../repos/Gamer92000/echo-dot-assist.md)
 
-**A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.**
+**Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#39;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4,165 |
-| 💻 **Language** | Kotlin |
+| ⭐ **Stars** | 3,700 |
+| 💻 **Language** | C |
 | 🏆 **Gem Score** | 96/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Dec 8, 2026 |
+| 📈 **Trending Days** | 13 |
+| 📅 **First Seen** | Dec 4, 2026 |
 
-**Why it's a gem**: High growth velocity (+127 stars&#x2F;day) • Trending 5 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+135 stars&#x2F;day) • Trending 13 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/rushiranpise/Shizuku-Next.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rushiranpise&#x2F;Shizuku-Next)
+[View Passport](../../repos/Gamer92000/echo-dot-assist.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gamer92000&#x2F;echo-dot-assist)
 
 ---
 
-### 8. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
+### 7. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
 
 **An an app that installs Sidestore on iOS 27, fully on-device **
 
@@ -171,7 +151,7 @@
 
 ---
 
-### 9. [ShayanAbbas1&#x2F;dbdelve](../../repos/ShayanAbbas1/dbdelve.md)
+### 8. [ShayanAbbas1&#x2F;dbdelve](../../repos/ShayanAbbas1/dbdelve.md)
 
 **Fast and lightweight DB Client made in Rust and GPUI.**
 
@@ -191,7 +171,7 @@
 
 ---
 
-### 10. [incoai&#x2F;splash](../../repos/incoai/splash.md)
+### 9. [incoai&#x2F;splash](../../repos/incoai/splash.md)
 
 **A local inference engine for Apple silicon, built around the model.**
 
@@ -211,7 +191,7 @@
 
 ---
 
-### 11. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
+### 10. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
 
 **A free Windows-compatible Operating System**
 
@@ -231,7 +211,7 @@
 
 ---
 
-### 12. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
+### 11. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
 
 **Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.**
 
@@ -248,6 +228,26 @@
 **Best for**: 
 
 [View Passport](../../repos/sudiptacmd/homedroid.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;sudiptacmd&#x2F;homedroid)
+
+---
+
+### 12. [rushiranpise&#x2F;Shizuku-Next](../../repos/rushiranpise/Shizuku-Next.md)
+
+**A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,165 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 95/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Dec 8, 2026 |
+
+**Why it's a gem**: High growth velocity (+127 stars&#x2F;day) • Trending 5 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/rushiranpise/Shizuku-Next.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rushiranpise&#x2F;Shizuku-Next)
 
 ---
 
@@ -271,87 +271,7 @@
 
 ---
 
-### 14. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
-
-**Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud &amp; ownCloud. Local and cloud models side by side.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,796 |
-| 💻 **Language** | PHP |
-| 🏆 **Gem Score** | 94/100 |
-| 📈 **Trending Days** | 25 |
-| 📅 **First Seen** | Sep 9, 2026 |
-
-**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 25 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/metadist/synaplan.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;metadist&#x2F;synaplan)
-
----
-
-### 15. [0xShug0&#x2F;audio.cpp](../../repos/0xShug0/audio.cpp.md)
-
-**An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,115 |
-| 💻 **Language** | C++ |
-| 🏆 **Gem Score** | 94/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Sep 12, 2026 |
-
-**Why it's a gem**: High growth velocity (+49 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/0xShug0/audio.cpp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;0xShug0&#x2F;audio.cpp)
-
----
-
-### 16. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
-
-**⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,858 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 94/100 |
-| 📈 **Trending Days** | 17 |
-| 📅 **First Seen** | Oct 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 17 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/croffasia/itsaplan.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;croffasia&#x2F;itsaplan)
-
----
-
-### 17. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
-
-**A high-performance inference engine for AI models**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,572 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 94/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Oct 21, 2026 |
-
-**Why it's a gem**: High growth velocity (+82 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/trymirai/uzu.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;trymirai&#x2F;uzu)
-
----
-
-### 18. [ardia-browser&#x2F;ardia](../../repos/ardia-browser/ardia.md)
+### 14. [ardia-browser&#x2F;ardia](../../repos/ardia-browser/ardia.md)
 
 **Free, open-source Chromium browser with Arc&#39;s sidebar, Dia&#39;s polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.**
 
@@ -371,7 +291,7 @@
 
 ---
 
-### 19. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
+### 15. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
 
 **Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
 
@@ -391,23 +311,103 @@
 
 ---
 
-### 20. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
+### 16. [apache&#x2F;maka](../../repos/apache/maka.md)
 
-**The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0&#x2F;query. Public beta.**
+**Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 5,619 |
-| 💻 **Language** | TypeScript |
+| ⭐ **Stars** | 6,113 |
+| 💻 **Language** | Rust |
 | 🏆 **Gem Score** | 93/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Aug 6, 2026 |
+| 📈 **Trending Days** | 10 |
+| 📅 **First Seen** | Aug 20, 2026 |
 
-**Why it's a gem**: High growth velocity (+53 stars&#x2F;day) • Trending 5 times • Very active development • Strong community engagement
+**Why it's a gem**: High growth velocity (+328 stars&#x2F;day) • Trending 10 times • Very active development • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/KnockOutEZ/wigolo.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;KnockOutEZ&#x2F;wigolo)
+[View Passport](../../repos/apache/maka.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;apache&#x2F;maka)
+
+---
+
+### 17. [ArnasDon&#x2F;wacrm](../../repos/ArnasDon/wacrm.md)
+
+**Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,388 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 93/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Aug 28, 2026 |
+
+**Why it's a gem**: High growth velocity (+283 stars&#x2F;day) • Trending 6 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/ArnasDon/wacrm.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ArnasDon&#x2F;wacrm)
+
+---
+
+### 18. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
+
+**Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud &amp; ownCloud. Local and cloud models side by side.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,796 |
+| 💻 **Language** | PHP |
+| 🏆 **Gem Score** | 93/100 |
+| 📈 **Trending Days** | 25 |
+| 📅 **First Seen** | Sep 9, 2026 |
+
+**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 25 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/metadist/synaplan.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;metadist&#x2F;synaplan)
+
+---
+
+### 19. [0xShug0&#x2F;audio.cpp](../../repos/0xShug0/audio.cpp.md)
+
+**An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 5,147 |
+| 💻 **Language** | C++ |
+| 🏆 **Gem Score** | 93/100 |
+| 📈 **Trending Days** | 8 |
+| 📅 **First Seen** | Sep 12, 2026 |
+
+**Why it's a gem**: High growth velocity (+46 stars&#x2F;day) • Trending 8 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/0xShug0/audio.cpp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;0xShug0&#x2F;audio.cpp)
+
+---
+
+### 20. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
+
+**⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,858 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 93/100 |
+| 📈 **Trending Days** | 17 |
+| 📅 **First Seen** | Oct 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 17 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/croffasia/itsaplan.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;croffasia&#x2F;itsaplan)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-24T16:44:01.611Z*  
+*Generated: 2026-12-25T21:01:18.627Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

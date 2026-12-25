@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | MIT |
-| **Stars** | ⭐ 42,698 |
-| **Forks** | 🍴 6,086 |
-| **Trending Days** | 60 |
+| **Stars** | ⭐ 42,706 |
+| **Forks** | 🍴 6,089 |
+| **Trending Days** | 61 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 24, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 60
+- **Trending Days**: 61
 - **Longest Streak**: 7 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:58.121Z*  
-*Data from 60 trending reports*
+*Last updated: 2026-12-25T21:01:13.971Z*  
+*Data from 61 trending reports*

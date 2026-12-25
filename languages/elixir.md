@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 59
+- **Total Repositories**: 60
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-09
 
@@ -16,22 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,832 | 2026-08-01 | 107 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,834 | 2026-08-01 | 108 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,442 | 2026-08-02 | 107 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,518 | 2026-08-01 | 71 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,229 | 2026-08-02 | 78 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,449 | 2026-08-02 | 108 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,243 | 2026-08-03 | 86 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,230 | 2026-08-02 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,099 | 2026-08-05 | 31 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,245 | 2026-08-03 | 87 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,515 | 2026-08-06 | 10 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,106 | 2026-08-05 | 32 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,516 | 2026-08-06 | 11 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [absinthe-graphql/absinthe](../repos/absinthe-graphql/absinthe.md) | ⭐ 4,403 | 2026-12-25 | 1 |
 
 
 ---
@@ -62,6 +68,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [phoenixframework/phoenix_live_dashboard](../repos/phoenixframework/phoenix_live_dashboard.md) | ⭐ 2,179 | 2026-12-20 | Realtime dashboard with metrics, request logging, plus storage, OS and VM insights |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [absinthe-graphql/absinthe](../repos/absinthe-graphql/absinthe.md) | ⭐ 4,403 | 2026-12-25 | The GraphQL toolkit for Elixir |
 
 
 ---
@@ -72,24 +81,24 @@
 |------------|-------|------------|---------------|
 | [anoma/anoma](../repos/anoma/anoma.md) | ⭐ 33,620 | 2026-09-04 | 4 |
 | [openai/symphony](../repos/openai/symphony.md) | ⭐ 27,756 | 2026-08-01 | 57 |
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,832 | 2026-08-01 | 107 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,243 | 2026-08-03 | 86 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,834 | 2026-08-01 | 108 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,245 | 2026-08-03 | 87 |
 | [h4cc/awesome-elixir](../repos/h4cc/awesome-elixir.md) | ⭐ 13,166 | 2026-09-08 | 1 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,442 | 2026-08-02 | 107 |
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,229 | 2026-08-02 | 78 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,449 | 2026-08-02 | 108 |
+| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,230 | 2026-08-02 | 79 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | ⭐ 6,842 | 2026-08-01 | 30 |
-| [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,515 | 2026-08-06 | 10 |
+| [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,516 | 2026-08-06 | 11 |
 | [papercups-io/papercups](../repos/papercups-io/papercups.md) | ⭐ 6,113 | 2026-09-21 | 2 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,099 | 2026-08-05 | 31 |
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,516 | 2026-08-01 | 70 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,106 | 2026-08-05 | 32 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,518 | 2026-08-01 | 71 |
 | [rrrene/credo](../repos/rrrene/credo.md) | ⭐ 5,237 | 2026-12-11 | 1 |
+| [absinthe-graphql/absinthe](../repos/absinthe-graphql/absinthe.md) | ⭐ 4,403 | 2026-12-25 | 1 |
 | [ash-project/ash](../repos/ash-project/ash.md) | ⭐ 2,580 | 2026-09-01 | 26 |
 | [phoenixframework/phoenix_live_dashboard](../repos/phoenixframework/phoenix_live_dashboard.md) | ⭐ 2,179 | 2026-12-20 | 1 |
 | [expert-lsp/expert](../repos/expert-lsp/expert.md) | ⭐ 2,048 | 2026-08-01 | 6 |
 | [agentjido/jido](../repos/agentjido/jido.md) | ⭐ 1,946 | 2026-11-19 | 3 |
 | [mtrudel/bandit](../repos/mtrudel/bandit.md) | ⭐ 1,922 | 2026-08-22 | 4 |
 | [semaphoreio/semaphore](../repos/semaphoreio/semaphore.md) | ⭐ 1,570 | 2026-08-09 | 1 |
-| [algora-io/algora](../repos/algora-io/algora.md) | ⭐ 1,541 | 2026-08-09 | 12 |
 
 ---
 
@@ -97,13 +106,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 107 | ⭐ 26,832 | 2026-08-01 | 2026-12-24 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 107 | ⭐ 9,442 | 2026-08-02 | 2026-12-24 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 86 | ⭐ 23,243 | 2026-08-03 | 2026-12-24 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 78 | ⭐ 9,229 | 2026-08-02 | 2026-12-24 |
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 70 | ⭐ 5,516 | 2026-08-01 | 2026-12-22 |
+| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 108 | ⭐ 26,834 | 2026-08-01 | 2026-12-25 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 108 | ⭐ 9,449 | 2026-08-02 | 2026-12-25 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 87 | ⭐ 23,245 | 2026-08-03 | 2026-12-25 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 79 | ⭐ 9,230 | 2026-08-02 | 2026-12-25 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 71 | ⭐ 5,518 | 2026-08-01 | 2026-12-25 |
 | [openai/symphony](../repos/openai/symphony.md) | 57 | ⭐ 27,756 | 2026-08-01 | 2026-10-20 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 31 | ⭐ 6,099 | 2026-08-05 | 2026-12-24 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 32 | ⭐ 6,106 | 2026-08-05 | 2026-12-25 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | 30 | ⭐ 6,842 | 2026-08-01 | 2026-12-18 |
 | [open-telemetry/opentelemetry-erlang-contrib](../repos/open-telemetry/opentelemetry-erlang-contrib.md) | 26 | ⭐ 220 | 2026-08-01 | 2026-11-14 |
 | [ash-project/ash](../repos/ash-project/ash.md) | 26 | ⭐ 2,580 | 2026-09-01 | 2026-12-17 |
@@ -171,7 +180,8 @@
 - [team-alembic/ash_authentication](../repos/team-alembic/ash_authentication.md) - The Ash Authentication framework
 - [swoosh/swoosh](../repos/swoosh/swoosh.md) - Compose, deliver and test your emails easily in Elixir
 - [phoenixframework/phoenix_live_dashboard](../repos/phoenixframework/phoenix_live_dashboard.md) - Realtime dashboard with metrics, request logging, plus storage, OS and VM insights
+- [absinthe-graphql/absinthe](../repos/absinthe-graphql/absinthe.md) - The GraphQL toolkit for Elixir
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.839Z*
+*Last updated: 2026-12-25T21:01:10.458Z*

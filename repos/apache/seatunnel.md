@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 9,886 |
-| **Forks** | 🍴 2,508 |
-| **Trending Days** | 24 |
+| **Stars** | ⭐ 9,905 |
+| **Forks** | 🍴 2,522 |
+| **Trending Days** | 25 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 19, 2026 |
-| **Last Seen** | Dec 17, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 24
+- **Trending Days**: 25
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:59.127Z*  
-*Data from 24 trending reports*
+*Last updated: 2026-12-25T21:01:15.260Z*  
+*Data from 25 trending reports*

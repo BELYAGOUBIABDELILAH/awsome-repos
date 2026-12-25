@@ -7,7 +7,7 @@
 ## November 2026
 
 **Period**: 2026-11-01 to 2026-11-28  
-**Gems Found**: 224
+**Gems Found**: 219
 
 ---
 
@@ -31,27 +31,7 @@
 
 ---
 
-### 2. [dsx-ai-factory&#x2F;nvke](../../repos/dsx-ai-factory/nvke.md)
-
-**NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,110 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Nov 5, 2026 |
-
-**Why it's a gem**: High growth velocity (+268 stars&#x2F;day) • Trending 5 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/dsx-ai-factory/nvke.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;dsx-ai-factory&#x2F;nvke)
-
----
-
-### 3. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
+### 2. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
 
 **Object-storage native graph database with branching and typed ontology**
 
@@ -68,6 +48,26 @@
 **Best for**: 
 
 [View Passport](../../repos/ModernRelay/omnigraph.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ModernRelay&#x2F;omnigraph)
+
+---
+
+### 3. [dsx-ai-factory&#x2F;nvke](../../repos/dsx-ai-factory/nvke.md)
+
+**NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,110 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 91/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Nov 5, 2026 |
+
+**Why it's a gem**: High growth velocity (+268 stars&#x2F;day) • Trending 5 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/dsx-ai-factory/nvke.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;dsx-ai-factory&#x2F;nvke)
 
 ---
 
@@ -191,27 +191,7 @@
 
 ---
 
-### 10. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
-
-**⚚ The ultrawork agent with AI coworkers wired into you**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 5,556 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 84/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Sep 14, 2026 |
-
-**Why it's a gem**: High growth velocity (+148 stars&#x2F;day) • Trending 4 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/rlaope/oh-my-hermes.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rlaope&#x2F;oh-my-hermes)
-
----
-
-### 11. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
+### 10. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
 
 **内容聚合 Android 客户端：小说&#x2F;短剧&#x2F;漫剧&#x2F;听书&#x2F;漫画，Flutter UI + 进程内 Rust 核心，无自建服务器、无需 root**
 
@@ -228,6 +208,26 @@
 **Best for**: 
 
 [View Passport](../../repos/ch6vip/fqapp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ch6vip&#x2F;fqapp)
+
+---
+
+### 11. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
+
+**⚚ The ultrawork agent with AI coworkers wired into you**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 5,556 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 83/100 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Sep 14, 2026 |
+
+**Why it's a gem**: High growth velocity (+148 stars&#x2F;day) • Trending 4 times • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/rlaope/oh-my-hermes.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rlaope&#x2F;oh-my-hermes)
 
 ---
 
@@ -311,27 +311,7 @@
 
 ---
 
-### 16. [liguobao&#x2F;ds-harness-remote](../../repos/liguobao/ds-harness-remote.md)
-
-**基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,934 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 82/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Oct 23, 2026 |
-
-**Why it's a gem**: High growth velocity (+230 stars&#x2F;day) • Trending 4 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/liguobao/ds-harness-remote.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;liguobao&#x2F;ds-harness-remote)
-
----
-
-### 17. [MakazhanAlpamys&#x2F;Soup](../../repos/MakazhanAlpamys/Soup.md)
+### 16. [MakazhanAlpamys&#x2F;Soup](../../repos/MakazhanAlpamys/Soup.md)
 
 **Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
+### 17. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
 
 **An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.**
 
@@ -371,27 +351,7 @@
 
 ---
 
-### 19. [backnotprop&#x2F;plannotator](../../repos/backnotprop/plannotator.md)
-
-**The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. **
-
-| | |
-|---|---|
-| ⭐ **Stars** | 13,399 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 81/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Aug 26, 2026 |
-
-**Why it's a gem**: High growth velocity (+444 stars&#x2F;day) • Trending 14 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/backnotprop/plannotator.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;backnotprop&#x2F;plannotator)
-
----
-
-### 20. [iFurySt&#x2F;open-computer-use](../../repos/iFurySt/open-computer-use.md)
+### 18. [iFurySt&#x2F;open-computer-use](../../repos/iFurySt/open-computer-use.md)
 
 **👾 Open Computer Use – Open-Source Alternative to Codex Computer Use**
 
@@ -411,6 +371,46 @@
 
 ---
 
+### 19. [liguobao&#x2F;ds-harness-remote](../../repos/liguobao/ds-harness-remote.md)
+
+**基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,934 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 81/100 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Oct 23, 2026 |
+
+**Why it's a gem**: High growth velocity (+230 stars&#x2F;day) • Trending 4 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/liguobao/ds-harness-remote.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;liguobao&#x2F;ds-harness-remote)
+
+---
+
+### 20. [vstorm-co&#x2F;agenticos](../../repos/vstorm-co/agenticos.md)
+
+**Open-source, self-hosted AI agent platform for your company&#39;s AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 404 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 81/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Nov 16, 2026 |
+
+**Why it's a gem**: High growth velocity (+49 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/vstorm-co/agenticos.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;vstorm-co&#x2F;agenticos)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-24T16:44:01.614Z*  
+*Generated: 2026-12-25T21:01:18.632Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

@@ -16,34 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | ⭐ 10,458 | 2026-08-01 | 21 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | ⭐ 10,466 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/fonts](../repos/google/fonts.md) | ⭐ 20,960 | 2026-08-03 | 10 |
+| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 16,030 | 2026-08-05 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 16,024 | 2026-08-05 | 14 |
+| [rdkit/rdkit](../repos/rdkit/rdkit.md) | ⭐ 3,760 | 2026-08-27 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | ⭐ 7,949 | 2026-08-11 | 21 |
+| [datawhalechina/Agent-Learning-Hub](../repos/datawhalechina/Agent-Learning-Hub.md) | ⭐ 10,350 | 2026-09-03 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MengTo/Skills](../repos/MengTo/Skills.md) | ⭐ 13,862 | 2026-08-19 | 26 |
+| [EricTechPro/super-board](../repos/EricTechPro/super-board.md) | ⭐ 993 | 2026-10-09 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ZWD11/house-plan-designer](../repos/ZWD11/house-plan-designer.md) | ⭐ 1,315 | 2026-12-08 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Moh4696/300-free-resource-websites](../repos/Moh4696/300-free-resource-websites.md) | ⭐ 2,899 | 2026-12-24 | 1 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 80,100 | 2026-11-13 | 10 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [paullarionov/claude-certified-architect](../repos/paullarionov/claude-certified-architect.md) | ⭐ 5,548 | 2026-11-25 | This repository contains study materials for the **Claude Certified Architect — Foundations** cer... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [jasonku09/grill-with-ui](../repos/jasonku09/grill-with-ui.md) | ⭐ 546 | 2026-12-04 | Agent-agnostic skill: run a grilling design interview on a local browser page instead of the term... |
@@ -71,6 +65,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Vxtzq/CrowdGPT](../repos/Vxtzq/CrowdGPT.md) | ⭐ 641 | 2026-12-12 | CrowdGPT is an opensource framework that aims to train AI without any datacenters |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [UnderleveledBuilder/awesome-short-drama-skills](../repos/UnderleveledBuilder/awesome-short-drama-skills.md) | ⭐ 3,494 | 2026-12-14 | AI 短剧 · 漫剧 Skill（技能包）精选：剧本、改编、分镜、Seedance &#x2F; 可灵 &#x2F; MiniMax 视频提示词，千问、豆包、龙虾 OpenClaw、WorkBuddy、Claude... |
 
 
 ---
@@ -81,7 +78,7 @@
 |------------|-------|------------|---------------|
 | [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,373 | 2026-08-03 | 43 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 146,156 | 2026-08-08 | 27 |
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 79,611 | 2026-11-13 | 9 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 80,100 | 2026-11-13 | 10 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 77,069 | 2026-08-19 | 11 |
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 74,392 | 2026-08-01 | 46 |
 | [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,844 | 2026-08-01 | 12 |
@@ -112,9 +109,9 @@
 | [MengTo/Skills](../repos/MengTo/Skills.md) | 26 | ⭐ 13,862 | 2026-08-19 | 2026-12-24 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 22 | ⭐ 10,466 | 2026-08-01 | 2026-12-25 |
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 22 | ⭐ 6,341 | 2026-08-05 | 2026-12-11 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
-| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 21 | ⭐ 10,458 | 2026-08-01 | 2026-12-24 |
 | [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | 21 | ⭐ 7,949 | 2026-08-11 | 2026-12-24 |
 
 ---
@@ -224,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.851Z*
+*Last updated: 2026-12-25T21:01:10.475Z*

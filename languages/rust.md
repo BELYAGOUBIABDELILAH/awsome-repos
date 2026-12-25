@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 273
+- **Total Repositories**: 277
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,25 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nautechsystems/nautilus_trader](../repos/nautechsystems/nautilus_trader.md) | ⭐ 32,750 | 2026-08-03 | 17 |
+| [jazzenchen/agent-hud-open](../repos/jazzenchen/agent-hud-open.md) | ⭐ 1,958 | 2026-12-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 130,493 | 2026-08-05 | 34 |
+| [storytold/craft-libs](../repos/storytold/craft-libs.md) | ⭐ 694 | 2026-12-25 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pola-rs/polars](../repos/pola-rs/polars.md) | ⭐ 40,885 | 2026-08-05 | 22 |
+| [zalify/offdesk](../repos/zalify/offdesk.md) | ⭐ 250 | 2026-12-25 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 110,337 | 2026-08-09 | 29 |
+| [zerodha/kite-cli](../repos/zerodha/kite-cli.md) | ⭐ 217 | 2026-12-25 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [storytold/effectcraft](../repos/storytold/effectcraft.md) | ⭐ 10,152 | 2026-12-22 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [jazzenchen/agent-hud-open](../repos/jazzenchen/agent-hud-open.md) | ⭐ 1,857 | 2026-12-24 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [mozilla/sccache](../repos/mozilla/sccache.md) | ⭐ 8,180 | 2026-12-24 | 1 |
+| [thisnick/agent-wechat](../repos/thisnick/agent-wechat.md) | ⭐ 700 | 2026-12-25 | 1 |
 
 
 ---
@@ -224,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.893Z*
+*Last updated: 2026-12-25T21:01:10.540Z*

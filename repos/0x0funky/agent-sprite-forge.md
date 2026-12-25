@@ -1,6 +1,6 @@
 # 0x0funky&#x2F;agent-sprite-forge
 
-> Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.
+> Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;0x0funky&#x2F;agent-sprite-forge) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 5,727 |
-| **Forks** | 🍴 559 |
-| **Trending Days** | 1 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 7,349 |
+| **Forks** | 🍴 728 |
+| **Trending Days** | 2 |
+| **Peak Rank** | #14 |
 
 | **First Seen** | Nov 14, 2026 |
-| **Last Seen** | Nov 14, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 25, 2026** — Rank #14 (+127 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Peak Rank**: #14
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +56,7 @@
 ## Categories
 
 ### Topics
-[`agent-skills`](../../topics/agent-skills.md) [`claude-code`](../../topics/claude-code.md) [`codex`](../../topics/codex.md) [`grok-build`](../../topics/grok-build.md) [`pixel-art`](../../topics/pixel-art.md) [`sprite-generator`](../../topics/sprite-generator.md) 
+[`agent-skills`](../../topics/agent-skills.md) [`antigravity`](../../topics/antigravity.md) [`claude-code`](../../topics/claude-code.md) [`codex`](../../topics/codex.md) [`gemini`](../../topics/gemini.md) [`grok`](../../topics/grok.md) [`grok-build`](../../topics/grok-build.md) [`pixel-art`](../../topics/pixel-art.md) [`sprite-generator`](../../topics/sprite-generator.md) 
 
 ### Curated Categories
 `Large Language Models` `Frontend Development` `Systems Programming` 
@@ -72,7 +73,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
-- **Historical Rank**: No ranking data
+- **Trending Score**: 35&#x2F;100
+- **Historical Rank**: Peak: #14
 
 
 ---
 
-*Last updated: 2026-12-24T16:44:00.945Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-25T21:01:17.614Z*  
+*Data from 2 trending reports*

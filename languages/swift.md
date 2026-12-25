@@ -16,28 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ranchero-Software/NetNewsWire](../repos/Ranchero-Software/NetNewsWire.md) | ⭐ 10,637 | 2026-08-03 | 9 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,906 | 2026-08-01 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [momenbasel/PureMac](../repos/momenbasel/PureMac.md) | ⭐ 8,807 | 2026-08-04 | 16 |
+| [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,829 | 2026-08-01 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firebase/firebase-ios-sdk](../repos/firebase/firebase-ios-sdk.md) | ⭐ 7,018 | 2026-08-12 | 8 |
+| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | ⭐ 9,755 | 2026-08-02 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,731 | 2026-08-24 | 16 |
+| [Ranchero-Software/NetNewsWire](../repos/Ranchero-Software/NetNewsWire.md) | ⭐ 10,642 | 2026-08-03 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frs0n/GestaltEdit](../repos/frs0n/GestaltEdit.md) | ⭐ 1,512 | 2026-11-11 | 7 |
+| [apple/swift-nio](../repos/apple/swift-nio.md) | ⭐ 8,573 | 2026-08-04 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [element-hq/element-x-ios](../repos/element-hq/element-x-ios.md) | ⭐ 988 | 2026-12-17 | 2 |
+| [home-assistant/iOS](../repos/home-assistant/iOS.md) | ⭐ 2,459 | 2026-08-04 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TelegramMessenger/telegram-macos](../repos/TelegramMessenger/telegram-macos.md) | ⭐ 278 | 2026-12-22 | 2 |
+| [nicklockwood/SwiftFormat](../repos/nicklockwood/SwiftFormat.md) | ⭐ 8,979 | 2026-08-11 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wuwangzhang1216/congcong-school](../repos/wuwangzhang1216/congcong-school.md) | ⭐ 1,775 | 2026-12-24 | 1 |
+| [yonaskolb/XcodeGen](../repos/yonaskolb/XcodeGen.md) | ⭐ 9,063 | 2026-08-19 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [wuwangzhang1216/congcong-school](../repos/wuwangzhang1216/congcong-school.md) | ⭐ 1,967 | 2026-12-24 | 2 |
 
 
 ---
@@ -94,12 +97,12 @@
 | [p0deje/Maccy](../repos/p0deje/Maccy.md) | ⭐ 22,281 | 2026-08-12 | 11 |
 | [JohnCoates/Aerial](../repos/JohnCoates/Aerial.md) | ⭐ 21,122 | 2026-10-23 | 4 |
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
-| [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,822 | 2026-08-01 | 5 |
+| [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,829 | 2026-08-01 | 6 |
 | [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,372 | 2026-12-18 | 2 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,906 | 2026-08-01 | 38 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,876 | 2026-11-17 | 18 |
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,740 | 2026-08-01 | 37 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,731 | 2026-08-24 | 16 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
 
@@ -109,13 +112,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 37 | ⭐ 15,740 | 2026-08-01 | 2026-12-21 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 38 | ⭐ 15,906 | 2026-08-01 | 2026-12-25 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 32 | ⭐ 29,239 | 2026-08-01 | 2026-12-18 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
 | [apple/container](../repos/apple/container.md) | 29 | ⭐ 52,750 | 2026-08-01 | 2026-12-22 |
 | [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 29 | ⭐ 3,068 | 2026-09-13 | 2026-12-20 |
+| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 25 | ⭐ 9,755 | 2026-08-02 | 2026-12-25 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 25 | ⭐ 15,047 | 2026-08-04 | 2026-12-17 |
-| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 24 | ⭐ 9,649 | 2026-08-02 | 2026-12-15 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 23 | ⭐ 70,732 | 2026-08-05 | 2026-12-20 |
 | [seemoo-lab/openhaystack](../repos/seemoo-lab/openhaystack.md) | 23 | ⭐ 15,275 | 2026-08-17 | 2026-12-21 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | 23 | ⭐ 18,214 | 2026-09-21 | 2026-12-14 |
@@ -227,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.901Z*
+*Last updated: 2026-12-25T21:01:10.552Z*

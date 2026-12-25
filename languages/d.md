@@ -8,14 +8,16 @@
 
 - **Total Repositories**: 3
 - **First Seen**: 2026-08-09
-- **Last Updated**: 2026-12-06
+- **Last Updated**: 2026-12-25
 
 ---
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | ⭐ 1,940 | 2026-11-14 | 19 |
 
-*No D repositories trending today*
 
 ---
 
@@ -32,7 +34,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | ⭐ 1,899 | 2026-11-14 | 18 |
+| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | ⭐ 1,940 | 2026-11-14 | 19 |
 | [ldc-developers/ldc](../repos/ldc-developers/ldc.md) | ⭐ 1,384 | 2026-08-09 | 9 |
 | [vibe-d/vibe.d](../repos/vibe-d/vibe.d.md) | ⭐ 1,225 | 2026-12-17 | 1 |
 
@@ -42,7 +44,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | 18 | ⭐ 1,899 | 2026-11-14 | 2026-12-06 |
+| [Inochi2D/inochi2d](../repos/Inochi2D/inochi2d.md) | 19 | ⭐ 1,940 | 2026-11-14 | 2026-12-25 |
 | [ldc-developers/ldc](../repos/ldc-developers/ldc.md) | 9 | ⭐ 1,384 | 2026-08-09 | 2026-11-06 |
 | [vibe-d/vibe.d](../repos/vibe-d/vibe.d.md) | 1 | ⭐ 1,225 | 2026-12-17 | 2026-12-17 |
 
@@ -56,4 +58,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.836Z*
+*Last updated: 2026-12-25T21:01:10.453Z*

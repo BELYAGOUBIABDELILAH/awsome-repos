@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 384
+- **Total Repositories**: 388
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 110,615 | 2026-08-01 | 23 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 112,084 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [karakeep-app/karakeep](../repos/karakeep-app/karakeep.md) | ⭐ 31,455 | 2026-08-03 | 3 |
+| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 129,666 | 2026-08-07 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 160,316 | 2026-08-07 | 27 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 213,217 | 2026-08-11 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 129,274 | 2026-08-07 | 28 |
+| [a2ui-project/a2ui](../repos/a2ui-project/a2ui.md) | ⭐ 20,454 | 2026-09-02 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 210,273 | 2026-08-11 | 34 |
+| [awslabs/aidlc-workflows](../repos/awslabs/aidlc-workflows.md) | ⭐ 7,416 | 2026-09-03 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | 2026-08-11 | 10 |
+| [solidjs/solid](../repos/solidjs/solid.md) | ⭐ 37,288 | 2026-09-09 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [awslabs/aidlc-workflows](../repos/awslabs/aidlc-workflows.md) | ⭐ 7,274 | 2026-09-03 | 8 |
+| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 25,880 | 2026-09-13 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Effect-TS/effect](../repos/Effect-TS/effect.md) | ⭐ 18,036 | 2026-10-02 | 3 |
+| [makecindy/cindy](../repos/makecindy/cindy.md) | ⭐ 11,571 | 2026-10-09 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Vincentwei1021/video-shotcraft](../repos/Vincentwei1021/video-shotcraft.md) | ⭐ 28,805 | 2026-10-08 | 6 |
+| [anthropics/sandbox-runtime](../repos/anthropics/sandbox-runtime.md) | ⭐ 8,580 | 2026-10-25 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [makecindy/cindy](../repos/makecindy/cindy.md) | ⭐ 11,515 | 2026-10-09 | 6 |
+| [cheaper-inference/OmniRoute](../repos/cheaper-inference/OmniRoute.md) | ⭐ 96,395 | 2026-11-02 | 5 |
 
 
 ---
@@ -91,18 +91,18 @@
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 503,887 | 2026-10-06 | 13 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | 2026-08-07 | 22 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | 2026-08-11 | 10 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 213,217 | 2026-08-11 | 35 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 210,273 | 2026-08-11 | 34 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 160,316 | 2026-08-07 | 27 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 144,843 | 2026-08-02 | 21 |
 | [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | 2026-07-31 | 4 |
-| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 129,274 | 2026-08-07 | 28 |
+| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 129,666 | 2026-08-07 | 29 |
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,970 | 2026-08-08 | 21 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 123,592 | 2026-08-17 | 10 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 110,615 | 2026-08-01 | 23 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 112,084 | 2026-08-01 | 24 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 109,574 | 2026-08-08 | 28 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,335 | 2026-10-15 | 3 |
@@ -117,14 +117,14 @@
 |------------|---------------|-------|------------|-----------|
 | [cursor/plugins](../repos/cursor/plugins.md) | 44 | ⭐ 25,278 | 2026-08-01 | 2026-12-15 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 42 | ⭐ 80,853 | 2026-08-01 | 2026-12-22 |
-| [stablyai/orca](../repos/stablyai/orca.md) | 34 | ⭐ 210,273 | 2026-08-11 | 2026-12-24 |
-| [earendil-works/pi](../repos/earendil-works/pi.md) | 28 | ⭐ 129,274 | 2026-08-07 | 2026-12-24 |
+| [stablyai/orca](../repos/stablyai/orca.md) | 35 | ⭐ 213,217 | 2026-08-11 | 2026-12-25 |
+| [earendil-works/pi](../repos/earendil-works/pi.md) | 29 | ⭐ 129,666 | 2026-08-07 | 2026-12-25 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 28 | ⭐ 109,574 | 2026-08-08 | 2026-12-17 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 27 | ⭐ 160,316 | 2026-08-07 | 2026-12-24 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 26 | ⭐ 67,838 | 2026-08-07 | 2026-12-21 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 24 | ⭐ 84,028 | 2026-08-10 | 2026-12-10 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 24 | ⭐ 112,084 | 2026-08-01 | 2026-12-25 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.904Z*
+*Last updated: 2026-12-25T21:01:10.558Z*

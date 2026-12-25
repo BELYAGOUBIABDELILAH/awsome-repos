@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 410
+- **Total Repositories**: 415
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Shubhamsaboo/awesome-llm-apps](../repos/Shubhamsaboo/awesome-llm-apps.md) | ⭐ 149,254 | 2026-08-04 | 14 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | 2026-08-01 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/skills](../repos/google/skills.md) | ⭐ 27,307 | 2026-08-07 | 16 |
+| [google/skills](../repos/google/skills.md) | ⭐ 27,657 | 2026-08-07 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 211,674 | 2026-08-11 | 14 |
+| [TencentCloud/Octop](../repos/TencentCloud/Octop.md) | ⭐ 14,017 | 2026-09-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sgl-project/sglang-omni](../repos/sgl-project/sglang-omni.md) | ⭐ 2,415 | 2026-08-15 | 5 |
+| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 17,881 | 2026-11-04 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [docling-project/docling](../repos/docling-project/docling.md) | ⭐ 72,400 | 2026-08-19 | 7 |
+| [mlflow/mlflow](../repos/mlflow/mlflow.md) | ⭐ 30,271 | 2026-11-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HKUDS/Vibe-Trading](../repos/HKUDS/Vibe-Trading.md) | ⭐ 43,336 | 2026-08-24 | 12 |
+| [googlecolab/google-colab-cli](../repos/googlecolab/google-colab-cli.md) | ⭐ 5,128 | 2026-11-08 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sngyai/Sequoia-X](../repos/sngyai/Sequoia-X.md) | ⭐ 9,527 | 2026-09-02 | 5 |
+| [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 7,349 | 2026-11-14 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenBMB/VoxCPM](../repos/OpenBMB/VoxCPM.md) | ⭐ 44,609 | 2026-09-14 | 6 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 171,599 | 2026-12-04 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 16,720 | 2026-11-04 | 3 |
+| [mitmproxy/mitmproxy](../repos/mitmproxy/mitmproxy.md) | ⭐ 48,068 | 2026-12-12 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 169,537 | 2026-12-04 | 5 |
+| [kalil0321/reverse-api-engineer](../repos/kalil0321/reverse-api-engineer.md) | ⭐ 11,342 | 2026-12-20 | 5 |
 
 
 ---
@@ -55,7 +55,7 @@
 | [CroqueMr/libreelec-CB1](../repos/CroqueMr/libreelec-CB1.md) | ⭐ 481 | 2026-11-26 | LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR&#x2F;HDR rendering and Blu-ray menus for Intel... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 169,537 | 2026-12-04 | An AI skill that provides design intelligence for building professional UI&#x2F;UX across multiple pla... |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 171,599 | 2026-12-04 | An AI skill that provides design intelligence for building professional UI&#x2F;UX across multiple pla... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [1c7/chinese-independent-developer](../repos/1c7/chinese-independent-developer.md) | ⭐ 62,503 | 2026-12-04 | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 |
@@ -92,13 +92,13 @@
 | [donnemartin/system-design-primer](../repos/donnemartin/system-design-primer.md) | ⭐ 377,251 | 2026-08-03 | 7 |
 | [vinta/awesome-python](../repos/vinta/awesome-python.md) | ⭐ 338,836 | 2026-09-07 | 2 |
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | 2026-08-08 | 4 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 272,930 | 2026-08-01 | 22 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | 2026-08-01 | 23 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | 1 |
 | [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 213,661 | 2026-08-02 | 9 |
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 211,674 | 2026-08-11 | 14 |
 | [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 202,104 | 2026-09-07 | 19 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 169,537 | 2026-12-04 | 5 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 171,599 | 2026-12-04 | 6 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 163,291 | 2026-09-01 | 5 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 159,487 | 2026-08-03 | 13 |
@@ -121,9 +121,9 @@
 | [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | 28 | ⭐ 70,466 | 2026-08-15 | 2026-12-03 |
 | [github/copilot-cli](../repos/github/copilot-cli.md) | 26 | ⭐ 11,544 | 2026-08-04 | 2026-12-09 |
 | [p-e-w/heretic](../repos/p-e-w/heretic.md) | 26 | ⭐ 49,444 | 2026-08-29 | 2026-12-21 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 23 | ⭐ 276,197 | 2026-08-01 | 2026-12-25 |
 | [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 23 | ⭐ 80,438 | 2026-08-03 | 2026-12-15 |
 | [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 23 | ⭐ 60,374 | 2026-09-01 | 2026-12-10 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 22 | ⭐ 272,930 | 2026-08-01 | 2026-12-15 |
 | [superdesigndev/treg](../repos/superdesigndev/treg.md) | 22 | ⭐ 10,181 | 2026-09-22 | 2026-12-03 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.886Z*
+*Last updated: 2026-12-25T21:01:10.528Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 1,705 |
-| **Forks** | 🍴 141 |
-| **Trending Days** | 1 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 2,430 |
+| **Forks** | 🍴 152 |
+| **Trending Days** | 2 |
+| **Peak Rank** | #11 |
 
 | **First Seen** | Dec 22, 2026 |
-| **Last Seen** | Dec 22, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 25, 2026** — Rank #11 (+396 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Peak Rank**: #11
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
-- **Historical Rank**: No ranking data
+- **Trending Score**: 35&#x2F;100
+- **Historical Rank**: Peak: #11
 
 
 ---
 
-*Last updated: 2026-12-24T16:44:01.397Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-25T21:01:18.202Z*  
+*Data from 2 trending reports*

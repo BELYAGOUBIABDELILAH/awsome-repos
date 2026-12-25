@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | MIT |
-| **Stars** | ⭐ 22,031 |
-| **Forks** | 🍴 1,724 |
-| **Trending Days** | 15 |
+| **Stars** | ⭐ 25,880 |
+| **Forks** | 🍴 1,705 |
+| **Trending Days** | 16 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Sep 13, 2026 |
-| **Last Seen** | Dec 9, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -48,11 +48,12 @@
 **Dec 6, 2026** — Rank #10 (+1055 ⭐)  
 **Dec 7, 2026** — Rank #4 (+1306 ⭐)  
 **Dec 8, 2026** — Rank #8 (+1182 ⭐)  
+**Dec 25, 2026** — Rank #12 (+301 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 15
+- **Trending Days**: 16
 - **Longest Streak**: 6 days
 
 ---
@@ -77,7 +78,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -89,12 +90,12 @@
 - Check similar projects in TypeScript
 
 #### Metrics
-- **Hidden Gem**: ✓ Yes
+- **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #3)
 
 
 ---
 
-*Last updated: 2026-12-24T16:43:59.945Z*  
-*Data from 15 trending reports*
+*Last updated: 2026-12-25T21:01:16.303Z*  
+*Data from 16 trending reports*

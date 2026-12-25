@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 266
+- **Total Repositories**: 267
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-24
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,900 | 2026-08-03 | 39 |
+| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,933 | 2026-08-01 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/druid](../repos/apache/druid.md) | ⭐ 14,109 | 2026-08-03 | 3 |
+| [bazelbuild/bazel](../repos/bazelbuild/bazel.md) | ⭐ 26,245 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/doris](../repos/apache/doris.md) | ⭐ 16,346 | 2026-08-05 | 17 |
+| [apache/paimon](../repos/apache/paimon.md) | ⭐ 3,478 | 2026-08-04 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/camel](../repos/apache/camel.md) | ⭐ 6,455 | 2026-08-05 | 8 |
+| [apache/doris](../repos/apache/doris.md) | ⭐ 16,354 | 2026-08-05 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [checkstyle/checkstyle](../repos/checkstyle/checkstyle.md) | ⭐ 9,696 | 2026-08-09 | 7 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,377 | 2026-08-05 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alibaba/spring-ai-alibaba](../repos/alibaba/spring-ai-alibaba.md) | ⭐ 11,284 | 2026-08-11 | 17 |
+| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,564 | 2026-08-05 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zaproxy/zaproxy](../repos/zaproxy/zaproxy.md) | ⭐ 16,565 | 2026-08-12 | 8 |
+| [apache/kafka](../repos/apache/kafka.md) | ⭐ 34,540 | 2026-08-12 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/kafka](../repos/apache/kafka.md) | ⭐ 34,538 | 2026-08-12 | 22 |
+| [alibaba/nacos](../repos/alibaba/nacos.md) | ⭐ 33,607 | 2026-08-15 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [niedev/RTranslator](../repos/niedev/RTranslator.md) | ⭐ 10,848 | 2026-09-20 | 7 |
+| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,905 | 2026-08-19 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/pulsar](../repos/apache/pulsar.md) | ⭐ 15,403 | 2026-10-25 | 3 |
+| [apache/fineract](../repos/apache/fineract.md) | ⭐ 2,757 | 2026-08-27 | 25 |
 
 
 ---
@@ -118,7 +118,7 @@
 | [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 46 | ⭐ 9,694 | 2026-08-05 | 2026-12-03 |
 | [kestra-io/kestra](../repos/kestra-io/kestra.md) | 42 | ⭐ 30,536 | 2026-08-04 | 2026-12-16 |
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 39 | ⭐ 103,900 | 2026-08-03 | 2026-12-24 |
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 37 | ⭐ 12,368 | 2026-08-05 | 2026-12-22 |
+| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 38 | ⭐ 12,377 | 2026-08-05 | 2026-12-25 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 36 | ⭐ 79,658 | 2026-08-02 | 2026-12-22 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 36 | ⭐ 6,716 | 2026-08-05 | 2026-12-22 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 33 | ⭐ 4,640 | 2026-08-01 | 2026-12-19 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.856Z*
+*Last updated: 2026-12-25T21:01:10.482Z*

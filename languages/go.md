@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | 2026-08-01 | 28 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 61,798 | 2026-08-01 | 49 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 61,652 | 2026-08-01 | 48 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,034 | 2026-08-01 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 191,282 | 2026-08-01 | 34 |
+| [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 91,052 | 2026-08-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | ⭐ 9,306 | 2026-08-02 | 44 |
+| [Project-HAMi/HAMi](../repos/Project-HAMi/HAMi.md) | ⭐ 5,582 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [XTLS/Xray-core](../repos/XTLS/Xray-core.md) | ⭐ 43,677 | 2026-08-02 | 13 |
+| [wailsapp/wails](../repos/wailsapp/wails.md) | ⭐ 37,437 | 2026-08-05 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) | ⭐ 51,512 | 2026-08-04 | 4 |
+| [cilium/cilium](../repos/cilium/cilium.md) | ⭐ 26,066 | 2026-08-19 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,830 | 2026-08-04 | 33 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 61,226 | 2026-08-20 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gitleaks/gitleaks](../repos/gitleaks/gitleaks.md) | ⭐ 32,097 | 2026-08-11 | 17 |
+| [evanw/esbuild](../repos/evanw/esbuild.md) | ⭐ 40,396 | 2026-08-23 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 60,715 | 2026-08-20 | 29 |
+| [miniflux/v2](../repos/miniflux/v2.md) | ⭐ 10,074 | 2026-09-01 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fleetdm/fleet](../repos/fleetdm/fleet.md) | ⭐ 7,430 | 2026-10-23 | 5 |
+| [Tencent/LoopForge](../repos/Tencent/LoopForge.md) | ⭐ 7,130 | 2026-11-11 | 24 |
 
 
 ---
@@ -93,7 +93,7 @@
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | 2026-08-04 | 18 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
 | [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,677 | 2026-08-06 | 17 |
-| [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 90,789 | 2026-08-03 | 7 |
+| [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 91,052 | 2026-08-03 | 8 |
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,599 | 2026-08-05 | 6 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
 | [caddyserver/caddy](../repos/caddyserver/caddy.md) | ⭐ 78,808 | 2026-08-03 | 9 |
@@ -101,13 +101,13 @@
 | [moby/moby](../repos/moby/moby.md) | ⭐ 72,390 | 2026-08-04 | 10 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | 2026-08-07 | 2 |
 | [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,483 | 2026-08-11 | 13 |
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 61,652 | 2026-08-01 | 48 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 61,798 | 2026-08-01 | 49 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 61,226 | 2026-08-20 | 30 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 60,715 | 2026-08-20 | 29 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | 2026-08-01 | 28 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,795 | 2026-08-22 | 9 |
-| [ethereum/go-ethereum](../repos/ethereum/go-ethereum.md) | ⭐ 51,512 | 2026-08-04 | 4 |
+| [yetone/magpie](../repos/yetone/magpie.md) | ⭐ 52,274 | 2026-12-11 | 6 |
 
 ---
 
@@ -115,14 +115,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | 48 | ⭐ 61,652 | 2026-08-01 | 2026-12-24 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | 49 | ⭐ 61,798 | 2026-08-01 | 2026-12-25 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 44 | ⭐ 9,306 | 2026-08-02 | 2026-12-24 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 37 | ⭐ 36,564 | 2026-08-06 | 2026-12-19 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 34 | ⭐ 191,282 | 2026-08-01 | 2026-12-24 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 33 | ⭐ 41,212 | 2026-08-01 | 2026-12-19 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 33 | ⭐ 40,034 | 2026-08-01 | 2026-12-25 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 33 | ⭐ 29,830 | 2026-08-04 | 2026-12-24 |
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 32 | ⭐ 39,843 | 2026-08-01 | 2026-12-22 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 29 | ⭐ 60,715 | 2026-08-20 | 2026-12-24 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 30 | ⭐ 61,226 | 2026-08-20 | 2026-12-25 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 28 | ⭐ 54,153 | 2026-08-01 | 2026-12-24 |
 | [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | 27 | ⭐ 47,958 | 2026-08-07 | 2026-12-22 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.846Z*
+*Last updated: 2026-12-25T21:01:10.468Z*

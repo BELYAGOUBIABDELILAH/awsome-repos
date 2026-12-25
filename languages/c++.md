@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 341
+- **Total Repositories**: 343
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-24
+- **Last Updated**: 2026-12-25
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,247 | 2026-07-30 | 36 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,286 | 2026-07-30 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PX4/PX4-Autopilot](../repos/PX4/PX4-Autopilot.md) | ⭐ 13,315 | 2026-08-06 | 4 |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,640 | 2026-08-01 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [k2-fsa/sherpa-onnx](../repos/k2-fsa/sherpa-onnx.md) | ⭐ 16,856 | 2026-08-07 | 18 |
+| [nasa/fprime](../repos/nasa/fprime.md) | ⭐ 11,970 | 2026-08-02 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mavlink/qgroundcontrol](../repos/mavlink/qgroundcontrol.md) | ⭐ 5,215 | 2026-08-11 | 6 |
+| [ArduPilot/ardupilot](../repos/ArduPilot/ardupilot.md) | ⭐ 16,656 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-deepmind/mujoco](../repos/google-deepmind/mujoco.md) | ⭐ 19,236 | 2026-08-11 | 7 |
+| [official-stockfish/Stockfish](../repos/official-stockfish/Stockfish.md) | ⭐ 17,984 | 2026-08-03 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [deepseek-ai/3FS](../repos/deepseek-ai/3FS.md) | ⭐ 12,671 | 2026-08-15 | 9 |
+| [dmlc/xgboost](../repos/dmlc/xgboost.md) | ⭐ 29,240 | 2026-08-04 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0xShug0/audio.cpp](../repos/0xShug0/audio.cpp.md) | ⭐ 5,115 | 2026-09-12 | 7 |
+| [google/or-tools](../repos/google/or-tools.md) | ⭐ 14,907 | 2026-08-05 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,028 | 2026-10-06 | 33 |
+| [PX4/PX4-Autopilot](../repos/PX4/PX4-Autopilot.md) | ⭐ 13,329 | 2026-08-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zeux/meshoptimizer](../repos/zeux/meshoptimizer.md) | ⭐ 9,649 | 2026-10-23 | 6 |
+| [0xShug0/audio.cpp](../repos/0xShug0/audio.cpp.md) | ⭐ 5,147 | 2026-09-12 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [incoai/splash](../repos/incoai/splash.md) | ⭐ 4,911 | 2026-11-18 | 24 |
+| [mzzvxm/LARecomp](../repos/mzzvxm/LARecomp.md) | ⭐ 872 | 2026-10-18 | 3 |
 
 
 ---
@@ -88,10 +88,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,247 | 2026-07-30 | 36 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,286 | 2026-07-30 | 37 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 140,259 | 2026-08-01 | 45 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 127,170 | 2026-08-04 | 9 |
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,435 | 2026-08-01 | 10 |
+| [electron/electron](../repos/electron/electron.md) | ⭐ 124,640 | 2026-08-01 | 11 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | 2026-08-01 | 15 |
 | [microsoft/terminal](../repos/microsoft/terminal.md) | ⭐ 105,211 | 2026-08-06 | 8 |
 | [bitcoin/bitcoin](../repos/bitcoin/bitcoin.md) | ⭐ 92,219 | 2026-08-02 | 17 |
@@ -119,7 +119,7 @@
 | [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | 54 | ⭐ 2,472 | 2026-08-04 | 2026-12-07 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 45 | ⭐ 140,259 | 2026-08-01 | 2026-12-22 |
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 36 | ⭐ 200,247 | 2026-07-30 | 2026-12-24 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 37 | ⭐ 200,286 | 2026-07-30 | 2026-12-25 |
 | [google/googletest](../repos/google/googletest.md) | 36 | ⭐ 39,916 | 2026-08-04 | 2026-12-22 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 33 | ⭐ 64,028 | 2026-10-06 | 2026-12-24 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.821Z*
+*Last updated: 2026-12-25T21:01:10.428Z*

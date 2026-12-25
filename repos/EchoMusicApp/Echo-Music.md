@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Kotlin |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 3,291 |
-| **Forks** | 🍴 358 |
-| **Trending Days** | 23 |
+| **Stars** | ⭐ 3,436 |
+| **Forks** | 🍴 386 |
+| **Trending Days** | 24 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Dec 16, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Kotlin or youtube-music*
+*Similar: Check repositories in Kotlin or android*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 23
+- **Trending Days**: 24
 - **Longest Streak**: 12 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`youtube-music`](../../topics/youtube-music.md) [`youtubemusic`](../../topics/youtubemusic.md) [`youtubemusicalternative`](../../topics/youtubemusicalternative.md) [`ytmusic`](../../topics/ytmusic.md) 
+[`android`](../../topics/android.md) [`jetpack-compose`](../../topics/jetpack-compose.md) [`kotlin`](../../topics/kotlin.md) [`material-you`](../../topics/material-you.md) [`music-player`](../../topics/music-player.md) [`open-source`](../../topics/open-source.md) [`youtube-music`](../../topics/youtube-music.md) [`youtube-music-client`](../../topics/youtube-music-client.md) [`youtubemusic`](../../topics/youtubemusic.md) [`youtubemusicalternative`](../../topics/youtubemusicalternative.md) [`ytmusic`](../../topics/ytmusic.md) 
 
 ### Curated Categories
-`Systems Programming` 
+`Mobile Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:58.667Z*  
-*Data from 23 trending reports*
+*Last updated: 2026-12-25T21:01:14.665Z*  
+*Data from 24 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Other |
-| **Stars** | ⭐ 6,928 |
-| **Forks** | 🍴 985 |
-| **Trending Days** | 23 |
+| **Stars** | ⭐ 7,130 |
+| **Forks** | 🍴 1,027 |
+| **Trending Days** | 24 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Nov 11, 2026 |
-| **Last Seen** | Dec 18, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 23
+- **Trending Days**: 24
 - **Longest Streak**: 20 days
 
 ---
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-24T16:44:00.897Z*  
-*Data from 23 trending reports*
+*Last updated: 2026-12-25T21:01:17.547Z*  
+*Data from 24 trending reports*

@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 10
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-24
+- **Last Updated**: 2026-12-25
 
 ---
 
@@ -16,7 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,370 | 2026-08-01 | 104 |
+| [nim-lang/packages](../repos/nim-lang/packages.md) | ⭐ 503 | 2026-08-01 | 22 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,374 | 2026-08-01 | 105 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 669 | 2026-08-02 | 40 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | ⭐ 249 | 2026-08-05 | 21 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 636 | 2026-08-05 | 4 |
 
 
 ---
@@ -32,15 +44,15 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,370 | 2026-08-01 | 104 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,374 | 2026-08-01 | 105 |
 | [metacraft-labs/codetracer](../repos/metacraft-labs/codetracer.md) | ⭐ 1,301 | 2026-08-14 | 2 |
-| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 670 | 2026-08-02 | 39 |
-| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 634 | 2026-08-05 | 3 |
-| [nim-lang/packages](../repos/nim-lang/packages.md) | ⭐ 503 | 2026-08-01 | 21 |
+| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 669 | 2026-08-02 | 40 |
+| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 636 | 2026-08-05 | 4 |
+| [nim-lang/packages](../repos/nim-lang/packages.md) | ⭐ 503 | 2026-08-01 | 22 |
 | [nim-lang/nimony](../repos/nim-lang/nimony.md) | ⭐ 500 | 2026-10-28 | 4 |
 | [crashappsec/chalk](../repos/crashappsec/chalk.md) | ⭐ 438 | 2026-08-05 | 1 |
 | [vacp2p/nim-libp2p](../repos/vacp2p/nim-libp2p.md) | ⭐ 322 | 2026-08-06 | 5 |
-| [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | ⭐ 249 | 2026-08-05 | 20 |
+| [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | ⭐ 249 | 2026-08-05 | 21 |
 | [status-im/nim-stew](../repos/status-im/nim-stew.md) | ⭐ 154 | 2026-08-06 | 3 |
 
 ---
@@ -49,13 +61,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 104 | ⭐ 18,370 | 2026-08-01 | 2026-12-24 |
-| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | 39 | ⭐ 670 | 2026-08-02 | 2026-12-18 |
-| [nim-lang/packages](../repos/nim-lang/packages.md) | 21 | ⭐ 503 | 2026-08-01 | 2026-12-22 |
-| [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | 20 | ⭐ 249 | 2026-08-05 | 2026-12-22 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 105 | ⭐ 18,374 | 2026-08-01 | 2026-12-25 |
+| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | 40 | ⭐ 669 | 2026-08-02 | 2026-12-25 |
+| [nim-lang/packages](../repos/nim-lang/packages.md) | 22 | ⭐ 503 | 2026-08-01 | 2026-12-25 |
+| [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | 21 | ⭐ 249 | 2026-08-05 | 2026-12-25 |
 | [vacp2p/nim-libp2p](../repos/vacp2p/nim-libp2p.md) | 5 | ⭐ 322 | 2026-08-06 | 2026-09-12 |
+| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | 4 | ⭐ 636 | 2026-08-05 | 2026-12-25 |
 | [nim-lang/nimony](../repos/nim-lang/nimony.md) | 4 | ⭐ 500 | 2026-10-28 | 2026-12-09 |
-| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | 3 | ⭐ 634 | 2026-08-05 | 2026-10-26 |
 | [status-im/nim-stew](../repos/status-im/nim-stew.md) | 3 | ⭐ 154 | 2026-08-06 | 2026-08-08 |
 | [metacraft-labs/codetracer](../repos/metacraft-labs/codetracer.md) | 2 | ⭐ 1,301 | 2026-08-14 | 2026-08-17 |
 | [crashappsec/chalk](../repos/crashappsec/chalk.md) | 1 | ⭐ 438 | 2026-08-05 | 2026-08-05 |
@@ -77,4 +89,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.873Z*
+*Last updated: 2026-12-25T21:01:10.508Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Zig |
 | **License** | MIT |
-| **Stars** | ⭐ 65,451 |
-| **Forks** | 🍴 4,120 |
-| **Trending Days** | 118 |
+| **Stars** | ⭐ 65,467 |
+| **Forks** | 🍴 4,119 |
+| **Trending Days** | 119 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 24, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 118
+- **Trending Days**: 119
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:54.812Z*  
-*Data from 118 trending reports*
+*Last updated: 2026-12-25T21:01:13.247Z*  
+*Data from 119 trending reports*

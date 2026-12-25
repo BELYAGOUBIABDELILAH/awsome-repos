@@ -8,14 +8,16 @@
 
 - **Total Repositories**: 3
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-20
+- **Last Updated**: 2026-12-25
 
 ---
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,958 | 2026-08-01 | 53 |
 
-*No VHDL repositories trending today*
 
 ---
 
@@ -32,7 +34,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,955 | 2026-08-01 | 52 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,958 | 2026-08-01 | 53 |
 | [stnolting/neorv32](../repos/stnolting/neorv32.md) | ⭐ 2,294 | 2026-08-07 | 15 |
 | [hoglet67/BeebFpga](../repos/hoglet67/BeebFpga.md) | ⭐ 79 | 2026-12-21 | 1 |
 
@@ -42,7 +44,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | 52 | ⭐ 2,955 | 2026-08-01 | 2026-12-20 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | 53 | ⭐ 2,958 | 2026-08-01 | 2026-12-25 |
 | [stnolting/neorv32](../repos/stnolting/neorv32.md) | 15 | ⭐ 2,294 | 2026-08-07 | 2026-10-13 |
 | [hoglet67/BeebFpga](../repos/hoglet67/BeebFpga.md) | 1 | ⭐ 79 | 2026-12-21 | 2026-12-21 |
 
@@ -56,4 +58,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.907Z*
+*Last updated: 2026-12-25T21:01:10.562Z*

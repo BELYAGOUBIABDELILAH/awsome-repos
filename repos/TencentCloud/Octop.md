@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 6,227 |
-| **Forks** | 🍴 785 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 14,017 |
+| **Forks** | 🍴 1,976 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 19, 2026 |
-| **Last Seen** | Oct 1, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`agent`](../../topics/agent.md) [`agentic-ai`](../../topics/agentic-ai.md) [`ai`](../../topics/ai.md) [`ai-agent`](../../topics/ai-agent.md) [`ai-agents`](../../topics/ai-agents.md) [`local-first`](../../topics/local-first.md) [`long-term-memory`](../../topics/long-term-memory.md) 
+[`agent`](../../topics/agent.md) [`agent-memory`](../../topics/agent-memory.md) [`agentic-ai`](../../topics/agentic-ai.md) [`docker`](../../topics/docker.md) [`harness`](../../topics/harness.md) [`knowledge-base`](../../topics/knowledge-base.md) [`local-first`](../../topics/local-first.md) [`long-term-memory`](../../topics/long-term-memory.md) [`multi-agent`](../../topics/multi-agent.md) [`openclaw`](../../topics/openclaw.md) [`python`](../../topics/python.md) [`self-hosted`](../../topics/self-hosted.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Systems Programming` 
+`Artificial Intelligence` `Containers &amp; Orchestration` `Systems Programming` 
 
 ---
 
@@ -69,10 +69,10 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-24T16:44:00.013Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-25T21:01:16.373Z*  
+*Data from 4 trending reports*

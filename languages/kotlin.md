@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 213
+- **Total Repositories**: 214
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-24
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,406 | 2026-08-02 | 28 |
+| [Fate-Grand-Automata/FGA](../repos/Fate-Grand-Automata/FGA.md) | ⭐ 2,534 | 2026-08-01 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 5,958 | 2026-08-03 | 10 |
+| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 6,009 | 2026-08-03 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LegadoTeam/legado](../repos/LegadoTeam/legado.md) | ⭐ 2,331 | 2026-08-04 | 14 |
+| [android/skills](../repos/android/skills.md) | ⭐ 11,173 | 2026-08-07 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [capcom6/android-sms-gateway](../repos/capcom6/android-sms-gateway.md) | ⭐ 6,254 | 2026-08-11 | 13 |
+| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | ⭐ 3,436 | 2026-08-09 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 20,047 | 2026-08-17 | 11 |
+| [tasks/tasks](../repos/tasks/tasks.md) | ⭐ 5,907 | 2026-09-27 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JetBrains/intellij-community](../repos/JetBrains/intellij-community.md) | ⭐ 20,823 | 2026-08-25 | 10 |
+| [ahXN00/OwnTV](../repos/ahXN00/OwnTV.md) | ⭐ 1,055 | 2026-10-06 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MuwMx/YumaPlayer](../repos/MuwMx/YumaPlayer.md) | ⭐ 1,658 | 2026-10-13 | 8 |
+| [MuwMx/YumaPlayer](../repos/MuwMx/YumaPlayer.md) | ⭐ 1,680 | 2026-10-13 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,948 | 2026-12-04 | 2 |
+| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,988 | 2026-12-04 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [prototux/AARE](../repos/prototux/AARE.md) | ⭐ 898 | 2026-12-24 | 1 |
+| [prototux/AARE](../repos/prototux/AARE.md) | ⭐ 953 | 2026-12-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,065 | 2026-12-24 | 1 |
+| [ymusic-io/YMusicV4](../repos/ymusic-io/YMusicV4.md) | ⭐ 459 | 2026-12-25 | 1 |
 
 
 ---
@@ -61,7 +61,7 @@
 | [sudiptacmd/homedroid](../repos/sudiptacmd/homedroid.md) | ⭐ 3,302 | 2026-12-04 | Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcodin... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,948 | 2026-12-04 | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. |
+| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,988 | 2026-12-04 | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 11,600 | 2026-12-05 | Morphe app patcher for Android |
@@ -122,7 +122,7 @@
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 26 | ⭐ 3,898 | 2026-08-02 | 2026-12-22 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 24 | ⭐ 26,409 | 2026-08-01 | 2026-12-21 |
-| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 23 | ⭐ 3,291 | 2026-08-09 | 2026-12-16 |
+| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 24 | ⭐ 3,436 | 2026-08-09 | 2026-12-25 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 22 | ⭐ 29,523 | 2026-08-11 | 2026-12-12 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-24T16:43:52.864Z*
+*Last updated: 2026-12-25T21:01:10.495Z*

@@ -7,7 +7,7 @@
 ## September 2026
 
 **Period**: 2026-09-01 to 2026-09-28  
-**Gems Found**: 29
+**Gems Found**: 24
 
 ---
 
@@ -59,7 +59,7 @@
 |---|---|
 | ⭐ **Stars** | 1,709 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 76/100 |
+| 🏆 **Gem Score** | 75/100 |
 | 📈 **Trending Days** | 3 |
 | 📅 **First Seen** | Sep 10, 2026 |
 
@@ -139,7 +139,7 @@
 |---|---|
 | ⭐ **Stars** | 2,745 |
 | 💻 **Language** | Python |
-| 🏆 **Gem Score** | 67/100 |
+| 🏆 **Gem Score** | 66/100 |
 | 📈 **Trending Days** | 1 |
 | 📅 **First Seen** | Sep 28, 2026 |
 
@@ -171,27 +171,7 @@
 
 ---
 
-### 9. [strands-agents&#x2F;harness-sdk](../../repos/strands-agents/harness-sdk.md)
-
-**Build an agent harness and control it end-to-end. Open-source SDK for production AI agents in Python &amp; TypeScript - any model, any cloud.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 8,414 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 65/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 24, 2026 |
-
-**Why it's a gem**: High growth velocity (+618 stars&#x2F;day) • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/strands-agents/harness-sdk.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;strands-agents&#x2F;harness-sdk)
-
----
-
-### 10. [WinNative-Emu&#x2F;WinNative](../../repos/WinNative-Emu/WinNative.md)
+### 9. [WinNative-Emu&#x2F;WinNative](../../repos/WinNative-Emu/WinNative.md)
 
 **An Android app for playing Windows games from Steam, Epic Games, GOG, and more on your device.**
 
@@ -211,27 +191,7 @@
 
 ---
 
-### 11. [thsnkhn&#x2F;harbor](../../repos/thsnkhn/harbor.md)
-
-**Beautiful native macOS download manager for direct links, magnets, and torrents.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 538 |
-| 💻 **Language** | Swift |
-| 🏆 **Gem Score** | 61/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 27, 2026 |
-
-**Why it's a gem**: Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/thsnkhn/harbor.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;thsnkhn&#x2F;harbor)
-
----
-
-### 12. [AminMGMT&#x2F;BackPack](../../repos/AminMGMT/BackPack.md)
+### 10. [AminMGMT&#x2F;BackPack](../../repos/AminMGMT/BackPack.md)
 
 **High Performance reverse tunnel engine in Go, built for edge ⇄ origin server setups**
 
@@ -251,7 +211,7 @@
 
 ---
 
-### 13. [deepfates&#x2F;imp](../../repos/deepfates/imp.md)
+### 11. [deepfates&#x2F;imp](../../repos/deepfates/imp.md)
 
 **declarative self-improving language-model programs for Elixir 😇**
 
@@ -271,7 +231,7 @@
 
 ---
 
-### 14. [marlboro-advance&#x2F;mpvEx](../../repos/marlboro-advance/mpvEx.md)
+### 12. [marlboro-advance&#x2F;mpvEx](../../repos/marlboro-advance/mpvEx.md)
 
 **A beautiful media player for android, based on mpv-android and built with Jetpack Compose. Forked from mpvKt**
 
@@ -291,7 +251,7 @@
 
 ---
 
-### 15. [agentjido&#x2F;req_llm](../../repos/agentjido/req_llm.md)
+### 13. [agentjido&#x2F;req_llm](../../repos/agentjido/req_llm.md)
 
 **Composable Elixir library for LLM interactions built on Req and Finch**
 
@@ -299,7 +259,7 @@
 |---|---|
 | ⭐ **Stars** | 589 |
 | 💻 **Language** | Elixir |
-| 🏆 **Gem Score** | 53/100 |
+| 🏆 **Gem Score** | 52/100 |
 | 📈 **Trending Days** | 3 |
 | 📅 **First Seen** | Sep 22, 2026 |
 
@@ -311,7 +271,7 @@
 
 ---
 
-### 16. [ZeroLu&#x2F;awesome-seedance](../../repos/ZeroLu/awesome-seedance.md)
+### 14. [ZeroLu&#x2F;awesome-seedance](../../repos/ZeroLu/awesome-seedance.md)
 
 **The ultimate collection of high-fidelity Seedance 2.0 prompts and Seedance AI resources. Discover Seedance 2.0 how to use for cinematic film, anime, UGC, social media, meme and advertising. Includes Seedance API guides and advanced video generation workflows.**
 
@@ -331,7 +291,7 @@
 
 ---
 
-### 17. [Codename-11&#x2F;hermes-relay](../../repos/Codename-11/hermes-relay.md)
+### 15. [Codename-11&#x2F;hermes-relay](../../repos/Codename-11/hermes-relay.md)
 
 **Hermes-Relay — Your Hermes AI agent, in your pocket — chat, voice, and control.**
 
@@ -351,47 +311,7 @@
 
 ---
 
-### 18. [obot-platform&#x2F;obot](../../repos/obot-platform/obot.md)
-
-**Complete AI Governance Platform from Obot AI**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,071 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 50/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Sep 12, 2026 |
-
-**Why it's a gem**: Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/obot-platform/obot.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;obot-platform&#x2F;obot)
-
----
-
-### 19. [The412Banner&#x2F;winlator-contents](../../repos/The412Banner/winlator-contents.md)
-
-**Component catalog index for BannerHub &#x2F; Winlator clients. Hosts contents.json (mirror of nightlies_components.json). Component binaries live on The412Banner&#x2F;Nightlies releases.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 112 |
-| 💻 **Language** | C++ |
-| 🏆 **Gem Score** | 50/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Sep 27, 2026 |
-
-**Why it's a gem**: Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/The412Banner/winlator-contents.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;The412Banner&#x2F;winlator-contents)
-
----
-
-### 20. [huilang-me&#x2F;CF-Server-Monitor](../../repos/huilang-me/CF-Server-Monitor.md)
+### 16. [huilang-me&#x2F;CF-Server-Monitor](../../repos/huilang-me/CF-Server-Monitor.md)
 
 **一个基于 Cloudflare Workers + D1 + Durable Objects 的免费多服务器监控探针系统，支持实时监控、离线告警，到期通知，历史数据查看、延迟追踪、地图展示等功能。兼容主流Linux系统，Alpine Linux，OpenWrt，macOS，群晖 DSM、飞牛 fnOS、Windows系统。**
 
@@ -411,6 +331,86 @@
 
 ---
 
+### 17. [The412Banner&#x2F;winlator-contents](../../repos/The412Banner/winlator-contents.md)
+
+**Component catalog index for BannerHub &#x2F; Winlator clients. Hosts contents.json (mirror of nightlies_components.json). Component binaries live on The412Banner&#x2F;Nightlies releases.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 112 |
+| 💻 **Language** | C++ |
+| 🏆 **Gem Score** | 49/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Sep 27, 2026 |
+
+**Why it's a gem**: Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/The412Banner/winlator-contents.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;The412Banner&#x2F;winlator-contents)
+
+---
+
+### 18. [QwenAudio&#x2F;qwen-audio-agent](../../repos/QwenAudio/qwen-audio-agent.md)
+
+**A realtime voice runtime that keeps Agents talking, working, and present.  Real-time Voice Runtime for AI Agents**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,819 |
+| 💻 **Language** | JavaScript |
+| 🏆 **Gem Score** | 49/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 29, 2026 |
+
+**Why it's a gem**: Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/QwenAudio/qwen-audio-agent.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;QwenAudio&#x2F;qwen-audio-agent)
+
+---
+
+### 19. [crocodilestick&#x2F;Calibre-Web-Automated](../../repos/crocodilestick/Calibre-Web-Automated.md)
+
+**Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up!**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 6,345 |
+| 💻 **Language** | JavaScript |
+| 🏆 **Gem Score** | 48/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Sep 28, 2026 |
+
+**Why it's a gem**: Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/crocodilestick/Calibre-Web-Automated.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;crocodilestick&#x2F;Calibre-Web-Automated)
+
+---
+
+### 20. [felinics&#x2F;Memoh](../../repos/felinics/Memoh.md)
+
+**✨ The open-source multi-agent platform. Every agent gets its own computer, desktop, network, and long-term memory.  You can bring your own key, or host your coding agent like Claude Code, Codex and so on.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,590 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 48/100 |
+| 📈 **Trending Days** | 1 |
+| 📅 **First Seen** | Sep 29, 2026 |
+
+**Why it's a gem**: Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/felinics/Memoh.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;felinics&#x2F;Memoh)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-24T16:44:01.618Z*  
+*Generated: 2026-12-25T21:01:18.637Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

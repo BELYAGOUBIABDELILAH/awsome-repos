@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 28,700 |
-| **Forks** | 🍴 6,590 |
-| **Trending Days** | 1 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 30,271 |
+| **Forks** | 🍴 6,843 |
+| **Trending Days** | 2 |
+| **Peak Rank** | #5 |
 
 | **First Seen** | Nov 6, 2026 |
-| **Last Seen** | Nov 6, 2026 |
+| **Last Seen** | Dec 25, 2026 |
 
 
 ---
@@ -43,11 +43,12 @@
 
 ## Trending Timeline
 
+**Dec 25, 2026** — Rank #5 (+95 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Peak Rank**: #5
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +56,7 @@
 ## Categories
 
 ### Topics
-[`agentops`](../../topics/agentops.md) [`agents`](../../topics/agents.md) [`ai`](../../topics/ai.md) [`ai-governance`](../../topics/ai-governance.md) [`apache-spark`](../../topics/apache-spark.md) [`evaluation`](../../topics/evaluation.md) [`langchain`](../../topics/langchain.md) [`llm-evaluation`](../../topics/llm-evaluation.md) [`llmops`](../../topics/llmops.md) [`machine-learning`](../../topics/machine-learning.md) [`ml`](../../topics/ml.md) [`mlflow`](../../topics/mlflow.md) [`mlops`](../../topics/mlops.md) [`model-management`](../../topics/model-management.md) [`observability`](../../topics/observability.md) [`open-source`](../../topics/open-source.md) [`openai`](../../topics/openai.md) [`prompt-engineering`](../../topics/prompt-engineering.md) 
+[`agentops`](../../topics/agentops.md) [`agents`](../../topics/agents.md) [`ai`](../../topics/ai.md) [`ai-governance`](../../topics/ai-governance.md) [`apache-spark`](../../topics/apache-spark.md) [`evaluation`](../../topics/evaluation.md) [`langchain`](../../topics/langchain.md) [`llm-evaluation`](../../topics/llm-evaluation.md) [`llm-observability`](../../topics/llm-observability.md) [`llmops`](../../topics/llmops.md) [`machine-learning`](../../topics/machine-learning.md) [`mlflow`](../../topics/mlflow.md) [`mlops`](../../topics/mlops.md) [`model-management`](../../topics/model-management.md) [`observability`](../../topics/observability.md) [`open-source`](../../topics/open-source.md) [`openai`](../../topics/openai.md) [`prompt-engineering`](../../topics/prompt-engineering.md) [`self-hosted`](../../topics/self-hosted.md) [`tracing`](../../topics/tracing.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Large Language Models` `Data Engineering` `Systems Programming` `Education &amp; Learning` 
@@ -72,7 +73,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 20&#x2F;100
-- **Historical Rank**: No ranking data
+- **Trending Score**: 35&#x2F;100
+- **Historical Rank**: Top 5 (Peak: #5)
 
 
 ---
 
-*Last updated: 2026-12-24T16:44:00.803Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-25T21:01:17.427Z*  
+*Data from 2 trending reports*
