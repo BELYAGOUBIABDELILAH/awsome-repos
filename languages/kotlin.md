@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 214
+- **Total Repositories**: 215
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-24
+- **Last Updated**: 2026-12-26
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Fate-Grand-Automata/FGA](../repos/Fate-Grand-Automata/FGA.md) | ⭐ 2,534 | 2026-08-01 | 6 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,570 | 2026-08-02 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jay3-yy/BiliPai](../repos/jay3-yy/BiliPai.md) | ⭐ 6,009 | 2026-08-03 | 11 |
+| [vivizzz007/vivi-music](../repos/vivizzz007/vivi-music.md) | ⭐ 4,490 | 2026-08-02 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [android/skills](../repos/android/skills.md) | ⭐ 11,173 | 2026-08-07 | 15 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,756 | 2026-08-03 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | ⭐ 3,436 | 2026-08-09 | 24 |
+| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | ⭐ 3,453 | 2026-08-09 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tasks/tasks](../repos/tasks/tasks.md) | ⭐ 5,907 | 2026-09-27 | 4 |
+| [open-ani/animeko](../repos/open-ani/animeko.md) | ⭐ 22,867 | 2026-09-07 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ahXN00/OwnTV](../repos/ahXN00/OwnTV.md) | ⭐ 1,055 | 2026-10-06 | 8 |
+| [ahXN00/OwnTV](../repos/ahXN00/OwnTV.md) | ⭐ 1,083 | 2026-10-06 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MuwMx/YumaPlayer](../repos/MuwMx/YumaPlayer.md) | ⭐ 1,680 | 2026-10-13 | 9 |
+| [MuwMx/YumaPlayer](../repos/MuwMx/YumaPlayer.md) | ⭐ 1,696 | 2026-10-13 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,988 | 2026-12-04 | 3 |
+| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 12,086 | 2026-12-05 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [prototux/AARE](../repos/prototux/AARE.md) | ⭐ 953 | 2026-12-24 | 2 |
+| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,083 | 2026-12-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ymusic-io/YMusicV4](../repos/ymusic-io/YMusicV4.md) | ⭐ 459 | 2026-12-25 | 1 |
+| [Amitk2108/tiviate](../repos/Amitk2108/tiviate.md) | ⭐ 258 | 2026-12-26 | 1 |
 
 
 ---
@@ -64,7 +64,7 @@
 | [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,988 | 2026-12-04 | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 11,600 | 2026-12-05 | Morphe app patcher for Android |
+| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 12,086 | 2026-12-05 | Morphe app patcher for Android |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [DataDog/dd-sdk-android](../repos/DataDog/dd-sdk-android.md) | ⭐ 230 | 2026-12-05 | Datadog SDK for Android (Compatible with Kotlin and Java) |
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,406 | 2026-08-02 | 28 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,570 | 2026-08-02 | 29 |
 | [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,805 | 2026-08-04 | 16 |
@@ -101,8 +101,8 @@
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
 | [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,614 | 2026-08-05 | 8 |
 | [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,173 | 2026-08-02 | 6 |
+| [open-ani/animeko](../repos/open-ani/animeko.md) | ⭐ 22,867 | 2026-09-07 | 12 |
 | [android/nowinandroid](../repos/android/nowinandroid.md) | ⭐ 22,074 | 2026-08-01 | 12 |
-| [open-ani/animeko](../repos/open-ani/animeko.md) | ⭐ 21,437 | 2026-09-07 | 11 |
 | [JetBrains/intellij-community](../repos/JetBrains/intellij-community.md) | ⭐ 20,823 | 2026-08-25 | 10 |
 | [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 20,047 | 2026-08-17 | 11 |
 | [JetBrains/compose-multiplatform](../repos/JetBrains/compose-multiplatform.md) | ⭐ 19,354 | 2026-08-12 | 4 |
@@ -118,13 +118,13 @@
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 37 | ⭐ 58,959 | 2026-08-06 | 2026-12-11 |
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 30 | ⭐ 36,795 | 2026-08-08 | 2026-12-15 |
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 28 | ⭐ 68,406 | 2026-08-02 | 2026-12-24 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 29 | ⭐ 68,570 | 2026-08-02 | 2026-12-26 |
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 26 | ⭐ 3,898 | 2026-08-02 | 2026-12-22 |
+| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 25 | ⭐ 3,453 | 2026-08-09 | 2026-12-26 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 24 | ⭐ 26,409 | 2026-08-01 | 2026-12-21 |
-| [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 24 | ⭐ 3,436 | 2026-08-09 | 2026-12-25 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | 22 | ⭐ 11,756 | 2026-08-03 | 2026-12-26 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
-| [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | 22 | ⭐ 29,523 | 2026-08-11 | 2026-12-12 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.495Z*
+*Last updated: 2026-12-26T21:01:13.849Z*

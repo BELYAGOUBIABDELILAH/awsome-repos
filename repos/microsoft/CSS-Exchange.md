@@ -13,12 +13,12 @@
 | **Language** | PowerShell |
 | **License** | MIT |
 | **Stars** | ⭐ 1,288 |
-| **Forks** | 🍴 397 |
-| **Trending Days** | 3 |
+| **Forks** | 🍴 398 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 20, 2026 |
-| **Last Seen** | Dec 25, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
-- **Longest Streak**: 2 days
+- **Trending Days**: 4
+- **Longest Streak**: 3 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 55&#x2F;100
+- **Trending Score**: 75&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-25T21:01:18.169Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-26T21:01:22.029Z*  
+*Data from 4 trending reports*

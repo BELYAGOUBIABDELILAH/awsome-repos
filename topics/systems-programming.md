@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 3342
+- **Total Repositories**: 3361
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-08-02
-- **Average Stars**: 15470
+- **Average Stars**: 15438
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,286 | C++ |  |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | Python |  |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,067 | Go |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 112,084 | TypeScript |  |
+| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,940 | Java |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,034 | Go |  |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,649 | C++ |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,933 | Java |  |
+| [libuv/libuv](../repos/libuv/libuv.md) | ⭐ 27,410 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,640 | C++ |  |
+| [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,419 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [akaunting/akaunting](../repos/akaunting/akaunting.md) | ⭐ 10,411 | PHP |  |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,616 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [MISP/MISP](../repos/MISP/MISP.md) | ⭐ 6,826 | PHP |  |
+| [OpenRA/OpenRA](../repos/OpenRA/OpenRA.md) | ⭐ 18,023 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,645 | PHP |  |
+| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,363 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [PrestaShop/PrestaShop](../repos/PrestaShop/PrestaShop.md) | ⭐ 9,299 | PHP |  |
+| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,662 | PHP |  |
 
 
 ---
@@ -85,7 +85,7 @@
 | [node-red/node-red](../repos/node-red/node-red.md) | ⭐ 24,000 | JavaScript | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 112,084 | TypeScript | 2 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | TypeScript | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,675 | Rust | 2 |
@@ -94,18 +94,15 @@
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | ⭐ 41,212 | Go | 5 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,067 | Go | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,034 | Go | 1 |
+| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,940 | Java | 2 |
 
 ---
 
 ## 🆕 New This Month
 
-| Repository | Stars | Language | First Seen |
-|------------|-------|----------|------------|
-| [CroqueMr/libreelec-CB1](../repos/CroqueMr/libreelec-CB1.md) | ⭐ 481 | Python | 2026-11-26 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [chrisryugj/kordoc](../repos/chrisryugj/kordoc.md) | ⭐ 3,222 | TypeScript | 2026-12-03 |
@@ -117,7 +114,7 @@
 | [Universidade-Livre/ciencia-da-computacao](../repos/Universidade-Livre/ciencia-da-computacao.md) | ⭐ 21,283 | Unknown | 2026-12-04 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 171,599 | Python | 2026-12-04 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 172,859 | Python | 2026-12-04 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [1c7/chinese-independent-developer](../repos/1c7/chinese-independent-developer.md) | ⭐ 62,503 | Python | 2026-12-04 |
@@ -133,10 +130,17 @@
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [e2e-inc/e2e](../repos/e2e-inc/e2e.md) | ⭐ 15,363 | TypeScript | 2026-12-04 |
+| Repository | Stars | Language | First Seen |
+|------------|-------|----------|------------|
+| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 940 | TypeScript | 2026-12-04 |
 
 ---
 
 ## 📅 Recent History
+
+### [2026-12-26](../archive/2026/12/2026-12-26.md)
+- 266 repositories trending
+- Top: stablyai&#x2F;orca
 
 ### [2026-12-25](../archive/2026/12/2026-12-25.md)
 - 281 repositories trending
@@ -158,10 +162,6 @@
 - 204 repositories trending
 - Top: TauricResearch&#x2F;TradingAgents
 
-### [2026-12-19](../archive/2026/12/2026-12-19.md)
-- 186 repositories trending
-- Top: tensorflow&#x2F;tensorflow
-
 
 ---
 
@@ -171,15 +171,15 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 125 days | 2026-08-01 | 2026-12-25 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 125 days | 2026-08-01 | 2026-12-25 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 122 days | 2026-08-01 | 2026-12-25 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 122 days | 2026-08-01 | 2026-12-25 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 121 days | 2026-08-01 | 2026-12-25 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 119 days | 2026-08-01 | 2026-12-25 |
-| [vlang/v](../repos/vlang/v.md) | 118 days | 2026-08-01 | 2026-12-25 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 112 days | 2026-08-01 | 2026-12-25 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 111 days | 2026-08-01 | 2026-12-25 |
+| [apache/spark](../repos/apache/spark.md) | 126 days | 2026-08-01 | 2026-12-26 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 126 days | 2026-08-01 | 2026-12-26 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 123 days | 2026-08-01 | 2026-12-26 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 123 days | 2026-08-01 | 2026-12-26 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 122 days | 2026-08-01 | 2026-12-26 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 120 days | 2026-08-01 | 2026-12-26 |
+| [vlang/v](../repos/vlang/v.md) | 119 days | 2026-08-01 | 2026-12-26 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 113 days | 2026-08-01 | 2026-12-26 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 112 days | 2026-08-01 | 2026-12-26 |
 | [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 110 days | 2026-08-01 | 2026-12-25 |
 
 ---
@@ -187,16 +187,16 @@
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Go**: 318 repositories (10%)
-- **Python**: 278 repositories (8%)
-- **TypeScript**: 275 repositories (8%)
-- **C++**: 224 repositories (7%)
-- **Rust**: 215 repositories (6%)
+- **Go**: 320 repositories (10%)
+- **Python**: 281 repositories (8%)
+- **TypeScript**: 276 repositories (8%)
+- **C++**: 225 repositories (7%)
+- **Rust**: 216 repositories (6%)
 
 ### Trending Frequency
-- **Daily Average**: 228.7 repositories
+- **Daily Average**: 228.9 repositories
 - **Peak Day**: 2026-08-19 (384 repositories)
-- **Growth Rate**: 10% this month
+- **Growth Rate**: 11% this month
 
 ---
 
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.215Z*
+*Last updated: 2026-12-26T21:01:13.562Z*

@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Vue |
+| **Language** | Python |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 3,206 |
-| **Forks** | 🍴 1,481 |
-| **Trending Days** | 13 |
+| **Stars** | ⭐ 3,554 |
+| **Forks** | 🍴 1,658 |
+| **Trending Days** | 14 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Sep 10, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Vue or courses-management-system*
+*Similar: Check repositories in Python or courses-management-system*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 13
+- **Trending Days**: 14
 - **Longest Streak**: 2 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 3,206+ stars, strong contributor base |
+| **Community** | Very Active | 3,554+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,7 +81,7 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Vue
+- Check similar projects in Python
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:14.356Z*  
-*Data from 13 trending reports*
+*Last updated: 2026-12-26T21:01:17.982Z*  
+*Data from 14 trending reports*

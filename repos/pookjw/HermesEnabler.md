@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Objective-C |
 | **License** | MIT |
-| **Stars** | ⭐ 2,968 |
-| **Forks** | 🍴 230 |
-| **Trending Days** | 11 |
+| **Stars** | ⭐ 3,025 |
+| **Forks** | 🍴 233 |
+| **Trending Days** | 12 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Nov 11, 2026 |
-| **Last Seen** | Dec 21, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 11
+- **Trending Days**: 12
 - **Longest Streak**: 6 days
 
 ---
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:17.561Z*  
-*Data from 11 trending reports*
+*Last updated: 2026-12-26T21:01:21.370Z*  
+*Data from 12 trending reports*

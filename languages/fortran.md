@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 35
+- **Total Repositories**: 36
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-10-27
 
@@ -16,31 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 455 | 2026-08-01 | 110 |
+| [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 934 | 2026-08-01 | 74 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 934 | 2026-08-01 | 73 |
+| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 411 | 2026-08-03 | 50 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | ⭐ 1,007 | 2026-08-01 | 81 |
+| [Dhondtguido/CalculiX](../repos/Dhondtguido/CalculiX.md) | ⭐ 293 | 2026-10-13 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GEOS-ESM/MAPL](../repos/GEOS-ESM/MAPL.md) | ⭐ 45 | 2026-08-01 | 23 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 410 | 2026-08-03 | 49 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [wrf-model/WRF](../repos/wrf-model/WRF.md) | ⭐ 1,838 | 2026-08-04 | 89 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [ESCOMP/CTSM](../repos/ESCOMP/CTSM.md) | ⭐ 362 | 2026-08-09 | 12 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Dhondtguido/CalculiX](../repos/Dhondtguido/CalculiX.md) | ⭐ 289 | 2026-10-13 | 10 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [geoschem/geos-chem](../repos/geoschem/geos-chem.md) | ⭐ 244 | 2026-11-06 | 2 |
+| [MITgcm/MITgcm](../repos/MITgcm/MITgcm.md) | ⭐ 416 | 2026-12-26 | 1 |
 
 
 ---
@@ -53,6 +38,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,093 | 2026-12-11 | Fortran Package Manager (fpm) |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [MITgcm/MITgcm](../repos/MITgcm/MITgcm.md) | ⭐ 416 | 2026-12-26 | M.I.T General Circulation Model master code and documentation repository |
 
 
 ---
@@ -68,19 +56,19 @@
 | [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,265 | 2026-08-01 | 94 |
 | [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,093 | 2026-12-11 | 3 |
 | [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | ⭐ 1,007 | 2026-08-01 | 81 |
-| [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 934 | 2026-08-01 | 73 |
+| [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 934 | 2026-08-01 | 74 |
 | [grimme-lab/xtb](../repos/grimme-lab/xtb.md) | ⭐ 902 | 2026-09-20 | 31 |
 | [OpenRadioss/OpenRadioss](../repos/OpenRadioss/OpenRadioss.md) | ⭐ 874 | 2026-09-04 | 6 |
 | [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 455 | 2026-08-01 | 110 |
 | [MFlowCode/MFC](../repos/MFlowCode/MFC.md) | ⭐ 434 | 2026-08-19 | 10 |
-| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 410 | 2026-08-03 | 49 |
+| [MITgcm/MITgcm](../repos/MITgcm/MITgcm.md) | ⭐ 416 | 2026-12-26 | 1 |
+| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 411 | 2026-08-03 | 50 |
 | [MODFLOW-ORG/modflow6](../repos/MODFLOW-ORG/modflow6.md) | ⭐ 366 | 2026-08-20 | 3 |
 | [ESCOMP/CTSM](../repos/ESCOMP/CTSM.md) | ⭐ 362 | 2026-08-09 | 12 |
 | [NOAA-EMC/WW3](../repos/NOAA-EMC/WW3.md) | ⭐ 361 | 2026-11-14 | 1 |
 | [MPAS-Dev/MPAS-Model](../repos/MPAS-Dev/MPAS-Model.md) | ⭐ 311 | 2026-08-07 | 1 |
-| [Dhondtguido/CalculiX](../repos/Dhondtguido/CalculiX.md) | ⭐ 289 | 2026-10-13 | 10 |
+| [Dhondtguido/CalculiX](../repos/Dhondtguido/CalculiX.md) | ⭐ 293 | 2026-10-13 | 11 |
 | [ROCm/aomp](../repos/ROCm/aomp.md) | ⭐ 246 | 2026-09-20 | 1 |
-| [geoschem/geos-chem](../repos/geoschem/geos-chem.md) | ⭐ 244 | 2026-11-06 | 2 |
 
 ---
 
@@ -93,7 +81,7 @@
 | [wrf-model/WRF](../repos/wrf-model/WRF.md) | 89 | ⭐ 1,838 | 2026-08-04 | 2026-12-25 |
 | [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | 81 | ⭐ 1,007 | 2026-08-01 | 2026-12-25 |
 | [NGEET/fates](../repos/NGEET/fates.md) | 79 | ⭐ 131 | 2026-08-02 | 2026-12-22 |
-| [firemodels/fds](../repos/firemodels/fds.md) | 73 | ⭐ 934 | 2026-08-01 | 2026-12-25 |
+| [firemodels/fds](../repos/firemodels/fds.md) | 74 | ⭐ 934 | 2026-08-01 | 2026-12-26 |
 | [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | 73 | ⭐ 1,838 | 2026-08-04 | 2026-12-24 |
 | [MetOffice/lfric_core](../repos/MetOffice/lfric_core.md) | 69 | ⭐ 30 | 2026-08-01 | 2026-12-19 |
 | [MetOffice/jules](../repos/MetOffice/jules.md) | 68 | ⭐ 32 | 2026-08-11 | 2026-12-19 |
@@ -138,7 +126,8 @@
 - [Starlink/starlink](../repos/Starlink/starlink.md) - Starlink Software Collection
 - [fortran-lang/fplotlib](../repos/fortran-lang/fplotlib.md) - Fortran plotting library
 - [fortran-lang/fpm](../repos/fortran-lang/fpm.md) - Fortran Package Manager (fpm)
+- [MITgcm/MITgcm](../repos/MITgcm/MITgcm.md) - M.I.T General Circulation Model master code and documentation repository
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.465Z*
+*Last updated: 2026-12-26T21:01:13.817Z*

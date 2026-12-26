@@ -16,28 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,672 | 2026-08-01 | 95 |
+| [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,269 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/AL](../repos/microsoft/AL.md) | ⭐ 893 | 2026-08-01 | 14 |
+| [microsoft/AL](../repos/microsoft/AL.md) | ⭐ 893 | 2026-08-01 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SharePoint/sp-dev-docs](../repos/SharePoint/sp-dev-docs.md) | ⭐ 1,395 | 2026-08-15 | 14 |
+| [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,288 | 2026-12-20 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [auto-yui-patch/fiddler-everywhere-patch-automated](../repos/auto-yui-patch/fiddler-everywhere-patch-automated.md) | ⭐ 823 | 2026-11-06 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,671 | 2026-12-13 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,288 | 2026-12-20 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) | ⭐ 238 | 2026-12-22 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Azure/ResourceModules](../repos/Azure/ResourceModules.md) | ⭐ 738 | 2026-12-24 | 2 |
+| [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) | ⭐ 238 | 2026-12-22 | 4 |
 
 
 ---
@@ -98,7 +86,7 @@
 | [EmpireProject/Empire](../repos/EmpireProject/Empire.md) | ⭐ 7,853 | 2026-12-20 | 1 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
 | [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,726 | 2026-08-07 | 24 |
-| [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,178 | 2026-08-01 | 29 |
+| [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,269 | 2026-08-01 | 30 |
 | [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,590 | 2026-09-06 | 3 |
 | [omerbsezer/Fast-Kubernetes](../repos/omerbsezer/Fast-Kubernetes.md) | ⭐ 3,884 | 2026-12-12 | 1 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | ⭐ 3,576 | 2026-08-01 | 29 |
@@ -116,9 +104,9 @@
 | [microsoft/hve-core](../repos/microsoft/hve-core.md) | 40 | ⭐ 1,700 | 2026-08-01 | 2026-12-19 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 39 | ⭐ 1,774 | 2026-08-03 | 2026-12-21 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 35 | ⭐ 11,331 | 2026-09-02 | 2026-12-09 |
+| [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | 30 | ⭐ 6,269 | 2026-08-01 | 2026-12-26 |
 | [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 30 | ⭐ 1,601 | 2026-08-01 | 2026-12-16 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | 29 | ⭐ 3,576 | 2026-08-01 | 2026-11-12 |
-| [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | 29 | ⭐ 6,178 | 2026-08-01 | 2026-11-11 |
 
 ---
 
@@ -207,4 +195,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.524Z*
+*Last updated: 2026-12-26T21:01:13.879Z*

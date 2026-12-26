@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Clojure |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 46,067 |
-| **Forks** | 🍴 2,933 |
-| **Trending Days** | 119 |
+| **Stars** | ⭐ 46,084 |
+| **Forks** | 🍴 2,935 |
+| **Trending Days** | 120 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 25, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 119
+- **Trending Days**: 120
 - **Longest Streak**: 21 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:13.164Z*  
-*Data from 119 trending reports*
+*Last updated: 2026-12-26T21:01:16.719Z*  
+*Data from 120 trending reports*

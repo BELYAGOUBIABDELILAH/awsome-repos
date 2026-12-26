@@ -16,22 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | ⭐ 10,466 | 2026-08-01 | 22 |
+| [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 24,660 | 2026-08-01 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 16,030 | 2026-08-05 | 15 |
+| [kubernetes/website](../repos/kubernetes/website.md) | ⭐ 5,464 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rdkit/rdkit](../repos/rdkit/rdkit.md) | ⭐ 3,760 | 2026-08-27 | 3 |
+| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 16,033 | 2026-08-05 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [datawhalechina/Agent-Learning-Hub](../repos/datawhalechina/Agent-Learning-Hub.md) | ⭐ 10,350 | 2026-09-03 | 17 |
+| [Sjj1024/PakePlus](../repos/Sjj1024/PakePlus.md) | ⭐ 16,785 | 2026-08-07 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EricTechPro/super-board](../repos/EricTechPro/super-board.md) | ⭐ 993 | 2026-10-09 | 11 |
+| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 1,082 | 2026-10-25 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 80,100 | 2026-11-13 | 10 |
+| [alshedivat/al-folio](../repos/alshedivat/al-folio.md) | ⭐ 16,447 | 2026-11-04 | 4 |
 
 
 ---
@@ -93,7 +93,7 @@
 | [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) | ⭐ 27,955 | 2026-10-09 | 7 |
 | [Tencent/weui](../repos/Tencent/weui.md) | ⭐ 27,434 | 2026-09-25 | 1 |
 | [liguodongiot/llm-action](../repos/liguodongiot/llm-action.md) | ⭐ 24,907 | 2026-08-19 | 1 |
-| [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 24,528 | 2026-08-01 | 14 |
+| [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 24,660 | 2026-08-01 | 15 |
 | [rough-stuff/rough](../repos/rough-stuff/rough.md) | ⭐ 21,653 | 2026-12-20 | 1 |
 | [google/fonts](../repos/google/fonts.md) | ⭐ 20,960 | 2026-08-03 | 10 |
 
@@ -221,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.475Z*
+*Last updated: 2026-12-26T21:01:13.828Z*

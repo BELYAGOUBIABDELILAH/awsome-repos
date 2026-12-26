@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 3
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-25
+- **Last Updated**: 2026-12-26
 
 ---
 
@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,958 | 2026-08-01 | 53 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,959 | 2026-08-01 | 54 |
 
 
 ---
@@ -34,7 +34,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,958 | 2026-08-01 | 53 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | ⭐ 2,959 | 2026-08-01 | 54 |
 | [stnolting/neorv32](../repos/stnolting/neorv32.md) | ⭐ 2,294 | 2026-08-07 | 15 |
 | [hoglet67/BeebFpga](../repos/hoglet67/BeebFpga.md) | ⭐ 79 | 2026-12-21 | 1 |
 
@@ -44,7 +44,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ghdl/ghdl](../repos/ghdl/ghdl.md) | 53 | ⭐ 2,958 | 2026-08-01 | 2026-12-25 |
+| [ghdl/ghdl](../repos/ghdl/ghdl.md) | 54 | ⭐ 2,959 | 2026-08-01 | 2026-12-26 |
 | [stnolting/neorv32](../repos/stnolting/neorv32.md) | 15 | ⭐ 2,294 | 2026-08-07 | 2026-10-13 |
 | [hoglet67/BeebFpga](../repos/hoglet67/BeebFpga.md) | 1 | ⭐ 79 | 2026-12-21 | 2026-12-21 |
 
@@ -58,4 +58,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.562Z*
+*Last updated: 2026-12-26T21:01:13.915Z*

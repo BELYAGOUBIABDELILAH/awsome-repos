@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 49,697 |
-| **Forks** | 🍴 17,920 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 53,707 |
+| **Forks** | 🍴 19,300 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Dec 11, 2026 |
-| **Last Seen** | Dec 22, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 6 days
 
 ---
@@ -69,12 +69,12 @@
 
 | Aspect | Rating | Details |
 |--------|--------|---------|
-| **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 49,697+ stars, strong contributor base |
+| **Difficulty** | Intermediate | Well-documented but extensive API |
+| **Documentation** | Good | Well-maintained documentation |
+| **Community** | Very Active | 53,707+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
-| **Learning Curve** | Medium | Moderate learning investment |
+| **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
 - General purpose
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:17.936Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-26T21:01:21.766Z*  
+*Data from 8 trending reports*

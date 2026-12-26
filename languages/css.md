@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 85
+- **Total Repositories**: 86
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-22
 
@@ -16,19 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,521 | 2026-08-01 | 23 |
+| [GregTech-Odyssey/GregTech-Odyssey](../repos/GregTech-Odyssey/GregTech-Odyssey.md) | ⭐ 511 | 2026-08-07 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | ⭐ 1,445 | 2026-08-01 | 33 |
+| [froala/wysiwyg-editor](../repos/froala/wysiwyg-editor.md) | ⭐ 5,395 | 2026-08-09 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GregTech-Odyssey/GregTech-Odyssey](../repos/GregTech-Odyssey/GregTech-Odyssey.md) | ⭐ 511 | 2026-08-07 | 9 |
+| [google/google-api-javascript-client](../repos/google/google-api-javascript-client.md) | ⭐ 3,534 | 2026-08-10 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [primefaces/primereact](../repos/primefaces/primereact.md) | ⭐ 8,310 | 2026-08-08 | 14 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [wanteddev/wanted-sans](../repos/wanteddev/wanted-sans.md) | ⭐ 380 | 2026-10-15 | 5 |
+| [ATSDopi/TheStudentRepo](../repos/ATSDopi/TheStudentRepo.md) | ⭐ 22 | 2026-12-26 | 1 |
 
 
 ---
@@ -50,6 +47,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [AbdelStark/awesome-jepa](../repos/AbdelStark/awesome-jepa.md) | ⭐ 374 | 2026-12-19 | Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-superv... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ATSDopi/TheStudentRepo](../repos/ATSDopi/TheStudentRepo.md) | ⭐ 22 | 2026-12-26 | 🎓 The ultimate student resource list — every student discount, credit, freebie and free tool, so... |
 
 
 ---
@@ -185,7 +185,8 @@
 - [jxl-community/jxl-community.github.io](../repos/jxl-community/jxl-community.github.io.md) - JPEG XL community website
 - [B00merang-Project/Windows-10-Dark](../repos/B00merang-Project/Windows-10-Dark.md) - Dark variant of Windows 10 theme
 - [AbdelStark/awesome-jepa](../repos/AbdelStark/awesome-jepa.md) - Curated resources for JEPA (Joint Embedding Predictive Architecture) world models and self-superv...
+- [ATSDopi/TheStudentRepo](../repos/ATSDopi/TheStudentRepo.md) - 🎓 The ultimate student resource list — every student discount, credit, freebie and free tool, so...
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.431Z*
+*Last updated: 2026-12-26T21:01:13.784Z*

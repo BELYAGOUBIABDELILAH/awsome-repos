@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 415
+- **Total Repositories**: 420
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | 2026-08-01 | 23 |
+| [frappe/lms](../repos/frappe/lms.md) | ⭐ 3,554 | 2026-08-06 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/skills](../repos/google/skills.md) | ⭐ 27,657 | 2026-08-07 | 17 |
+| [opendatalab/MinerU](../repos/opendatalab/MinerU.md) | ⭐ 86,201 | 2026-09-19 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TencentCloud/Octop](../repos/TencentCloud/Octop.md) | ⭐ 14,017 | 2026-09-19 | 4 |
+| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 19,452 | 2026-11-04 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 17,881 | 2026-11-04 | 4 |
+| [mlflow/mlflow](../repos/mlflow/mlflow.md) | ⭐ 30,521 | 2026-11-06 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mlflow/mlflow](../repos/mlflow/mlflow.md) | ⭐ 30,271 | 2026-11-06 | 2 |
+| [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 7,955 | 2026-11-14 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [googlecolab/google-colab-cli](../repos/googlecolab/google-colab-cli.md) | ⭐ 5,128 | 2026-11-08 | 2 |
+| [PrefectHQ/fastmcp](../repos/PrefectHQ/fastmcp.md) | ⭐ 29,131 | 2026-11-15 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 7,349 | 2026-11-14 | 2 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 172,859 | 2026-12-04 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 171,599 | 2026-12-04 | 6 |
+| [microsoft/graphrag](../repos/microsoft/graphrag.md) | ⭐ 37,491 | 2026-12-07 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mitmproxy/mitmproxy](../repos/mitmproxy/mitmproxy.md) | ⭐ 48,068 | 2026-12-12 | 3 |
+| [Jakeschincariol/youtube-agent-skill](../repos/Jakeschincariol/youtube-agent-skill.md) | ⭐ 11,791 | 2026-12-14 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kalil0321/reverse-api-engineer](../repos/kalil0321/reverse-api-engineer.md) | ⭐ 11,342 | 2026-12-20 | 5 |
+| [kalil0321/reverse-api-engineer](../repos/kalil0321/reverse-api-engineer.md) | ⭐ 12,719 | 2026-12-20 | 6 |
 
 
 ---
@@ -52,10 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [CroqueMr/libreelec-CB1](../repos/CroqueMr/libreelec-CB1.md) | ⭐ 481 | 2026-11-26 | LibreELEC × CB1 — Dolby Vision (FEL, LLDV), HDR10+, SDR&#x2F;HDR rendering and Blu-ray menus for Intel... |
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 171,599 | 2026-12-04 | An AI skill that provides design intelligence for building professional UI&#x2F;UX across multiple pla... |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 172,859 | 2026-12-04 | An AI skill that provides design intelligence for building professional UI&#x2F;UX across multiple pla... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [1c7/chinese-independent-developer](../repos/1c7/chinese-independent-developer.md) | ⭐ 62,503 | 2026-12-04 | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ml-explore/mlx-lm](../repos/ml-explore/mlx-lm.md) | ⭐ 7,864 | 2026-12-06 | Run LLMs with MLX |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [nickrunning/wechat-selkies](../repos/nickrunning/wechat-selkies.md) | ⭐ 4,946 | 2026-12-06 | 基于Selkies的Linux网页版微信&#x2F;QQ，支持AI Agent Skills操作微信，支持本地中文输入法，支持AMD64和ARM64。 |
 
 
 ---
@@ -98,7 +98,7 @@
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 211,674 | 2026-08-11 | 14 |
 | [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 202,104 | 2026-09-07 | 19 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 171,599 | 2026-12-04 | 6 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 172,859 | 2026-12-04 | 7 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 163,291 | 2026-09-01 | 5 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 159,487 | 2026-08-03 | 13 |
@@ -201,6 +201,7 @@
 - [aws/agent-toolkit-for-aws](../repos/aws/agent-toolkit-for-aws.md) - Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
 - [langchain-ai/open-swe](../repos/langchain-ai/open-swe.md) - An Open-Source Asynchronous Coding Agent
 - [Unclecheng-li/VulnClaw](../repos/Unclecheng-li/VulnClaw.md) - 基于 AI Agent + MCP 工具链 + 渗透 Skill 编排， 配合大语言模型， 自然语言输入 → 自动完成「信息收集 → 漏洞发现 → 漏洞利用 → 报告生成」全流程。
+- [frappe/lms](../repos/frappe/lms.md) - Easy to Use, 100% Open Source Learning Management System
 - [666ghj/MiroFish](../repos/666ghj/MiroFish.md) - A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物
 - [google/skills](../repos/google/skills.md) - Agent Skills for Google products and technologies
 - [p1ngul1n0/blackbird](../repos/p1ngul1n0/blackbird.md) - An OSINT tool to search for accounts by username and email in social networks.
@@ -229,8 +230,7 @@
 - [anthropics/skills](../repos/anthropics/skills.md) - Public repository for Agent Skills
 - [HKUDS/DeepTutor](../repos/HKUDS/DeepTutor.md) - DeepTutor: Lifelong Personalized Tutoring. https:&#x2F;&#x2F;deeptutor.info&#x2F;.
 - [LLMQuant/quant-mind](../repos/LLMQuant/quant-mind.md) - QuantMind is an agent-native knowledge extraction and retrieval framework for quantitative finance.
-- [AWeirdDev/flights](../repos/AWeirdDev/flights.md) - Fast, robust Google Flights scraper (API) for Python. (Probably)
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.528Z*
+*Last updated: 2026-12-26T21:01:13.883Z*

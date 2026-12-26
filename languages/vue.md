@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 105
+- **Total Repositories**: 104
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-25
+- **Last Updated**: 2026-12-26
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,564 | 2026-08-01 | 59 |
+| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,564 | 2026-08-01 | 60 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,016 | 2026-08-01 | 29 |
+| [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,014 | 2026-08-01 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,936 | 2026-08-01 | 22 |
+| [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,936 | 2026-08-01 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 495 | 2026-08-02 | 68 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,801 | 2026-08-01 | 61 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,758 | 2026-08-02 | 29 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 495 | 2026-08-02 | 69 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hslr-s/sun-panel](../repos/hslr-s/sun-panel.md) | ⭐ 5,465 | 2026-08-04 | 9 |
+| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,757 | 2026-08-02 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [primefaces/primevue](../repos/primefaces/primevue.md) | ⭐ 14,449 | 2026-08-05 | 20 |
+| [vuejs/docs](../repos/vuejs/docs.md) | ⭐ 3,245 | 2026-08-02 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,824 | 2026-08-12 | 24 |
+| [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,823 | 2026-08-12 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iview/iview](../repos/iview/iview.md) | ⭐ 23,727 | 2026-08-22 | 7 |
+| [iview/iview](../repos/iview/iview.md) | ⭐ 23,727 | 2026-08-22 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wrapper-offline/wrapper-offline](../repos/wrapper-offline/wrapper-offline.md) | ⭐ 319 | 2026-09-06 | 18 |
+| [wrapper-offline/wrapper-offline](../repos/wrapper-offline/wrapper-offline.md) | ⭐ 319 | 2026-09-06 | 19 |
 
 
 ---
@@ -67,7 +67,7 @@
 | [Tokyo-Metro-Gov/covid19](../repos/Tokyo-Metro-Gov/covid19.md) | ⭐ 6,157 | 2026-12-18 | 東京都 新型コロナウイルス感染症対策サイト &#x2F; Tokyo COVID-19 Task Force website |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [nextcloud-libraries/nextcloud-vue](../repos/nextcloud-libraries/nextcloud-vue.md) | ⭐ 244 | 2026-12-25 | 🍱 Vue.js components for Nextcloud app development ✌ https:&#x2F;&#x2F;npmjs.org&#x2F;@nextcloud&#x2F;vue |
+| [nextcloud-libraries/nextcloud-vue](../repos/nextcloud-libraries/nextcloud-vue.md) | ⭐ 245 | 2026-12-25 | 🍱 Vue.js components for Nextcloud app development ✌ https:&#x2F;&#x2F;npmjs.org&#x2F;@nextcloud&#x2F;vue |
 
 
 ---
@@ -76,21 +76,21 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,016 | 2026-08-01 | 29 |
-| [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,936 | 2026-08-01 | 22 |
+| [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,014 | 2026-08-01 | 30 |
+| [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,936 | 2026-08-01 | 23 |
 | [vbenjs/vue-vben-admin](../repos/vbenjs/vue-vben-admin.md) | ⭐ 33,587 | 2026-08-01 | 35 |
 | [requarks/wiki](../repos/requarks/wiki.md) | ⭐ 29,058 | 2026-08-01 | 36 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,565 | 2026-10-06 | 51 |
-| [iview/iview](../repos/iview/iview.md) | ⭐ 23,727 | 2026-08-22 | 7 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,778 | 2026-08-01 | 60 |
-| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,758 | 2026-08-02 | 29 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,639 | 2026-10-06 | 52 |
+| [iview/iview](../repos/iview/iview.md) | ⭐ 23,727 | 2026-08-22 | 8 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,801 | 2026-08-01 | 61 |
+| [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,757 | 2026-08-02 | 30 |
 | [zxwk1998/vue-admin-better](../repos/zxwk1998/vue-admin-better.md) | ⭐ 18,922 | 2026-08-07 | 3 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | ⭐ 17,561 | 2026-08-02 | 48 |
 | [Hunlongyu/ZY-Player](../repos/Hunlongyu/ZY-Player.md) | ⭐ 14,518 | 2026-10-12 | 6 |
 | [primefaces/primevue](../repos/primefaces/primevue.md) | ⭐ 14,449 | 2026-08-05 | 20 |
 | [tiny-craft/tiny-rdm](../repos/tiny-craft/tiny-rdm.md) | ⭐ 13,193 | 2026-08-20 | 8 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | ⭐ 12,764 | 2026-08-04 | 57 |
-| [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,824 | 2026-08-12 | 24 |
+| [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,823 | 2026-08-12 | 25 |
 | [zyronon/douyin](../repos/zyronon/douyin.md) | ⭐ 11,550 | 2026-08-17 | 5 |
 | [dicebear/dicebear](../repos/dicebear/dicebear.md) | ⭐ 10,038 | 2026-10-16 | 5 |
 | [pipipi-pikachu/PPTist](../repos/pipipi-pikachu/PPTist.md) | ⭐ 9,548 | 2026-08-23 | 37 |
@@ -103,12 +103,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 68 | ⭐ 495 | 2026-08-02 | 2026-12-25 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 60 | ⭐ 22,778 | 2026-08-01 | 2026-12-22 |
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | 59 | ⭐ 3,564 | 2026-08-01 | 2026-12-25 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 69 | ⭐ 495 | 2026-08-02 | 2026-12-26 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 61 | ⭐ 22,801 | 2026-08-01 | 2026-12-26 |
+| [frappe/helpdesk](../repos/frappe/helpdesk.md) | 60 | ⭐ 3,564 | 2026-08-01 | 2026-12-26 |
 | [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | 57 | ⭐ 12,764 | 2026-08-04 | 2026-12-22 |
 | [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 55 | ⭐ 2,293 | 2026-08-02 | 2026-12-24 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 51 | ⭐ 25,565 | 2026-10-06 | 2026-12-20 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 52 | ⭐ 25,639 | 2026-10-06 | 2026-12-26 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | 48 | ⭐ 17,561 | 2026-08-02 | 2026-11-12 |
 | [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | 45 | ⭐ 6,089 | 2026-08-07 | 2026-12-24 |
 | [wux1an/wxapkg](../repos/wux1an/wxapkg.md) | 42 | ⭐ 4,502 | 2026-08-01 | 2026-12-22 |
@@ -155,7 +155,6 @@
 - [un-pany/v3-admin-vite](../repos/un-pany/v3-admin-vite.md) - ☀️ AI-friendly Vue3 admin template | Vue Admin | Vue Template | Vue3 Admin | Vue3 Template | Vue ...
 - [jumpserver/lina](../repos/jumpserver/lina.md) - Lina is the JumpServer Web UI
 - [primefaces/primevue](../repos/primefaces/primevue.md) - Next Generation Vue UI Component Library
-- [frappe/lms](../repos/frappe/lms.md) - Easy to Use, 100% Open Source Learning Management System
 - [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) - A Vue 3 admin dashboard template using Vite + TypeScript + Element Plus | vue3 admin | vue-admin ...
 - [zxwk1998/vue-admin-better](../repos/zxwk1998/vue-admin-better.md) - 🎉 vue admin,vue3 admin,vue3.0 admin,vue后台管理,vue-admin,vue3.0-admin,admin,vue-admin,vue-element-a...
 - [freqtrade/frequi](../repos/freqtrade/frequi.md) - Freqtrade UI - Frontend for Freqtrade
@@ -218,7 +217,8 @@
 - [hack-gpon/hack-gpon.github.io](../repos/hack-gpon/hack-gpon.github.io.md) - Worldwide wiki on how to access, change and edit ONTs
 - [JannisX11/snowstorm](../repos/JannisX11/snowstorm.md) - Minecraft Bedrock Particle Generator
 - [melissawm/open-source-ai-contribution-policies](../repos/melissawm/open-source-ai-contribution-policies.md) - A list of policies by different open source projects about how to engage with AI-generated contri...
+- [bluerobotics/BlueOS](../repos/bluerobotics/BlueOS.md) - The open source platform for ROV, USV, robotic system operation, development, and expansion.
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.574Z*
+*Last updated: 2026-12-26T21:01:13.926Z*

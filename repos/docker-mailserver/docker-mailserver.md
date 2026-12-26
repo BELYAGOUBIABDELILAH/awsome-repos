@@ -1,6 +1,6 @@
 # docker-mailserver&#x2F;docker-mailserver
 
-> Production-ready fullstack but simple mail server (SMTP, IMAP, LDAP, Antispam, Antivirus, etc.) running inside a container.
+> Production-ready fullstack but simple mail server running inside a container.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;docker-mailserver&#x2F;docker-mailserver) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | MIT |
-| **Stars** | ⭐ 19,730 |
-| **Forks** | 🍴 2,133 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 19,831 |
+| **Forks** | 🍴 2,137 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 8, 2026 |
-| **Last Seen** | Nov 7, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 2 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`container`](../../topics/container.md) [`dovecot`](../../topics/dovecot.md) [`fail2ban`](../../topics/fail2ban.md) [`imap`](../../topics/imap.md) [`ldap`](../../topics/ldap.md) [`mail`](../../topics/mail.md) [`mailserver`](../../topics/mailserver.md) [`pop3`](../../topics/pop3.md) [`postfix`](../../topics/postfix.md) [`rspamd`](../../topics/rspamd.md) [`smtp`](../../topics/smtp.md) 
+[`container`](../../topics/container.md) [`dovecot`](../../topics/dovecot.md) [`mail`](../../topics/mail.md) [`mailserver`](../../topics/mailserver.md) [`postfix`](../../topics/postfix.md) [`rspamd`](../../topics/rspamd.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Backend Development` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:14.570Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-26T21:01:18.207Z*  
+*Data from 10 trending reports*

@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 678
+- **Total Repositories**: 680
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
-- **Average Stars**: 22116
+- **Average Stars**: 22161
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | Python |  |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 112,084 | TypeScript |  |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,067 | Go |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,034 | Go |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,947 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,940 | Ruby |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,851 | Scala |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,855 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [MightyPirates/OpenComputers](../repos/MightyPirates/OpenComputers.md) | ⭐ 1,750 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,549 | Lua |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,500 | C |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,556 | Vim Script |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,588 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [microsoft/AL](../repos/microsoft/AL.md) | ⭐ 893 | PowerShell |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,376 | Nim |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [vlang/v](../repos/vlang/v.md) | ⭐ 38,316 | V |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,710 | R |  |
 
 
 ---
@@ -57,7 +57,7 @@
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | Python | 2026-08-01 | 23 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | TypeScript | 2026-08-07 | 22 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | TypeScript | 2026-08-11 | 10 |
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 213,217 | TypeScript | 2026-08-11 | 35 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 215,134 | TypeScript | 2026-08-11 | 36 |
 | [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 202,104 | Python | 2026-09-07 | 19 |
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 191,282 | Go | 2026-08-01 | 34 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | Python | 2026-08-06 | 9 |
@@ -79,7 +79,7 @@
 | [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 16,137 | Python | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 112,084 | TypeScript | 2 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | TypeScript | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [cube-js/cube](../repos/cube-js/cube.md) | ⭐ 21,675 | Rust | 2 |
@@ -88,7 +88,7 @@
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,034 | Go | 1 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,067 | Go | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 191,282 | Go | 1 |
@@ -97,7 +97,7 @@
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 34,306 | C# | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,940 | Ruby | 1 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,947 | Ruby | 2 |
 
 ---
 
@@ -126,7 +126,7 @@
 | [kubeflow/trainer](../repos/kubeflow/trainer.md) | ⭐ 2,301 | Go | 2026-12-06 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,307 | C# | 2026-12-06 |
+| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,321 | C# | 2026-12-06 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [wvlet/wvlet](../repos/wvlet/wvlet.md) | ⭐ 165 | Scala | 2026-12-06 |
@@ -137,6 +137,10 @@
 ---
 
 ## 📅 Recent History
+
+### [2026-12-26](../archive/2026/12/2026-12-26.md)
+- 54 repositories trending
+- Top: stablyai&#x2F;orca
 
 ### [2026-12-25](../archive/2026/12/2026-12-25.md)
 - 50 repositories trending
@@ -158,10 +162,6 @@
 - 40 repositories trending
 - Top: ollama&#x2F;ollama
 
-### [2026-12-19](../archive/2026/12/2026-12-19.md)
-- 36 repositories trending
-- Top: Shubhamsaboo&#x2F;awesome-llm-apps
-
 
 ---
 
@@ -171,30 +171,30 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 125 days | 2026-08-01 | 2026-12-25 |
-| [vlang/v](../repos/vlang/v.md) | 118 days | 2026-08-01 | 2026-12-25 |
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 105 days | 2026-08-01 | 2026-12-25 |
-| [vim/vim](../repos/vim/vim.md) | 97 days | 2026-08-01 | 2026-12-25 |
+| [apache/spark](../repos/apache/spark.md) | 126 days | 2026-08-01 | 2026-12-26 |
+| [vlang/v](../repos/vlang/v.md) | 119 days | 2026-08-01 | 2026-12-26 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 106 days | 2026-08-01 | 2026-12-26 |
+| [vim/vim](../repos/vim/vim.md) | 98 days | 2026-08-01 | 2026-12-26 |
 | [joernio/joern](../repos/joernio/joern.md) | 93 days | 2026-08-01 | 2026-12-22 |
 | [wrf-model/WRF](../repos/wrf-model/WRF.md) | 89 days | 2026-08-04 | 2026-12-25 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 77 days | 2026-08-01 | 2026-12-25 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 78 days | 2026-08-01 | 2026-12-26 |
 | [OpenKore/openkore](../repos/OpenKore/openkore.md) | 71 days | 2026-08-01 | 2026-12-24 |
 | [Kong/kong](../repos/Kong/kong.md) | 63 days | 2026-08-01 | 2026-12-25 |
-| [processone/ejabberd](../repos/processone/ejabberd.md) | 60 days | 2026-08-08 | 2026-12-25 |
+| [processone/ejabberd](../repos/processone/ejabberd.md) | 61 days | 2026-08-08 | 2026-12-26 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Python**: 147 repositories (22%)
-- **TypeScript**: 97 repositories (14%)
+- **Python**: 148 repositories (22%)
+- **TypeScript**: 98 repositories (14%)
 - **Go**: 67 repositories (10%)
 - **C**: 47 repositories (7%)
 - **Rust**: 46 repositories (7%)
 
 ### Trending Frequency
-- **Daily Average**: 42.5 repositories
+- **Daily Average**: 42.6 repositories
 - **Peak Day**: 2026-08-19 (67 repositories)
 - **Growth Rate**: 12% this month
 
@@ -305,9 +305,9 @@
 - [lharries/whatsapp-mcp](../repos/lharries/whatsapp-mcp.md) - WhatsApp MCP server
 - [micro/go-micro](../repos/micro/go-micro.md) - A Go agent harness and service framework
 - [opendataloader-project/opendataloader-pdf](../repos/opendataloader-project/opendataloader-pdf.md) - PDF Parser for AI-ready data. Open-source.
-- [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) - An MCP-based chatbot | 一个基于MCP的聊天机器人
+- [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) - XiaoZhi AI · Real-time voice &amp; multimodal AI interaction system for smart hardware — open-source ...
 - [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) - ClickHouse® is a real-time analytics database management system
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.019Z*
+*Last updated: 2026-12-26T21:01:13.382Z*

@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 237
+- **Total Repositories**: 239
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-24
+- **Last Updated**: 2026-12-26
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,917 | 2026-08-02 | 33 |
+| [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,419 | 2026-08-01 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,794 | 2026-08-03 | 21 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,616 | 2026-08-01 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,568 | 2026-08-04 | 34 |
+| [OpenRA/OpenRA](../repos/OpenRA/OpenRA.md) | ⭐ 18,023 | 2026-08-01 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,916 | 2026-08-05 | 19 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 123,814 | 2026-08-02 | 55 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MUnique/OpenMU](../repos/MUnique/OpenMU.md) | ⭐ 1,365 | 2026-09-05 | 8 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,947 | 2026-08-02 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/microsoft-ui-reactor](../repos/microsoft/microsoft-ui-reactor.md) | ⭐ 1,024 | 2026-11-10 | 4 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,573 | 2026-08-04 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [VlcekM/MeitouClient](../repos/VlcekM/MeitouClient.md) | ⭐ 545 | 2026-12-15 | 8 |
+| [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,917 | 2026-08-05 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BlueHeisenberg/SCSKiller](../repos/BlueHeisenberg/SCSKiller.md) | ⭐ 5,118 | 2026-12-24 | 2 |
+| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 12,344 | 2026-11-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [adamhathcock/sharpcompress](../repos/adamhathcock/sharpcompress.md) | ⭐ 2,602 | 2026-12-25 | 1 |
+| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,321 | 2026-12-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [naudio/NAudio](../repos/naudio/NAudio.md) | ⭐ 6,284 | 2026-12-25 | 1 |
+| [Scighost/Starward](../repos/Scighost/Starward.md) | ⭐ 4,672 | 2026-12-26 | 1 |
 
 
 ---
@@ -58,7 +58,7 @@
 | [RixyPow/netzapret](../repos/RixyPow/netzapret.md) | ⭐ 326 | 2026-12-04 | Сетевой мультитул для обхода блокировок: гибкая настройка связки запрет + впн для каждого домена. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,307 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
+| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,321 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,055 | 2026-12-06 | Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related... |
@@ -88,22 +88,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 123,644 | 2026-08-02 | 54 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,917 | 2026-08-02 | 33 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 123,814 | 2026-08-02 | 55 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,947 | 2026-08-02 | 34 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,585 | 2026-08-06 | 31 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,443 | 2026-08-01 | 22 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,469 | 2026-08-14 | 12 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,794 | 2026-08-03 | 21 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,586 | 2026-08-01 | 37 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,616 | 2026-08-01 | 38 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 34,306 | 2026-08-01 | 45 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
 | [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,413 | 2026-08-22 | 8 |
 | [microsoft/calculator](../repos/microsoft/calculator.md) | ⭐ 31,082 | 2026-08-28 | 4 |
 | [dnSpy/dnSpy](../repos/dnSpy/dnSpy.md) | ⭐ 29,693 | 2026-08-08 | 2 |
-| [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,916 | 2026-08-05 | 19 |
+| [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,917 | 2026-08-05 | 20 |
 | [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,513 | 2026-08-10 | 16 |
 | [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,898 | 2026-08-02 | 17 |
-| [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,397 | 2026-08-01 | 15 |
+| [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,419 | 2026-08-01 | 16 |
 | [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,087 | 2026-08-27 | 13 |
 | [dotnet-architecture/eShopOnContainers](../repos/dotnet-architecture/eShopOnContainers.md) | ⭐ 24,252 | 2026-12-11 | 1 |
 | [dotnet/maui](../repos/dotnet/maui.md) | ⭐ 23,316 | 2026-08-04 | 5 |
@@ -116,15 +116,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [dotnet/skills](../repos/dotnet/skills.md) | 57 | ⭐ 6,613 | 2026-08-03 | 2026-12-22 |
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 54 | ⭐ 123,644 | 2026-08-02 | 2026-12-24 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 55 | ⭐ 123,814 | 2026-08-02 | 2026-12-26 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 45 | ⭐ 34,306 | 2026-08-01 | 2026-12-24 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 38 | ⭐ 38,616 | 2026-08-01 | 2026-12-26 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 37 | ⭐ 38,586 | 2026-08-01 | 2026-12-17 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 36 | ⭐ 8,471 | 2026-08-02 | 2026-12-21 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | 35 | ⭐ 18,573 | 2026-08-04 | 2026-12-26 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 34 | ⭐ 60,947 | 2026-08-02 | 2026-12-26 |
 | [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 34 | ⭐ 18,992 | 2026-08-02 | 2026-12-20 |
-| [dotnet/runtime](../repos/dotnet/runtime.md) | 34 | ⭐ 18,568 | 2026-08-04 | 2026-12-25 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 33 | ⭐ 60,917 | 2026-08-02 | 2026-12-25 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.424Z*
+*Last updated: 2026-12-26T21:01:13.777Z*

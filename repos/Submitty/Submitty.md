@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PHP |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 823 |
-| **Forks** | 🍴 1,172 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 826 |
+| **Forks** | 🍴 1,195 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 19, 2026 |
-| **Last Seen** | Dec 17, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 823+ stars, strong contributor base |
+| **Community** | Very Active | 826+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 65&#x2F;100
+- **Trending Score**: 80&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-25T21:01:16.400Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-26T21:01:20.159Z*  
+*Data from 5 trending reports*

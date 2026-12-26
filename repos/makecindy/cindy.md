@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 11,571 |
-| **Forks** | 🍴 1,622 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 11,622 |
+| **Forks** | 🍴 1,632 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Oct 9, 2026 |
-| **Last Seen** | Dec 25, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -51,7 +51,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 4 days
 
 ---
@@ -95,5 +95,5 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:16.909Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-26T21:01:20.688Z*  
+*Data from 8 trending reports*

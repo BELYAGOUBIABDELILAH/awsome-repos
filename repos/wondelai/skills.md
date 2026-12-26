@@ -1,6 +1,6 @@
 # wondelai&#x2F;skills
 
-> Wondel.ai Agent Skills — Business, Marketing, UX &amp; Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor &amp; other agentskills.io agents.
+> Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;wondelai&#x2F;skills) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | MIT |
-| **Stars** | ⭐ 3,746 |
-| **Forks** | 🍴 371 |
-| **Trending Days** | 13 |
+| **Stars** | ⭐ 4,105 |
+| **Forks** | 🍴 402 |
+| **Trending Days** | 14 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 14, 2026 |
-| **Last Seen** | Dec 22, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Shell or agent-skills*
+*Similar: Check repositories in Shell or agent-plugins*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 13
+- **Trending Days**: 14
 - **Longest Streak**: 4 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`agent-skills`](../../topics/agent-skills.md) [`ai-skills`](../../topics/ai-skills.md) [`business`](../../topics/business.md) [`claude-code`](../../topics/claude-code.md) [`claude-code-marketplace`](../../topics/claude-code-marketplace.md) [`claude-code-plugin`](../../topics/claude-code-plugin.md) [`claude-code-skills`](../../topics/claude-code-skills.md) [`claude-plugins`](../../topics/claude-plugins.md) [`claude-skills`](../../topics/claude-skills.md) [`code-quality`](../../topics/code-quality.md) [`frameworks`](../../topics/frameworks.md) [`marketing`](../../topics/marketing.md) [`product-strategy`](../../topics/product-strategy.md) [`skill-md`](../../topics/skill-md.md) [`skillsmp`](../../topics/skillsmp.md) [`ux`](../../topics/ux.md) 
+[`agent-plugins`](../../topics/agent-plugins.md) [`agent-skills`](../../topics/agent-skills.md) [`ai-skills`](../../topics/ai-skills.md) [`business`](../../topics/business.md) [`claude-code`](../../topics/claude-code.md) [`claude-code-marketplace`](../../topics/claude-code-marketplace.md) [`claude-code-plugin`](../../topics/claude-code-plugin.md) [`claude-code-skills`](../../topics/claude-code-skills.md) [`claude-plugins`](../../topics/claude-plugins.md) [`claude-skills`](../../topics/claude-skills.md) [`code-quality`](../../topics/code-quality.md) [`codex-plugin`](../../topics/codex-plugin.md) [`frameworks`](../../topics/frameworks.md) [`gemini-cli-extension`](../../topics/gemini-cli-extension.md) [`marketing`](../../topics/marketing.md) [`product-strategy`](../../topics/product-strategy.md) [`skill-md`](../../topics/skill-md.md) [`skillsmp`](../../topics/skillsmp.md) [`ux`](../../topics/ux.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Systems Programming` 
+`Artificial Intelligence` `Large Language Models` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:15.041Z*  
-*Data from 13 trending reports*
+*Last updated: 2026-12-26T21:01:18.719Z*  
+*Data from 14 trending reports*

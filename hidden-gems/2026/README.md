@@ -7,7 +7,7 @@
 ## 2026
 
 **Period**: 2026-01-01 to 2026-12-31  
-**Gems Found**: 1157
+**Gems Found**: 1159
 
 ---
 
@@ -91,7 +91,67 @@
 
 ---
 
-### 5. [PimpinPumpkin&#x2F;Vela](../../repos/PimpinPumpkin/Vela.md)
+### 5. [Gamer92000&#x2F;echo-dot-assist](../../repos/Gamer92000/echo-dot-assist.md)
+
+**Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#39;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,021 |
+| 💻 **Language** | C |
+| 🏆 **Gem Score** | 96/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Dec 4, 2026 |
+
+**Why it's a gem**: High growth velocity (+154 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/Gamer92000/echo-dot-assist.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gamer92000&#x2F;echo-dot-assist)
+
+---
+
+### 6. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
+
+**Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,490 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 95/100 |
+| 📈 **Trending Days** | 15 |
+| 📅 **First Seen** | Aug 2, 2026 |
+
+**Why it's a gem**: High growth velocity (+48 stars&#x2F;day) • Trending 15 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/vivizzz007/vivi-music.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;vivizzz007&#x2F;vivi-music)
+
+---
+
+### 7. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
+
+**Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud &amp; ownCloud. Local and cloud models side by side.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,620 |
+| 💻 **Language** | PHP |
+| 🏆 **Gem Score** | 95/100 |
+| 📈 **Trending Days** | 26 |
+| 📅 **First Seen** | Sep 9, 2026 |
+
+**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 26 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/metadist/synaplan.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;metadist&#x2F;synaplan)
+
+---
+
+### 8. [PimpinPumpkin&#x2F;Vela](../../repos/PimpinPumpkin/Vela.md)
 
 **Maps and turn-by-turn navigation for Android without Google Play Services: the best of open map data, with Google lookups by choice. Runs on degoogled phones and can avoid Flock cameras**
 
@@ -99,7 +159,7 @@
 |---|---|
 | ⭐ **Stars** | 3,070 |
 | 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 96/100 |
+| 🏆 **Gem Score** | 95/100 |
 | 📈 **Trending Days** | 15 |
 | 📅 **First Seen** | Oct 6, 2026 |
 
@@ -111,47 +171,7 @@
 
 ---
 
-### 6. [Gamer92000&#x2F;echo-dot-assist](../../repos/Gamer92000/echo-dot-assist.md)
-
-**Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#39;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,700 |
-| 💻 **Language** | C |
-| 🏆 **Gem Score** | 96/100 |
-| 📈 **Trending Days** | 13 |
-| 📅 **First Seen** | Dec 4, 2026 |
-
-**Why it's a gem**: High growth velocity (+135 stars&#x2F;day) • Trending 13 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/Gamer92000/echo-dot-assist.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Gamer92000&#x2F;echo-dot-assist)
-
----
-
-### 7. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
-
-**An an app that installs Sidestore on iOS 27, fully on-device **
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,068 |
-| 💻 **Language** | Swift |
-| 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 29 |
-| 📅 **First Seen** | Sep 13, 2026 |
-
-**Why it's a gem**: High growth velocity (+47 stars&#x2F;day) • Trending 29 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/FrizzleM/SideInstaller.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;FrizzleM&#x2F;SideInstaller)
-
----
-
-### 8. [ShayanAbbas1&#x2F;dbdelve](../../repos/ShayanAbbas1/dbdelve.md)
+### 9. [ShayanAbbas1&#x2F;dbdelve](../../repos/ShayanAbbas1/dbdelve.md)
 
 **Fast and lightweight DB Client made in Rust and GPUI.**
 
@@ -171,67 +191,7 @@
 
 ---
 
-### 9. [incoai&#x2F;splash](../../repos/incoai/splash.md)
-
-**A local inference engine for Apple silicon, built around the model.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,911 |
-| 💻 **Language** | C++ |
-| 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 24 |
-| 📅 **First Seen** | Nov 18, 2026 |
-
-**Why it's a gem**: High growth velocity (+72 stars&#x2F;day) • Trending 24 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/incoai/splash.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;incoai&#x2F;splash)
-
----
-
-### 10. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
-
-**A free Windows-compatible Operating System**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,857 |
-| 💻 **Language** | C |
-| 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 17 |
-| 📅 **First Seen** | Nov 19, 2026 |
-
-**Why it's a gem**: High growth velocity (+85 stars&#x2F;day) • Trending 17 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/LiberNT/LiberNT.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;LiberNT&#x2F;LiberNT)
-
----
-
-### 11. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
-
-**Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,302 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 95/100 |
-| 📈 **Trending Days** | 9 |
-| 📅 **First Seen** | Dec 4, 2026 |
-
-**Why it's a gem**: High growth velocity (+252 stars&#x2F;day) • Trending 9 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/sudiptacmd/homedroid.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;sudiptacmd&#x2F;homedroid)
-
----
-
-### 12. [rushiranpise&#x2F;Shizuku-Next](../../repos/rushiranpise/Shizuku-Next.md)
+### 10. [rushiranpise&#x2F;Shizuku-Next](../../repos/rushiranpise/Shizuku-Next.md)
 
 **A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods.**
 
@@ -251,7 +211,7 @@
 
 ---
 
-### 13. [zzet&#x2F;gortex](../../repos/zzet/gortex.md)
+### 11. [zzet&#x2F;gortex](../../repos/zzet/gortex.md)
 
 **Fast code graph for AI coding agents in one signed binary. One local daemon serves Claude Code, Codex, Cursor and 18 more agents at once, across every repo and worktree: exact source, callers and blast radius in one call, 27–94× fewer tokens than grep + read. 258 languages. MCP + CLI. 100% local.**
 
@@ -271,7 +231,87 @@
 
 ---
 
-### 14. [ardia-browser&#x2F;ardia](../../repos/ardia-browser/ardia.md)
+### 12. [FrizzleM&#x2F;SideInstaller](../../repos/FrizzleM/SideInstaller.md)
+
+**An an app that installs Sidestore on iOS 27, fully on-device **
+
+| | |
+|---|---|
+| ⭐ **Stars** | 3,068 |
+| 💻 **Language** | Swift |
+| 🏆 **Gem Score** | 94/100 |
+| 📈 **Trending Days** | 29 |
+| 📅 **First Seen** | Sep 13, 2026 |
+
+**Why it's a gem**: High growth velocity (+47 stars&#x2F;day) • Trending 29 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/FrizzleM/SideInstaller.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;FrizzleM&#x2F;SideInstaller)
+
+---
+
+### 13. [incoai&#x2F;splash](../../repos/incoai/splash.md)
+
+**A local inference engine for Apple silicon, built around the model.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 4,911 |
+| 💻 **Language** | C++ |
+| 🏆 **Gem Score** | 94/100 |
+| 📈 **Trending Days** | 24 |
+| 📅 **First Seen** | Nov 18, 2026 |
+
+**Why it's a gem**: High growth velocity (+72 stars&#x2F;day) • Trending 24 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/incoai/splash.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;incoai&#x2F;splash)
+
+---
+
+### 14. [LiberNT&#x2F;LiberNT](../../repos/LiberNT/LiberNT.md)
+
+**A free Windows-compatible Operating System**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,857 |
+| 💻 **Language** | C |
+| 🏆 **Gem Score** | 94/100 |
+| 📈 **Trending Days** | 17 |
+| 📅 **First Seen** | Nov 19, 2026 |
+
+**Why it's a gem**: High growth velocity (+85 stars&#x2F;day) • Trending 17 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/LiberNT/LiberNT.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;LiberNT&#x2F;LiberNT)
+
+---
+
+### 15. [sudiptacmd&#x2F;homedroid](../../repos/sudiptacmd/homedroid.md)
+
+**Turn an old Android phone into a home server: SSH, web hosting, Jellyfin with hardware transcoding, Immich, qBittorrent, Home Assistant and a web dashboard. No root.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 3,302 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 94/100 |
+| 📈 **Trending Days** | 9 |
+| 📅 **First Seen** | Dec 4, 2026 |
+
+**Why it's a gem**: High growth velocity (+252 stars&#x2F;day) • Trending 9 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/sudiptacmd/homedroid.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;sudiptacmd&#x2F;homedroid)
+
+---
+
+### 16. [ardia-browser&#x2F;ardia](../../repos/ardia-browser/ardia.md)
 
 **Free, open-source Chromium browser with Arc&#39;s sidebar, Dia&#39;s polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.**
 
@@ -291,27 +331,27 @@
 
 ---
 
-### 15. [vivizzz007&#x2F;vivi-music](../../repos/vivizzz007/vivi-music.md)
+### 17. [wondelai&#x2F;skills](../../repos/wondelai/skills.md)
 
-**Vivi-Music is an expressive Material 3–based YouTube Music client for Android.**
+**Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 4,362 |
-| 💻 **Language** | Kotlin |
+| ⭐ **Stars** | 4,105 |
+| 💻 **Language** | Shell |
 | 🏆 **Gem Score** | 93/100 |
 | 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Aug 2, 2026 |
+| 📅 **First Seen** | Aug 14, 2026 |
 
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 14 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/vivizzz007/vivi-music.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;vivizzz007&#x2F;vivi-music)
+[View Passport](../../repos/wondelai/skills.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wondelai&#x2F;skills)
 
 ---
 
-### 16. [apache&#x2F;maka](../../repos/apache/maka.md)
+### 18. [apache&#x2F;maka](../../repos/apache/maka.md)
 
 **Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.**
 
@@ -331,7 +371,7 @@
 
 ---
 
-### 17. [ArnasDon&#x2F;wacrm](../../repos/ArnasDon/wacrm.md)
+### 19. [ArnasDon&#x2F;wacrm](../../repos/ArnasDon/wacrm.md)
 
 **Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.**
 
@@ -351,27 +391,7 @@
 
 ---
 
-### 18. [metadist&#x2F;synaplan](../../repos/metadist/synaplan.md)
-
-**Own the flow: open-source AI platform for your knowledge, models and channels! Access it on the web, WhatsApp, email, Outlook, Nextcloud &amp; ownCloud. Local and cloud models side by side.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,796 |
-| 💻 **Language** | PHP |
-| 🏆 **Gem Score** | 93/100 |
-| 📈 **Trending Days** | 25 |
-| 📅 **First Seen** | Sep 9, 2026 |
-
-**Why it's a gem**: High growth velocity (+44 stars&#x2F;day) • Trending 25 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/metadist/synaplan.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;metadist&#x2F;synaplan)
-
----
-
-### 19. [0xShug0&#x2F;audio.cpp](../../repos/0xShug0/audio.cpp.md)
+### 20. [0xShug0&#x2F;audio.cpp](../../repos/0xShug0/audio.cpp.md)
 
 **An all-in-one, pure C++ inference engine for audio models, powered by ggml. Supports TTS, STT, VAD, voice conversion, music generation, and more, with highly optimized performance. No Python dependency.**
 
@@ -391,7 +411,7 @@
 
 ---
 
-### 20. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
+### 21. [croffasia&#x2F;itsaplan](../../repos/croffasia/itsaplan.md)
 
 **⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.**
 
@@ -411,7 +431,7 @@
 
 ---
 
-### 21. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
+### 22. [trymirai&#x2F;uzu](../../repos/trymirai/uzu.md)
 
 **A high-performance inference engine for AI models**
 
@@ -431,7 +451,7 @@
 
 ---
 
-### 22. [Tencent&#x2F;LoopForge](../../repos/Tencent/LoopForge.md)
+### 23. [Tencent&#x2F;LoopForge](../../repos/Tencent/LoopForge.md)
 
 **Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.**
 
@@ -451,27 +471,27 @@
 
 ---
 
-### 23. [Zaneris&#x2F;passenger](../../repos/Zaneris/passenger.md)
+### 24. [LingCore&#x2F;WinShun](../../repos/LingCore/WinShun.md)
 
-**A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.**
+**Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word&#x2F;Excel&#x2F;PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助手 MCP。Free Windows search launcher: pinyin file search, full-text search, clipboard history, MCP server. Everything&#x2F;Listary alternative.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,353 |
-| 💻 **Language** | C# |
+| ⭐ **Stars** | 2,502 |
+| 💻 **Language** | C++ |
 | 🏆 **Gem Score** | 93/100 |
 | 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Dec 16, 2026 |
+| 📅 **First Seen** | Dec 10, 2026 |
 
-**Why it's a gem**: High growth velocity (+527 stars&#x2F;day) • Trending 4 times • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+76 stars&#x2F;day) • Trending 4 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/Zaneris/passenger.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Zaneris&#x2F;passenger)
+[View Passport](../../repos/LingCore/WinShun.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;LingCore&#x2F;WinShun)
 
 ---
 
-### 24. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
+### 25. [KnockOutEZ&#x2F;wigolo](../../repos/KnockOutEZ/wigolo.md)
 
 **The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No API keys, no cloud, $0&#x2F;query. Public beta.**
 
@@ -491,7 +511,7 @@
 
 ---
 
-### 25. [Jakubantalik&#x2F;transitions.dev](../../repos/Jakubantalik/transitions.dev.md)
+### 26. [Jakubantalik&#x2F;transitions.dev](../../repos/Jakubantalik/transitions.dev.md)
 
 **UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.**
 
@@ -511,7 +531,7 @@
 
 ---
 
-### 26. [PrismML-Eng&#x2F;Bonsai-demo](../../repos/PrismML-Eng/Bonsai-demo.md)
+### 27. [PrismML-Eng&#x2F;Bonsai-demo](../../repos/PrismML-Eng/Bonsai-demo.md)
 
 **Bonsai Demo**
 
@@ -531,7 +551,7 @@
 
 ---
 
-### 27. [weave-os&#x2F;router](../../repos/weave-os/router.md)
+### 28. [weave-os&#x2F;router](../../repos/weave-os/router.md)
 
 **Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.**
 
@@ -551,27 +571,27 @@
 
 ---
 
-### 28. [leepokai&#x2F;Codync](../../repos/leepokai/Codync.md)
+### 29. [Bennettxai&#x2F;FounderOS](../../repos/Bennettxai/FounderOS.md)
 
-**Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.**
+**An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,252 |
-| 💻 **Language** | Rust |
+| ⭐ **Stars** | 2,407 |
+| 💻 **Language** | TypeScript |
 | 🏆 **Gem Score** | 92/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Oct 19, 2026 |
+| 📈 **Trending Days** | 11 |
+| 📅 **First Seen** | Oct 12, 2026 |
 
-**Why it's a gem**: High growth velocity (+108 stars&#x2F;day) • Trending 5 times • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+40 stars&#x2F;day) • Trending 11 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/leepokai/Codync.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;leepokai&#x2F;Codync)
+[View Passport](../../repos/Bennettxai/FounderOS.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Bennettxai&#x2F;FounderOS)
 
 ---
 
-### 29. [Helldez&#x2F;BigMoeOnEdge](../../repos/Helldez/BigMoeOnEdge.md)
+### 30. [Helldez&#x2F;BigMoeOnEdge](../../repos/Helldez/BigMoeOnEdge.md)
 
 **Run MoE models bigger than your RAM. Frontier-size MoE on a phone, laptop, edge. Lossless, on stock llama.cpp. An adaptive streaming optimizer. Any hardware, any OS, any model, any quantization, behind a local OpenAI-compatible server.**
 
@@ -591,7 +611,7 @@
 
 ---
 
-### 30. [HelixDB&#x2F;helix-foundry](../../repos/HelixDB/helix-foundry.md)
+### 31. [HelixDB&#x2F;helix-foundry](../../repos/HelixDB/helix-foundry.md)
 
 **Connect your company&#39;s data, let an agent draft an ontology over it, and load it into HelixDB as one graph you can explore and ask questions of. Hosted at foundry.helix-db.com, or run it on your own machine.**
 
@@ -611,7 +631,27 @@
 
 ---
 
-### 31. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
+### 32. [Zaneris&#x2F;passenger](../../repos/Zaneris/passenger.md)
+
+**A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,353 |
+| 💻 **Language** | C# |
+| 🏆 **Gem Score** | 92/100 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Dec 16, 2026 |
+
+**Why it's a gem**: High growth velocity (+527 stars&#x2F;day) • Trending 4 times • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/Zaneris/passenger.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Zaneris&#x2F;passenger)
+
+---
+
+### 33. [Gaurav-Gosain&#x2F;tuios](../../repos/Gaurav-Gosain/tuios.md)
 
 **A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every coding agent. Official only at tuios.dev and this repo. tuios has no X&#x2F;Twitter account.**
 
@@ -631,27 +671,7 @@
 
 ---
 
-### 32. [bookorbit&#x2F;bookorbit](../../repos/bookorbit/bookorbit.md)
-
-**BookOrbit: Your Reading Space**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 8,735 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 91/100 |
-| 📈 **Trending Days** | 8 |
-| 📅 **First Seen** | Aug 20, 2026 |
-
-**Why it's a gem**: High growth velocity (+159 stars&#x2F;day) • Trending 8 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/bookorbit/bookorbit.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;bookorbit&#x2F;bookorbit)
-
----
-
-### 33. [Armur-Ai&#x2F;Pentest-Swarm-AI](../../repos/Armur-Ai/Pentest-Swarm-AI.md)
+### 34. [Armur-Ai&#x2F;Pentest-Swarm-AI](../../repos/Armur-Ai/Pentest-Swarm-AI.md)
 
 **Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST&#x2F;GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.**
 
@@ -668,26 +688,6 @@
 **Best for**: 
 
 [View Passport](../../repos/Armur-Ai/Pentest-Swarm-AI.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Armur-Ai&#x2F;Pentest-Swarm-AI)
-
----
-
-### 34. [Christ9038&#x2F;Ydisks-Xianyu-Helper](../../repos/Christ9038/Ydisks-Xianyu-Helper.md)
-
-**闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,918 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 91/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Oct 14, 2026 |
-
-**Why it's a gem**: High growth velocity (+38 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/Christ9038/Ydisks-Xianyu-Helper.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Christ9038&#x2F;Ydisks-Xianyu-Helper)
 
 ---
 
@@ -711,23 +711,23 @@
 
 ---
 
-### 36. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
+### 36. [leepokai&#x2F;Codync](../../repos/leepokai/Codync.md)
 
-**Object-storage native graph database with branching and typed ontology**
+**Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,819 |
+| ⭐ **Stars** | 2,252 |
 | 💻 **Language** | Rust |
 | 🏆 **Gem Score** | 91/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Oct 20, 2026 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Oct 19, 2026 |
 
-**Why it's a gem**: High growth velocity (+161 stars&#x2F;day) • Trending 6 times • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+108 stars&#x2F;day) • Trending 5 times • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/ModernRelay/omnigraph.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ModernRelay&#x2F;omnigraph)
+[View Passport](../../repos/leepokai/Codync.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;leepokai&#x2F;Codync)
 
 ---
 
@@ -751,27 +751,7 @@
 
 ---
 
-### 38. [ravindu644&#x2F;Droidspaces-OSS](../../repos/ravindu644/Droidspaces-OSS.md)
-
-**A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,707 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 91/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Nov 18, 2026 |
-
-**Why it's a gem**: High growth velocity (+102 stars&#x2F;day) • Trending 4 times • Very active development • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/ravindu644/Droidspaces-OSS.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ravindu644&#x2F;Droidspaces-OSS)
-
----
-
-### 39. [datazip-inc&#x2F;olake-go](../../repos/datazip-inc/olake-go.md)
+### 38. [datazip-inc&#x2F;olake-go](../../repos/datazip-inc/olake-go.md)
 
 **OLake Go: open-source replication from databases, Kafka and S3 to Apache Iceberg and Parquet. Sources: Postgres, MySQL, MongoDB, Oracle, MSSQL, DB2, Kafka, S3. Formerly datazip-inc&#x2F;olake. Table maintenance lives in datazip-inc&#x2F;olake-fusion.**
 
@@ -791,7 +771,7 @@
 
 ---
 
-### 40. [shadijhade&#x2F;glint](../../repos/shadijhade/glint.md)
+### 39. [shadijhade&#x2F;glint](../../repos/shadijhade/glint.md)
 
 **A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.**
 
@@ -811,23 +791,43 @@
 
 ---
 
-### 41. [momenbasel&#x2F;PureMac](../../repos/momenbasel/PureMac.md)
+### 40. [momenbasel&#x2F;PureMac](../../repos/momenbasel/PureMac.md)
 
 **Free, open-source macOS cleaner. CleanMyMac alternative with zero telemetry. Native SwiftUI, scheduled auto-cleaning, Xcode&#x2F;Homebrew&#x2F;system cache cleanup. MIT licensed.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 8,807 |
+| ⭐ **Stars** | 8,939 |
 | 💻 **Language** | Swift |
 | 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 16 |
+| 📈 **Trending Days** | 17 |
 | 📅 **First Seen** | Aug 4, 2026 |
 
-**Why it's a gem**: High growth velocity (+48 stars&#x2F;day) • Trending 16 times • Very active development • Strong community engagement
+**Why it's a gem**: High growth velocity (+47 stars&#x2F;day) • Trending 17 times • Very active development • Strong community engagement
 
 **Best for**: 
 
 [View Passport](../../repos/momenbasel/PureMac.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;momenbasel&#x2F;PureMac)
+
+---
+
+### 41. [bookorbit&#x2F;bookorbit](../../repos/bookorbit/bookorbit.md)
+
+**BookOrbit: Your Reading Space**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 8,735 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 90/100 |
+| 📈 **Trending Days** | 8 |
+| 📅 **First Seen** | Aug 20, 2026 |
+
+**Why it's a gem**: High growth velocity (+159 stars&#x2F;day) • Trending 8 times • Very active development • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/bookorbit/bookorbit.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;bookorbit&#x2F;bookorbit)
 
 ---
 
@@ -851,27 +851,7 @@
 
 ---
 
-### 43. [guohuiyuan&#x2F;go-music-dl](../../repos/guohuiyuan/go-music-dl.md)
-
-**一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+ 个主流平台，支持多源并发搜索与无损音质解析。music-dl交流群：1125708443**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 7,161 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 9 |
-| 📅 **First Seen** | Sep 20, 2026 |
-
-**Why it's a gem**: High growth velocity (+75 stars&#x2F;day) • Trending 9 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/guohuiyuan/go-music-dl.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;guohuiyuan&#x2F;go-music-dl)
-
----
-
-### 44. [harry0703&#x2F;MangoDisk](../../repos/harry0703/MangoDisk.md)
+### 43. [harry0703&#x2F;MangoDisk](../../repos/harry0703/MangoDisk.md)
 
 **Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.**
 
@@ -891,47 +871,47 @@
 
 ---
 
-### 45. [realidkroo&#x2F;Mochy-Music](../../repos/realidkroo/Mochy-Music.md)
+### 44. [Christ9038&#x2F;Ydisks-Xianyu-Helper](../../repos/Christ9038/Ydisks-Xianyu-Helper.md)
 
-**A modern, cool, sleek music player. made with &lt;3**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 9,745 |
-| 💻 **Language** | Kotlin |
-| 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 19 |
-| 📅 **First Seen** | Oct 28, 2026 |
-
-**Why it's a gem**: High growth velocity (+237 stars&#x2F;day) • Trending 19 times • Very active development • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/realidkroo/Mochy-Music.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;realidkroo&#x2F;Mochy-Music)
-
----
-
-### 46. [frs0n&#x2F;GestaltEdit](../../repos/frs0n/GestaltEdit.md)
-
-**iOS 27 MobileGestalt editor**
+**闲鱼多账号自动发货、消息回复系统——基于 Go 与 React 构建**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 1,512 |
-| 💻 **Language** | Swift |
+| ⭐ **Stars** | 2,918 |
+| 💻 **Language** | Go |
 | 🏆 **Gem Score** | 90/100 |
 | 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Nov 11, 2026 |
+| 📅 **First Seen** | Oct 14, 2026 |
 
-**Why it's a gem**: High growth velocity (+47 stars&#x2F;day) • Trending 7 times • Very active development • Underrated project
+**Why it's a gem**: High growth velocity (+38 stars&#x2F;day) • Trending 7 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/frs0n/GestaltEdit.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;frs0n&#x2F;GestaltEdit)
+[View Passport](../../repos/Christ9038/Ydisks-Xianyu-Helper.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Christ9038&#x2F;Ydisks-Xianyu-Helper)
 
 ---
 
-### 47. [NVIDIA&#x2F;SkillEvaluator](../../repos/NVIDIA/SkillEvaluator.md)
+### 45. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
+
+**Object-storage native graph database with branching and typed ontology**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,819 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 90/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Oct 20, 2026 |
+
+**Why it's a gem**: High growth velocity (+161 stars&#x2F;day) • Trending 6 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/ModernRelay/omnigraph.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ModernRelay&#x2F;omnigraph)
+
+---
+
+### 46. [NVIDIA&#x2F;SkillEvaluator](../../repos/NVIDIA/SkillEvaluator.md)
 
 **Multi-tier framework for evaluating AI agent skills and plugins with quality gates, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior.**
 
@@ -951,23 +931,43 @@
 
 ---
 
-### 48. [bohr109&#x2F;cs329z-learning-notes](../../repos/bohr109/cs329z-learning-notes.md)
+### 47. [ravindu644&#x2F;Droidspaces-OSS](../../repos/ravindu644/Droidspaces-OSS.md)
 
-**Unofficial community study wiki for Stanford&#39;s CS 329Z: lecture guides, field notes, and study paths for building, testing, and debugging AI agents.**
+**A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 883 |
-| 💻 **Language** | JavaScript |
+| ⭐ **Stars** | 3,707 |
+| 💻 **Language** | Kotlin |
 | 🏆 **Gem Score** | 90/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Dec 12, 2026 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Nov 18, 2026 |
 
-**Why it's a gem**: High growth velocity (+48 stars&#x2F;day) • Very active development • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+102 stars&#x2F;day) • Trending 4 times • Very active development • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/bohr109/cs329z-learning-notes.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;bohr109&#x2F;cs329z-learning-notes)
+[View Passport](../../repos/ravindu644/Droidspaces-OSS.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ravindu644&#x2F;Droidspaces-OSS)
+
+---
+
+### 48. [yuan278501381&#x2F;Tools3000](../../repos/yuan278501381/Tools3000.md)
+
+**Pure-native C++20&#x2F;Rust all-in-one Windows suite (GPUI&#x2F;Slint, 0 Electron&#x2F;WebView2): instant NTFS &amp; full-text search (+ MCP), clipboard, 50-lang offline OCR &amp; translate, capture&#x2F;pins&#x2F;Studio, QuickLook, To Do, Workflows&#x2F;Lua, SnapZones &amp; &lt;2 MB viewer.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,448 |
+| 💻 **Language** | C++ |
+| 🏆 **Gem Score** | 90/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Dec 5, 2026 |
+
+**Why it's a gem**: High growth velocity (+109 stars&#x2F;day) • Very active development • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/yuan278501381/Tools3000.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;yuan278501381&#x2F;Tools3000)
 
 ---
 
@@ -1027,5 +1027,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-25T21:01:18.657Z*  
+*Generated: 2026-12-26T21:01:22.526Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

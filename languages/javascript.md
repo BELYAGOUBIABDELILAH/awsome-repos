@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 223
+- **Total Repositories**: 222
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,22 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [WorldFlowAI/everything-claude-code](../repos/WorldFlowAI/everything-claude-code.md) | ⭐ 7,814 | 2026-08-07 | 17 |
+| [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | ⭐ 40,295 | 2026-08-08 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,911 | 2026-12-08 | 2 |
+| [xmanrui/dsh-im](../repos/xmanrui/dsh-im.md) | ⭐ 4,221 | 2026-10-21 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-gemini/demolab](../repos/google-gemini/demolab.md) | ⭐ 10,103 | 2026-12-24 | 2 |
+| [aliyun/ai-agent-handbook](../repos/aliyun/ai-agent-handbook.md) | ⭐ 4,532 | 2026-11-17 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RxinnotRstar/Rxinns-video-museum](../repos/RxinnotRstar/Rxinns-video-museum.md) | ⭐ 5,458 | 2026-12-24 | 2 |
+| [google-gemini/demolab](../repos/google-gemini/demolab.md) | ⭐ 10,718 | 2026-12-24 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elvisc06/antigravity-context-viewer](../repos/elvisc06/antigravity-context-viewer.md) | ⭐ 3,990 | 2026-12-24 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [lemomo-ai/lemo-opuscar](../repos/lemomo-ai/lemo-opuscar.md) | ⭐ 33,292 | 2026-12-25 | 1 |
+| [RxinnotRstar/Rxinns-video-museum](../repos/RxinnotRstar/Rxinns-video-museum.md) | ⭐ 6,285 | 2026-12-24 | 3 |
 
 
 ---
@@ -112,7 +109,7 @@
 | [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | 24 | ⭐ 35,413 | 2026-08-19 | 2026-12-03 |
 | [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | 23 | ⭐ 87,609 | 2026-08-28 | 2026-12-14 |
 | [byoungd/up](../repos/byoungd/up.md) | 22 | ⭐ 70,623 | 2026-08-01 | 2026-11-16 |
-| [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | 20 | ⭐ 38,103 | 2026-08-08 | 2026-12-07 |
+| [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | 21 | ⭐ 40,295 | 2026-08-08 | 2026-12-26 |
 
 ---
 
@@ -170,7 +167,7 @@
 - [usebruno/bruno](../repos/usebruno/bruno.md) - Opensource IDE For Exploring and Testing API&#39;s (lightweight alternative to Postman&#x2F;Insomnia)
 - [microsoft/monaco-editor](../repos/microsoft/monaco-editor.md) - A browser based code editor
 - [wwebjs/whatsapp-web.js](../repos/wwebjs/whatsapp-web.js.md) - A WhatsApp client library for NodeJS that connects through the WhatsApp Web browser app
-- [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) - Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 800+ models ...
+- [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) - Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 1000+ models...
 - [OpenSenseNova/SenseNova-Skills](../repos/OpenSenseNova/SenseNova-Skills.md) - Modular SenseNova skills for building AI-powered office assistants and productivity workflows
 - [jo-inc/camofox-browser](../repos/jo-inc/camofox-browser.md) - Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Dro...
 - [FortAwesome/Font-Awesome](../repos/FortAwesome/Font-Awesome.md) - The iconic SVG, font, and CSS toolkit
@@ -221,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.486Z*
+*Last updated: 2026-12-26T21:01:13.839Z*

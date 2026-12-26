@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 172
+- **Total Repositories**: 173
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,685 | 2026-08-01 | 88 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,746 | 2026-08-01 | 89 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,531 | 2026-08-01 | 35 |
+| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | ⭐ 10,493 | 2026-08-03 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,088 | 2026-08-04 | 19 |
+| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,090 | 2026-08-04 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [super-linter/super-linter](../repos/super-linter/super-linter.md) | ⭐ 10,711 | 2026-08-04 | 6 |
+| [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,734 | 2026-08-07 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DaoCloud/public-image-mirror](../repos/DaoCloud/public-image-mirror.md) | ⭐ 15,540 | 2026-08-14 | 5 |
+| [docker-mailserver/docker-mailserver](../repos/docker-mailserver/docker-mailserver.md) | ⭐ 19,831 | 2026-08-08 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Security-Onion-Solutions/securityonion](../repos/Security-Onion-Solutions/securityonion.md) | ⭐ 5,079 | 2026-08-15 | 3 |
+| [RROrg/rr](../repos/RROrg/rr.md) | ⭐ 8,901 | 2026-08-08 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bivlked/amneziawg-installer](../repos/bivlked/amneziawg-installer.md) | ⭐ 1,719 | 2026-08-25 | 8 |
+| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 4,105 | 2026-08-14 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 49,046 | 2026-08-29 | 25 |
+| [233boy/sing-box](../repos/233boy/sing-box.md) | ⭐ 5,974 | 2026-09-01 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [omacom/omarchy-pkgs](../repos/omacom/omarchy-pkgs.md) | ⭐ 183 | 2026-09-02 | 12 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 30,022 | 2026-09-02 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CachyOS/linux-cachyos](../repos/CachyOS/linux-cachyos.md) | ⭐ 5,109 | 2026-09-14 | 9 |
+| [omacom/omarchy-pkgs](../repos/omacom/omarchy-pkgs.md) | ⭐ 184 | 2026-09-02 | 13 |
 
 
 ---
@@ -90,21 +90,21 @@
 |------------|-------|------------|---------------|
 | [d3/d3](../repos/d3/d3.md) | ⭐ 114,108 | 2026-08-07 | 7 |
 | [papers-we-love/papers-we-love](../repos/papers-we-love/papers-we-love.md) | ⭐ 112,332 | 2026-10-27 | 2 |
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,685 | 2026-08-01 | 88 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,746 | 2026-08-01 | 89 |
 | [youngyangyang04/leetcode-master](../repos/youngyangyang04/leetcode-master.md) | ⭐ 62,872 | 2026-08-04 | 11 |
 | [obsidianmd/obsidian-skills](../repos/obsidianmd/obsidian-skills.md) | ⭐ 57,067 | 2026-12-07 | 1 |
 | [romkatv/powerlevel10k](../repos/romkatv/powerlevel10k.md) | ⭐ 55,429 | 2026-08-07 | 4 |
 | [dockur/windows](../repos/dockur/windows.md) | ⭐ 54,596 | 2026-08-06 | 18 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 49,046 | 2026-08-29 | 25 |
-| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,088 | 2026-08-04 | 19 |
+| [acmesh-official/acme.sh](../repos/acmesh-official/acme.sh.md) | ⭐ 48,090 | 2026-08-04 | 20 |
 | [zsh-users/zsh-autosuggestions](../repos/zsh-users/zsh-autosuggestions.md) | ⭐ 36,028 | 2026-09-02 | 1 |
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,463 | 2026-08-20 | 17 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | ⭐ 33,123 | 2026-08-02 | 22 |
-| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 29,980 | 2026-09-02 | 23 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 30,022 | 2026-09-02 | 24 |
 | [mbadolato/iTerm2-Color-Schemes](../repos/mbadolato/iTerm2-Color-Schemes.md) | ⭐ 27,102 | 2026-08-02 | 1 |
 | [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 27,049 | 2026-08-04 | 21 |
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
-| [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,684 | 2026-08-07 | 15 |
+| [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,734 | 2026-08-07 | 16 |
 | [dockur/macos](../repos/dockur/macos.md) | ⭐ 22,145 | 2026-08-02 | 7 |
 | [lewagon/dotfiles](../repos/lewagon/dotfiles.md) | ⭐ 21,783 | 2026-08-25 | 1 |
 | [agarrharr/awesome-cli-apps](../repos/agarrharr/awesome-cli-apps.md) | ⭐ 20,681 | 2026-11-04 | 2 |
@@ -115,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 88 | ⭐ 96,685 | 2026-08-01 | 2026-12-25 |
+| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 89 | ⭐ 96,746 | 2026-08-01 | 2026-12-26 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 35 | ⭐ 2,531 | 2026-08-01 | 2026-12-25 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 32 | ⭐ 9,647 | 2026-08-12 | 2026-12-14 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 31 | ⭐ 3,737 | 2026-08-05 | 2026-12-18 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 29 | ⭐ 13,034 | 2026-08-04 | 2026-12-17 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | 25 | ⭐ 49,046 | 2026-08-29 | 2026-12-25 |
-| [233boy/v2ray](../repos/233boy/v2ray.md) | 23 | ⭐ 29,980 | 2026-09-02 | 2026-12-12 |
+| [233boy/v2ray](../repos/233boy/v2ray.md) | 24 | ⭐ 30,022 | 2026-09-02 | 2026-12-26 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
 | [liandu2024/Open-Box](../repos/liandu2024/Open-Box.md) | 22 | ⭐ 2,989 | 2026-10-22 | 2026-12-03 |
-| [a2aproject/A2A](../repos/a2aproject/A2A.md) | 21 | ⭐ 27,049 | 2026-08-04 | 2026-12-22 |
+| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | 21 | ⭐ 10,493 | 2026-08-03 | 2026-12-26 |
 
 ---
 
@@ -175,7 +175,7 @@
 - [nelvko/clash-for-linux-install](../repos/nelvko/clash-for-linux-install.md) - 😼 优雅地使用基于 clash&#x2F;mihomo 的代理环境
 - [d3/d3](../repos/d3/d3.md) - Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:
 - [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) - Xray、Tuic、hysteria2、sing-box 八合一一键脚本
-- [docker-mailserver/docker-mailserver](../repos/docker-mailserver/docker-mailserver.md) - Production-ready fullstack but simple mail server (SMTP, IMAP, LDAP, Antispam, Antivirus, etc.) r...
+- [docker-mailserver/docker-mailserver](../repos/docker-mailserver/docker-mailserver.md) - Production-ready fullstack but simple mail server running inside a container.
 - [RROrg/rr](../repos/RROrg/rr.md) - Redpill Recovery (arpl-i18n)
 - [assafdori/bypass-mdm](../repos/assafdori/bypass-mdm.md) - Bypass MDM Setup for MacOS, up to MacOS Golden Gate.
 - [testdouble/han](../repos/testdouble/han.md) - Han: AI skills and agents for &quot;Solo&quot; product engineers and small teams
@@ -190,7 +190,7 @@
 - [vinvcn/mattpocock-skills-zh-CN](../repos/vinvcn/mattpocock-skills-zh-CN.md) - 这是 mattpocock&#x2F;skills 的简体中文本地化版本。
 - [harbor-framework/terminal-bench-2-1](../repos/harbor-framework/terminal-bench-2-1.md) - Terminal-Bench 2.1
 - [qemus/qemu](../repos/qemus/qemu.md) - QEMU in a Docker container.
-- [wondelai/skills](../repos/wondelai/skills.md) - Wondel.ai Agent Skills — Business, Marketing, UX &amp; Coding Frameworks from Bestselling Books. 50 s...
+- [wondelai/skills](../repos/wondelai/skills.md) - Solve business, design and code problems with the methods of well-known books. 67 agent skills, 1...
 - [DaoCloud/public-image-mirror](../repos/DaoCloud/public-image-mirror.md) - 很多镜像都在国外。比如 gcr 。国内下载很慢，需要加速。致力于提供连接全世界的稳定可靠安全的容器镜像服务。
 - [google/adk-docs](../repos/google/adk-docs.md) - An open-source, code-first toolkit for building, evaluating, and deploying sophisticated AI agent...
 - [wolfi-dev/os](../repos/wolfi-dev/os.md) - Main package repository for production Wolfi images
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.547Z*
+*Last updated: 2026-12-26T21:01:13.901Z*

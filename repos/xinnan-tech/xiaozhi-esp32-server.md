@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | JavaScript |
+| **Language** | Java |
 | **License** | MIT |
-| **Stars** | ⭐ 10,476 |
-| **Forks** | 🍴 3,570 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 11,709 |
+| **Forks** | 🍴 3,983 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 1, 2026 |
-| **Last Seen** | Sep 1, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in JavaScript or dify*
+*Similar: Check repositories in Java or dify*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Average | Basic documentation available |
-| **Community** | Very Active | 10,476+ stars, strong contributor base |
+| **Community** | Very Active | 11,709+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -81,15 +81,15 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in JavaScript
+- Check similar projects in Java
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-25T21:01:15.793Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-26T21:01:19.528Z*  
+*Data from 2 trending reports*

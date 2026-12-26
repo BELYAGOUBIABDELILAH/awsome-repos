@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 388
+- **Total Repositories**: 389
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-18
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 112,084 | 2026-08-01 | 24 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | 2026-08-01 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 129,666 | 2026-08-07 | 29 |
+| [promptfoo/promptfoo](../repos/promptfoo/promptfoo.md) | ⭐ 28,902 | 2026-08-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 213,217 | 2026-08-11 | 35 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 215,134 | 2026-08-11 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [a2ui-project/a2ui](../repos/a2ui-project/a2ui.md) | ⭐ 20,454 | 2026-09-02 | 4 |
+| [anthropics/claude-code-action](../repos/anthropics/claude-code-action.md) | ⭐ 10,974 | 2026-08-29 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [awslabs/aidlc-workflows](../repos/awslabs/aidlc-workflows.md) | ⭐ 7,416 | 2026-09-03 | 9 |
+| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 26,702 | 2026-09-13 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [solidjs/solid](../repos/solidjs/solid.md) | ⭐ 37,288 | 2026-09-09 | 18 |
+| [FxEmbed/FxEmbed](../repos/FxEmbed/FxEmbed.md) | ⭐ 6,743 | 2026-09-24 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 25,880 | 2026-09-13 | 16 |
+| [makecindy/cindy](../repos/makecindy/cindy.md) | ⭐ 11,622 | 2026-10-09 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [makecindy/cindy](../repos/makecindy/cindy.md) | ⭐ 11,571 | 2026-10-09 | 7 |
+| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 2,407 | 2026-10-12 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/sandbox-runtime](../repos/anthropics/sandbox-runtime.md) | ⭐ 8,580 | 2026-10-25 | 3 |
+| [cheaper-inference/OmniRoute](../repos/cheaper-inference/OmniRoute.md) | ⭐ 96,700 | 2026-11-02 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cheaper-inference/OmniRoute](../repos/cheaper-inference/OmniRoute.md) | ⭐ 96,395 | 2026-11-02 | 5 |
+| [meta/astryx](../repos/meta/astryx.md) | ⭐ 37,789 | 2026-11-06 | 11 |
 
 
 ---
@@ -91,7 +91,7 @@
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 503,887 | 2026-10-06 | 13 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | 2026-08-07 | 22 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | 2026-08-11 | 10 |
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 213,217 | 2026-08-11 | 35 |
+| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 215,134 | 2026-08-11 | 36 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 160,316 | 2026-08-07 | 27 |
@@ -102,7 +102,7 @@
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,970 | 2026-08-08 | 21 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 123,592 | 2026-08-17 | 10 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 112,084 | 2026-08-01 | 24 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | 2026-08-01 | 25 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 109,574 | 2026-08-08 | 28 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,335 | 2026-10-15 | 3 |
@@ -117,14 +117,14 @@
 |------------|---------------|-------|------------|-----------|
 | [cursor/plugins](../repos/cursor/plugins.md) | 44 | ⭐ 25,278 | 2026-08-01 | 2026-12-15 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 42 | ⭐ 80,853 | 2026-08-01 | 2026-12-22 |
-| [stablyai/orca](../repos/stablyai/orca.md) | 35 | ⭐ 213,217 | 2026-08-11 | 2026-12-25 |
+| [stablyai/orca](../repos/stablyai/orca.md) | 36 | ⭐ 215,134 | 2026-08-11 | 2026-12-26 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 29 | ⭐ 129,666 | 2026-08-07 | 2026-12-25 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 28 | ⭐ 109,574 | 2026-08-08 | 2026-12-17 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 27 | ⭐ 160,316 | 2026-08-07 | 2026-12-24 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 26 | ⭐ 67,838 | 2026-08-07 | 2026-12-21 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 24 | ⭐ 112,084 | 2026-08-01 | 2026-12-25 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 25 | ⭐ 113,227 | 2026-08-01 | 2026-12-26 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.558Z*
+*Last updated: 2026-12-26T21:01:13.911Z*

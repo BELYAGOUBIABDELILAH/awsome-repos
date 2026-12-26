@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 343
+- **Total Repositories**: 344
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-25
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,286 | 2026-07-30 | 37 |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,649 | 2026-08-01 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [electron/electron](../repos/electron/electron.md) | ⭐ 124,640 | 2026-08-01 | 11 |
+| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,126 | 2026-08-02 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nasa/fprime](../repos/nasa/fprime.md) | ⭐ 11,970 | 2026-08-02 | 4 |
+| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 35,121 | 2026-08-03 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ArduPilot/ardupilot](../repos/ArduPilot/ardupilot.md) | ⭐ 16,656 | 2026-08-02 | 13 |
+| [wled/WLED](../repos/wled/WLED.md) | ⭐ 19,338 | 2026-08-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [official-stockfish/Stockfish](../repos/official-stockfish/Stockfish.md) | ⭐ 17,984 | 2026-08-03 | 9 |
+| [OpenRCT2/OpenRCT2](../repos/OpenRCT2/OpenRCT2.md) | ⭐ 16,728 | 2026-08-03 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dmlc/xgboost](../repos/dmlc/xgboost.md) | ⭐ 29,240 | 2026-08-04 | 5 |
+| [google/or-tools](../repos/google/or-tools.md) | ⭐ 15,208 | 2026-08-05 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/or-tools](../repos/google/or-tools.md) | ⭐ 14,907 | 2026-08-05 | 7 |
+| [k2-fsa/sherpa-onnx](../repos/k2-fsa/sherpa-onnx.md) | ⭐ 16,911 | 2026-08-07 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PX4/PX4-Autopilot](../repos/PX4/PX4-Autopilot.md) | ⭐ 13,329 | 2026-08-06 | 5 |
+| [throneproj/Throne](../repos/throneproj/Throne.md) | ⭐ 9,323 | 2026-08-08 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0xShug0/audio.cpp](../repos/0xShug0/audio.cpp.md) | ⭐ 5,147 | 2026-09-12 | 8 |
+| [tdlib/td](../repos/tdlib/td.md) | ⭐ 9,421 | 2026-08-10 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mzzvxm/LARecomp](../repos/mzzvxm/LARecomp.md) | ⭐ 872 | 2026-10-18 | 3 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,060 | 2026-10-06 | 34 |
 
 
 ---
@@ -55,7 +55,7 @@
 | [Jetsku/KytyPS5](../repos/Jetsku/KytyPS5.md) | ⭐ 657 | 2026-11-30 | Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history a... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [yuan278501381/Tools3000](../repos/yuan278501381/Tools3000.md) | ⭐ 850 | 2026-12-05 | Native C++20&#x2F;Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS &amp; content search... |
+| [yuan278501381/Tools3000](../repos/yuan278501381/Tools3000.md) | ⭐ 2,448 | 2026-12-05 | Pure-native C++20&#x2F;Rust all-in-one Windows suite (GPUI&#x2F;Slint, 0 Electron&#x2F;WebView2): instant NTFS &amp;... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [phforner0/Xendroid-Plus](../repos/phforner0/Xendroid-Plus.md) | ⭐ 349 | 2026-12-08 | Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It exp... |
@@ -73,7 +73,7 @@
 | [simplefoc/Arduino-FOC](../repos/simplefoc/Arduino-FOC.md) | ⭐ 3,209 | 2026-12-10 | Arduino FOC for BLDC and Stepper motors - Arduino Based Field Oriented Control Algorithm Library |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [LingCore/WinShun](../repos/LingCore/WinShun.md) | ⭐ 1,942 | 2026-12-10 | Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word&#x2F;Excel&#x2F;PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助... |
+| [LingCore/WinShun](../repos/LingCore/WinShun.md) | ⭐ 2,502 | 2026-12-10 | Win顺：免费开源的 Windows 快速搜索启动器。双击 Ctrl，拼音秒搜文件、全文搜索 Word&#x2F;Excel&#x2F;PDF、剪贴板历史（代替 Win+V）、对话框搜索、任务栏搜索、插件、AI 助... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [lballabio/QuantLib](../repos/lballabio/QuantLib.md) | ⭐ 7,894 | 2026-12-11 | The QuantLib C++ library |
@@ -98,7 +98,7 @@
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,044 | 2026-08-12 | 9 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,028 | 2026-10-06 | 33 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,060 | 2026-10-06 | 34 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
@@ -107,7 +107,7 @@
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 45,209 | 2026-11-15 | 4 |
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,029 | 2026-08-19 | 17 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 42,696 | 2026-08-09 | 31 |
+| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,126 | 2026-08-02 | 11 |
 
 ---
 
@@ -121,8 +121,8 @@
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 45 | ⭐ 140,259 | 2026-08-01 | 2026-12-22 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 37 | ⭐ 200,286 | 2026-07-30 | 2026-12-25 |
 | [google/googletest](../repos/google/googletest.md) | 36 | ⭐ 39,916 | 2026-08-04 | 2026-12-22 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 34 | ⭐ 64,060 | 2026-10-06 | 2026-12-26 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 33 | ⭐ 64,028 | 2026-10-06 | 2026-12-24 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 29 | ⭐ 72,259 | 2026-08-01 | 2026-12-22 |
 
@@ -164,7 +164,7 @@
 - [official-stockfish/Stockfish](../repos/official-stockfish/Stockfish.md) - A free and strong UCI chess engine
 - [doitsujin/dxvk](../repos/doitsujin/dxvk.md) - Vulkan-based implementation of D3D8, 9, 10 and 11 for Linux &#x2F; Wine
 - [CleverRaven/Cataclysm-DDA](../repos/CleverRaven/Cataclysm-DDA.md) - Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.
-- [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) - An MCP-based chatbot | 一个基于MCP的聊天机器人
+- [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) - XiaoZhi AI · Real-time voice &amp; multimodal AI interaction system for smart hardware — open-source ...
 - [TrinityCore/TrinityCore](../repos/TrinityCore/TrinityCore.md) - TrinityCore Open Source MMO Framework (master &#x3D; 12.1.0.69875, 3.3.5 &#x3D; 3.3.5a.12340, cata classic ...
 - [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) - ClickHouse® is a real-time analytics database management system
 - [azerothcore/azerothcore-wotlk](../repos/azerothcore/azerothcore-wotlk.md) - Complete Open Source and Modular solution for MMO
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.428Z*
+*Last updated: 2026-12-26T21:01:13.781Z*

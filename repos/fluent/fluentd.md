@@ -13,12 +13,12 @@
 | **Language** | Ruby |
 | **License** | Apache-2.0 |
 | **Stars** | ⭐ 13,652 |
-| **Forks** | 🍴 1,437 |
-| **Trending Days** | 4 |
+| **Forks** | 🍴 1,439 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 8, 2026 |
-| **Last Seen** | Dec 25, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
-- **Longest Streak**: 1 days
+- **Trending Days**: 5
+- **Longest Streak**: 2 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 65&#x2F;100
+- **Trending Score**: 85&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-25T21:01:16.887Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-26T21:01:20.662Z*  
+*Data from 5 trending reports*

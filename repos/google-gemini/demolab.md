@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | JavaScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 10,103 |
-| **Forks** | 🍴 631 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 10,718 |
+| **Forks** | 🍴 663 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #2 |
 
 | **First Seen** | Dec 24, 2026 |
-| **Last Seen** | Dec 25, 2026 |
+| **Last Seen** | Dec 26, 2026 |
 
 
 ---
@@ -44,12 +44,13 @@
 ## Trending Timeline
 
 **Dec 25, 2026** — Rank #3 (+882 ⭐)  
+**Dec 26, 2026** — Rank #9 (+736 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #2
-- **Trending Days**: 2
-- **Longest Streak**: 2 days
+- **Trending Days**: 3
+- **Longest Streak**: 3 days
 
 ---
 
@@ -86,11 +87,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 60&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #2)
 
 
 ---
 
-*Last updated: 2026-12-25T21:01:18.218Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-26T21:01:22.087Z*  
+*Data from 3 trending reports*

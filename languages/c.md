@@ -16,34 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,500 | 2026-08-01 | 59 |
+| [libuv/libuv](../repos/libuv/libuv.md) | ⭐ 27,410 | 2026-08-01 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [systemd/systemd](../repos/systemd/systemd.md) | ⭐ 17,173 | 2026-08-03 | 14 |
+| [mgba-emu/mgba](../repos/mgba-emu/mgba.md) | ⭐ 7,739 | 2026-08-03 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [portapack-mayhem/mayhem-firmware](../repos/portapack-mayhem/mayhem-firmware.md) | ⭐ 5,618 | 2026-08-04 | 9 |
+| [lz4/lz4](../repos/lz4/lz4.md) | ⭐ 12,998 | 2026-08-05 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [betaflight/betaflight](../repos/betaflight/betaflight.md) | ⭐ 11,964 | 2026-08-05 | 9 |
+| [NVIDIA/open-gpu-kernel-modules](../repos/NVIDIA/open-gpu-kernel-modules.md) | ⭐ 17,787 | 2026-08-19 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | ⭐ 50,378 | 2026-08-07 | 32 |
+| [FareedKhan-dev/kimi-k3-in-c](../repos/FareedKhan-dev/kimi-k3-in-c.md) | ⭐ 13,718 | 2026-11-04 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [coredevices/PebbleOS](../repos/coredevices/PebbleOS.md) | ⭐ 1,595 | 2026-09-05 | 2 |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 4,021 | 2026-12-04 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [c-ares/c-ares](../repos/c-ares/c-ares.md) | ⭐ 2,228 | 2026-10-21 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [FareedKhan-dev/kimi-k3-in-c](../repos/FareedKhan-dev/kimi-k3-in-c.md) | ⭐ 13,680 | 2026-11-04 | 12 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 3,700 | 2026-12-04 | 13 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [iNavFlight/inav](../repos/iNavFlight/inav.md) | ⭐ 4,378 | 2026-12-25 | 1 |
+| [drakmor/nanoDNS](../repos/drakmor/nanoDNS.md) | ⭐ 847 | 2026-12-07 | 2 |
 
 
 ---
@@ -58,7 +49,7 @@
 | [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,200 | 2026-12-04 | Open source SDK to build Muse gadgets |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 3,700 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 4,021 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [OISF/suricata](../repos/OISF/suricata.md) | ⭐ 6,987 | 2026-12-05 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Securit... |
@@ -79,7 +70,7 @@
 | [LumaTeam/Luma3DS](../repos/LumaTeam/Luma3DS.md) | ⭐ 6,969 | 2026-12-07 | Nintendo 3DS &quot;Custom Firmware&quot; |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [drakmor/nanoDNS](../repos/drakmor/nanoDNS.md) | ⭐ 703 | 2026-12-07 | Playstation 4&#x2F;5 DNS proxy server |
+| [drakmor/nanoDNS](../repos/drakmor/nanoDNS.md) | ⭐ 847 | 2026-12-07 | Playstation 4&#x2F;5 DNS proxy server |
 
 
 ---
@@ -233,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.418Z*
+*Last updated: 2026-12-26T21:01:13.769Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 277
+- **Total Repositories**: 278
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,19 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jazzenchen/agent-hud-open](../repos/jazzenchen/agent-hud-open.md) | ⭐ 1,958 | 2026-12-24 | 2 |
+| [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | ⭐ 13,154 | 2026-08-26 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [storytold/craft-libs](../repos/storytold/craft-libs.md) | ⭐ 694 | 2026-12-25 | 1 |
+| [alphaXiv/OpenResearch](../repos/alphaXiv/OpenResearch.md) | ⭐ 9,310 | 2026-09-10 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zalify/offdesk](../repos/zalify/offdesk.md) | ⭐ 250 | 2026-12-25 | 1 |
+| [EasyTier/EasyTier](../repos/EasyTier/EasyTier.md) | ⭐ 15,991 | 2026-10-01 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zerodha/kite-cli](../repos/zerodha/kite-cli.md) | ⭐ 217 | 2026-12-25 | 1 |
+| [jazzenchen/agent-hud-open](../repos/jazzenchen/agent-hud-open.md) | ⭐ 2,030 | 2026-12-24 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thisnick/agent-wechat](../repos/thisnick/agent-wechat.md) | ⭐ 700 | 2026-12-25 | 1 |
+| [storytold/lightcraft](../repos/storytold/lightcraft.md) | ⭐ 17,277 | 2026-12-26 | 1 |
 
 
 ---
@@ -108,8 +108,8 @@
 | [openai/codex](../repos/openai/codex.md) | 22 | ⭐ 138,651 | 2026-08-01 | 2026-12-15 |
 | [pola-rs/polars](../repos/pola-rs/polars.md) | 22 | ⭐ 40,885 | 2026-08-05 | 2026-12-24 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
+| [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | 22 | ⭐ 13,154 | 2026-08-26 | 2026-12-26 |
 | [malisper/pgrust](../repos/malisper/pgrust.md) | 21 | ⭐ 6,685 | 2026-08-08 | 2026-12-15 |
-| [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | 21 | ⭐ 13,052 | 2026-08-26 | 2026-12-16 |
 
 ---
 
@@ -218,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.540Z*
+*Last updated: 2026-12-26T21:01:13.894Z*

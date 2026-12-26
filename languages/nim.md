@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 10
+- **Total Repositories**: 11
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-25
+- **Last Updated**: 2026-12-26
 
 ---
 
@@ -16,27 +16,26 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/packages](../repos/nim-lang/packages.md) | ⭐ 503 | 2026-08-01 | 22 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,376 | 2026-08-01 | 106 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,374 | 2026-08-01 | 105 |
+| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 669 | 2026-08-02 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 669 | 2026-08-02 | 40 |
+| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 636 | 2026-08-05 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | ⭐ 249 | 2026-08-05 | 21 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 636 | 2026-08-05 | 4 |
+| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | ⭐ 3,365 | 2026-12-26 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | ⭐ 3,365 | 2026-12-26 | ﻿﻿Pythonic bindings for FFmpeg&#39;s libraries. |
 
-*No new Nim repositories in the last 30 days*
 
 ---
 
@@ -44,10 +43,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,374 | 2026-08-01 | 105 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,376 | 2026-08-01 | 106 |
+| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | ⭐ 3,365 | 2026-12-26 | 1 |
 | [metacraft-labs/codetracer](../repos/metacraft-labs/codetracer.md) | ⭐ 1,301 | 2026-08-14 | 2 |
-| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 669 | 2026-08-02 | 40 |
-| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 636 | 2026-08-05 | 4 |
+| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 669 | 2026-08-02 | 41 |
+| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 636 | 2026-08-05 | 5 |
 | [nim-lang/packages](../repos/nim-lang/packages.md) | ⭐ 503 | 2026-08-01 | 22 |
 | [nim-lang/nimony](../repos/nim-lang/nimony.md) | ⭐ 500 | 2026-10-28 | 4 |
 | [crashappsec/chalk](../repos/crashappsec/chalk.md) | ⭐ 438 | 2026-08-05 | 1 |
@@ -61,12 +61,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 105 | ⭐ 18,374 | 2026-08-01 | 2026-12-25 |
-| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | 40 | ⭐ 669 | 2026-08-02 | 2026-12-25 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 106 | ⭐ 18,376 | 2026-08-01 | 2026-12-26 |
+| [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | 41 | ⭐ 669 | 2026-08-02 | 2026-12-26 |
 | [nim-lang/packages](../repos/nim-lang/packages.md) | 22 | ⭐ 503 | 2026-08-01 | 2026-12-25 |
 | [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | 21 | ⭐ 249 | 2026-08-05 | 2026-12-25 |
+| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | 5 | ⭐ 636 | 2026-08-05 | 2026-12-26 |
 | [vacp2p/nim-libp2p](../repos/vacp2p/nim-libp2p.md) | 5 | ⭐ 322 | 2026-08-06 | 2026-09-12 |
-| [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | 4 | ⭐ 636 | 2026-08-05 | 2026-12-25 |
 | [nim-lang/nimony](../repos/nim-lang/nimony.md) | 4 | ⭐ 500 | 2026-10-28 | 2026-12-09 |
 | [status-im/nim-stew](../repos/status-im/nim-stew.md) | 3 | ⭐ 154 | 2026-08-06 | 2026-08-08 |
 | [metacraft-labs/codetracer](../repos/metacraft-labs/codetracer.md) | 2 | ⭐ 1,301 | 2026-08-14 | 2026-08-17 |
@@ -86,7 +86,8 @@
 - [status-im/nim-stew](../repos/status-im/nim-stew.md) - stew is collection of utilities, std library extensions and budding libraries that are frequently...
 - [metacraft-labs/codetracer](../repos/metacraft-labs/codetracer.md) - CodeTracer is a user-friendly time-traveling debugger designed to support a wide range of program...
 - [nim-lang/nimony](../repos/nim-lang/nimony.md) - Nimony is a new Nim implementation that is in heavy development.
+- [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) - ﻿﻿Pythonic bindings for FFmpeg&#39;s libraries.
 
 ---
 
-*Last updated: 2026-12-25T21:01:10.508Z*
+*Last updated: 2026-12-26T21:01:13.862Z*
