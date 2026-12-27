@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 58
+- **Total Repositories**: 60
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-19
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [briansmith/ring](../repos/briansmith/ring.md) | ⭐ 4,218 | 2026-08-01 | 25 |
+| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | ⭐ 502 | 2026-08-01 | 109 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,755 | 2026-08-01 | 74 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,755 | 2026-08-01 | 75 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | ⭐ 2,253 | 2026-08-01 | 68 |
+| [riscv-software-src/riscv-tests](../repos/riscv-software-src/riscv-tests.md) | ⭐ 1,282 | 2026-08-01 | 63 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [riscv-software-src/riscv-tests](../repos/riscv-software-src/riscv-tests.md) | ⭐ 1,282 | 2026-08-01 | 62 |
+| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,716 | 2026-08-01 | 89 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pret/pokecrystal](../repos/pret/pokecrystal.md) | ⭐ 2,583 | 2026-08-01 | 52 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,591 | 2026-08-01 | 79 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,714 | 2026-08-01 | 88 |
+| [cemu-project/cemu_graphic_packs](../repos/cemu-project/cemu_graphic_packs.md) | ⭐ 1,487 | 2026-08-04 | 43 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,591 | 2026-08-01 | 78 |
+| [z88dk/z88dk](../repos/z88dk/z88dk.md) | ⭐ 1,172 | 2026-08-06 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,217 | 2026-08-04 | 75 |
+| [JSsixtyfour/smashremix](../repos/JSsixtyfour/smashremix.md) | ⭐ 980 | 2026-08-10 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cemu-project/cemu_graphic_packs](../repos/cemu-project/cemu_graphic_packs.md) | ⭐ 1,487 | 2026-08-04 | 42 |
+| [joaorb64/smashremix-plus-extra](../repos/joaorb64/smashremix-plus-extra.md) | ⭐ 154 | 2026-08-24 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [z88dk/z88dk](../repos/z88dk/z88dk.md) | ⭐ 1,171 | 2026-08-06 | 18 |
+| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,267 | 2026-09-19 | 71 |
 
 
 ---
@@ -65,6 +65,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [minio/minlz](../repos/minio/minlz.md) | ⭐ 199 | 2026-12-26 | MinLZ is a LZ77 compressor, focused on realtime data compression |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [fdemusso/OpenCarin](../repos/fdemusso/OpenCarin.md) | ⭐ 20 | 2026-12-27 | Open-source reverse-engineering and map compilation toolkit for Philips&#x2F;VDO CARiN navigation data... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [ROCm/MIOpen](../repos/ROCm/MIOpen.md) | ⭐ 1,196 | 2026-12-27 | [DEPRECATED] Moved to ROCm&#x2F;rocm-libraries repo |
 
 
 ---
@@ -77,22 +83,22 @@
 | [leachim6/hello-world](../repos/leachim6/hello-world.md) | ⭐ 12,065 | 2026-08-02 | 44 |
 | [kanaka/mal](../repos/kanaka/mal.md) | ⭐ 10,761 | 2026-08-11 | 22 |
 | [jmechner/Prince-of-Persia-Apple-II](../repos/jmechner/Prince-of-Persia-Apple-II.md) | ⭐ 6,906 | 2026-09-28 | 3 |
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,591 | 2026-08-01 | 78 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | ⭐ 6,591 | 2026-08-01 | 79 |
 | [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,065 | 2026-08-01 | 66 |
 | [below/HelloSilicon](../repos/below/HelloSilicon.md) | ⭐ 4,994 | 2026-09-02 | 2 |
 | [briansmith/ring](../repos/briansmith/ring.md) | ⭐ 4,218 | 2026-08-01 | 25 |
 | [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,217 | 2026-08-04 | 75 |
 | [virtualagc/virtualagc](../repos/virtualagc/virtualagc.md) | ⭐ 3,423 | 2026-08-01 | 14 |
 | [netwide-assembler/nasm](../repos/netwide-assembler/nasm.md) | ⭐ 3,399 | 2026-09-01 | 9 |
-| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,267 | 2026-09-19 | 70 |
+| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | ⭐ 3,267 | 2026-09-19 | 71 |
 | [SpinalHDL/VexRiscv](../repos/SpinalHDL/VexRiscv.md) | ⭐ 3,265 | 2026-09-19 | 1 |
 | [openhwgroup/cva6](../repos/openhwgroup/cva6.md) | ⭐ 3,111 | 2026-08-01 | 34 |
 | [SheerSt/pokewilds](../repos/SheerSt/pokewilds.md) | ⭐ 2,921 | 2026-08-03 | 17 |
 | [pret/pokecrystal](../repos/pret/pokecrystal.md) | ⭐ 2,583 | 2026-08-01 | 52 |
 | [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | ⭐ 2,253 | 2026-08-01 | 68 |
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,755 | 2026-08-01 | 74 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,755 | 2026-08-01 | 75 |
 | [PlummersSoftwareLLC/TinyRetroPad](../repos/PlummersSoftwareLLC/TinyRetroPad.md) | ⭐ 1,750 | 2026-08-04 | 15 |
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,714 | 2026-08-01 | 88 |
+| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,716 | 2026-08-01 | 89 |
 
 ---
 
@@ -100,14 +106,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | 108 | ⭐ 501 | 2026-08-01 | 2026-12-25 |
+| [ROCm/rocm-libraries](../repos/ROCm/rocm-libraries.md) | 109 | ⭐ 502 | 2026-08-01 | 2026-12-27 |
 | [aws/aws-lc](../repos/aws/aws-lc.md) | 100 | ⭐ 908 | 2026-08-01 | 2026-12-25 |
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 88 | ⭐ 1,714 | 2026-08-01 | 2026-12-26 |
+| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 89 | ⭐ 1,716 | 2026-08-01 | 2026-12-27 |
 | [vxunderground/MalwareSourceCode](../repos/vxunderground/MalwareSourceCode.md) | 82 | ⭐ 19,017 | 2026-08-01 | 2026-12-19 |
-| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | 78 | ⭐ 6,591 | 2026-08-01 | 2026-12-26 |
+| [BLAKE3-team/BLAKE3](../repos/BLAKE3-team/BLAKE3.md) | 79 | ⭐ 6,591 | 2026-08-01 | 2026-12-27 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 75 | ⭐ 1,755 | 2026-08-01 | 2026-12-27 |
 | [ebitengine/purego](../repos/ebitengine/purego.md) | 75 | ⭐ 4,217 | 2026-08-04 | 2026-12-26 |
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 74 | ⭐ 1,755 | 2026-08-01 | 2026-12-26 |
-| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | 70 | ⭐ 3,267 | 2026-09-19 | 2026-12-26 |
+| [openhwfoundation/cva6](../repos/openhwfoundation/cva6.md) | 71 | ⭐ 3,267 | 2026-09-19 | 2026-12-27 |
 | [apache/arrow-go](../repos/apache/arrow-go.md) | 69 | ⭐ 435 | 2026-08-07 | 2026-12-26 |
 | [bitdump/BLHeli](../repos/bitdump/BLHeli.md) | 68 | ⭐ 2,253 | 2026-08-01 | 2026-12-26 |
 
@@ -173,7 +179,9 @@
 - [ZigZagBoi1/V14.00-v14.23-Research](../repos/ZigZagBoi1/V14.00-v14.23-Research.md) - Open-source PS5 14.00-14.23 jailbreak research. Proven WebKit code execution and forged-vtable RI...
 - [86Box/roms](../repos/86Box/roms.md) - ROMs for the 86Box emulator. For development versions of 86Box, the recommended way to use this r...
 - [minio/minlz](../repos/minio/minlz.md) - MinLZ is a LZ77 compressor, focused on realtime data compression
+- [fdemusso/OpenCarin](../repos/fdemusso/OpenCarin.md) - Open-source reverse-engineering and map compilation toolkit for Philips&#x2F;VDO CARiN navigation data...
+- [ROCm/MIOpen](../repos/ROCm/MIOpen.md) - [DEPRECATED] Moved to ROCm&#x2F;rocm-libraries repo
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.762Z*
+*Last updated: 2026-12-27T21:01:18.950Z*

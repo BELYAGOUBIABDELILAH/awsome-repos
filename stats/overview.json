@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T21:01:22.748Z",
-  "total_repositories": 5249,
-  "trending_today": 390,
-  "new_this_month": 561,
+  "generated_at": "2026-12-27T21:01:27.876Z",
+  "total_repositories": 5288,
+  "trending_today": 413,
+  "new_this_month": 600,
   "first_collection": "2026-07-30",
-  "last_collection": "2026-12-26",
+  "last_collection": "2026-12-27",
   "most_starred": {
     "full_name": "codecrafters-io/build-your-own-x",
     "stars": 534798,
@@ -12,13 +12,13 @@
   },
   "most_frequent": {
     "full_name": "apache/spark",
-    "trending_days": 126,
+    "trending_days": 127,
     "first_seen": "2026-08-01"
   },
   "newest_discovery": {
-    "full_name": "UKGovernmentBEIS/inspect_ai",
-    "stars": 3673,
-    "first_seen": "2026-12-26"
+    "full_name": "HeyPuter/everything",
+    "stars": 14149,
+    "first_seen": "2026-12-27"
   },
   "fastest_growing": {
     "full_name": "different-ai/openwork",
@@ -26,11 +26,11 @@
     "growth_rate": 100,
     "first_seen": "2026-08-01"
   },
-  "total_stars": 68105776,
-  "avg_stars": 12975,
+  "total_stars": 68364093,
+  "avg_stars": 12928,
   "avg_trending_days": 8.9,
   "language_count": 61,
-  "topic_count": 12569,
+  "topic_count": 12648,
   "collection_success_rate": 100,
   "data_quality_score": 99
 }

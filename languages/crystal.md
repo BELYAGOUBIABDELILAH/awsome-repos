@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 6
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-26
+- **Last Updated**: 2026-12-27
 
 ---
 
@@ -16,13 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,460 | 2026-08-01 | 74 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,685 | 2026-08-06 | 21 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 185 | 2026-11-13 | 4 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,470 | 2026-08-01 | 75 |
 
 
 ---
@@ -40,7 +34,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,460 | 2026-08-01 | 74 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,470 | 2026-08-01 | 75 |
 | [amberframework/amber](../repos/amberframework/amber.md) | ⭐ 2,604 | 2026-10-19 | 2 |
 | [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,685 | 2026-08-06 | 21 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | ⭐ 1,030 | 2026-10-02 | 8 |
@@ -53,7 +47,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | 74 | ⭐ 26,460 | 2026-08-01 | 2026-12-26 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | 75 | ⭐ 26,470 | 2026-08-01 | 2026-12-27 |
 | [owasp-noir/noir](../repos/owasp-noir/noir.md) | 21 | ⭐ 1,685 | 2026-08-06 | 2026-12-26 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | 8 | ⭐ 1,030 | 2026-10-02 | 2026-10-13 |
 | [iyilang/iyi](../repos/iyilang/iyi.md) | 4 | ⭐ 185 | 2026-11-13 | 2026-12-26 |
@@ -73,4 +67,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.802Z*
+*Last updated: 2026-12-27T21:01:18.989Z*

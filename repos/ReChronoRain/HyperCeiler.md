@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Java |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 5,695 |
-| **Forks** | 🍴 467 |
-| **Trending Days** | 11 |
+| **Stars** | ⭐ 6,053 |
+| **Forks** | 🍴 527 |
+| **Trending Days** | 12 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 10, 2026 |
-| **Last Seen** | Nov 7, 2026 |
+| **Last Seen** | Dec 27, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 11
+- **Trending Days**: 12
 - **Longest Streak**: 3 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:18.385Z*  
-*Data from 11 trending reports*
+*Last updated: 2026-12-27T21:01:23.661Z*  
+*Data from 12 trending reports*

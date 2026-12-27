@@ -7,7 +7,7 @@
 ## November 2026
 
 **Period**: 2026-11-01 to 2026-11-28  
-**Gems Found**: 213
+**Gems Found**: 212
 
 ---
 
@@ -391,23 +391,23 @@
 
 ---
 
-### 20. [vstorm-co&#x2F;agenticos](../../repos/vstorm-co/agenticos.md)
+### 20. [backnotprop&#x2F;plannotator](../../repos/backnotprop/plannotator.md)
 
-**Open-source, self-hosted AI agent platform for your company&#39;s AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.**
+**The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. **
 
 | | |
 |---|---|
-| ⭐ **Stars** | 404 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 81/100 |
-| 📈 **Trending Days** | 2 |
-| 📅 **First Seen** | Nov 16, 2026 |
+| ⭐ **Stars** | 13,399 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 80/100 |
+| 📈 **Trending Days** | 14 |
+| 📅 **First Seen** | Aug 26, 2026 |
 
-**Why it's a gem**: High growth velocity (+49 stars&#x2F;day) • Strong community engagement • Underrated project
+**Why it's a gem**: High growth velocity (+444 stars&#x2F;day) • Trending 14 times • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/vstorm-co/agenticos.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;vstorm-co&#x2F;agenticos)
+[View Passport](../../repos/backnotprop/plannotator.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;backnotprop&#x2F;plannotator)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-26T21:01:22.500Z*  
+*Generated: 2026-12-27T21:01:27.629Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

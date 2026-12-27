@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 239
+- **Total Repositories**: 240
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-26
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,419 | 2026-08-01 | 16 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,617 | 2026-08-01 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,616 | 2026-08-01 | 38 |
+| [Jackett/Jackett](../repos/Jackett/Jackett.md) | ⭐ 16,548 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenRA/OpenRA](../repos/OpenRA/OpenRA.md) | ⭐ 18,023 | 2026-08-01 | 10 |
+| [JosefNemec/Playnite](../repos/JosefNemec/Playnite.md) | ⭐ 14,852 | 2026-08-02 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 123,814 | 2026-08-02 | 55 |
+| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 19,280 | 2026-08-02 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,947 | 2026-08-02 | 34 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,574 | 2026-08-04 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,573 | 2026-08-04 | 35 |
+| [dotnet/AspNetCore.Docs](../repos/dotnet/AspNetCore.Docs.md) | ⭐ 13,153 | 2026-08-06 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,917 | 2026-08-05 | 20 |
+| [LibreHardwareMonitor/LibreHardwareMonitor](../repos/LibreHardwareMonitor/LibreHardwareMonitor.md) | ⭐ 9,752 | 2026-08-09 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 12,344 | 2026-11-04 | 9 |
+| [PCL-Community/PCL-CE](../repos/PCL-Community/PCL-CE.md) | ⭐ 5,354 | 2026-09-14 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,321 | 2026-12-06 | 4 |
+| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,328 | 2026-12-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Scighost/Starward](../repos/Scighost/Starward.md) | ⭐ 4,672 | 2026-12-26 | 1 |
+| [VlcekM/MeitouClient](../repos/VlcekM/MeitouClient.md) | ⭐ 585 | 2026-12-15 | 9 |
 
 
 ---
@@ -58,7 +58,7 @@
 | [RixyPow/netzapret](../repos/RixyPow/netzapret.md) | ⭐ 326 | 2026-12-04 | Сетевой мультитул для обхода блокировок: гибкая настройка связки запрет + впн для каждого домена. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,321 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
+| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,328 | 2026-12-06 | An alternative bootstrapper for Roblox with a bunch of extra features (formerly known as Bloxstrap) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [FroggMaster/CreamInstaller](../repos/FroggMaster/CreamInstaller.md) | ⭐ 2,055 | 2026-12-06 | Automatically finds all installed Steam, Epic and Ubisoft games with their respective DLC-related... |
@@ -94,7 +94,7 @@
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,443 | 2026-08-01 | 22 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,469 | 2026-08-14 | 12 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,794 | 2026-08-03 | 21 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,616 | 2026-08-01 | 38 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,617 | 2026-08-01 | 39 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 34,306 | 2026-08-01 | 45 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | ⭐ 33,633 | 2026-08-02 | 45 |
 | [DevToys-app/DevToys](../repos/DevToys-app/DevToys.md) | ⭐ 32,413 | 2026-08-22 | 8 |
@@ -119,12 +119,12 @@
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | 55 | ⭐ 123,814 | 2026-08-02 | 2026-12-26 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 45 | ⭐ 34,306 | 2026-08-01 | 2026-12-24 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 38 | ⭐ 38,616 | 2026-08-01 | 2026-12-26 |
+| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 39 | ⭐ 38,617 | 2026-08-01 | 2026-12-27 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 36 | ⭐ 8,471 | 2026-08-02 | 2026-12-21 |
-| [dotnet/runtime](../repos/dotnet/runtime.md) | 35 | ⭐ 18,573 | 2026-08-04 | 2026-12-26 |
+| [dotnet/runtime](../repos/dotnet/runtime.md) | 36 | ⭐ 18,574 | 2026-08-04 | 2026-12-27 |
+| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 35 | ⭐ 19,280 | 2026-08-02 | 2026-12-27 |
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 34 | ⭐ 60,947 | 2026-08-02 | 2026-12-26 |
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 34 | ⭐ 18,992 | 2026-08-02 | 2026-12-20 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.777Z*
+*Last updated: 2026-12-27T21:01:18.964Z*

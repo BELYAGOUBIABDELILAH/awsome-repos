@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 389
+- **Total Repositories**: 394
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-18
+- **Last Updated**: 2026-12-27
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | 2026-08-01 | 25 |
+| [WhiskeySockets/Baileys](../repos/WhiskeySockets/Baileys.md) | ⭐ 12,127 | 2026-08-01 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [promptfoo/promptfoo](../repos/promptfoo/promptfoo.md) | ⭐ 28,902 | 2026-08-06 | 4 |
+| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 124,775 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 215,134 | 2026-08-11 | 36 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 114,969 | 2026-08-08 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-code-action](../repos/anthropics/claude-code-action.md) | ⭐ 10,974 | 2026-08-29 | 4 |
+| [garrytan/gbrain](../repos/garrytan/gbrain.md) | ⭐ 34,873 | 2026-08-11 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 26,702 | 2026-09-13 | 17 |
+| [TanStack/query](../repos/TanStack/query.md) | ⭐ 50,897 | 2026-08-22 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FxEmbed/FxEmbed](../repos/FxEmbed/FxEmbed.md) | ⭐ 6,743 | 2026-09-24 | 3 |
+| [seerr-team/seerr](../repos/seerr-team/seerr.md) | ⭐ 13,643 | 2026-08-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [makecindy/cindy](../repos/makecindy/cindy.md) | ⭐ 11,622 | 2026-10-09 | 8 |
+| [anthropics/claude-code-action](../repos/anthropics/claude-code-action.md) | ⭐ 11,180 | 2026-08-29 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 2,407 | 2026-10-12 | 11 |
+| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 27,311 | 2026-09-13 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cheaper-inference/OmniRoute](../repos/cheaper-inference/OmniRoute.md) | ⭐ 96,700 | 2026-11-02 | 6 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 512,620 | 2026-10-06 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meta/astryx](../repos/meta/astryx.md) | ⭐ 37,789 | 2026-11-06 | 11 |
+| [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,621 | 2026-10-15 | 4 |
 
 
 ---
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 503,887 | 2026-10-06 | 13 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 512,620 | 2026-10-06 | 14 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | 2026-08-07 | 22 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | 2026-08-11 | 10 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 215,134 | 2026-08-11 | 36 |
@@ -100,12 +100,12 @@
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | 2026-07-31 | 4 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 129,666 | 2026-08-07 | 29 |
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,970 | 2026-08-08 | 21 |
+| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 124,775 | 2026-08-02 | 14 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 123,592 | 2026-08-17 | 10 |
-| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 122,157 | 2026-08-02 | 13 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 114,969 | 2026-08-08 | 29 |
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | 2026-08-01 | 25 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 109,574 | 2026-08-08 | 28 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
-| [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,335 | 2026-10-15 | 3 |
+| [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,621 | 2026-10-15 | 4 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,613 | 2026-08-04 | 10 |
 | [tailwindlabs/tailwindcss](../repos/tailwindlabs/tailwindcss.md) | ⭐ 98,649 | 2026-08-04 | 6 |
 
@@ -119,7 +119,7 @@
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 42 | ⭐ 80,853 | 2026-08-01 | 2026-12-22 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 36 | ⭐ 215,134 | 2026-08-11 | 2026-12-26 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 29 | ⭐ 129,666 | 2026-08-07 | 2026-12-25 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 28 | ⭐ 109,574 | 2026-08-08 | 2026-12-17 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 29 | ⭐ 114,969 | 2026-08-08 | 2026-12-27 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 27 | ⭐ 160,316 | 2026-08-07 | 2026-12-24 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 26 | ⭐ 67,838 | 2026-08-07 | 2026-12-21 |
@@ -134,6 +134,7 @@
 - [shadcn-ui/ui](../repos/shadcn-ui/ui.md) - Composable, accessible components with thoughtful defaults. Build your own component library with...
 - [excalidraw/excalidraw](../repos/excalidraw/excalidraw.md) - Virtual whiteboard for sketching hand-drawn like diagrams
 - [different-ai/openwork](../repos/different-ai/openwork.md) - The open-source alternative to Claude Cowork (powered by opencode)
+- [WhiskeySockets/Baileys](../repos/WhiskeySockets/Baileys.md) - Socket-based TS&#x2F;JavaScript API for WhatsApp Web
 - [cursor/plugins](../repos/cursor/plugins.md) - Cursor plugin specification and official plugins
 - [TencentCloud/TencentDB-Agent-Memory](../repos/TencentCloud/TencentDB-Agent-Memory.md) - TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, an...
 - [moeru-ai/airi](../repos/moeru-ai/airi.md) - 💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring...
@@ -195,7 +196,7 @@
 - [earendil-works/pi](../repos/earendil-works/pi.md) - AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 - [deepcoldy/botmux](../repos/deepcoldy/botmux.md) - Bridge Feishu&#x2F;Lark to AI coding CLIs — Claude Code, Codex, Antigravity, Grok, Pi, OpenCode… every...
 - [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) - TradingAgents: Towards Agentic Finance Research
-- [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Co...
+- [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) - Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Cod...
 - [remnawave/panel](../repos/remnawave/panel.md) - A powerful proxy management tool, built on top of Xray-core, with a focus on simplicity and ease ...
 - [jordanrendric/claude-video-vision](../repos/jordanrendric/claude-video-vision.md) - Give Claude the ability to watch and understand videos — Claude Code plugin with frame extraction...
 - [github/docs](../repos/github/docs.md) - The open-source repo for docs.github.com
@@ -229,8 +230,7 @@
 - [Jakubantalik/Libraries](../repos/Jakubantalik/Libraries.md) - Collection of effects for React: Border beam, Liquid Gooey
 - [every-app/open-seo](../repos/every-app/open-seo.md) - Open source alternative to Semrush and Ahrefs
 - [documenso/documenso](../repos/documenso/documenso.md) - The Open Source DocuSign Alternative.
-- [vercel-labs/deepsec](../repos/vercel-labs/deepsec.md) - Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.911Z*
+*Last updated: 2026-12-27T21:01:19.107Z*

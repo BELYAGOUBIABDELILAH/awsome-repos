@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 273
+- **Total Repositories**: 275
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-16
 
@@ -16,25 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [libuv/libuv](../repos/libuv/libuv.md) | ⭐ 27,410 | 2026-08-01 | 16 |
+| [libuv/libuv](../repos/libuv/libuv.md) | ⭐ 27,417 | 2026-08-01 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mgba-emu/mgba](../repos/mgba-emu/mgba.md) | ⭐ 7,739 | 2026-08-03 | 2 |
+| [mgba-emu/mgba](../repos/mgba-emu/mgba.md) | ⭐ 7,745 | 2026-08-03 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lz4/lz4](../repos/lz4/lz4.md) | ⭐ 12,998 | 2026-08-05 | 10 |
+| [flipperdevices/flipperzero-firmware](../repos/flipperdevices/flipperzero-firmware.md) | ⭐ 17,271 | 2026-08-03 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/open-gpu-kernel-modules](../repos/NVIDIA/open-gpu-kernel-modules.md) | ⭐ 17,787 | 2026-08-19 | 9 |
+| [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 36,561 | 2026-08-04 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FareedKhan-dev/kimi-k3-in-c](../repos/FareedKhan-dev/kimi-k3-in-c.md) | ⭐ 13,718 | 2026-11-04 | 13 |
+| [radareorg/radare2](../repos/radareorg/radare2.md) | ⭐ 25,737 | 2026-08-05 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 4,021 | 2026-12-04 | 14 |
+| [FRRouting/frr](../repos/FRRouting/frr.md) | ⭐ 4,437 | 2026-08-05 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [drakmor/nanoDNS](../repos/drakmor/nanoDNS.md) | ⭐ 847 | 2026-12-07 | 2 |
+| [opa334/Dopamine](../repos/opa334/Dopamine.md) | ⭐ 7,739 | 2026-08-08 | 16 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 3,410 | 2026-11-19 | 18 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 4,203 | 2026-12-04 | 15 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Cyridd/cmpunlocker](../repos/Cyridd/cmpunlocker.md) | ⭐ 200 | 2026-12-27 | 1 |
 
 
 ---
@@ -49,7 +58,7 @@
 | [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,200 | 2026-12-04 | Open source SDK to build Muse gadgets |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 4,021 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
+| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 4,203 | 2026-12-04 | Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Ke... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [OISF/suricata](../repos/OISF/suricata.md) | ⭐ 6,987 | 2026-12-05 | Suricata is a network Intrusion Detection System, Intrusion Prevention System and Network Securit... |
@@ -90,7 +99,7 @@
 | [php/php-src](../repos/php/php-src.md) | ⭐ 42,020 | 2026-08-01 | 35 |
 | [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,613 | 2026-08-08 | 6 |
 | [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,488 | 2026-08-02 | 13 |
-| [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 36,710 | 2026-08-04 | 11 |
+| [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 36,561 | 2026-08-04 | 12 |
 | [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,235 | 2026-08-03 | 10 |
 | [valinet/ExplorerPatcher](../repos/valinet/ExplorerPatcher.md) | ⭐ 34,527 | 2026-09-06 | 6 |
 | [nginx/nginx](../repos/nginx/nginx.md) | ⭐ 34,343 | 2026-08-02 | 23 |
@@ -224,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.769Z*
+*Last updated: 2026-12-27T21:01:18.957Z*

@@ -1,0 +1,95 @@
+# ROCm&#x2F;MIOpen
+
+> [DEPRECATED] Moved to ROCm&#x2F;rocm-libraries repo
+
+[View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;ROCm&#x2F;MIOpen) 
+
+---
+
+## Quick Facts
+
+| | |
+|---|---|
+| **Language** | Assembly |
+| **License** | Other |
+| **Stars** | ⭐ 1,196 |
+| **Forks** | 🍴 269 |
+| **Trending Days** | 1 |
+| **Peak Rank** | #N&#x2F;A |
+
+| **First Seen** | Dec 27, 2026 |
+| **Last Seen** | Dec 27, 2026 |
+
+
+---
+
+## Best For
+
+
+
+---
+
+## Works Great With
+
+*Ecosystem data coming soon*
+
+---
+
+## Alternatives
+
+*Similar: Check repositories in Assembly or similar-topics*
+
+---
+
+## Trending Timeline
+
+
+### Highlights
+
+- **Peak Rank**: #N&#x2F;A
+- **Trending Days**: 1
+- **Longest Streak**: 1 days
+
+---
+
+## Categories
+
+### Topics
+
+
+### Curated Categories
+`General` 
+
+---
+
+## Developer Card
+
+### Developer Card
+
+| Aspect | Rating | Details |
+|--------|--------|---------|
+| **Difficulty** | Advanced | Requires systems programming knowledge |
+| **Documentation** | Limited | May require reading source code |
+| **Community** | Active | Regular contributions and discussions |
+| **Maturity** | Stable | Established project |
+| **Maintenance** | Slow | Occasional updates |
+| **Learning Curve** | Hard | Requires domain expertise |
+
+#### Use Cases
+- General purpose
+
+#### Works Great With
+
+#### Alternatives
+- Check similar projects in Assembly
+
+#### Metrics
+- **Hidden Gem**: ✓ Yes
+- **Trending Score**: 20&#x2F;100
+- **Historical Rank**: No ranking data
+
+
+---
+
+*Last updated: 2026-12-27T21:01:27.321Z*  
+*Data from 1 trending reports*

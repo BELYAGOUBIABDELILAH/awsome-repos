@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 177
+- **Total Repositories**: 178
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-20
 
@@ -16,22 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FluidInference/FluidAudio](../repos/FluidInference/FluidAudio.md) | ⭐ 3,468 | 2026-08-01 | 12 |
+| [rooootdev/lara](../repos/rooootdev/lara.md) | ⭐ 1,731 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,828 | 2026-08-01 | 7 |
+| [momenbasel/PureMac](../repos/momenbasel/PureMac.md) | ⭐ 8,953 | 2026-08-04 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | ⭐ 9,760 | 2026-08-02 | 26 |
+| [home-assistant/iOS](../repos/home-assistant/iOS.md) | ⭐ 2,464 | 2026-08-04 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [momenbasel/PureMac](../repos/momenbasel/PureMac.md) | ⭐ 8,939 | 2026-08-04 | 17 |
+| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,373 | 2026-08-17 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TheBoredTeam/boring.notch](../repos/TheBoredTeam/boring.notch.md) | ⭐ 11,670 | 2026-08-06 | 12 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 3,275 | 2026-09-13 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wuwangzhang1216/congcong-school](../repos/wuwangzhang1216/congcong-school.md) | ⭐ 1,997 | 2026-12-24 | 3 |
+| [frs0n/GestaltEdit](../repos/frs0n/GestaltEdit.md) | ⭐ 1,570 | 2026-11-11 | 8 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 743 | 2026-12-08 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [fxgl/steamac](../repos/fxgl/steamac.md) | ⭐ 3,834 | 2026-12-27 | 1 |
 
 
 ---
@@ -55,7 +61,7 @@
 | [DataDog/dd-sdk-ios](../repos/DataDog/dd-sdk-ios.md) | ⭐ 291 | 2026-12-05 | Datadog SDK for iOS - Swift and Objective-C. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 580 | 2026-12-08 | Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way y... |
+| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 743 | 2026-12-08 | Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way y... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ARahim3/DigUp](../repos/ARahim3/DigUp.md) | ⭐ 7,023 | 2026-12-09 | Search your computer by what&#39;s in your files: photos, PDFs, documents, recordings, videos and cod... |
@@ -106,8 +112,8 @@
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 38 | ⭐ 15,906 | 2026-08-01 | 2026-12-25 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 32 | ⭐ 29,239 | 2026-08-01 | 2026-12-18 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 30 | ⭐ 3,275 | 2026-09-13 | 2026-12-27 |
 | [apple/container](../repos/apple/container.md) | 29 | ⭐ 52,750 | 2026-08-01 | 2026-12-22 |
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 29 | ⭐ 3,068 | 2026-09-13 | 2026-12-20 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 26 | ⭐ 9,760 | 2026-08-02 | 2026-12-26 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 25 | ⭐ 15,047 | 2026-08-04 | 2026-12-17 |
 | [swiftlang/swift](../repos/swiftlang/swift.md) | 23 | ⭐ 70,732 | 2026-08-05 | 2026-12-20 |
@@ -221,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.906Z*
+*Last updated: 2026-12-27T21:01:19.099Z*

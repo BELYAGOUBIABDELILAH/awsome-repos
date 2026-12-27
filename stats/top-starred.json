@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:01:22.763Z",
+  "generated_at": "2026-12-27T21:01:27.888Z",
   "total_count": 100,
   "repositories": [
     {
@@ -17,10 +17,10 @@
       "full_name": "morluto/rea",
       "owner": "morluto",
       "name": "rea",
-      "stars": 503887,
+      "stars": 512620,
       "language": "TypeScript",
       "first_seen": "2026-10-06",
-      "trending_days": 13
+      "trending_days": 14
     },
     {
       "rank": 3,
@@ -197,10 +197,10 @@
       "full_name": "tensorflow/tensorflow",
       "owner": "tensorflow",
       "name": "tensorflow",
-      "stars": 200286,
+      "stars": 200378,
       "language": "C++",
       "first_seen": "2026-07-30",
-      "trending_days": 37
+      "trending_days": 38
     },
     {
       "rank": 21,
@@ -237,20 +237,20 @@
       "full_name": "flutter/flutter",
       "owner": "flutter",
       "name": "flutter",
-      "stars": 181844,
+      "stars": 181887,
       "language": "Dart",
       "first_seen": "2026-08-01",
-      "trending_days": 64
+      "trending_days": 65
     },
     {
       "rank": 25,
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
       "name": "ui-ux-pro-max-skill",
-      "stars": 172859,
+      "stars": 173776,
       "language": "Python",
       "first_seen": "2026-12-04",
-      "trending_days": 7
+      "trending_days": 8
     },
     {
       "rank": 26,
@@ -524,6 +524,26 @@
     },
     {
       "rank": 53,
+      "full_name": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "stars": 126483,
+      "language": "Python",
+      "first_seen": "2026-08-01",
+      "trending_days": 16
+    },
+    {
+      "rank": 54,
+      "full_name": "paperclipai/paperclip",
+      "owner": "paperclipai",
+      "name": "paperclip",
+      "stars": 124775,
+      "language": "TypeScript",
+      "first_seen": "2026-08-02",
+      "trending_days": 14
+    },
+    {
+      "rank": 55,
       "full_name": "electron/electron",
       "owner": "electron",
       "name": "electron",
@@ -533,7 +553,7 @@
       "trending_days": 11
     },
     {
-      "rank": 54,
+      "rank": 56,
       "full_name": "2dust/v2rayN",
       "owner": "2dust",
       "name": "v2rayN",
@@ -543,7 +563,7 @@
       "trending_days": 55
     },
     {
-      "rank": 55,
+      "rank": 57,
       "full_name": "immich-app/immich",
       "owner": "immich-app",
       "name": "immich",
@@ -553,7 +573,7 @@
       "trending_days": 10
     },
     {
-      "rank": 56,
+      "rank": 58,
       "full_name": "godotengine/godot",
       "owner": "godotengine",
       "name": "godot",
@@ -563,17 +583,7 @@
       "trending_days": 15
     },
     {
-      "rank": 57,
-      "full_name": "paperclipai/paperclip",
-      "owner": "paperclipai",
-      "name": "paperclip",
-      "stars": 122157,
-      "language": "TypeScript",
-      "first_seen": "2026-08-02",
-      "trending_days": 13
-    },
-    {
-      "rank": 58,
+      "rank": 59,
       "full_name": "rust-lang/rust",
       "owner": "rust-lang",
       "name": "rust",
@@ -583,7 +593,7 @@
       "trending_days": 18
     },
     {
-      "rank": 59,
+      "rank": 60,
       "full_name": "browser-use/browser-use",
       "owner": "browser-use",
       "name": "browser-use",
@@ -591,16 +601,6 @@
       "language": "Python",
       "first_seen": "2026-08-20",
       "trending_days": 10
-    },
-    {
-      "rank": 60,
-      "full_name": "Panniantong/Agent-Reach",
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "stars": 118709,
-      "language": "Python",
-      "first_seen": "2026-08-01",
-      "trending_days": 15
     },
     {
       "rank": 61,
@@ -614,6 +614,26 @@
     },
     {
       "rank": 62,
+      "full_name": "openai/whisper",
+      "owner": "openai",
+      "name": "whisper",
+      "stars": 116214,
+      "language": "Python",
+      "first_seen": "2026-07-31",
+      "trending_days": 10
+    },
+    {
+      "rank": 63,
+      "full_name": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "stars": 114969,
+      "language": "TypeScript",
+      "first_seen": "2026-08-08",
+      "trending_days": 29
+    },
+    {
+      "rank": 64,
       "full_name": "d3/d3",
       "owner": "d3",
       "name": "d3",
@@ -623,7 +643,7 @@
       "trending_days": 7
     },
     {
-      "rank": 63,
+      "rank": 65,
       "full_name": "pingdotgg/t3code",
       "owner": "pingdotgg",
       "name": "t3code",
@@ -633,17 +653,7 @@
       "trending_days": 25
     },
     {
-      "rank": 64,
-      "full_name": "openai/whisper",
-      "owner": "openai",
-      "name": "whisper",
-      "stars": 113019,
-      "language": "Python",
-      "first_seen": "2026-07-31",
-      "trending_days": 9
-    },
-    {
-      "rank": 65,
+      "rank": 66,
       "full_name": "papers-we-love/papers-we-love",
       "owner": "papers-we-love",
       "name": "papers-we-love",
@@ -653,7 +663,7 @@
       "trending_days": 2
     },
     {
-      "rank": 66,
+      "rank": 67,
       "full_name": "microsoft/TypeScript",
       "owner": "microsoft",
       "name": "TypeScript",
@@ -663,7 +673,7 @@
       "trending_days": 14
     },
     {
-      "rank": 67,
+      "rank": 68,
       "full_name": "ruvnet/RuView",
       "owner": "ruvnet",
       "name": "RuView",
@@ -673,7 +683,7 @@
       "trending_days": 29
     },
     {
-      "rank": 68,
+      "rank": 69,
       "full_name": "tt-a1i/archify",
       "owner": "tt-a1i",
       "name": "archify",
@@ -683,7 +693,7 @@
       "trending_days": 28
     },
     {
-      "rank": 69,
+      "rank": 70,
       "full_name": "sherlock-project/sherlock",
       "owner": "sherlock-project",
       "name": "sherlock",
@@ -691,16 +701,6 @@
       "language": "Python",
       "first_seen": "2026-08-02",
       "trending_days": 10
-    },
-    {
-      "rank": 70,
-      "full_name": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "stars": 109574,
-      "language": "TypeScript",
-      "first_seen": "2026-08-08",
-      "trending_days": 28
     },
     {
       "rank": 71,
@@ -727,13 +727,23 @@
       "full_name": "localsend/localsend",
       "owner": "localsend",
       "name": "localsend",
-      "stars": 106512,
+      "stars": 106704,
       "language": "Dart",
       "first_seen": "2026-08-02",
-      "trending_days": 74
+      "trending_days": 75
     },
     {
       "rank": 74,
+      "full_name": "fastapi/fastapi",
+      "owner": "fastapi",
+      "name": "fastapi",
+      "stars": 105800,
+      "language": "Python",
+      "first_seen": "2026-10-19",
+      "trending_days": 4
+    },
+    {
+      "rank": 75,
       "full_name": "microsoft/terminal",
       "owner": "microsoft",
       "name": "terminal",
@@ -743,7 +753,7 @@
       "trending_days": 8
     },
     {
-      "rank": 75,
+      "rank": 76,
       "full_name": "pytorch/pytorch",
       "owner": "pytorch",
       "name": "pytorch",
@@ -751,16 +761,6 @@
       "language": "Python",
       "first_seen": "2026-07-30",
       "trending_days": 6
-    },
-    {
-      "rank": 76,
-      "full_name": "fastapi/fastapi",
-      "owner": "fastapi",
-      "name": "fastapi",
-      "stars": 104666,
-      "language": "Python",
-      "first_seen": "2026-10-19",
-      "trending_days": 3
     },
     {
       "rank": 77,
@@ -787,10 +787,10 @@
       "full_name": "microsoft/playwright",
       "owner": "microsoft",
       "name": "playwright",
-      "stars": 103335,
+      "stars": 103621,
       "language": "TypeScript",
       "first_seen": "2026-10-15",
-      "trending_days": 3
+      "trending_days": 4
     },
     {
       "rank": 80,
@@ -874,23 +874,23 @@
     },
     {
       "rank": 88,
-      "full_name": "nvm-sh/nvm",
-      "owner": "nvm-sh",
-      "name": "nvm",
-      "stars": 96746,
-      "language": "Shell",
-      "first_seen": "2026-08-01",
-      "trending_days": 89
-    },
-    {
-      "rank": 89,
       "full_name": "cheaper-inference/OmniRoute",
       "owner": "cheaper-inference",
       "name": "OmniRoute",
-      "stars": 96700,
+      "stars": 96993,
       "language": "TypeScript",
       "first_seen": "2026-11-02",
-      "trending_days": 6
+      "trending_days": 7
+    },
+    {
+      "rank": 89,
+      "full_name": "nvm-sh/nvm",
+      "owner": "nvm-sh",
+      "name": "nvm",
+      "stars": 96795,
+      "language": "Shell",
+      "first_seen": "2026-08-01",
+      "trending_days": 90
     },
     {
       "rank": 90,

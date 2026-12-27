@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 278
+- **Total Repositories**: 279
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,19 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | ⭐ 13,154 | 2026-08-26 | 22 |
+| [influxdata/influxdb](../repos/influxdata/influxdb.md) | ⭐ 31,918 | 2026-08-26 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alphaXiv/OpenResearch](../repos/alphaXiv/OpenResearch.md) | ⭐ 9,310 | 2026-09-10 | 6 |
+| [huggingface/funes](../repos/huggingface/funes.md) | ⭐ 1,659 | 2026-09-07 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EasyTier/EasyTier](../repos/EasyTier/EasyTier.md) | ⭐ 15,991 | 2026-10-01 | 3 |
+| [thisnick/agent-wechat](../repos/thisnick/agent-wechat.md) | ⭐ 2,378 | 2026-12-25 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jazzenchen/agent-hud-open](../repos/jazzenchen/agent-hud-open.md) | ⭐ 2,030 | 2026-12-24 | 3 |
+| [storytold/lightcraft](../repos/storytold/lightcraft.md) | ⭐ 17,337 | 2026-12-26 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [storytold/lightcraft](../repos/storytold/lightcraft.md) | ⭐ 17,277 | 2026-12-26 | 1 |
+| [DerpcatMusic/KONTRA](../repos/DerpcatMusic/KONTRA.md) | ⭐ 250 | 2026-12-27 | 1 |
 
 
 ---
@@ -218,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.894Z*
+*Last updated: 2026-12-27T21:01:19.081Z*

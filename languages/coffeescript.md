@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 7
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-26
+- **Last Updated**: 2026-12-27
 
 ---
 
@@ -16,13 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,596 | 2026-08-01 | 53 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,018 | 2026-08-01 | 34 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | ⭐ 16,596 | 2026-08-09 | 24 |
+| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,596 | 2026-08-01 | 54 |
 
 
 ---
@@ -38,7 +32,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,596 | 2026-08-01 | 53 |
+| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,596 | 2026-08-01 | 54 |
 | [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,018 | 2026-08-01 | 34 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | ⭐ 16,596 | 2026-08-09 | 24 |
 | [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,107 | 2026-08-01 | 62 |
@@ -53,7 +47,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | 62 | ⭐ 16,107 | 2026-08-01 | 2026-12-21 |
-| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | 53 | ⭐ 22,596 | 2026-08-01 | 2026-12-26 |
+| [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | 54 | ⭐ 22,596 | 2026-08-01 | 2026-12-27 |
 | [mojs/mojs](../repos/mojs/mojs.md) | 34 | ⭐ 19,018 | 2026-08-01 | 2026-12-26 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | 24 | ⭐ 16,596 | 2026-08-09 | 2026-12-26 |
 | [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | 17 | ⭐ 1,170 | 2026-08-06 | 2026-12-09 |
@@ -74,4 +68,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.797Z*
+*Last updated: 2026-12-27T21:01:18.984Z*

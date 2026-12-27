@@ -1,6 +1,6 @@
 # heygen-com&#x2F;hyperframes
 
-> Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+> Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;heygen-com&#x2F;hyperframes) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 109,574 |
-| **Forks** | 🍴 10,203 |
-| **Trending Days** | 28 |
+| **Stars** | ⭐ 114,969 |
+| **Forks** | 🍴 11,016 |
+| **Trending Days** | 29 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 8, 2026 |
-| **Last Seen** | Dec 17, 2026 |
+| **Last Seen** | Dec 27, 2026 |
 
 
 ---
@@ -54,7 +54,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 28
+- **Trending Days**: 29
 - **Longest Streak**: 5 days
 
 ---
@@ -77,9 +77,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 109,574+ stars, strong contributor base |
+| **Community** | Very Active | 114,969+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -98,5 +98,5 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:18.135Z*  
-*Data from 28 trending reports*
+*Last updated: 2026-12-27T21:01:23.390Z*  
+*Data from 29 trending reports*

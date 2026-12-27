@@ -7,7 +7,7 @@
 ## October 2026
 
 **Period**: 2026-10-01 to 2026-10-28  
-**Gems Found**: 255
+**Gems Found**: 249
 
 ---
 
@@ -99,7 +99,7 @@
 |---|---|
 | ⭐ **Stars** | 5,640 |
 | 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 85/100 |
+| 🏆 **Gem Score** | 84/100 |
 | 📈 **Trending Days** | 9 |
 | 📅 **First Seen** | Aug 11, 2026 |
 
@@ -291,27 +291,7 @@
 
 ---
 
-### 15. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
-
-**给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 863 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 81/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Oct 12, 2026 |
-
-**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wuwangzhang1216&#x2F;ChinaTextbookStudyFree)
-
----
-
-### 16. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
+### 15. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
 
 **Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT**
 
@@ -331,7 +311,7 @@
 
 ---
 
-### 17. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
+### 16. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
 
 **LLM Inference Engine for Metal, CUDA and Vulkan.**
 
@@ -348,6 +328,26 @@
 **Best for**: 
 
 [View Passport](../../repos/ashhart/TensorFold.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ashhart&#x2F;TensorFold)
+
+---
+
+### 17. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
+
+**给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 863 |
+| 💻 **Language** | TypeScript |
+| 🏆 **Gem Score** | 80/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Oct 12, 2026 |
+
+**Why it's a gem**: High growth velocity (+91 stars&#x2F;day) • Trending 7 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wuwangzhang1216&#x2F;ChinaTextbookStudyFree)
 
 ---
 
@@ -371,43 +371,43 @@
 
 ---
 
-### 19. [p1neappleXpress&#x2F;OpenFlux](../../repos/p1neappleXpress/OpenFlux.md)
+### 19. [mohammadrezwankhan&#x2F;matlab-simulink-energy-lab](../../repos/mohammadrezwankhan/matlab-simulink-energy-lab.md)
 
-**Network stack research tool. TCP tunnel with pluggable transports.**
+**Run reduced-order battery, thermal, converter and BESS control models with transparent equations and repeatable testing.**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,177 |
-| 💻 **Language** | Go |
+| ⭐ **Stars** | 484 |
+| 💻 **Language** | MATLAB |
 | 🏆 **Gem Score** | 79/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Sep 12, 2026 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Oct 18, 2026 |
 
-**Why it's a gem**: High growth velocity (+199 stars&#x2F;day) • Trending 5 times • Underrated project
+**Why it's a gem**: Trending 7 times • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/p1neappleXpress/OpenFlux.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;p1neappleXpress&#x2F;OpenFlux)
+[View Passport](../../repos/mohammadrezwankhan/matlab-simulink-energy-lab.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;mohammadrezwankhan&#x2F;matlab-simulink-energy-lab)
 
 ---
 
-### 20. [tgeorgiadis&#x2F;quiver-launcher](../../repos/tgeorgiadis/quiver-launcher.md)
+### 20. [Asymptote-Labs&#x2F;agent-beacon](../../repos/Asymptote-Labs/agent-beacon.md)
 
-**A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.**
+**The cross-harness, self-improving memory layer for AI agents. Join our community: https:&#x2F;&#x2F;discord.com&#x2F;invite&#x2F;zdNChS2fBu**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 3,517 |
-| 💻 **Language** | C# |
+| ⭐ **Stars** | 2,698 |
+| 💻 **Language** | Go |
 | 🏆 **Gem Score** | 79/100 |
-| 📈 **Trending Days** | 13 |
-| 📅 **First Seen** | Sep 24, 2026 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Oct 21, 2026 |
 
-**Why it's a gem**: High growth velocity (+131 stars&#x2F;day) • Trending 13 times • Underrated project
+**Why it's a gem**: High growth velocity (+266 stars&#x2F;day) • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/tgeorgiadis/quiver-launcher.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;tgeorgiadis&#x2F;quiver-launcher)
+[View Passport](../../repos/Asymptote-Labs/agent-beacon.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;Asymptote-Labs&#x2F;agent-beacon)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-26T21:01:22.503Z*  
+*Generated: 2026-12-27T21:01:27.631Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

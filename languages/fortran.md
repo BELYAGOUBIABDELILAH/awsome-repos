@@ -16,16 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 934 | 2026-08-01 | 74 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 455 | 2026-08-01 | 111 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 411 | 2026-08-03 | 50 |
+| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 411 | 2026-08-03 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Dhondtguido/CalculiX](../repos/Dhondtguido/CalculiX.md) | ⭐ 293 | 2026-10-13 | 11 |
+| [ESCOMP/CTSM](../repos/ESCOMP/CTSM.md) | ⭐ 362 | 2026-08-09 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MITgcm/MITgcm](../repos/MITgcm/MITgcm.md) | ⭐ 416 | 2026-12-26 | 1 |
+| [Dhondtguido/CalculiX](../repos/Dhondtguido/CalculiX.md) | ⭐ 297 | 2026-10-13 | 12 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [geoschem/geos-chem](../repos/geoschem/geos-chem.md) | ⭐ 244 | 2026-11-06 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,096 | 2026-12-11 | 4 |
 
 
 ---
@@ -37,7 +43,7 @@
 | [fortran-lang/fplotlib](../repos/fortran-lang/fplotlib.md) | ⭐ 44 | 2026-12-05 | Fortran plotting library |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,093 | 2026-12-11 | Fortran Package Manager (fpm) |
+| [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,096 | 2026-12-11 | Fortran Package Manager (fpm) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [MITgcm/MITgcm](../repos/MITgcm/MITgcm.md) | ⭐ 416 | 2026-12-26 | M.I.T General Circulation Model master code and documentation repository |
@@ -54,20 +60,20 @@
 | [ElmerCSC/elmerfem](../repos/ElmerCSC/elmerfem.md) | ⭐ 1,838 | 2026-08-04 | 73 |
 | [fortran-lang/stdlib](../repos/fortran-lang/stdlib.md) | ⭐ 1,349 | 2026-09-08 | 1 |
 | [cp2k/cp2k](../repos/cp2k/cp2k.md) | ⭐ 1,265 | 2026-08-01 | 94 |
-| [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,093 | 2026-12-11 | 3 |
+| [fortran-lang/fpm](../repos/fortran-lang/fpm.md) | ⭐ 1,096 | 2026-12-11 | 4 |
 | [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | ⭐ 1,007 | 2026-08-01 | 81 |
 | [firemodels/fds](../repos/firemodels/fds.md) | ⭐ 934 | 2026-08-01 | 74 |
 | [grimme-lab/xtb](../repos/grimme-lab/xtb.md) | ⭐ 902 | 2026-09-20 | 31 |
 | [OpenRadioss/OpenRadioss](../repos/OpenRadioss/OpenRadioss.md) | ⭐ 874 | 2026-09-04 | 6 |
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 455 | 2026-08-01 | 110 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | ⭐ 455 | 2026-08-01 | 111 |
 | [MFlowCode/MFC](../repos/MFlowCode/MFC.md) | ⭐ 434 | 2026-08-19 | 10 |
 | [MITgcm/MITgcm](../repos/MITgcm/MITgcm.md) | ⭐ 416 | 2026-12-26 | 1 |
-| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 411 | 2026-08-03 | 50 |
+| [JuliaPackaging/Yggdrasil](../repos/JuliaPackaging/Yggdrasil.md) | ⭐ 411 | 2026-08-03 | 51 |
 | [MODFLOW-ORG/modflow6](../repos/MODFLOW-ORG/modflow6.md) | ⭐ 366 | 2026-08-20 | 3 |
-| [ESCOMP/CTSM](../repos/ESCOMP/CTSM.md) | ⭐ 362 | 2026-08-09 | 12 |
+| [ESCOMP/CTSM](../repos/ESCOMP/CTSM.md) | ⭐ 362 | 2026-08-09 | 13 |
 | [NOAA-EMC/WW3](../repos/NOAA-EMC/WW3.md) | ⭐ 361 | 2026-11-14 | 1 |
 | [MPAS-Dev/MPAS-Model](../repos/MPAS-Dev/MPAS-Model.md) | ⭐ 311 | 2026-08-07 | 1 |
-| [Dhondtguido/CalculiX](../repos/Dhondtguido/CalculiX.md) | ⭐ 293 | 2026-10-13 | 11 |
+| [Dhondtguido/CalculiX](../repos/Dhondtguido/CalculiX.md) | ⭐ 297 | 2026-10-13 | 12 |
 | [ROCm/aomp](../repos/ROCm/aomp.md) | ⭐ 246 | 2026-09-20 | 1 |
 
 ---
@@ -76,7 +82,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 110 | ⭐ 455 | 2026-08-01 | 2026-12-25 |
+| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 111 | ⭐ 455 | 2026-08-01 | 2026-12-27 |
 | [cp2k/cp2k](../repos/cp2k/cp2k.md) | 94 | ⭐ 1,265 | 2026-08-01 | 2026-12-24 |
 | [wrf-model/WRF](../repos/wrf-model/WRF.md) | 89 | ⭐ 1,838 | 2026-08-04 | 2026-12-25 |
 | [OpenFAST/openfast](../repos/OpenFAST/openfast.md) | 81 | ⭐ 1,007 | 2026-08-01 | 2026-12-25 |
@@ -130,4 +136,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.817Z*
+*Last updated: 2026-12-27T21:01:19.006Z*

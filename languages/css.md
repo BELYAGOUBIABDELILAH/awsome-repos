@@ -16,16 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [GregTech-Odyssey/GregTech-Odyssey](../repos/GregTech-Odyssey/GregTech-Odyssey.md) | ⭐ 511 | 2026-08-07 | 10 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,519 | 2026-08-01 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [froala/wysiwyg-editor](../repos/froala/wysiwyg-editor.md) | ⭐ 5,395 | 2026-08-09 | 6 |
+| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,902 | 2026-08-04 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/google-api-javascript-client](../repos/google/google-api-javascript-client.md) | ⭐ 3,534 | 2026-08-10 | 9 |
+| [jerrykuku/luci-theme-argon](../repos/jerrykuku/luci-theme-argon.md) | ⭐ 5,753 | 2026-10-17 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ATSDopi/TheStudentRepo](../repos/ATSDopi/TheStudentRepo.md) | ⭐ 22 | 2026-12-26 | 1 |
+| [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) | ⭐ 2,084 | 2026-12-07 | 2 |
 
 
 ---
@@ -34,7 +34,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) | ⭐ 2,085 | 2026-12-07 |  |
+| [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) | ⭐ 2,084 | 2026-12-07 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Adapta-Projects/Adapta-Colorpack](../repos/Adapta-Projects/Adapta-Colorpack.md) | ⭐ 43 | 2026-12-08 | Modified version of Adapta Theme created by Adapta Project |
@@ -68,7 +68,7 @@
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 12,688 | 2026-08-10 | 51 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
-| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,894 | 2026-08-04 | 12 |
+| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,902 | 2026-08-04 | 13 |
 | [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,859 | 2026-08-06 | 33 |
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
 | [jdan/98.css](../repos/jdan/98.css.md) | ⭐ 11,557 | 2026-08-09 | 3 |
@@ -85,7 +85,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 75 | ⭐ 1,517 | 2026-08-01 | 2026-12-24 |
+| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 76 | ⭐ 1,519 | 2026-08-01 | 2026-12-27 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 69 | ⭐ 72,506 | 2026-08-02 | 2026-12-24 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 51 | ⭐ 83,161 | 2026-08-06 | 2026-12-22 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 51 | ⭐ 12,688 | 2026-08-10 | 2026-12-13 |
@@ -189,4 +189,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.784Z*
+*Last updated: 2026-12-27T21:01:18.971Z*

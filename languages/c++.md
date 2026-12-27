@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 344
+- **Total Repositories**: 345
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-25
+- **Last Updated**: 2026-12-27
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,649 | 2026-08-01 | 10 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,378 | 2026-07-30 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,126 | 2026-08-02 | 11 |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,731 | 2026-08-01 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 35,121 | 2026-08-03 | 21 |
+| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,175 | 2026-08-02 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wled/WLED](../repos/wled/WLED.md) | ⭐ 19,338 | 2026-08-03 | 4 |
+| [wled/WLED](../repos/wled/WLED.md) | ⭐ 19,354 | 2026-08-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenRCT2/OpenRCT2](../repos/OpenRCT2/OpenRCT2.md) | ⭐ 16,728 | 2026-08-03 | 6 |
+| [OpenRCT2/OpenRCT2](../repos/OpenRCT2/OpenRCT2.md) | ⭐ 16,733 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/or-tools](../repos/google/or-tools.md) | ⭐ 15,208 | 2026-08-05 | 8 |
+| [wazuh/wazuh](../repos/wazuh/wazuh.md) | ⭐ 18,472 | 2026-08-04 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [k2-fsa/sherpa-onnx](../repos/k2-fsa/sherpa-onnx.md) | ⭐ 16,911 | 2026-08-07 | 19 |
+| [google/or-tools](../repos/google/or-tools.md) | ⭐ 15,885 | 2026-08-05 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [throneproj/Throne](../repos/throneproj/Throne.md) | ⭐ 9,323 | 2026-08-08 | 8 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 43,045 | 2026-08-09 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tdlib/td](../repos/tdlib/td.md) | ⭐ 9,421 | 2026-08-10 | 3 |
+| [NVIDIA/cccl](../repos/NVIDIA/cccl.md) | ⭐ 2,621 | 2026-08-14 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,060 | 2026-10-06 | 34 |
+| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,522 | 2026-08-19 | 18 |
 
 
 ---
@@ -55,7 +55,7 @@
 | [Jetsku/KytyPS5](../repos/Jetsku/KytyPS5.md) | ⭐ 657 | 2026-11-30 | Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history a... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [yuan278501381/Tools3000](../repos/yuan278501381/Tools3000.md) | ⭐ 2,448 | 2026-12-05 | Pure-native C++20&#x2F;Rust all-in-one Windows suite (GPUI&#x2F;Slint, 0 Electron&#x2F;WebView2): instant NTFS &amp;... |
+| [yuan278501381/Tools3000](../repos/yuan278501381/Tools3000.md) | ⭐ 2,515 | 2026-12-05 | Pure-native C++20&#x2F;Rust all-in-one Windows suite (GPUI&#x2F;Slint, 0 Electron&#x2F;WebView2): instant NTFS &amp;... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [phforner0/Xendroid-Plus](../repos/phforner0/Xendroid-Plus.md) | ⭐ 349 | 2026-12-08 | Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It exp... |
@@ -88,7 +88,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,286 | 2026-07-30 | 37 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,378 | 2026-07-30 | 38 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 140,259 | 2026-08-01 | 45 |
 | [react/react-native](../repos/react/react-native.md) | ⭐ 127,170 | 2026-08-04 | 9 |
 | [electron/electron](../repos/electron/electron.md) | ⭐ 124,640 | 2026-08-01 | 11 |
@@ -98,16 +98,16 @@
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,044 | 2026-08-12 | 9 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,060 | 2026-10-06 | 34 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,076 | 2026-10-06 | 35 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,507 | 2026-08-02 | 12 |
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 45,209 | 2026-11-15 | 4 |
-| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,029 | 2026-08-19 | 17 |
+| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,522 | 2026-08-19 | 18 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
-| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,126 | 2026-08-02 | 11 |
+| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,175 | 2026-08-02 | 12 |
 
 ---
 
@@ -119,11 +119,11 @@
 | [vortexgpgpu/vortex](../repos/vortexgpgpu/vortex.md) | 54 | ⭐ 2,472 | 2026-08-04 | 2026-12-07 |
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 45 | ⭐ 140,259 | 2026-08-01 | 2026-12-22 |
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 37 | ⭐ 200,286 | 2026-07-30 | 2026-12-25 |
+| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 38 | ⭐ 200,378 | 2026-07-30 | 2026-12-27 |
 | [google/googletest](../repos/google/googletest.md) | 36 | ⭐ 39,916 | 2026-08-04 | 2026-12-22 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 34 | ⭐ 64,060 | 2026-10-06 | 2026-12-26 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 35 | ⭐ 64,076 | 2026-10-06 | 2026-12-27 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | 31 | ⭐ 42,696 | 2026-08-09 | 2026-12-05 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | 32 | ⭐ 43,045 | 2026-08-09 | 2026-12-27 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 29 | ⭐ 72,259 | 2026-08-01 | 2026-12-22 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.781Z*
+*Last updated: 2026-12-27T21:01:18.968Z*

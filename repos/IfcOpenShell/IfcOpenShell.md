@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | LGPL-3.0 |
-| **Stars** | ⭐ 2,967 |
-| **Forks** | 🍴 1,018 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 3,141 |
+| **Forks** | 🍴 1,072 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 28, 2026 |
-| **Last Seen** | Nov 17, 2026 |
+| **Last Seen** | Dec 27, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 2,967+ stars, strong contributor base |
+| **Community** | Very Active | 3,141+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-26T21:01:19.456Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-27T21:01:24.676Z*  
+*Data from 4 trending reports*

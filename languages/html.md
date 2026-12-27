@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 139
+- **Total Repositories**: 141
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,22 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 24,660 | 2026-08-01 | 15 |
+| [deanpeters/Product-Manager-Skills](../repos/deanpeters/Product-Manager-Skills.md) | ⭐ 8,483 | 2026-08-01 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kubernetes/website](../repos/kubernetes/website.md) | ⭐ 5,464 | 2026-08-03 | 7 |
+| [iptv-org/epg](../repos/iptv-org/epg.md) | ⭐ 3,635 | 2026-08-02 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 16,033 | 2026-08-05 | 16 |
+| [kubernetes/website](../repos/kubernetes/website.md) | ⭐ 5,466 | 2026-08-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sjj1024/PakePlus](../repos/Sjj1024/PakePlus.md) | ⭐ 16,785 | 2026-08-07 | 14 |
+| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | ⭐ 6,373 | 2026-08-05 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [faroukbmiled/RyukGram](../repos/faroukbmiled/RyukGram.md) | ⭐ 1,082 | 2026-10-25 | 9 |
+| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 16,041 | 2026-08-05 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alshedivat/al-folio](../repos/alshedivat/al-folio.md) | ⭐ 16,447 | 2026-11-04 | 4 |
+| [Sjj1024/PakePlus](../repos/Sjj1024/PakePlus.md) | ⭐ 16,792 | 2026-08-07 | 15 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,114 | 2026-08-12 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,072 | 2026-12-06 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [jenkins-infra/jenkins.io](../repos/jenkins-infra/jenkins.io.md) | ⭐ 437 | 2026-12-27 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [9929y/genai-mesh-gradient](../repos/9929y/genai-mesh-gradient.md) | ⭐ 217 | 2026-12-27 | 1 |
 
 
 ---
@@ -46,7 +58,7 @@
 | [Ale7208/Geometry-Dash-Webport](../repos/Ale7208/Geometry-Dash-Webport.md) | ⭐ 55 | 2026-12-04 | Geometry Dash Webport. Play directly in your browser without installing the original game. Offlin... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,067 | 2026-12-06 | FOSSology is an open source license compliance software system and toolkit.  As a toolkit you can... |
+| [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,072 | 2026-12-06 | FOSSology is an open source license compliance software system and toolkit.  As a toolkit you can... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [chen-006/meow-ai-arena](../repos/chen-006/meow-ai-arena.md) | ⭐ 882 | 2026-12-07 | AI 算法对抗大赛 |
@@ -87,7 +99,7 @@
 | [google/styleguide](../repos/google/styleguide.md) | ⭐ 39,722 | 2026-08-07 | 7 |
 | [fengdu78/Coursera-ML-AndrewNg-Notes](../repos/fengdu78/Coursera-ML-AndrewNg-Notes.md) | ⭐ 37,699 | 2026-09-06 | 1 |
 | [geekan/HowToLiveLonger](../repos/geekan/HowToLiveLonger.md) | ⭐ 36,035 | 2026-11-07 | 1 |
-| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,067 | 2026-08-12 | 4 |
+| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,114 | 2026-08-12 | 5 |
 | [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | ⭐ 30,881 | 2026-08-04 | 20 |
 | [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,569 | 2026-08-19 | 16 |
 | [alchaincyf/huashu-design](../repos/alchaincyf/huashu-design.md) | ⭐ 27,955 | 2026-10-09 | 7 |
@@ -109,8 +121,8 @@
 | [MengTo/Skills](../repos/MengTo/Skills.md) | 26 | ⭐ 13,862 | 2026-08-19 | 2026-12-24 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
+| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 23 | ⭐ 6,373 | 2026-08-05 | 2026-12-27 |
 | [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 22 | ⭐ 10,466 | 2026-08-01 | 2026-12-25 |
-| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 22 | ⭐ 6,341 | 2026-08-05 | 2026-12-11 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
 | [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | 21 | ⭐ 7,949 | 2026-08-11 | 2026-12-24 |
 
@@ -221,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.828Z*
+*Last updated: 2026-12-27T21:01:19.017Z*

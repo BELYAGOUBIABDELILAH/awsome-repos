@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 420
+- **Total Repositories**: 424
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frappe/lms](../repos/frappe/lms.md) | ⭐ 3,554 | 2026-08-06 | 14 |
+| [openai/whisper](../repos/openai/whisper.md) | ⭐ 116,214 | 2026-07-31 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opendatalab/MinerU](../repos/opendatalab/MinerU.md) | ⭐ 86,201 | 2026-09-19 | 2 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 126,483 | 2026-08-01 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 19,452 | 2026-11-04 | 5 |
+| [goldmansachs/gs-quant](../repos/goldmansachs/gs-quant.md) | ⭐ 15,184 | 2026-08-28 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mlflow/mlflow](../repos/mlflow/mlflow.md) | ⭐ 30,521 | 2026-11-06 | 3 |
+| [opendatalab/MinerU](../repos/opendatalab/MinerU.md) | ⭐ 87,059 | 2026-09-19 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 7,955 | 2026-11-14 | 3 |
+| [fastapi/fastapi](../repos/fastapi/fastapi.md) | ⭐ 105,800 | 2026-10-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PrefectHQ/fastmcp](../repos/PrefectHQ/fastmcp.md) | ⭐ 29,131 | 2026-11-15 | 2 |
+| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 20,889 | 2026-11-04 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 172,859 | 2026-12-04 | 7 |
+| [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 8,849 | 2026-11-14 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/graphrag](../repos/microsoft/graphrag.md) | ⭐ 37,491 | 2026-12-07 | 2 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 173,776 | 2026-12-04 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jakeschincariol/youtube-agent-skill](../repos/Jakeschincariol/youtube-agent-skill.md) | ⭐ 11,791 | 2026-12-14 | 2 |
+| [microsoft/graphrag](../repos/microsoft/graphrag.md) | ⭐ 37,532 | 2026-12-07 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kalil0321/reverse-api-engineer](../repos/kalil0321/reverse-api-engineer.md) | ⭐ 12,719 | 2026-12-20 | 6 |
+| [kalil0321/reverse-api-engineer](../repos/kalil0321/reverse-api-engineer.md) | ⭐ 13,819 | 2026-12-20 | 7 |
 
 
 ---
@@ -52,7 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 172,859 | 2026-12-04 | An AI skill that provides design intelligence for building professional UI&#x2F;UX across multiple pla... |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 173,776 | 2026-12-04 | An AI skill that provides design intelligence for building professional UI&#x2F;UX across multiple pla... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [1c7/chinese-independent-developer](../repos/1c7/chinese-independent-developer.md) | ⭐ 62,503 | 2026-12-04 | 👩🏿‍💻👨🏾‍💻👩🏼‍💻👨🏽‍💻👩🏻‍💻中国独立开发者项目列表 -- 分享大家都在做什么 |
@@ -98,7 +98,7 @@
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 211,674 | 2026-08-11 | 14 |
 | [microsoft/markitdown](../repos/microsoft/markitdown.md) | ⭐ 202,104 | 2026-09-07 | 19 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | 2026-08-06 | 9 |
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 172,859 | 2026-12-04 | 7 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 173,776 | 2026-12-04 | 8 |
 | [huggingface/transformers](../repos/huggingface/transformers.md) | ⭐ 169,239 | 2026-07-31 | 12 |
 | [langgenius/dify](../repos/langgenius/dify.md) | ⭐ 163,291 | 2026-09-01 | 5 |
 | [Graphify-Labs/graphify](../repos/Graphify-Labs/graphify.md) | ⭐ 159,487 | 2026-08-03 | 13 |
@@ -107,7 +107,7 @@
 | [Comfy-Org/ComfyUI](../repos/Comfy-Org/ComfyUI.md) | ⭐ 141,991 | 2026-08-05 | 13 |
 | [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | ⭐ 139,731 | 2026-08-01 | 19 |
 | [krahets/hello-algo](../repos/krahets/hello-algo.md) | ⭐ 132,217 | 2026-08-04 | 17 |
-| [browser-use/browser-use](../repos/browser-use/browser-use.md) | ⭐ 120,731 | 2026-08-20 | 10 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 126,483 | 2026-08-01 | 16 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.883Z*
+*Last updated: 2026-12-27T21:01:19.070Z*

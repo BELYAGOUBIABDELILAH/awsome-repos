@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 222
+- **Total Repositories**: 223
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,19 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Anil-matcha/Open-Generative-AI](../repos/Anil-matcha/Open-Generative-AI.md) | ⭐ 40,295 | 2026-08-08 | 21 |
+| [expressjs/express](../repos/expressjs/express.md) | ⭐ 69,933 | 2026-08-04 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xmanrui/dsh-im](../repos/xmanrui/dsh-im.md) | ⭐ 4,221 | 2026-10-21 | 3 |
+| [WorldFlowAI/everything-claude-code](../repos/WorldFlowAI/everything-claude-code.md) | ⭐ 7,946 | 2026-08-07 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aliyun/ai-agent-handbook](../repos/aliyun/ai-agent-handbook.md) | ⭐ 4,532 | 2026-11-17 | 2 |
+| [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,544 | 2026-08-11 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-gemini/demolab](../repos/google-gemini/demolab.md) | ⭐ 10,718 | 2026-12-24 | 3 |
+| [playcanvas/engine](../repos/playcanvas/engine.md) | ⭐ 17,626 | 2026-09-14 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RxinnotRstar/Rxinns-video-museum](../repos/RxinnotRstar/Rxinns-video-museum.md) | ⭐ 6,285 | 2026-12-24 | 3 |
+| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,652 | 2026-12-11 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [google-gemini/demolab](../repos/google-gemini/demolab.md) | ⭐ 11,232 | 2026-12-24 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [HeyPuter/everything](../repos/HeyPuter/everything.md) | ⭐ 14,149 | 2026-12-27 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [wangrongding/wechat-bot](../repos/wangrongding/wechat-bot.md) | ⭐ 11,758 | 2026-12-27 | 1 |
 
 
 ---
@@ -49,7 +58,7 @@
 | [rorygallagher2024/glasshouse](../repos/rorygallagher2024/glasshouse.md) | ⭐ 2,608 | 2026-12-10 | For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad &amp; telemetry blocker... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,279 | 2026-12-11 | 🚀 Awesome list of open source applications for macOS. https:&#x2F;&#x2F;serhii-londar.github.io&#x2F;open-sourc... |
+| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,652 | 2026-12-11 | 🚀 Awesome list of open source applications for macOS. https:&#x2F;&#x2F;serhii-londar.github.io&#x2F;open-sourc... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 883 | 2026-12-12 | Unofficial community study wiki for Stanford&#39;s CS 329Z: lecture guides, field notes, and study pa... |
@@ -86,12 +95,12 @@
 | [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 87,609 | 2026-08-28 | 23 |
 | [FortAwesome/Font-Awesome](../repos/FortAwesome/Font-Awesome.md) | ⭐ 77,000 | 2026-08-09 | 2 |
 | [byoungd/up](../repos/byoungd/up.md) | ⭐ 70,623 | 2026-08-01 | 22 |
-| [expressjs/express](../repos/expressjs/express.md) | ⭐ 69,707 | 2026-08-04 | 6 |
+| [expressjs/express](../repos/expressjs/express.md) | ⭐ 69,933 | 2026-08-04 | 7 |
 | [bilawalsidhu/gods-eye-view](../repos/bilawalsidhu/gods-eye-view.md) | ⭐ 68,942 | 2026-08-27 | 18 |
 | [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,911 | 2026-12-08 | 2 |
 | [webpack/webpack](../repos/webpack/webpack.md) | ⭐ 65,980 | 2026-08-04 | 4 |
 | [jgraph/drawio-desktop](../repos/jgraph/drawio-desktop.md) | ⭐ 63,817 | 2026-11-04 | 1 |
-| [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,362 | 2026-08-11 | 6 |
+| [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,544 | 2026-08-11 | 7 |
 | [jquery/jquery](../repos/jquery/jquery.md) | ⭐ 60,157 | 2026-10-14 | 16 |
 
 ---
@@ -117,7 +126,6 @@
 
 - [facebook/react](../repos/facebook/react.md) - The library for web and native user interfaces
 - [vercel/next.js](../repos/vercel/next.js.md) - The React Framework
-- [WhiskeySockets/Baileys](../repos/WhiskeySockets/Baileys.md) - Socket-based TS&#x2F;JavaScript API for WhatsApp Web
 - [NomaDamas/k-skill](../repos/NomaDamas/k-skill.md) - 한국인을 위한 스킬 모음집 - 에이전트를 한국인으로
 - [woosal1337/blog](../repos/woosal1337/blog.md) - My blog website.
 - [huggingface/transformers.js](../repos/huggingface/transformers.js.md) - State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with...
@@ -215,7 +223,8 @@
 - [kunchenguid/lavish-axi](../repos/kunchenguid/lavish-axi.md) - HTML is the new markdown. Lavish is the new editor for your HTML artifacts.
 - [webbrain-one/webbrain](../repos/webbrain-one/webbrain.md) - Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠 
 - [openwrt/luci](../repos/openwrt/luci.md) - LuCI - OpenWrt Configuration Interface
+- [FB208/OpenBidKit_Yibiao](../repos/FB208/OpenBidKit_Yibiao.md) - 开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.839Z*
+*Last updated: 2026-12-27T21:01:19.029Z*

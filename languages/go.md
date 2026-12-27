@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 398
+- **Total Repositories**: 399
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-24
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 61,875 | 2026-08-01 | 50 |
+| [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,863 | 2026-08-05 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,067 | 2026-08-01 | 34 |
+| [gastownhall/gascity](../repos/gastownhall/gascity.md) | ⭐ 1,720 | 2026-08-05 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 61,833 | 2026-08-20 | 31 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,480 | 2026-08-11 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [miniflux/v2](../repos/miniflux/v2.md) | ⭐ 10,081 | 2026-09-01 | 3 |
+| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,502 | 2026-08-11 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vshulcz/deja-vu](../repos/vshulcz/deja-vu.md) | ⭐ 2,010 | 2026-09-20 | 7 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 62,129 | 2026-08-20 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xpzouying/xiaohongshu-mcp](../repos/xpzouying/xiaohongshu-mcp.md) | ⭐ 17,993 | 2026-11-02 | 3 |
+| [opencost/opencost](../repos/opencost/opencost.md) | ⭐ 6,874 | 2026-08-27 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [misakano7545/workbuddy2api-panel](../repos/misakano7545/workbuddy2api-panel.md) | ⭐ 2,397 | 2026-12-05 | 4 |
+| [karmada-io/karmada](../repos/karmada-io/karmada.md) | ⭐ 5,800 | 2026-09-19 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yetone/magpie](../repos/yetone/magpie.md) | ⭐ 52,551 | 2026-12-11 | 7 |
+| [openbkn-ai/bkn-foundry](../repos/openbkn-ai/bkn-foundry.md) | ⭐ 2,867 | 2026-09-22 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 53,707 | 2026-12-11 | 8 |
+| [helm/helm](../repos/helm/helm.md) | ⭐ 30,836 | 2026-10-06 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [armanlife/arman-vpn-client](../repos/armanlife/arman-vpn-client.md) | ⭐ 2,797 | 2026-12-22 | 3 |
+| [go-git/go-git](../repos/go-git/go-git.md) | ⭐ 7,885 | 2026-10-26 | 2 |
 
 
 ---
@@ -94,15 +94,15 @@
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
 | [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 95,677 | 2026-08-06 | 17 |
 | [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 91,052 | 2026-08-03 | 8 |
-| [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,599 | 2026-08-05 | 6 |
+| [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,863 | 2026-08-05 | 7 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
 | [caddyserver/caddy](../repos/caddyserver/caddy.md) | ⭐ 78,808 | 2026-08-03 | 9 |
 | [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,572 | 2026-08-04 | 7 |
 | [moby/moby](../repos/moby/moby.md) | ⭐ 72,390 | 2026-08-04 | 10 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | 2026-08-07 | 2 |
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,483 | 2026-08-11 | 13 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,480 | 2026-08-11 | 14 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 62,129 | 2026-08-20 | 32 |
 | [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 61,875 | 2026-08-01 | 50 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 61,833 | 2026-08-20 | 31 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | 2026-08-01 | 28 |
@@ -122,7 +122,7 @@
 | [ollama/ollama](../repos/ollama/ollama.md) | 34 | ⭐ 191,282 | 2026-08-01 | 2026-12-24 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 33 | ⭐ 41,212 | 2026-08-01 | 2026-12-19 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 33 | ⭐ 29,830 | 2026-08-04 | 2026-12-24 |
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 31 | ⭐ 61,833 | 2026-08-20 | 2026-12-26 |
+| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 32 | ⭐ 62,129 | 2026-08-20 | 2026-12-27 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 28 | ⭐ 54,153 | 2026-08-01 | 2026-12-24 |
 | [Wei-Shaw/sub2api](../repos/Wei-Shaw/sub2api.md) | 27 | ⭐ 47,958 | 2026-08-07 | 2026-12-22 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.821Z*
+*Last updated: 2026-12-27T21:01:19.010Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 270
+- **Total Repositories**: 272
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-24
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,940 | 2026-08-01 | 14 |
+| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,946 | 2026-08-01 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bazelbuild/bazel](../repos/bazelbuild/bazel.md) | ⭐ 26,249 | 2026-08-02 | 14 |
+| [adityatandon15/Low-Level-Design-Course](../repos/adityatandon15/Low-Level-Design-Course.md) | ⭐ 1,544 | 2026-08-03 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/druid](../repos/apache/druid.md) | ⭐ 14,109 | 2026-08-03 | 4 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,155 | 2026-08-04 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/doris](../repos/apache/doris.md) | ⭐ 16,357 | 2026-08-05 | 19 |
+| [apache/paimon](../repos/apache/paimon.md) | ⭐ 3,479 | 2026-08-04 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | ⭐ 6,740 | 2026-08-05 | 37 |
+| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,396 | 2026-08-08 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microg/GmsCore](../repos/microg/GmsCore.md) | ⭐ 15,982 | 2026-08-06 | 26 |
+| [languagetool-org/languagetool](../repos/languagetool-org/languagetool.md) | ⭐ 15,418 | 2026-08-09 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [checkstyle/checkstyle](../repos/checkstyle/checkstyle.md) | ⭐ 9,698 | 2026-08-09 | 8 |
+| [ReChronoRain/HyperCeiler](../repos/ReChronoRain/HyperCeiler.md) | ⭐ 6,053 | 2026-08-10 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,908 | 2026-08-19 | 26 |
+| [FCL-Team/FoldCraftLauncher](../repos/FCL-Team/FoldCraftLauncher.md) | ⭐ 5,460 | 2026-08-17 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xinnan-tech/xiaozhi-esp32-server](../repos/xinnan-tech/xiaozhi-esp32-server.md) | ⭐ 11,709 | 2026-09-01 | 2 |
+| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,913 | 2026-08-19 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/pulsar](../repos/apache/pulsar.md) | ⭐ 15,413 | 2026-10-25 | 4 |
+| [jenkinsci/jenkins](../repos/jenkinsci/jenkins.md) | ⭐ 26,869 | 2026-09-01 | 15 |
 
 
 ---
@@ -52,7 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [MorpheApp/morphe-patches](../repos/MorpheApp/morphe-patches.md) | ⭐ 5,877 | 2026-12-05 | Morphe Patches |
+| [MorpheApp/morphe-patches](../repos/MorpheApp/morphe-patches.md) | ⭐ 5,909 | 2026-12-05 | Morphe Patches |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [SysAdminDoc/HushGram](../repos/SysAdminDoc/HushGram.md) | ⭐ 591 | 2026-12-05 | HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 ... |
@@ -61,7 +61,7 @@
 | [Leviidev/Husk](../repos/Leviidev/Husk.md) | ⭐ 3,779 | 2026-12-08 | Run Android on iOS. Natively or Emulated. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [ghorbelhamdi/buddy-android](../repos/ghorbelhamdi/buddy-android.md) | ⭐ 717 | 2026-12-09 | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigrav... |
+| [ghorbelhamdi/buddy-android](../repos/ghorbelhamdi/buddy-android.md) | ⭐ 753 | 2026-12-09 | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigrav... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [KyleBeep/Legacy-Connector](../repos/KyleBeep/Legacy-Connector.md) | ⭐ 153 | 2026-12-12 | Run unmodified legacy Forge mods on NeoForge 1.21.1: 1.7.10, 1.12.2 and 1.6.4 (beta); 1.2.5, 1.5.... |
@@ -89,12 +89,12 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 103,900 | 2026-08-03 | 39 |
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,014 | 2026-08-04 | 32 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,155 | 2026-08-04 | 33 |
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,658 | 2026-08-02 | 36 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,617 | 2026-08-04 | 19 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
-| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,358 | 2026-08-08 | 15 |
+| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,396 | 2026-08-08 | 16 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,775 | 2026-08-04 | 32 |
 | [google/guava](../repos/google/guava.md) | ⭐ 51,912 | 2026-08-02 | 12 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
@@ -123,8 +123,8 @@
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 36 | ⭐ 79,658 | 2026-08-02 | 2026-12-22 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 33 | ⭐ 4,640 | 2026-08-01 | 2026-12-19 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
+| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | 33 | ⭐ 82,155 | 2026-08-04 | 2026-12-27 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 32 | ⭐ 52,775 | 2026-08-04 | 2026-12-21 |
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | 32 | ⭐ 82,014 | 2026-08-04 | 2026-12-19 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.835Z*
+*Last updated: 2026-12-27T21:01:19.025Z*

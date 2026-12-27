@@ -1,6 +1,6 @@
 # FrizzleM&#x2F;SideInstaller
 
-> An an app that installs Sidestore on iOS 27, fully on-device 
+> An an app similar to iLoader, but fully on-device on iOS 27
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;FrizzleM&#x2F;SideInstaller) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | Other |
-| **Stars** | ⭐ 3,068 |
-| **Forks** | 🍴 243 |
-| **Trending Days** | 29 |
+| **Stars** | ⭐ 3,275 |
+| **Forks** | 🍴 260 |
+| **Trending Days** | 30 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 13, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Dec 27, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 29
+- **Trending Days**: 30
 - **Longest Streak**: 12 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:20.072Z*  
-*Data from 29 trending reports*
+*Last updated: 2026-12-27T21:01:25.295Z*  
+*Data from 30 trending reports*

@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 19
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-25
+- **Last Updated**: 2026-12-27
 
 ---
 
@@ -16,25 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,134 | 2026-08-01 | 123 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,150 | 2026-08-01 | 124 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,798 | 2026-08-01 | 113 |
+| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,260 | 2026-08-01 | 93 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,084 | 2026-08-01 | 120 |
+| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,835 | 2026-08-01 | 114 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [status-im/status-legacy](../repos/status-im/status-legacy.md) | ⭐ 4,018 | 2026-08-02 | 33 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,103 | 2026-08-01 | 121 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [clj-kondo/clj-kondo](../repos/clj-kondo/clj-kondo.md) | ⭐ 1,878 | 2026-09-24 | 9 |
+| [status-im/status-legacy](../repos/status-im/status-legacy.md) | ⭐ 4,019 | 2026-08-02 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xtdb/xtdb](../repos/xtdb/xtdb.md) | ⭐ 3,127 | 2026-10-06 | 8 |
+| [clj-kondo/clj-kondo](../repos/clj-kondo/clj-kondo.md) | ⭐ 1,878 | 2026-09-24 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mtgred/netrunner](../repos/mtgred/netrunner.md) | ⭐ 992 | 2026-12-25 | 2 |
+| [xtdb/xtdb](../repos/xtdb/xtdb.md) | ⭐ 3,128 | 2026-10-06 | 9 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [mtgred/netrunner](../repos/mtgred/netrunner.md) | ⭐ 992 | 2026-12-25 | 3 |
 
 
 ---
@@ -52,20 +55,20 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,259 | 2026-08-01 | 92 |
-| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,798 | 2026-08-01 | 113 |
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,134 | 2026-08-01 | 123 |
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,084 | 2026-08-01 | 120 |
+| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,260 | 2026-08-01 | 93 |
+| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,835 | 2026-08-01 | 114 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,150 | 2026-08-01 | 124 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,103 | 2026-08-01 | 121 |
 | [clojure/clojurescript](../repos/clojure/clojurescript.md) | ⭐ 9,393 | 2026-09-07 | 1 |
 | [jepsen-io/jepsen](../repos/jepsen-io/jepsen.md) | ⭐ 7,611 | 2026-11-04 | 18 |
 | [babashka/babashka](../repos/babashka/babashka.md) | ⭐ 4,667 | 2026-10-27 | 4 |
 | [unclebob/swarm-forge](../repos/unclebob/swarm-forge.md) | ⭐ 4,106 | 2026-08-02 | 61 |
-| [status-im/status-legacy](../repos/status-im/status-legacy.md) | ⭐ 4,018 | 2026-08-02 | 33 |
+| [status-im/status-legacy](../repos/status-im/status-legacy.md) | ⭐ 4,019 | 2026-08-02 | 34 |
 | [functional-koans/clojure-koans](../repos/functional-koans/clojure-koans.md) | ⭐ 3,802 | 2026-09-12 | 1 |
 | [jepsen-io/maelstrom](../repos/jepsen-io/maelstrom.md) | ⭐ 3,706 | 2026-10-01 | 1 |
-| [xtdb/xtdb](../repos/xtdb/xtdb.md) | ⭐ 3,127 | 2026-10-06 | 8 |
-| [clj-kondo/clj-kondo](../repos/clj-kondo/clj-kondo.md) | ⭐ 1,878 | 2026-09-24 | 9 |
-| [mtgred/netrunner](../repos/mtgred/netrunner.md) | ⭐ 992 | 2026-12-25 | 2 |
+| [xtdb/xtdb](../repos/xtdb/xtdb.md) | ⭐ 3,128 | 2026-10-06 | 9 |
+| [clj-kondo/clj-kondo](../repos/clj-kondo/clj-kondo.md) | ⭐ 1,878 | 2026-09-24 | 10 |
+| [mtgred/netrunner](../repos/mtgred/netrunner.md) | ⭐ 992 | 2026-12-25 | 3 |
 | [logseq/og](../repos/logseq/og.md) | ⭐ 328 | 2026-08-02 | 26 |
 | [cognitect-labs/test-runner](../repos/cognitect-labs/test-runner.md) | ⭐ 308 | 2026-08-01 | 12 |
 | [logseq/docs](../repos/logseq/docs.md) | ⭐ 209 | 2026-09-25 | 28 |
@@ -78,12 +81,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [metabase/metabase](../repos/metabase/metabase.md) | 123 | ⭐ 51,134 | 2026-08-01 | 2026-12-26 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 120 | ⭐ 46,084 | 2026-08-01 | 2026-12-26 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 113 | ⭐ 63,798 | 2026-08-01 | 2026-12-26 |
-| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | 92 | ⭐ 82,259 | 2026-08-01 | 2026-12-25 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 124 | ⭐ 51,150 | 2026-08-01 | 2026-12-27 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 121 | ⭐ 46,103 | 2026-08-01 | 2026-12-27 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 114 | ⭐ 63,835 | 2026-08-01 | 2026-12-27 |
+| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | 93 | ⭐ 82,260 | 2026-08-01 | 2026-12-27 |
 | [unclebob/swarm-forge](../repos/unclebob/swarm-forge.md) | 61 | ⭐ 4,106 | 2026-08-02 | 2026-11-15 |
-| [status-im/status-legacy](../repos/status-im/status-legacy.md) | 33 | ⭐ 4,018 | 2026-08-02 | 2026-12-26 |
+| [status-im/status-legacy](../repos/status-im/status-legacy.md) | 34 | ⭐ 4,019 | 2026-08-02 | 2026-12-27 |
 | [logseq/docs](../repos/logseq/docs.md) | 28 | ⭐ 209 | 2026-09-25 | 2026-12-24 |
 | [logseq/og](../repos/logseq/og.md) | 26 | ⭐ 328 | 2026-08-02 | 2026-10-12 |
 | [jepsen-io/jepsen](../repos/jepsen-io/jepsen.md) | 18 | ⭐ 7,611 | 2026-11-04 | 2026-12-03 |
@@ -115,4 +118,4 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.787Z*
+*Last updated: 2026-12-27T21:01:18.974Z*

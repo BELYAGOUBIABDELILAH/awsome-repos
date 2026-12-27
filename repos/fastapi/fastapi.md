@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 104,666 |
-| **Forks** | 🍴 10,237 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 105,800 |
+| **Forks** | 🍴 10,374 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #7 |
 
 | **First Seen** | Oct 19, 2026 |
-| **Last Seen** | Nov 12, 2026 |
+| **Last Seen** | Dec 27, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #7
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -56,10 +56,10 @@
 ## Categories
 
 ### Topics
-[`api`](../../topics/api.md) [`async`](../../topics/async.md) [`asyncio`](../../topics/asyncio.md) [`fastapi`](../../topics/fastapi.md) [`framework`](../../topics/framework.md) [`json`](../../topics/json.md) [`json-schema`](../../topics/json-schema.md) [`openapi`](../../topics/openapi.md) [`openapi3`](../../topics/openapi3.md) [`pydantic`](../../topics/pydantic.md) [`python`](../../topics/python.md) [`python-types`](../../topics/python-types.md) [`python3`](../../topics/python3.md) [`redoc`](../../topics/redoc.md) [`rest`](../../topics/rest.md) [`starlette`](../../topics/starlette.md) [`swagger`](../../topics/swagger.md) [`swagger-ui`](../../topics/swagger-ui.md) [`uvicorn`](../../topics/uvicorn.md) [`web`](../../topics/web.md) 
+[`api`](../../topics/api.md) [`async`](../../topics/async.md) [`fastapi`](../../topics/fastapi.md) [`framework`](../../topics/framework.md) [`json`](../../topics/json.md) [`json-schema`](../../topics/json-schema.md) [`openapi`](../../topics/openapi.md) [`pydantic`](../../topics/pydantic.md) [`python`](../../topics/python.md) [`rest`](../../topics/rest.md) [`sse`](../../topics/sse.md) [`streaming`](../../topics/streaming.md) [`web`](../../topics/web.md) [`websockets`](../../topics/websockets.md) 
 
 ### Curated Categories
-`Web Development` `Frontend Development` `Backend Development` `Systems Programming` 
+`Data Engineering` `Web Development` `Backend Development` `Systems Programming` 
 
 ---
 
@@ -71,9 +71,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 104,666+ stars, strong contributor base |
+| **Community** | Very Active | 105,800+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -86,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: Top 10 (Peak: #7)
 
 
 ---
 
-*Last updated: 2026-12-26T21:01:20.908Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-27T21:01:26.088Z*  
+*Data from 4 trending reports*

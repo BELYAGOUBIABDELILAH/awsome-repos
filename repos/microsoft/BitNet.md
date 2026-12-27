@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C++ |
 | **License** | MIT |
-| **Stars** | ⭐ 42,696 |
-| **Forks** | 🍴 4,041 |
-| **Trending Days** | 31 |
+| **Stars** | ⭐ 43,045 |
+| **Forks** | 🍴 4,085 |
+| **Trending Days** | 32 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Dec 5, 2026 |
+| **Last Seen** | Dec 27, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 31
+- **Trending Days**: 32
 - **Longest Streak**: 13 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:18.273Z*  
-*Data from 31 trending reports*
+*Last updated: 2026-12-27T21:01:23.519Z*  
+*Data from 32 trending reports*

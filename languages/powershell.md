@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 80
+- **Total Repositories**: 81
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-21
 
@@ -16,16 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,269 | 2026-08-01 | 30 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,674 | 2026-08-01 | 96 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/AL](../repos/microsoft/AL.md) | ⭐ 893 | 2026-08-01 | 15 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | ⭐ 1,714 | 2026-08-01 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,288 | 2026-12-20 | 4 |
+| [microsoft/AL](../repos/microsoft/AL.md) | ⭐ 893 | 2026-08-01 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) | ⭐ 238 | 2026-12-22 | 4 |
+| [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,789 | 2026-08-09 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [iiroak/Kindle-Filler-Disk](../repos/iiroak/Kindle-Filler-Disk.md) | ⭐ 586 | 2026-08-10 | 11 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Azure/Azure-Landing-Zones](../repos/Azure/Azure-Landing-Zones.md) | ⭐ 108 | 2026-11-06 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 23 | 2026-12-16 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,288 | 2026-12-20 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Ash258/Shovel-Ash258](../repos/Ash258/Shovel-Ash258.md) | ⭐ 238 | 2026-12-22 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [cheng8214/LenoMusic](../repos/cheng8214/LenoMusic.md) | ⭐ 1,403 | 2026-12-27 | 1 |
 
 
 ---
@@ -49,7 +67,7 @@
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,671 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 21 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
+| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 23 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,288 | 2026-12-20 | Exchange Server support tools and scripts |
@@ -73,8 +91,8 @@
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,811 | 2026-11-05 | 17 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
-| [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,791 | 2026-08-09 | 3 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,672 | 2026-08-01 | 95 |
+| [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,789 | 2026-08-09 | 4 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,674 | 2026-08-01 | 96 |
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,671 | 2026-12-13 | 5 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
@@ -97,11 +115,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 95 | ⭐ 13,672 | 2026-08-01 | 2026-12-25 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 96 | ⭐ 13,674 | 2026-08-01 | 2026-12-27 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 71 | ⭐ 962 | 2026-08-01 | 2026-12-18 |
 | [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 55 | ⭐ 8,865 | 2026-08-01 | 2026-12-17 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 43 | ⭐ 2,869 | 2026-08-11 | 2026-12-20 |
-| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 40 | ⭐ 1,700 | 2026-08-01 | 2026-12-19 |
+| [microsoft/hve-core](../repos/microsoft/hve-core.md) | 41 | ⭐ 1,714 | 2026-08-01 | 2026-12-27 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 39 | ⭐ 1,774 | 2026-08-03 | 2026-12-21 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 35 | ⭐ 11,331 | 2026-09-02 | 2026-12-09 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | 30 | ⭐ 6,269 | 2026-08-01 | 2026-12-26 |
@@ -192,7 +210,8 @@
 - [Sitecore/docker-images](../repos/Sitecore/docker-images.md) - Build docker images for Sitecore
 - [openhab/openhab-distro](../repos/openhab/openhab-distro.md) - The binary distribution of openHAB
 - [Azure/ResourceModules](../repos/Azure/ResourceModules.md) - This repository includes a CI platform for and collection of mature and curated Bicep modules. Th...
+- [cheng8214/LenoMusic](../repos/cheng8214/LenoMusic.md) - 一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.879Z*
+*Last updated: 2026-12-27T21:01:19.066Z*

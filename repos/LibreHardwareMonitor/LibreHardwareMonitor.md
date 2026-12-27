@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | MPL-2.0 |
-| **Stars** | ⭐ 9,422 |
-| **Forks** | 🍴 1,061 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 9,752 |
+| **Forks** | 🍴 1,100 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 9, 2026 |
-| **Last Seen** | Nov 18, 2026 |
+| **Last Seen** | Dec 27, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 2 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-26T21:01:18.293Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-27T21:01:23.539Z*  
+*Data from 8 trending reports*

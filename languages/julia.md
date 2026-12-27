@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 31
+- **Total Repositories**: 33
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-26
+- **Last Updated**: 2026-12-27
 
 ---
 
@@ -16,28 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 746 | 2026-08-01 | 91 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 747 | 2026-08-01 | 92 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CliMA/ClimaCore.jl](../repos/CliMA/ClimaCore.jl.md) | ⭐ 120 | 2026-08-01 | 13 |
+| [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | ⭐ 135 | 2026-08-01 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,481 | 2026-08-02 | 50 |
+| [CliMA/ClimaCore.jl](../repos/CliMA/ClimaCore.jl.md) | ⭐ 120 | 2026-08-01 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaStats/Distributions.jl](../repos/JuliaStats/Distributions.jl.md) | ⭐ 1,207 | 2026-08-12 | 2 |
+| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,483 | 2026-08-02 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 748 | 2026-08-12 | 4 |
+| [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 748 | 2026-08-12 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FluxML/Flux.jl](../repos/FluxML/Flux.jl.md) | ⭐ 4,756 | 2026-10-29 | 3 |
+| [FluxML/Flux.jl](../repos/FluxML/Flux.jl.md) | ⭐ 4,756 | 2026-10-29 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sienna-Platform/PowerSimulations.jl](../repos/Sienna-Platform/PowerSimulations.jl.md) | ⭐ 320 | 2026-12-22 | 2 |
+| [JuliaReach/LazySets.jl](../repos/JuliaReach/LazySets.jl.md) | ⭐ 259 | 2026-12-27 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaAI/MLJ.jl](../repos/JuliaAI/MLJ.jl.md) | ⭐ 1,950 | 2026-12-26 | 1 |
+| [JuliaData/DataFrames.jl](../repos/JuliaData/DataFrames.jl.md) | ⭐ 1,848 | 2026-12-27 | 1 |
 
 
 ---
@@ -59,6 +59,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [JuliaAI/MLJ.jl](../repos/JuliaAI/MLJ.jl.md) | ⭐ 1,950 | 2026-12-26 | A Julia machine learning framework |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [JuliaReach/LazySets.jl](../repos/JuliaReach/LazySets.jl.md) | ⭐ 259 | 2026-12-27 | Scalable symbolic-numeric set computations in Julia |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [JuliaData/DataFrames.jl](../repos/JuliaData/DataFrames.jl.md) | ⭐ 1,848 | 2026-12-27 | In-memory tabular data in Julia |
 
 
 ---
@@ -67,16 +73,17 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FluxML/Flux.jl](../repos/FluxML/Flux.jl.md) | ⭐ 4,756 | 2026-10-29 | 3 |
+| [FluxML/Flux.jl](../repos/FluxML/Flux.jl.md) | ⭐ 4,756 | 2026-10-29 | 4 |
 | [jump-dev/JuMP.jl](../repos/jump-dev/JuMP.jl.md) | ⭐ 2,499 | 2026-08-12 | 2 |
 | [TuringLang/Turing.jl](../repos/TuringLang/Turing.jl.md) | ⭐ 2,246 | 2026-08-12 | 1 |
 | [JuliaAI/MLJ.jl](../repos/JuliaAI/MLJ.jl.md) | ⭐ 1,950 | 2026-12-26 | 1 |
+| [JuliaData/DataFrames.jl](../repos/JuliaData/DataFrames.jl.md) | ⭐ 1,848 | 2026-12-27 | 1 |
 | [FluxML/Zygote.jl](../repos/FluxML/Zygote.jl.md) | ⭐ 1,568 | 2026-08-12 | 1 |
-| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,481 | 2026-08-02 | 50 |
+| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,483 | 2026-08-02 | 51 |
 | [JuliaGPU/CUDA.jl](../repos/JuliaGPU/CUDA.jl.md) | ⭐ 1,443 | 2026-08-12 | 2 |
 | [JuliaStats/Distributions.jl](../repos/JuliaStats/Distributions.jl.md) | ⭐ 1,207 | 2026-08-12 | 2 |
-| [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 748 | 2026-08-12 | 4 |
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 746 | 2026-08-01 | 91 |
+| [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 748 | 2026-08-12 | 5 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 747 | 2026-08-01 | 92 |
 | [trixi-framework/Trixi.jl](../repos/trixi-framework/Trixi.jl.md) | ⭐ 736 | 2026-08-07 | 3 |
 | [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 597 | 2026-09-09 | 3 |
 | [JuliaGPU/KernelAbstractions.jl](../repos/JuliaGPU/KernelAbstractions.jl.md) | ⭐ 537 | 2026-10-11 | 5 |
@@ -84,9 +91,8 @@
 | [aviatesk/JETLS.jl](../repos/aviatesk/JETLS.jl.md) | ⭐ 326 | 2026-10-25 | 3 |
 | [Sienna-Platform/PowerSimulations.jl](../repos/Sienna-Platform/PowerSimulations.jl.md) | ⭐ 320 | 2026-12-22 | 2 |
 | [JuliaGraphs/GraphNeuralNetworks.jl](../repos/JuliaGraphs/GraphNeuralNetworks.jl.md) | ⭐ 315 | 2026-12-07 | 2 |
+| [JuliaReach/LazySets.jl](../repos/JuliaReach/LazySets.jl.md) | ⭐ 259 | 2026-12-27 | 1 |
 | [FourierFlows/FourierFlows.jl](../repos/FourierFlows/FourierFlows.jl.md) | ⭐ 219 | 2026-11-11 | 2 |
-| [Evovest/EvoTrees.jl](../repos/Evovest/EvoTrees.jl.md) | ⭐ 200 | 2026-09-02 | 1 |
-| [FermiQC/Fermi.jl](../repos/FermiQC/Fermi.jl.md) | ⭐ 168 | 2026-12-17 | 4 |
 
 ---
 
@@ -94,16 +100,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 91 | ⭐ 746 | 2026-08-01 | 2026-12-26 |
-| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 50 | ⭐ 1,481 | 2026-08-02 | 2026-12-26 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 92 | ⭐ 747 | 2026-08-01 | 2026-12-27 |
+| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 51 | ⭐ 1,483 | 2026-08-02 | 2026-12-27 |
 | [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 18 | ⭐ 56 | 2026-11-09 | 2026-12-03 |
-| [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | 15 | ⭐ 135 | 2026-08-01 | 2026-12-25 |
+| [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | 16 | ⭐ 135 | 2026-08-01 | 2026-12-27 |
 | [CliMA/ClimaCoupler.jl](../repos/CliMA/ClimaCoupler.jl.md) | 15 | ⭐ 46 | 2026-08-02 | 2026-08-25 |
-| [CliMA/ClimaCore.jl](../repos/CliMA/ClimaCore.jl.md) | 13 | ⭐ 120 | 2026-08-01 | 2026-12-26 |
+| [CliMA/ClimaCore.jl](../repos/CliMA/ClimaCore.jl.md) | 14 | ⭐ 120 | 2026-08-01 | 2026-12-27 |
 | [CliMA/ClimaLand.jl](../repos/CliMA/ClimaLand.jl.md) | 8 | ⭐ 73 | 2026-08-01 | 2026-08-12 |
 | [SciFracX/FractionalCalculus.jl](../repos/SciFracX/FractionalCalculus.jl.md) | 6 | ⭐ 44 | 2026-11-12 | 2026-11-17 |
+| [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | 5 | ⭐ 748 | 2026-08-12 | 2026-12-27 |
 | [JuliaGPU/KernelAbstractions.jl](../repos/JuliaGPU/KernelAbstractions.jl.md) | 5 | ⭐ 537 | 2026-10-11 | 2026-12-05 |
-| [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | 4 | ⭐ 748 | 2026-08-12 | 2026-12-26 |
 
 ---
 
@@ -140,7 +146,9 @@
 - [FermiQC/Fermi.jl](../repos/FermiQC/Fermi.jl.md) - Fermi quantum chemistry program
 - [Sienna-Platform/PowerSimulations.jl](../repos/Sienna-Platform/PowerSimulations.jl.md) - Julia for optimization simulation and modeling of PowerSystems. 
 - [JuliaAI/MLJ.jl](../repos/JuliaAI/MLJ.jl.md) - A Julia machine learning framework
+- [JuliaReach/LazySets.jl](../repos/JuliaReach/LazySets.jl.md) - Scalable symbolic-numeric set computations in Julia
+- [JuliaData/DataFrames.jl](../repos/JuliaData/DataFrames.jl.md) - In-memory tabular data in Julia
 
 ---
 
-*Last updated: 2026-12-26T21:01:13.843Z*
+*Last updated: 2026-12-27T21:01:19.032Z*
