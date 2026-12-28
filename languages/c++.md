@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 345
+- **Total Repositories**: 348
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-27
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,378 | 2026-07-30 | 38 |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,810 | 2026-08-01 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,731 | 2026-08-01 | 11 |
+| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,220 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,175 | 2026-08-02 | 12 |
+| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 35,275 | 2026-08-03 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wled/WLED](../repos/wled/WLED.md) | ⭐ 19,354 | 2026-08-03 | 5 |
+| [OpenRCT2/OpenRCT2](../repos/OpenRCT2/OpenRCT2.md) | ⭐ 16,736 | 2026-08-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenRCT2/OpenRCT2](../repos/OpenRCT2/OpenRCT2.md) | ⭐ 16,733 | 2026-08-03 | 7 |
+| [google/or-tools](../repos/google/or-tools.md) | ⭐ 16,463 | 2026-08-05 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wazuh/wazuh](../repos/wazuh/wazuh.md) | ⭐ 18,472 | 2026-08-04 | 9 |
+| [xbmc/xbmc](../repos/xbmc/xbmc.md) | ⭐ 21,694 | 2026-08-10 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/or-tools](../repos/google/or-tools.md) | ⭐ 15,885 | 2026-08-05 | 9 |
+| [google/filament](../repos/google/filament.md) | ⭐ 21,386 | 2026-08-27 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 43,045 | 2026-08-09 | 32 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,088 | 2026-10-06 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NVIDIA/cccl](../repos/NVIDIA/cccl.md) | ⭐ 2,621 | 2026-08-14 | 3 |
+| [M-Abozaid/esp32-c3-adblock](../repos/M-Abozaid/esp32-c3-adblock.md) | ⭐ 3,995 | 2026-10-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,522 | 2026-08-19 | 18 |
+| [dolphin-emu/dolphin](../repos/dolphin-emu/dolphin.md) | ⭐ 16,035 | 2026-11-05 | 2 |
 
 
 ---
@@ -67,7 +67,7 @@
 | [handy-computer/transcribe.cpp](../repos/handy-computer/transcribe.cpp.md) | ⭐ 2,266 | 2026-12-09 |  ggml speech-to-text inference for 16+ model families |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [man-group/ArcticDB](../repos/man-group/ArcticDB.md) | ⭐ 2,925 | 2026-12-10 | ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science e... |
+| [man-group/ArcticDB](../repos/man-group/ArcticDB.md) | ⭐ 3,159 | 2026-12-10 | ArcticDB is a high performance, serverless DataFrame database built for the Python Data Science e... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [simplefoc/Arduino-FOC](../repos/simplefoc/Arduino-FOC.md) | ⭐ 3,209 | 2026-12-10 | Arduino FOC for BLDC and Stepper motors - Arduino Based Field Oriented Control Algorithm Library |
@@ -98,7 +98,7 @@
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,044 | 2026-08-12 | 9 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,076 | 2026-10-06 | 35 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,088 | 2026-10-06 | 36 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
@@ -107,7 +107,7 @@
 | [SunshineStream/Sunshine](../repos/SunshineStream/Sunshine.md) | ⭐ 45,209 | 2026-11-15 | 4 |
 | [duckdb/duckdb](../repos/duckdb/duckdb.md) | ⭐ 44,522 | 2026-08-19 | 18 |
 | [aria2/aria2](../repos/aria2/aria2.md) | ⭐ 43,382 | 2026-09-06 | 3 |
-| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,175 | 2026-08-02 | 12 |
+| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,220 | 2026-08-02 | 13 |
 
 ---
 
@@ -121,7 +121,7 @@
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 45 | ⭐ 140,259 | 2026-08-01 | 2026-12-22 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 38 | ⭐ 200,378 | 2026-07-30 | 2026-12-27 |
 | [google/googletest](../repos/google/googletest.md) | 36 | ⭐ 39,916 | 2026-08-04 | 2026-12-22 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 35 | ⭐ 64,076 | 2026-10-06 | 2026-12-27 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 36 | ⭐ 64,088 | 2026-10-06 | 2026-12-28 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 32 | ⭐ 43,045 | 2026-08-09 | 2026-12-27 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 29 | ⭐ 72,259 | 2026-08-01 | 2026-12-22 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:18.968Z*
+*Last updated: 2026-12-28T21:01:01.331Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Vue |
 | **License** | MPL-2.0 |
-| **Stars** | ⭐ 25,648 |
-| **Forks** | 🍴 3,105 |
-| **Trending Days** | 53 |
+| **Stars** | ⭐ 25,666 |
+| **Forks** | 🍴 3,107 |
+| **Trending Days** | 54 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Oct 6, 2026 |
-| **Last Seen** | Dec 27, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 53
+- **Trending Days**: 54
 - **Longest Streak**: 15 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:25.796Z*  
-*Data from 53 trending reports*
+*Last updated: 2026-12-28T21:01:05.454Z*  
+*Data from 54 trending reports*

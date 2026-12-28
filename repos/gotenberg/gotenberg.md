@@ -1,6 +1,6 @@
 # gotenberg&#x2F;gotenberg
 
-> A developer-friendly API for converting many document formats into PDF files, and more!
+> A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;gotenberg&#x2F;gotenberg) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | MIT |
-| **Stars** | ⭐ 13,311 |
-| **Forks** | 🍴 872 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 13,859 |
+| **Forks** | 🍴 932 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 19, 2026 |
-| **Last Seen** | Oct 16, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`api`](../../topics/api.md) [`chrome`](../../topics/chrome.md) [`chromium`](../../topics/chromium.md) [`convert-to-pdf`](../../topics/convert-to-pdf.md) [`docker`](../../topics/docker.md) [`docx-to-pdf`](../../topics/docx-to-pdf.md) [`excel`](../../topics/excel.md) [`exiftool`](../../topics/exiftool.md) [`html-to-pdf`](../../topics/html-to-pdf.md) [`libreoffice`](../../topics/libreoffice.md) [`openoffice`](../../topics/openoffice.md) [`pdf`](../../topics/pdf.md) [`pdf-converter`](../../topics/pdf-converter.md) [`pdftk`](../../topics/pdftk.md) [`puppeteer`](../../topics/puppeteer.md) [`qpdf`](../../topics/qpdf.md) [`screenshots`](../../topics/screenshots.md) [`unoconv`](../../topics/unoconv.md) [`wkhtmltopdf`](../../topics/wkhtmltopdf.md) [`word`](../../topics/word.md) 
+[`api`](../../topics/api.md) [`chrome`](../../topics/chrome.md) [`chromium`](../../topics/chromium.md) [`convert-to-pdf`](../../topics/convert-to-pdf.md) [`docker`](../../topics/docker.md) [`docx-to-pdf`](../../topics/docx-to-pdf.md) [`excel`](../../topics/excel.md) [`factur-x`](../../topics/factur-x.md) [`html-to-pdf`](../../topics/html-to-pdf.md) [`libreoffice`](../../topics/libreoffice.md) [`markdown-to-pdf`](../../topics/markdown-to-pdf.md) [`openoffice`](../../topics/openoffice.md) [`pdf`](../../topics/pdf.md) [`pdf-a`](../../topics/pdf-a.md) [`pdf-converter`](../../topics/pdf-converter.md) [`pdf-ua`](../../topics/pdf-ua.md) [`puppeteer`](../../topics/puppeteer.md) [`screenshots`](../../topics/screenshots.md) [`word`](../../topics/word.md) [`xlsx-to-pdf`](../../topics/xlsx-to-pdf.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Frontend Development` `Backend Development` `Containers &amp; Orchestration` `Systems Programming` 
+`Artificial Intelligence` `Frontend Development` `Backend Development` `Containers &amp; Orchestration` `Systems Programming` `Documentation` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-27T21:01:24.183Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-28T21:01:04.436Z*  
+*Data from 3 trending reports*

@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 6
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-27
+- **Last Updated**: 2026-12-28
 
 ---
 
@@ -16,7 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,470 | 2026-08-01 | 75 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,474 | 2026-08-01 | 76 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 192 | 2026-11-13 | 5 |
 
 
 ---
@@ -34,11 +37,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,470 | 2026-08-01 | 75 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,474 | 2026-08-01 | 76 |
 | [amberframework/amber](../repos/amberframework/amber.md) | ⭐ 2,604 | 2026-10-19 | 2 |
 | [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,685 | 2026-08-06 | 21 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | ⭐ 1,030 | 2026-10-02 | 8 |
-| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 185 | 2026-11-13 | 4 |
+| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 192 | 2026-11-13 | 5 |
 | [shardbox/catalog](../repos/shardbox/catalog.md) | ⭐ 34 | 2026-12-19 | 1 |
 
 ---
@@ -47,10 +50,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | 75 | ⭐ 26,470 | 2026-08-01 | 2026-12-27 |
+| [iv-org/invidious](../repos/iv-org/invidious.md) | 76 | ⭐ 26,474 | 2026-08-01 | 2026-12-28 |
 | [owasp-noir/noir](../repos/owasp-noir/noir.md) | 21 | ⭐ 1,685 | 2026-08-06 | 2026-12-26 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | 8 | ⭐ 1,030 | 2026-10-02 | 2026-10-13 |
-| [iyilang/iyi](../repos/iyilang/iyi.md) | 4 | ⭐ 185 | 2026-11-13 | 2026-12-26 |
+| [iyilang/iyi](../repos/iyilang/iyi.md) | 5 | ⭐ 192 | 2026-11-13 | 2026-12-28 |
 | [amberframework/amber](../repos/amberframework/amber.md) | 2 | ⭐ 2,604 | 2026-10-19 | 2026-12-18 |
 | [shardbox/catalog](../repos/shardbox/catalog.md) | 1 | ⭐ 34 | 2026-12-19 | 2026-12-19 |
 
@@ -67,4 +70,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:18.989Z*
+*Last updated: 2026-12-28T21:01:01.342Z*

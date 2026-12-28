@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 19,036 |
-| **Forks** | 🍴 3,231 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 27,851 |
+| **Forks** | 🍴 4,891 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Dec 6, 2026 |
-| **Last Seen** | Dec 17, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -49,11 +49,12 @@
 **Dec 15, 2026** — Rank #1 (+1689 ⭐)  
 **Dec 16, 2026** — Rank #6 (+2615 ⭐)  
 **Dec 17, 2026** — Rank #10 (+1432 ⭐)  
+**Dec 28, 2026** — Rank #4 (+1547 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 6 days
 
 ---
@@ -61,7 +62,7 @@
 ## Categories
 
 ### Topics
-[`agent`](../../topics/agent.md) [`ai`](../../topics/ai.md) [`ai-penetration-testing`](../../topics/ai-penetration-testing.md) [`autonomous-exploit-testing`](../../topics/autonomous-exploit-testing.md) [`cybersecurity`](../../topics/cybersecurity.md) [`generative-ai`](../../topics/generative-ai.md) [`hacking`](../../topics/hacking.md) [`langchain`](../../topics/langchain.md) [`langgraph`](../../topics/langgraph.md) [`llm`](../../topics/llm.md) [`pentest`](../../topics/pentest.md) [`pentesting`](../../topics/pentesting.md) 
+[`agent`](../../topics/agent.md) [`ai`](../../topics/ai.md) [`ai-penetration-testing`](../../topics/ai-penetration-testing.md) [`aof`](../../topics/aof.md) [`autonomous-exploit-testing`](../../topics/autonomous-exploit-testing.md) [`cybersecurity`](../../topics/cybersecurity.md) [`generative-ai`](../../topics/generative-ai.md) [`hacking`](../../topics/hacking.md) [`langchain`](../../topics/langchain.md) [`langgraph`](../../topics/langgraph.md) [`llm`](../../topics/llm.md) [`pentest`](../../topics/pentest.md) [`pentesting`](../../topics/pentesting.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Large Language Models` `Generative AI` `Cybersecurity` `Systems Programming` `Testing &amp; QA` `Robotics` 
@@ -78,7 +79,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -90,12 +91,12 @@
 - Check similar projects in Python
 
 #### Metrics
-- **Hidden Gem**: ✓ Yes
+- **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
 - **Historical Rank**: Reached #1
 
 
 ---
 
-*Last updated: 2026-12-27T21:01:26.776Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-28T21:01:06.084Z*  
+*Data from 10 trending reports*

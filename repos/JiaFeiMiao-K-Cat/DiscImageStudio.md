@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | GPL-3.0 |
-| **Stars** | ⭐ 12,344 |
-| **Forks** | 🍴 498 |
-| **Trending Days** | 9 |
+| **Stars** | ⭐ 12,396 |
+| **Forks** | 🍴 501 |
+| **Trending Days** | 10 |
 | **Peak Rank** | #12 |
 
 | **First Seen** | Nov 4, 2026 |
-| **Last Seen** | Dec 26, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #12
-- **Trending Days**: 9
+- **Trending Days**: 10
 - **Longest Streak**: 3 days
 
 ---
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:26.332Z*  
-*Data from 9 trending reports*
+*Last updated: 2026-12-28T21:01:05.796Z*  
+*Data from 10 trending reports*

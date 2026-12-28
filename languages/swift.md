@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 178
+- **Total Repositories**: 180
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-20
 
@@ -16,28 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rooootdev/lara](../repos/rooootdev/lara.md) | ⭐ 1,731 | 2026-08-03 | 7 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 16,101 | 2026-08-01 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [momenbasel/PureMac](../repos/momenbasel/PureMac.md) | ⭐ 8,953 | 2026-08-04 | 18 |
+| [rooootdev/lara](../repos/rooootdev/lara.md) | ⭐ 1,739 | 2026-08-03 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [home-assistant/iOS](../repos/home-assistant/iOS.md) | ⭐ 2,464 | 2026-08-04 | 4 |
+| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,399 | 2026-08-17 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,373 | 2026-08-17 | 17 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 3,309 | 2026-09-13 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 3,275 | 2026-09-13 | 30 |
+| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 780 | 2026-12-08 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frs0n/GestaltEdit](../repos/frs0n/GestaltEdit.md) | ⭐ 1,570 | 2026-11-11 | 8 |
+| [fxgl/steamac](../repos/fxgl/steamac.md) | ⭐ 3,868 | 2026-12-27 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 743 | 2026-12-08 | 2 |
+| [LNPANDY/NX2Apple](../repos/LNPANDY/NX2Apple.md) | ⭐ 11,123 | 2026-12-28 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fxgl/steamac](../repos/fxgl/steamac.md) | ⭐ 3,834 | 2026-12-27 | 1 |
+| [Aminark/legado-ios](../repos/Aminark/legado-ios.md) | ⭐ 551 | 2026-12-28 | 1 |
 
 
 ---
@@ -61,7 +61,7 @@
 | [DataDog/dd-sdk-ios](../repos/DataDog/dd-sdk-ios.md) | ⭐ 291 | 2026-12-05 | Datadog SDK for iOS - Swift and Objective-C. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 743 | 2026-12-08 | Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way y... |
+| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 780 | 2026-12-08 | Native Clash client for iOS, iPadOS, macOS, and tvOS. Same profiles. Same rules. Clash, the way y... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ARahim3/DigUp](../repos/ARahim3/DigUp.md) | ⭐ 7,023 | 2026-12-09 | Search your computer by what&#39;s in your files: photos, PDFs, documents, recordings, videos and cod... |
@@ -98,7 +98,7 @@
 | [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,372 | 2026-12-18 | 2 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 15,906 | 2026-08-01 | 38 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 16,101 | 2026-08-01 | 39 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,876 | 2026-11-17 | 18 |
 | [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,731 | 2026-08-24 | 16 |
 | [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
@@ -109,10 +109,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 38 | ⭐ 15,906 | 2026-08-01 | 2026-12-25 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 39 | ⭐ 16,101 | 2026-08-01 | 2026-12-28 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 32 | ⭐ 29,239 | 2026-08-01 | 2026-12-18 |
+| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 31 | ⭐ 3,309 | 2026-09-13 | 2026-12-28 |
 | [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 30 | ⭐ 4,454 | 2026-08-01 | 2026-12-03 |
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 30 | ⭐ 3,275 | 2026-09-13 | 2026-12-27 |
 | [apple/container](../repos/apple/container.md) | 29 | ⭐ 52,750 | 2026-08-01 | 2026-12-22 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 26 | ⭐ 9,760 | 2026-08-02 | 2026-12-26 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 25 | ⭐ 15,047 | 2026-08-04 | 2026-12-17 |
@@ -227,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.099Z*
+*Last updated: 2026-12-28T21:01:01.402Z*

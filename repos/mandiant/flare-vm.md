@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PowerShell |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 9,452 |
-| **Forks** | 🍴 1,140 |
-| **Trending Days** | 29 |
+| **Stars** | ⭐ 9,468 |
+| **Forks** | 🍴 1,143 |
+| **Trending Days** | 30 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Dec 21, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 29
+- **Trending Days**: 30
 - **Longest Streak**: 4 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:23.235Z*  
-*Data from 29 trending reports*
+*Last updated: 2026-12-28T21:01:03.838Z*  
+*Data from 30 trending reports*

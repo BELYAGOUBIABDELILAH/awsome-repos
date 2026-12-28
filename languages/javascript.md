@@ -16,28 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [expressjs/express](../repos/expressjs/express.md) | ⭐ 69,933 | 2026-08-04 | 7 |
+| [MagicMirrorOrg/MagicMirror](../repos/MagicMirrorOrg/MagicMirror.md) | ⭐ 24,335 | 2026-10-11 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [WorldFlowAI/everything-claude-code](../repos/WorldFlowAI/everything-claude-code.md) | ⭐ 7,946 | 2026-08-07 | 18 |
+| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,680 | 2026-12-11 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,544 | 2026-08-11 | 7 |
+| [google-gemini/demolab](../repos/google-gemini/demolab.md) | ⭐ 11,648 | 2026-12-24 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [playcanvas/engine](../repos/playcanvas/engine.md) | ⭐ 17,626 | 2026-09-14 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,652 | 2026-12-11 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [google-gemini/demolab](../repos/google-gemini/demolab.md) | ⭐ 11,232 | 2026-12-24 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [HeyPuter/everything](../repos/HeyPuter/everything.md) | ⭐ 14,149 | 2026-12-27 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [wangrongding/wechat-bot](../repos/wangrongding/wechat-bot.md) | ⭐ 11,758 | 2026-12-27 | 1 |
+| [HeyPuter/everything](../repos/HeyPuter/everything.md) | ⭐ 16,033 | 2026-12-27 | 2 |
 
 
 ---
@@ -58,7 +46,7 @@
 | [rorygallagher2024/glasshouse](../repos/rorygallagher2024/glasshouse.md) | ⭐ 2,608 | 2026-12-10 | For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad &amp; telemetry blocker... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,652 | 2026-12-11 | 🚀 Awesome list of open source applications for macOS. https:&#x2F;&#x2F;serhii-londar.github.io&#x2F;open-sourc... |
+| [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,680 | 2026-12-11 | 🚀 Awesome list of open source applications for macOS. https:&#x2F;&#x2F;serhii-londar.github.io&#x2F;open-sourc... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [bohr109/cs329z-learning-notes](../repos/bohr109/cs329z-learning-notes.md) | ⭐ 883 | 2026-12-12 | Unofficial community study wiki for Stanford&#39;s CS 329Z: lecture guides, field notes, and study pa... |
@@ -227,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.029Z*
+*Last updated: 2026-12-28T21:01:01.363Z*

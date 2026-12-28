@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 3386
+- **Total Repositories**: 3405
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-08-02
-- **Average Stars**: 15391
+- **Average Stars**: 15334
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,378 | C++ |  |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 126,483 | Python |  |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,810 | C++ |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [WhiskeySockets/Baileys](../repos/WhiskeySockets/Baileys.md) | ⭐ 12,127 | TypeScript |  |
+| [OpenRA/OpenRA](../repos/OpenRA/OpenRA.md) | ⭐ 18,038 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,946 | Java |  |
+| [PrestaShop/PrestaShop](../repos/PrestaShop/PrestaShop.md) | ⭐ 9,312 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,731 | C++ |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [libuv/libuv](../repos/libuv/libuv.md) | ⭐ 27,417 | C |  |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,912 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,617 | C# |  |
+| [github-linguist/linguist](../repos/github-linguist/linguist.md) | ⭐ 13,928 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,133 | PHP |  |
+| [apache/gluten](../repos/apache/gluten.md) | ⭐ 1,647 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,674 | PHP |  |
+| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,296 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,954 | Ruby |  |
+| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,347 | Scala |  |
 
 
 ---
@@ -79,7 +79,7 @@
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | Python | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 126,483 | Python | 1 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | Python | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [WhiskeySockets/Baileys](../repos/WhiskeySockets/Baileys.md) | ⭐ 12,127 | TypeScript | 1 |
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-28](../archive/2026/12/2026-12-28.md)
+- 241 repositories trending
+- Top: flutter&#x2F;flutter
+
 ### [2026-12-27](../archive/2026/12/2026-12-27.md)
 - 270 repositories trending
 - Top: morluto&#x2F;rea
@@ -158,10 +162,6 @@
 - 201 repositories trending
 - Top: stablyai&#x2F;orca
 
-### [2026-12-21](../archive/2026/12/2026-12-21.md)
-- 198 repositories trending
-- Top: TauricResearch&#x2F;TradingAgents
-
 
 ---
 
@@ -171,32 +171,32 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 127 days | 2026-08-01 | 2026-12-27 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 127 days | 2026-08-01 | 2026-12-27 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 124 days | 2026-08-01 | 2026-12-27 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 124 days | 2026-08-01 | 2026-12-27 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 123 days | 2026-08-01 | 2026-12-27 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 121 days | 2026-08-01 | 2026-12-27 |
-| [vlang/v](../repos/vlang/v.md) | 120 days | 2026-08-01 | 2026-12-27 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 114 days | 2026-08-01 | 2026-12-27 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 113 days | 2026-08-01 | 2026-12-27 |
-| [E3SM-Project/E3SM](../repos/E3SM-Project/E3SM.md) | 111 days | 2026-08-01 | 2026-12-27 |
+| [apache/spark](../repos/apache/spark.md) | 128 days | 2026-08-01 | 2026-12-28 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 128 days | 2026-08-01 | 2026-12-28 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 125 days | 2026-08-01 | 2026-12-28 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 125 days | 2026-08-01 | 2026-12-28 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 124 days | 2026-08-01 | 2026-12-28 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 122 days | 2026-08-01 | 2026-12-28 |
+| [vlang/v](../repos/vlang/v.md) | 121 days | 2026-08-01 | 2026-12-28 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 115 days | 2026-08-01 | 2026-12-28 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 114 days | 2026-08-01 | 2026-12-28 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 111 days | 2026-08-01 | 2026-12-28 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Go**: 321 repositories (9%)
+- **Go**: 322 repositories (9%)
 - **Python**: 285 repositories (8%)
-- **TypeScript**: 280 repositories (8%)
-- **C++**: 225 repositories (7%)
-- **Rust**: 217 repositories (6%)
+- **TypeScript**: 283 repositories (8%)
+- **C++**: 226 repositories (7%)
+- **Rust**: 218 repositories (6%)
 
 ### Trending Frequency
-- **Daily Average**: 229.3 repositories
+- **Daily Average**: 229.4 repositories
 - **Peak Day**: 2026-08-19 (384 repositories)
-- **Growth Rate**: 11% this month
+- **Growth Rate**: 12% this month
 
 ---
 
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:18.748Z*
+*Last updated: 2026-12-28T21:01:01.193Z*

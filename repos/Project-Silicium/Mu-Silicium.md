@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Assembly |
 | **License** | BSD-2-Clause |
-| **Stars** | ⭐ 667 |
-| **Forks** | 🍴 394 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 686 |
+| **Forks** | 🍴 433 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 16, 2026 |
-| **Last Seen** | Dec 16, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -70,9 +70,9 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 667+ stars, strong contributor base |
+| **Community** | Very Active | 686+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-27T21:01:26.632Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-28T21:01:05.991Z*  
+*Data from 3 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 1,081 |
-| **Forks** | 🍴 222 |
-| **Trending Days** | 2 |
-| **Peak Rank** | #9 |
+| **Stars** | ⭐ 1,609 |
+| **Forks** | 🍴 281 |
+| **Trending Days** | 3 |
+| **Peak Rank** | #8 |
 
 | **First Seen** | Dec 26, 2026 |
-| **Last Seen** | Dec 27, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -44,12 +44,13 @@
 ## Trending Timeline
 
 **Dec 27, 2026** — Rank #9 (+227 ⭐)  
+**Dec 28, 2026** — Rank #8 (+532 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #9
-- **Trending Days**: 2
-- **Longest Streak**: 2 days
+- **Peak Rank**: #8
+- **Trending Days**: 3
+- **Longest Streak**: 3 days
 
 ---
 
@@ -71,7 +72,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Active | Regular contributions and discussions |
+| **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -86,11 +87,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
-- **Historical Rank**: Top 10 (Peak: #9)
+- **Trending Score**: 60&#x2F;100
+- **Historical Rank**: Top 10 (Peak: #8)
 
 
 ---
 
-*Last updated: 2026-12-27T21:01:27.254Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-28T21:01:06.395Z*  
+*Data from 3 trending reports*

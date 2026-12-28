@@ -1,6 +1,6 @@
 # Thysrael&#x2F;Horizon
 
-> 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达
+> 📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;Thysrael&#x2F;Horizon) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 20,889 |
-| **Forks** | 🍴 2,822 |
-| **Trending Days** | 6 |
+| **Stars** | ⭐ 22,502 |
+| **Forks** | 🍴 2,954 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Nov 4, 2026 |
-| **Last Seen** | Dec 27, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -47,12 +47,13 @@
 **Dec 25, 2026** — Rank #1 (+1026 ⭐)  
 **Dec 26, 2026** — Rank #1 (+1295 ⭐)  
 **Dec 27, 2026** — Rank #1 (+1578 ⭐)  
+**Dec 28, 2026** — Rank #2 (+1851 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 6
-- **Longest Streak**: 4 days
+- **Trending Days**: 7
+- **Longest Streak**: 5 days
 
 ---
 
@@ -95,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:26.334Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-28T21:01:05.797Z*  
+*Data from 7 trending reports*

@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 729
+- **Total Repositories**: 735
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-27
-- **Average Stars**: 13632
+- **Average Stars**: 13557
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [libuv/libuv](../repos/libuv/libuv.md) | ⭐ 27,417 | C |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,133 | PHP |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,867 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,954 | Ruby |  |
+| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,906 | Dart |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,859 | Scala |  |
+| [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 47,195 | Dart |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,989 | Dart |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,887 | Dart |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,150 | Clojure |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [PanJiaChen/vue-element-admin](../repos/PanJiaChen/vue-element-admin.md) | ⭐ 90,015 | Vue |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,171 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [aws-amplify/aws-sdk-ios](../repos/aws-amplify/aws-sdk-ios.md) | ⭐ 1,700 | Objective-C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,622 | Vim Script |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,632 | Vim Script |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 18,992 | Groovy |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | ⭐ 1,755 | Assembly |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [vlang/v](../repos/vlang/v.md) | ⭐ 38,322 | V |  |
 
 
 ---
@@ -57,7 +57,7 @@
 | [react/react](../repos/react/react.md) | ⭐ 252,502 | JavaScript | 2026-08-04 | 9 |
 | [facebook/react](../repos/facebook/react.md) | ⭐ 219,500 | JavaScript | 2026-07-30 | 3 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 215,134 | TypeScript | 2026-08-11 | 36 |
-| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,887 | Dart | 2026-08-01 | 65 |
+| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,906 | Dart | 2026-08-01 | 66 |
 | [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 173,776 | Python | 2026-12-04 | 8 |
 | [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,302 | C | 2026-08-07 | 24 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 144,071 | JavaScript | 2026-07-30 | 16 |
@@ -76,16 +76,13 @@
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,133 | PHP | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,954 | Ruby | 3 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [FluidInference/FluidAudio](../repos/FluidInference/FluidAudio.md) | ⭐ 3,468 | Swift | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,828 | Swift | 2 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,409 | Kotlin | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [Fate-Grand-Automata/FGA](../repos/Fate-Grand-Automata/FGA.md) | ⭐ 2,534 | Kotlin | 1 |
@@ -97,7 +94,10 @@
 | [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,979 | Scala | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,859 | Scala | 4 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,867 | Scala | 5 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | ⭐ 80,989 | Dart | 1 |
 
 ---
 
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-28](../archive/2026/12/2026-12-28.md)
+- 60 repositories trending
+- Top: flutter&#x2F;flutter
+
 ### [2026-12-27](../archive/2026/12/2026-12-27.md)
 - 61 repositories trending
 - Top: morluto&#x2F;rea
@@ -158,10 +162,6 @@
 - 58 repositories trending
 - Top: stablyai&#x2F;orca
 
-### [2026-12-21](../archive/2026/12/2026-12-21.md)
-- 45 repositories trending
-- Top: immich-app&#x2F;immich
-
 
 ---
 
@@ -171,32 +171,32 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 127 days | 2026-08-01 | 2026-12-27 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 124 days | 2026-08-01 | 2026-12-27 |
-| [vlang/v](../repos/vlang/v.md) | 120 days | 2026-08-01 | 2026-12-27 |
-| [gradle/gradle](../repos/gradle/gradle.md) | 117 days | 2026-08-01 | 2026-12-27 |
-| [vim/vim](../repos/vim/vim.md) | 99 days | 2026-08-01 | 2026-12-27 |
+| [apache/spark](../repos/apache/spark.md) | 128 days | 2026-08-01 | 2026-12-28 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 125 days | 2026-08-01 | 2026-12-28 |
+| [vlang/v](../repos/vlang/v.md) | 121 days | 2026-08-01 | 2026-12-28 |
+| [gradle/gradle](../repos/gradle/gradle.md) | 118 days | 2026-08-01 | 2026-12-28 |
+| [vim/vim](../repos/vim/vim.md) | 100 days | 2026-08-01 | 2026-12-28 |
 | [joernio/joern](../repos/joernio/joern.md) | 93 days | 2026-08-01 | 2026-12-22 |
 | [google/promises](../repos/google/promises.md) | 88 days | 2026-08-01 | 2026-12-25 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 79 days | 2026-08-01 | 2026-12-27 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 80 days | 2026-08-01 | 2026-12-28 |
+| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 76 days | 2026-08-01 | 2026-12-28 |
 | [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 75 days | 2026-08-01 | 2026-12-26 |
-| [apple/swift-crypto](../repos/apple/swift-crypto.md) | 75 days | 2026-08-01 | 2026-12-27 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Kotlin**: 137 repositories (19%)
-- **Swift**: 88 repositories (12%)
-- **Dart**: 84 repositories (12%)
-- **TypeScript**: 67 repositories (9%)
+- **Kotlin**: 139 repositories (19%)
+- **Swift**: 90 repositories (12%)
+- **Dart**: 85 repositories (12%)
+- **TypeScript**: 68 repositories (9%)
 - **C**: 54 repositories (7%)
 
 ### Trending Frequency
 - **Daily Average**: 51.9 repositories
 - **Peak Day**: 2026-08-19 (78 repositories)
-- **Growth Rate**: 14% this month
+- **Growth Rate**: 15% this month
 
 ---
 
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:18.602Z*
+*Last updated: 2026-12-28T21:01:01.139Z*

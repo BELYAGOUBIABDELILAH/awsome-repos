@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 60
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-27
+- **Last Updated**: 2026-12-28
 
 ---
 
@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | ⭐ 1,066 | 2026-08-01 | 123 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | ⭐ 1,066 | 2026-08-01 | 124 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | ⭐ 27,401 | 2026-08-01 | 127 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | ⭐ 27,400 | 2026-08-01 | 128 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [a16z/erc4626-tests](../repos/a16z/erc4626-tests.md) | ⭐ 228 | 2026-08-01 | 123 |
+| [a16z/erc4626-tests](../repos/a16z/erc4626-tests.md) | ⭐ 228 | 2026-08-01 | 124 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dapphub/ds-test](../repos/dapphub/ds-test.md) | ⭐ 241 | 2026-08-01 | 124 |
+| [dapphub/ds-test](../repos/dapphub/ds-test.md) | ⭐ 241 | 2026-08-01 | 125 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Uniswap/v4-core](../repos/Uniswap/v4-core.md) | ⭐ 2,563 | 2026-08-01 | 64 |
+| [Uniswap/permit2](../repos/Uniswap/permit2.md) | ⭐ 960 | 2026-08-01 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Uniswap/permit2](../repos/Uniswap/permit2.md) | ⭐ 960 | 2026-08-01 | 58 |
+| [transmissions11/solmate](../repos/transmissions11/solmate.md) | ⭐ 4,290 | 2026-08-01 | 114 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [transmissions11/solmate](../repos/transmissions11/solmate.md) | ⭐ 4,290 | 2026-08-01 | 113 |
+| [OpenZeppelin/openzeppelin-foundry-upgrades](../repos/OpenZeppelin/openzeppelin-foundry-upgrades.md) | ⭐ 259 | 2026-08-01 | 99 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenZeppelin/openzeppelin-foundry-upgrades](../repos/OpenZeppelin/openzeppelin-foundry-upgrades.md) | ⭐ 258 | 2026-08-01 | 98 |
+| [celo-org/celo-monorepo](../repos/celo-org/celo-monorepo.md) | ⭐ 827 | 2026-08-05 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Uniswap/v4-periphery](../repos/Uniswap/v4-periphery.md) | ⭐ 914 | 2026-08-01 | 63 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [OffchainLabs/nitro-contracts](../repos/OffchainLabs/nitro-contracts.md) | ⭐ 156 | 2026-08-03 | 38 |
+| [matter-labs/era-contracts](../repos/matter-labs/era-contracts.md) | ⭐ 538 | 2026-08-07 | 21 |
 
 
 ---
@@ -64,26 +61,26 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | ⭐ 27,401 | 2026-08-01 | 127 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | ⭐ 27,400 | 2026-08-01 | 128 |
 | [AmazingAng/WTF-Solidity](../repos/AmazingAng/WTF-Solidity.md) | ⭐ 14,060 | 2026-08-19 | 5 |
 | [SunWeb3Sec/DeFiHackLabs](../repos/SunWeb3Sec/DeFiHackLabs.md) | ⭐ 6,900 | 2026-09-05 | 18 |
-| [transmissions11/solmate](../repos/transmissions11/solmate.md) | ⭐ 4,290 | 2026-08-01 | 113 |
+| [transmissions11/solmate](../repos/transmissions11/solmate.md) | ⭐ 4,290 | 2026-08-01 | 114 |
 | [Uniswap/v4-core](../repos/Uniswap/v4-core.md) | ⭐ 2,563 | 2026-08-01 | 64 |
 | [OpenZeppelin/ethernaut](../repos/OpenZeppelin/ethernaut.md) | ⭐ 2,335 | 2026-10-07 | 1 |
 | [ProjectOpenSea/seaport](../repos/ProjectOpenSea/seaport.md) | ⭐ 2,257 | 2026-09-12 | 1 |
 | [Cyfrin/security-and-auditing-full-course-s23](../repos/Cyfrin/security-and-auditing-full-course-s23.md) | ⭐ 1,973 | 2026-09-02 | 2 |
 | [Uniswap/v2-periphery](../repos/Uniswap/v2-periphery.md) | ⭐ 1,268 | 2026-08-02 | 2 |
 | [Arachnid/solidity-stringutils](../repos/Arachnid/solidity-stringutils.md) | ⭐ 1,157 | 2026-08-02 | 63 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | ⭐ 1,066 | 2026-08-01 | 123 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | ⭐ 1,066 | 2026-08-01 | 124 |
 | [bnb-chain/BEPs](../repos/bnb-chain/BEPs.md) | ⭐ 995 | 2026-08-26 | 7 |
-| [Uniswap/permit2](../repos/Uniswap/permit2.md) | ⭐ 960 | 2026-08-01 | 58 |
+| [Uniswap/permit2](../repos/Uniswap/permit2.md) | ⭐ 960 | 2026-08-01 | 59 |
 | [foundry-rs/book](../repos/foundry-rs/book.md) | ⭐ 960 | 2026-08-10 | 3 |
 | [Uniswap/v4-periphery](../repos/Uniswap/v4-periphery.md) | ⭐ 914 | 2026-08-01 | 63 |
-| [celo-org/celo-monorepo](../repos/celo-org/celo-monorepo.md) | ⭐ 827 | 2026-08-05 | 18 |
+| [celo-org/celo-monorepo](../repos/celo-org/celo-monorepo.md) | ⭐ 827 | 2026-08-05 | 19 |
 | [ethereum/ERCs](../repos/ethereum/ERCs.md) | ⭐ 786 | 2026-08-04 | 48 |
 | [bnb-chain/bsc-genesis-contract](../repos/bnb-chain/bsc-genesis-contract.md) | ⭐ 779 | 2026-10-23 | 1 |
 | [GNSPS/solidity-bytes-utils](../repos/GNSPS/solidity-bytes-utils.md) | ⭐ 562 | 2026-08-04 | 10 |
-| [matter-labs/era-contracts](../repos/matter-labs/era-contracts.md) | ⭐ 538 | 2026-08-07 | 20 |
+| [matter-labs/era-contracts](../repos/matter-labs/era-contracts.md) | ⭐ 538 | 2026-08-07 | 21 |
 
 ---
 
@@ -91,16 +88,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 127 | ⭐ 27,401 | 2026-08-01 | 2026-12-27 |
-| [dapphub/ds-test](../repos/dapphub/ds-test.md) | 124 | ⭐ 241 | 2026-08-01 | 2026-12-27 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 123 | ⭐ 1,066 | 2026-08-01 | 2026-12-27 |
-| [a16z/erc4626-tests](../repos/a16z/erc4626-tests.md) | 123 | ⭐ 228 | 2026-08-01 | 2026-12-27 |
-| [transmissions11/solmate](../repos/transmissions11/solmate.md) | 113 | ⭐ 4,290 | 2026-08-01 | 2026-12-27 |
-| [OpenZeppelin/openzeppelin-foundry-upgrades](../repos/OpenZeppelin/openzeppelin-foundry-upgrades.md) | 98 | ⭐ 258 | 2026-08-01 | 2026-12-27 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 128 | ⭐ 27,400 | 2026-08-01 | 2026-12-28 |
+| [dapphub/ds-test](../repos/dapphub/ds-test.md) | 125 | ⭐ 241 | 2026-08-01 | 2026-12-28 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 124 | ⭐ 1,066 | 2026-08-01 | 2026-12-28 |
+| [a16z/erc4626-tests](../repos/a16z/erc4626-tests.md) | 124 | ⭐ 228 | 2026-08-01 | 2026-12-28 |
+| [transmissions11/solmate](../repos/transmissions11/solmate.md) | 114 | ⭐ 4,290 | 2026-08-01 | 2026-12-28 |
+| [OpenZeppelin/openzeppelin-foundry-upgrades](../repos/OpenZeppelin/openzeppelin-foundry-upgrades.md) | 99 | ⭐ 259 | 2026-08-01 | 2026-12-28 |
 | [Uniswap/v4-core](../repos/Uniswap/v4-core.md) | 64 | ⭐ 2,563 | 2026-08-01 | 2026-12-27 |
 | [Uniswap/v4-periphery](../repos/Uniswap/v4-periphery.md) | 63 | ⭐ 914 | 2026-08-01 | 2026-12-27 |
 | [Arachnid/solidity-stringutils](../repos/Arachnid/solidity-stringutils.md) | 63 | ⭐ 1,157 | 2026-08-02 | 2026-12-16 |
-| [Uniswap/permit2](../repos/Uniswap/permit2.md) | 58 | ⭐ 960 | 2026-08-01 | 2026-12-27 |
+| [Uniswap/permit2](../repos/Uniswap/permit2.md) | 59 | ⭐ 960 | 2026-08-01 | 2026-12-28 |
 
 ---
 
@@ -169,4 +166,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.095Z*
+*Last updated: 2026-12-28T21:01:01.400Z*

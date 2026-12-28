@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [cisco/ChezScheme](../repos/cisco/ChezScheme.md) | ⭐ 7,405 | 2026-12-26 | 2 |
 
+*No Scheme repositories trending today*
 
 ---
 
@@ -64,4 +62,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.088Z*
+*Last updated: 2026-12-28T21:01:01.397Z*

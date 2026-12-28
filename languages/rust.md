@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 279
+- **Total Repositories**: 281
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,19 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [influxdata/influxdb](../repos/influxdata/influxdb.md) | ⭐ 31,918 | 2026-08-26 | 2 |
+| [perspective-dev/perspective](../repos/perspective-dev/perspective.md) | ⭐ 12,216 | 2026-11-19 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [huggingface/funes](../repos/huggingface/funes.md) | ⭐ 1,659 | 2026-09-07 | 4 |
+| [thisnick/agent-wechat](../repos/thisnick/agent-wechat.md) | ⭐ 3,390 | 2026-12-25 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thisnick/agent-wechat](../repos/thisnick/agent-wechat.md) | ⭐ 2,378 | 2026-12-25 | 2 |
+| [DerpcatMusic/KONTRA](../repos/DerpcatMusic/KONTRA.md) | ⭐ 282 | 2026-12-27 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [storytold/lightcraft](../repos/storytold/lightcraft.md) | ⭐ 17,337 | 2026-12-26 | 2 |
+| [ZIDAN44/mailcraft](../repos/ZIDAN44/mailcraft.md) | ⭐ 511 | 2026-12-28 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [DerpcatMusic/KONTRA](../repos/DerpcatMusic/KONTRA.md) | ⭐ 250 | 2026-12-27 | 1 |
+| [LootJunkieAzza/NVForever](../repos/LootJunkieAzza/NVForever.md) | ⭐ 548 | 2026-12-28 | 1 |
 
 
 ---
@@ -218,4 +218,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.081Z*
+*Last updated: 2026-12-28T21:01:01.394Z*

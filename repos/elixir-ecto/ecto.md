@@ -13,12 +13,12 @@
 | **Language** | Elixir |
 | **License** | Apache-2.0 |
 | **Stars** | ⭐ 6,516 |
-| **Forks** | 🍴 1,494 |
-| **Trending Days** | 13 |
+| **Forks** | 🍴 1,496 |
+| **Trending Days** | 14 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Dec 27, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 13
-- **Longest Streak**: 4 days
+- **Trending Days**: 14
+- **Longest Streak**: 5 days
 
 ---
 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:23.216Z*  
-*Data from 13 trending reports*
+*Last updated: 2026-12-28T21:01:03.827Z*  
+*Data from 14 trending reports*

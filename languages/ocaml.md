@@ -16,31 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,563 | 2026-08-01 | 108 |
+| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,568 | 2026-08-01 | 109 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,730 | 2026-08-01 | 55 |
+| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,732 | 2026-08-01 | 56 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,130 | 2026-08-01 | 63 |
+| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,130 | 2026-08-01 | 64 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | ⭐ 1,599 | 2026-08-01 | 74 |
+| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,963 | 2026-08-01 | 65 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,689 | 2026-08-01 | 95 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,694 | 2026-08-01 | 96 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [oxcaml/oxcaml](../repos/oxcaml/oxcaml.md) | ⭐ 998 | 2026-08-03 | 28 |
+| [oxcaml/oxcaml](../repos/oxcaml/oxcaml.md) | ⭐ 999 | 2026-08-03 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | ⭐ 6,585 | 2026-08-05 | 41 |
+| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | ⭐ 6,593 | 2026-08-05 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [savonet/liquidsoap](../repos/savonet/liquidsoap.md) | ⭐ 1,785 | 2026-08-10 | 9 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rescript-lang/rescript](../repos/rescript-lang/rescript.md) | ⭐ 7,497 | 2026-10-03 | 19 |
+| [rescript-lang/rescript](../repos/rescript-lang/rescript.md) | ⭐ 7,497 | 2026-10-03 | 20 |
 
 
 ---
@@ -58,17 +55,17 @@
 |------------|-------|------------|---------------|
 | [meta/infer](../repos/meta/infer.md) | ⭐ 15,802 | 2026-10-28 | 8 |
 | [facebook/infer](../repos/facebook/infer.md) | ⭐ 15,728 | 2026-08-02 | 41 |
-| [rescript-lang/rescript](../repos/rescript-lang/rescript.md) | ⭐ 7,497 | 2026-10-03 | 19 |
+| [rescript-lang/rescript](../repos/rescript-lang/rescript.md) | ⭐ 7,497 | 2026-10-03 | 20 |
 | [facebook/pyre-check](../repos/facebook/pyre-check.md) | ⭐ 7,177 | 2026-09-02 | 3 |
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,689 | 2026-08-01 | 95 |
-| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | ⭐ 6,585 | 2026-08-05 | 41 |
-| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,730 | 2026-08-01 | 55 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | ⭐ 6,694 | 2026-08-01 | 96 |
+| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | ⭐ 6,593 | 2026-08-05 | 42 |
+| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | ⭐ 5,732 | 2026-08-01 | 56 |
 | [bcpierce00/unison](../repos/bcpierce00/unison.md) | ⭐ 5,560 | 2026-08-07 | 29 |
-| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,563 | 2026-08-01 | 108 |
+| [opengrep/opengrep](../repos/opengrep/opengrep.md) | ⭐ 3,568 | 2026-08-01 | 109 |
 | [mirage/mirage](../repos/mirage/mirage.md) | ⭐ 3,006 | 2026-10-07 | 1 |
 | [CatalaLang/catala](../repos/CatalaLang/catala.md) | ⭐ 2,514 | 2026-08-02 | 7 |
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,130 | 2026-08-01 | 63 |
-| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,961 | 2026-08-01 | 64 |
+| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,130 | 2026-08-01 | 64 |
+| [ocaml/dune](../repos/ocaml/dune.md) | ⭐ 1,963 | 2026-08-01 | 65 |
 | [savonet/liquidsoap](../repos/savonet/liquidsoap.md) | ⭐ 1,785 | 2026-08-10 | 9 |
 | [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | ⭐ 1,599 | 2026-08-01 | 74 |
 | [janestreet/bonsai](../repos/janestreet/bonsai.md) | ⭐ 1,465 | 2026-08-05 | 19 |
@@ -83,16 +80,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [opengrep/opengrep](../repos/opengrep/opengrep.md) | 108 | ⭐ 3,563 | 2026-08-01 | 2026-12-27 |
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 95 | ⭐ 6,689 | 2026-08-01 | 2026-12-27 |
+| [opengrep/opengrep](../repos/opengrep/opengrep.md) | 109 | ⭐ 3,568 | 2026-08-01 | 2026-12-28 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 96 | ⭐ 6,694 | 2026-08-01 | 2026-12-28 |
 | [AeneasVerif/aeneas](../repos/AeneasVerif/aeneas.md) | 74 | ⭐ 1,599 | 2026-08-01 | 2026-12-27 |
-| [ocaml/dune](../repos/ocaml/dune.md) | 64 | ⭐ 1,961 | 2026-08-01 | 2026-12-26 |
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | 63 | ⭐ 2,130 | 2026-08-01 | 2026-12-27 |
-| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | 55 | ⭐ 5,730 | 2026-08-01 | 2026-12-27 |
+| [ocaml/dune](../repos/ocaml/dune.md) | 65 | ⭐ 1,963 | 2026-08-01 | 2026-12-28 |
+| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | 64 | ⭐ 2,130 | 2026-08-01 | 2026-12-28 |
+| [rocq-prover/rocq](../repos/rocq-prover/rocq.md) | 56 | ⭐ 5,732 | 2026-08-01 | 2026-12-28 |
+| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | 42 | ⭐ 6,593 | 2026-08-05 | 2026-12-28 |
 | [facebook/infer](../repos/facebook/infer.md) | 41 | ⭐ 15,728 | 2026-08-02 | 2026-10-25 |
-| [janestreet/magic-trace](../repos/janestreet/magic-trace.md) | 41 | ⭐ 6,585 | 2026-08-05 | 2026-12-27 |
+| [oxcaml/oxcaml](../repos/oxcaml/oxcaml.md) | 29 | ⭐ 999 | 2026-08-03 | 2026-12-28 |
 | [bcpierce00/unison](../repos/bcpierce00/unison.md) | 29 | ⭐ 5,560 | 2026-08-07 | 2026-10-29 |
-| [oxcaml/oxcaml](../repos/oxcaml/oxcaml.md) | 28 | ⭐ 998 | 2026-08-03 | 2026-12-27 |
 
 ---
 
@@ -129,4 +126,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.053Z*
+*Last updated: 2026-12-28T21:01:01.378Z*

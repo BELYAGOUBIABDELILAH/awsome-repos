@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T21:01:27.888Z",
+  "generated_at": "2026-12-28T21:01:06.804Z",
   "total_count": 100,
   "repositories": [
     {
@@ -237,10 +237,10 @@
       "full_name": "flutter/flutter",
       "owner": "flutter",
       "name": "flutter",
-      "stars": 181887,
+      "stars": 181906,
       "language": "Dart",
       "first_seen": "2026-08-01",
-      "trending_days": 65
+      "trending_days": 66
     },
     {
       "rank": 25,
@@ -344,6 +344,16 @@
     },
     {
       "rank": 35,
+      "full_name": "iptv-org/iptv",
+      "owner": "iptv-org",
+      "name": "iptv",
+      "stars": 147878,
+      "language": "TypeScript",
+      "first_seen": "2026-08-02",
+      "trending_days": 9
+    },
+    {
+      "rank": 36,
       "full_name": "ripienaar/free-for-dev",
       "owner": "ripienaar",
       "name": "free-for-dev",
@@ -353,7 +363,7 @@
       "trending_days": 27
     },
     {
-      "rank": 36,
+      "rank": 37,
       "full_name": "garrytan/gstack",
       "owner": "garrytan",
       "name": "gstack",
@@ -363,7 +373,7 @@
       "trending_days": 21
     },
     {
-      "rank": 37,
+      "rank": 38,
       "full_name": "vercel/next.js",
       "owner": "vercel",
       "name": "next.js",
@@ -373,7 +383,7 @@
       "trending_days": 16
     },
     {
-      "rank": 38,
+      "rank": 39,
       "full_name": "microsoft/PowerToys",
       "owner": "microsoft",
       "name": "PowerToys",
@@ -383,7 +393,7 @@
       "trending_days": 27
     },
     {
-      "rank": 39,
+      "rank": 40,
       "full_name": "Comfy-Org/ComfyUI",
       "owner": "Comfy-Org",
       "name": "ComfyUI",
@@ -391,16 +401,6 @@
       "language": "Python",
       "first_seen": "2026-08-05",
       "trending_days": 13
-    },
-    {
-      "rank": 40,
-      "full_name": "iptv-org/iptv",
-      "owner": "iptv-org",
-      "name": "iptv",
-      "stars": 141850,
-      "language": "TypeScript",
-      "first_seen": "2026-08-02",
-      "trending_days": 8
     },
     {
       "rank": 41,
@@ -494,6 +494,16 @@
     },
     {
       "rank": 50,
+      "full_name": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "stars": 128488,
+      "language": "Python",
+      "first_seen": "2026-08-01",
+      "trending_days": 17
+    },
+    {
+      "rank": 51,
       "full_name": "react/react-native",
       "owner": "react",
       "name": "react-native",
@@ -503,7 +513,7 @@
       "trending_days": 9
     },
     {
-      "rank": 51,
+      "rank": 52,
       "full_name": "TauricResearch/TradingAgents",
       "owner": "TauricResearch",
       "name": "TradingAgents",
@@ -513,7 +523,7 @@
       "trending_days": 21
     },
     {
-      "rank": 52,
+      "rank": 53,
       "full_name": "addyosmani/agent-skills",
       "owner": "addyosmani",
       "name": "agent-skills",
@@ -521,16 +531,6 @@
       "language": "JavaScript",
       "first_seen": "2026-08-05",
       "trending_days": 47
-    },
-    {
-      "rank": 53,
-      "full_name": "Panniantong/Agent-Reach",
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "stars": 126483,
-      "language": "Python",
-      "first_seen": "2026-08-01",
-      "trending_days": 16
     },
     {
       "rank": 54,
@@ -604,6 +604,16 @@
     },
     {
       "rank": 61,
+      "full_name": "openai/whisper",
+      "owner": "openai",
+      "name": "whisper",
+      "stars": 116679,
+      "language": "Python",
+      "first_seen": "2026-07-31",
+      "trending_days": 11
+    },
+    {
+      "rank": 62,
       "full_name": "microsoft/generative-ai-for-beginners",
       "owner": "microsoft",
       "name": "generative-ai-for-beginners",
@@ -613,24 +623,14 @@
       "trending_days": 3
     },
     {
-      "rank": 62,
-      "full_name": "openai/whisper",
-      "owner": "openai",
-      "name": "whisper",
-      "stars": 116214,
-      "language": "Python",
-      "first_seen": "2026-07-31",
-      "trending_days": 10
-    },
-    {
       "rank": 63,
       "full_name": "heygen-com/hyperframes",
       "owner": "heygen-com",
       "name": "hyperframes",
-      "stars": 114969,
+      "stars": 115610,
       "language": "TypeScript",
       "first_seen": "2026-08-08",
-      "trending_days": 29
+      "trending_days": 30
     },
     {
       "rank": 64,

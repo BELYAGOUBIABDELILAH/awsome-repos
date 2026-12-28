@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 141
+- **Total Repositories**: 143
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,34 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [deanpeters/Product-Manager-Skills](../repos/deanpeters/Product-Manager-Skills.md) | ⭐ 8,483 | 2026-08-01 | 13 |
+| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | ⭐ 6,376 | 2026-08-05 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iptv-org/epg](../repos/iptv-org/epg.md) | ⭐ 3,635 | 2026-08-02 | 11 |
+| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | ⭐ 8,548 | 2026-08-11 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kubernetes/website](../repos/kubernetes/website.md) | ⭐ 5,466 | 2026-08-03 | 8 |
+| [ProletRevDicta/Prolet](../repos/ProletRevDicta/Prolet.md) | ⭐ 2,013 | 2026-11-03 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | ⭐ 6,373 | 2026-08-05 | 23 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 80,328 | 2026-11-13 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Unstructured-IO/unstructured](../repos/Unstructured-IO/unstructured.md) | ⭐ 16,041 | 2026-08-05 | 17 |
+| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 929 | 2026-12-10 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sjj1024/PakePlus](../repos/Sjj1024/PakePlus.md) | ⭐ 16,792 | 2026-08-07 | 15 |
+| [hades217/awesome-ai](../repos/hades217/awesome-ai.md) | ⭐ 619 | 2026-12-28 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,114 | 2026-08-12 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [fossology/fossology](../repos/fossology/fossology.md) | ⭐ 1,072 | 2026-12-06 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [jenkins-infra/jenkins.io](../repos/jenkins-infra/jenkins.io.md) | ⭐ 437 | 2026-12-27 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [9929y/genai-mesh-gradient](../repos/9929y/genai-mesh-gradient.md) | ⭐ 217 | 2026-12-27 | 1 |
+| [cdyforever/how-to-live-better](../repos/cdyforever/how-to-live-better.md) | ⭐ 15,769 | 2026-12-28 | 1 |
 
 
 ---
@@ -73,7 +64,7 @@
 | [Vincentwei1021/video-talkcraft](../repos/Vincentwei1021/video-talkcraft.md) | ⭐ 2,737 | 2026-12-08 | Agent skill that turns Claude Code &#x2F; Codex into a motion-design studio for voiceover-driven expla... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 838 | 2026-12-10 |  |
+| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 929 | 2026-12-10 |  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Vxtzq/CrowdGPT](../repos/Vxtzq/CrowdGPT.md) | ⭐ 641 | 2026-12-12 | CrowdGPT is an opensource framework that aims to train AI without any datacenters |
@@ -90,7 +81,7 @@
 |------------|-------|------------|---------------|
 | [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,373 | 2026-08-03 | 43 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 146,156 | 2026-08-08 | 27 |
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 80,100 | 2026-11-13 | 10 |
+| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 80,328 | 2026-11-13 | 11 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 77,069 | 2026-08-19 | 11 |
 | [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 74,392 | 2026-08-01 | 46 |
 | [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,844 | 2026-08-01 | 12 |
@@ -121,10 +112,10 @@
 | [MengTo/Skills](../repos/MengTo/Skills.md) | 26 | ⭐ 13,862 | 2026-08-19 | 2026-12-24 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
-| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 23 | ⭐ 6,373 | 2026-08-05 | 2026-12-27 |
+| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 24 | ⭐ 6,376 | 2026-08-05 | 2026-12-28 |
 | [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 22 | ⭐ 10,466 | 2026-08-01 | 2026-12-25 |
+| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | 22 | ⭐ 8,548 | 2026-08-11 | 2026-12-28 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
-| [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | 21 | ⭐ 7,949 | 2026-08-11 | 2026-12-24 |
 
 ---
 
@@ -165,7 +156,7 @@
 - [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 - [github/choosealicense.com](../repos/github/choosealicense.com.md) - A site to provide non-judgmental guidance on choosing a license for your open source project
 - [revfactory/harness](../repos/revfactory/harness.md) - A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates ...
-- [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) - UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.
+- [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) - UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.
 - [cathrynlavery/diagram-design](../repos/cathrynlavery/diagram-design.md) - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Factory Droid, and Pi. 42 diagra...
 - [alpinejs/alpine](../repos/alpinejs/alpine.md) - A rugged, minimal framework for composing JavaScript behavior in your markup. 
 - [D-Ogi/WatermarkRemover-AI](../repos/D-Ogi/WatermarkRemover-AI.md) - AI-Powered Watermark Remover using Florence-2 and LaMA: Remove watermarks from images and videos,...
@@ -233,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.017Z*
+*Last updated: 2026-12-28T21:01:01.357Z*

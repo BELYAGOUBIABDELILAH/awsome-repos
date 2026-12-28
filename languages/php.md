@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 139
+- **Total Repositories**: 141
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-27
+- **Last Updated**: 2026-12-28
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,133 | 2026-08-01 | 57 |
+| [PrestaShop/PrestaShop](../repos/PrestaShop/PrestaShop.md) | ⭐ 9,312 | 2026-08-01 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,674 | 2026-08-01 | 41 |
+| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,802 | 2026-08-02 | 42 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,519 | 2026-08-02 | 54 |
+| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,906 | 2026-08-02 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,796 | 2026-08-02 | 41 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 38,086 | 2026-08-02 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 38,060 | 2026-08-02 | 56 |
+| [ChurchCRM/CRM](../repos/ChurchCRM/CRM.md) | ⭐ 1,032 | 2026-08-03 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opencart/opencart](../repos/opencart/opencart.md) | ⭐ 8,255 | 2026-08-02 | 11 |
+| [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,122 | 2026-08-05 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ChurchCRM/CRM](../repos/ChurchCRM/CRM.md) | ⭐ 1,029 | 2026-08-03 | 15 |
+| [invoiceninja/invoiceninja](../repos/invoiceninja/invoiceninja.md) | ⭐ 10,821 | 2026-08-06 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [roundcube/roundcubemail](../repos/roundcube/roundcubemail.md) | ⭐ 7,351 | 2026-08-04 | 25 |
+| [kanboard/kanboard](../repos/kanboard/kanboard.md) | ⭐ 10,027 | 2026-08-20 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aureuserp/aureuserp](../repos/aureuserp/aureuserp.md) | ⭐ 12,556 | 2026-08-11 | 31 |
+| [symfony/symfony-docs](../repos/symfony/symfony-docs.md) | ⭐ 2,319 | 2026-08-20 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [phpmyadmin/phpmyadmin](../repos/phpmyadmin/phpmyadmin.md) | ⭐ 7,997 | 2026-08-17 | 7 |
+| [silverstripe/silverstripe-framework](../repos/silverstripe/silverstripe-framework.md) | ⭐ 729 | 2026-09-22 | 5 |
 
 
 ---
@@ -77,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [briannesbitt/Carbon](../repos/briannesbitt/Carbon.md) | ⭐ 16,575 | 2026-12-26 | A simple PHP API extension for DateTime. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [coopcycle/coopcycle-web](../repos/coopcycle/coopcycle-web.md) | ⭐ 609 | 2026-12-28 | Logistics &amp; marketplace platform. Only for worker-owned business. |
 
 
 ---
@@ -85,9 +88,9 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 38,060 | 2026-08-02 | 56 |
+| [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 38,086 | 2026-08-02 | 57 |
 | [laravel/framework](../repos/laravel/framework.md) | ⭐ 35,432 | 2026-08-01 | 63 |
-| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,796 | 2026-08-02 | 41 |
+| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,802 | 2026-08-02 | 42 |
 | [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,519 | 2026-08-02 | 54 |
 | [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,674 | 2026-08-01 | 41 |
 | [monicahq/monica](../repos/monicahq/monica.md) | ⭐ 25,791 | 2026-08-04 | 25 |
@@ -97,13 +100,13 @@
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,133 | 2026-08-01 | 57 |
 | [koel/koel](../repos/koel/koel.md) | ⭐ 17,400 | 2026-09-28 | 8 |
 | [easychen/opc-methodology](../repos/easychen/opc-methodology.md) | ⭐ 17,221 | 2026-08-04 | 10 |
-| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,884 | 2026-08-02 | 37 |
+| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,906 | 2026-08-02 | 38 |
 | [briannesbitt/Carbon](../repos/briannesbitt/Carbon.md) | ⭐ 16,575 | 2026-12-26 | 2 |
 | [getgrav/grav](../repos/getgrav/grav.md) | ⭐ 15,672 | 2026-08-12 | 7 |
 | [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,425 | 2026-08-01 | 61 |
 | [PHPOffice/PhpSpreadsheet](../repos/PHPOffice/PhpSpreadsheet.md) | ⭐ 14,016 | 2026-08-19 | 13 |
 | [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,580 | 2026-08-04 | 10 |
-| [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,114 | 2026-08-05 | 17 |
+| [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,122 | 2026-08-05 | 18 |
 | [SpartnerNL/Laravel-Excel](../repos/SpartnerNL/Laravel-Excel.md) | ⭐ 12,699 | 2026-08-09 | 1 |
 
 ---
@@ -117,7 +120,7 @@
 | [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | 59 | ⭐ 3,539 | 2026-08-01 | 2026-12-25 |
 | [glpi-project/glpi](../repos/glpi-project/glpi.md) | 57 | ⭐ 6,779 | 2026-08-01 | 2026-12-24 |
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | 57 | ⭐ 22,133 | 2026-08-01 | 2026-12-27 |
-| [nextcloud/server](../repos/nextcloud/server.md) | 56 | ⭐ 38,060 | 2026-08-02 | 2026-12-27 |
+| [nextcloud/server](../repos/nextcloud/server.md) | 57 | ⭐ 38,086 | 2026-08-02 | 2026-12-28 |
 | [symfony/symfony](../repos/symfony/symfony.md) | 54 | ⭐ 31,519 | 2026-08-02 | 2026-12-27 |
 | [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | 53 | ⭐ 10,646 | 2026-08-06 | 2026-12-26 |
 | [cedar2025/Xboard](../repos/cedar2025/Xboard.md) | 45 | ⭐ 5,009 | 2026-08-02 | 2026-12-24 |
@@ -230,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.059Z*
+*Last updated: 2026-12-28T21:01:01.382Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 218
+- **Total Repositories**: 220
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-26
 
@@ -16,31 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,929 | 2026-08-03 | 21 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,792 | 2026-08-03 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ZalithLauncher/ZalithLauncher2](../repos/ZalithLauncher/ZalithLauncher2.md) | ⭐ 2,528 | 2026-08-04 | 20 |
+| [ZalithLauncher/ZalithLauncher2](../repos/ZalithLauncher/ZalithLauncher2.md) | ⭐ 2,532 | 2026-08-04 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 38,048 | 2026-08-08 | 31 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 38,148 | 2026-08-08 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [orailnoor/DroidDesk](../repos/orailnoor/DroidDesk.md) | ⭐ 5,148 | 2026-10-14 | 5 |
+| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 12,169 | 2026-12-05 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [carlelieser/shizzi](../repos/carlelieser/shizzi.md) | ⭐ 494 | 2026-10-16 | 6 |
+| [romanvht/ByeByeDPI](../repos/romanvht/ByeByeDPI.md) | ⭐ 7,709 | 2026-12-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [romanvht/ByeByeDPI](../repos/romanvht/ByeByeDPI.md) | ⭐ 7,697 | 2026-12-06 | 3 |
+| [Varun7009/Obsidian-Music](../repos/Varun7009/Obsidian-Music.md) | ⭐ 659 | 2026-12-19 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kuafuai/andee](../repos/kuafuai/andee.md) | ⭐ 3,723 | 2026-12-27 | 1 |
+| [feice11/mochi-compose](../repos/feice11/mochi-compose.md) | ⭐ 468 | 2026-12-27 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kotlalipopus/Expressive-Keyboard](../repos/kotlalipopus/Expressive-Keyboard.md) | ⭐ 404 | 2026-12-27 | 1 |
+| [ShuiGongYU/Melodia](../repos/ShuiGongYU/Melodia.md) | ⭐ 727 | 2026-12-28 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [feice11/mochi-compose](../repos/feice11/mochi-compose.md) | ⭐ 431 | 2026-12-27 | 1 |
+| [wingedpanther/cleanmytv](../repos/wingedpanther/cleanmytv.md) | ⭐ 1,150 | 2026-12-28 | 1 |
 
 
 ---
@@ -61,13 +61,13 @@
 | [shihabal3amri/DiPlay](../repos/shihabal3amri/DiPlay.md) | ⭐ 14,988 | 2026-12-04 | Independent CarPlay receiver for compatible Android head units. Wired and wireless public preview. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 12,086 | 2026-12-05 | Morphe app patcher for Android |
+| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 12,169 | 2026-12-05 | Morphe app patcher for Android |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [DataDog/dd-sdk-android](../repos/DataDog/dd-sdk-android.md) | ⭐ 230 | 2026-12-05 | Datadog SDK for Android (Compatible with Kotlin and Java) |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [romanvht/ByeByeDPI](../repos/romanvht/ByeByeDPI.md) | ⭐ 7,697 | 2026-12-06 | Приложение локально запускает ByeDPI и перенаправляет весь трафик через него |
+| [romanvht/ByeByeDPI](../repos/romanvht/ByeByeDPI.md) | ⭐ 7,709 | 2026-12-06 | Приложение локально запускает ByeDPI и перенаправляет весь трафик через него |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 401 | 2026-12-07 | On-device, ComfyUI-style node graph for image&#x2F;video diffusion on Android. Run MiniMax H3 and WAN ... |
@@ -91,7 +91,7 @@
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,805 | 2026-08-04 | 16 |
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,929 | 2026-08-03 | 21 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 38,048 | 2026-08-08 | 31 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 38,148 | 2026-08-08 | 32 |
 | [signalapp/Signal-Android](../repos/signalapp/Signal-Android.md) | ⭐ 29,814 | 2026-08-05 | 10 |
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,523 | 2026-08-11 | 22 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,409 | 2026-08-01 | 24 |
@@ -113,14 +113,14 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 37 | ⭐ 58,959 | 2026-08-06 | 2026-12-11 |
+| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 32 | ⭐ 38,148 | 2026-08-08 | 2026-12-28 |
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 31 | ⭐ 38,048 | 2026-08-08 | 2026-12-27 |
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 29 | ⭐ 68,570 | 2026-08-02 | 2026-12-26 |
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 26 | ⭐ 3,898 | 2026-08-02 | 2026-12-22 |
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 25 | ⭐ 3,453 | 2026-08-09 | 2026-12-26 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 24 | ⭐ 26,409 | 2026-08-01 | 2026-12-21 |
-| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | 22 | ⭐ 11,756 | 2026-08-03 | 2026-12-26 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | 23 | ⭐ 11,792 | 2026-08-03 | 2026-12-28 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
 
 ---
@@ -230,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.038Z*
+*Last updated: 2026-12-28T21:01:01.369Z*

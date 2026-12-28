@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 394
+- **Total Repositories**: 398
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-27
 
@@ -16,43 +16,40 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [WhiskeySockets/Baileys](../repos/WhiskeySockets/Baileys.md) | ⭐ 12,127 | 2026-08-01 | 3 |
+| [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 147,878 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 124,775 | 2026-08-02 | 14 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 70,069 | 2026-08-07 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 114,969 | 2026-08-08 | 29 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 115,610 | 2026-08-08 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [garrytan/gbrain](../repos/garrytan/gbrain.md) | ⭐ 34,873 | 2026-08-11 | 7 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 85,541 | 2026-08-10 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TanStack/query](../repos/TanStack/query.md) | ⭐ 50,897 | 2026-08-22 | 3 |
+| [garrytan/gbrain](../repos/garrytan/gbrain.md) | ⭐ 34,941 | 2026-08-11 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [seerr-team/seerr](../repos/seerr-team/seerr.md) | ⭐ 13,643 | 2026-08-24 | 2 |
+| [HeyPuter/puter](../repos/HeyPuter/puter.md) | ⭐ 44,458 | 2026-08-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-code-action](../repos/anthropics/claude-code-action.md) | ⭐ 11,180 | 2026-08-29 | 5 |
+| [anthropics/claude-code-action](../repos/anthropics/claude-code-action.md) | ⭐ 11,281 | 2026-08-29 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 27,311 | 2026-09-13 | 18 |
+| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 28,064 | 2026-09-13 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 512,620 | 2026-10-06 | 14 |
+| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 2,681 | 2026-10-12 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,621 | 2026-10-15 | 4 |
+| [croffasia/itsaplan](../repos/croffasia/itsaplan.md) | ⭐ 3,534 | 2026-10-19 | 18 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [NYLLON-SOFTWARE/SignuDoc](../repos/NYLLON-SOFTWARE/SignuDoc.md) | ⭐ 4,000 | 2026-11-28 | Open-source document signature platform. Not affiliated with DocuSign.  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [chrisryugj/kordoc](../repos/chrisryugj/kordoc.md) | ⭐ 3,222 | 2026-12-03 | 📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대... |
@@ -80,6 +77,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [raycast/extensions](../repos/raycast/extensions.md) | ⭐ 7,876 | 2026-12-07 | Everything you need to extend Raycast. |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [vercel/ai](../repos/vercel/ai.md) | ⭐ 28,447 | 2026-12-08 | The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK is a free open-source lib... |
 
 
 ---
@@ -95,14 +95,14 @@
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 160,316 | 2026-08-07 | 27 |
+| [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 147,878 | 2026-08-02 | 9 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 144,843 | 2026-08-02 | 21 |
-| [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 141,850 | 2026-08-02 | 8 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | 2026-07-31 | 4 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 129,666 | 2026-08-07 | 29 |
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,970 | 2026-08-08 | 21 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 124,775 | 2026-08-02 | 14 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 123,592 | 2026-08-17 | 10 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 114,969 | 2026-08-08 | 29 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 115,610 | 2026-08-08 | 30 |
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | 2026-08-01 | 25 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,621 | 2026-10-15 | 4 |
@@ -118,11 +118,11 @@
 | [cursor/plugins](../repos/cursor/plugins.md) | 44 | ⭐ 25,278 | 2026-08-01 | 2026-12-15 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 42 | ⭐ 80,853 | 2026-08-01 | 2026-12-22 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 36 | ⭐ 215,134 | 2026-08-11 | 2026-12-26 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 30 | ⭐ 115,610 | 2026-08-08 | 2026-12-28 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 29 | ⭐ 129,666 | 2026-08-07 | 2026-12-25 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 29 | ⭐ 114,969 | 2026-08-08 | 2026-12-27 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 27 | ⭐ 160,316 | 2026-08-07 | 2026-12-24 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 27 | ⭐ 70,069 | 2026-08-07 | 2026-12-28 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 26 | ⭐ 67,838 | 2026-08-07 | 2026-12-21 |
 | [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 25 | ⭐ 113,227 | 2026-08-01 | 2026-12-26 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.107Z*
+*Last updated: 2026-12-28T21:01:01.405Z*

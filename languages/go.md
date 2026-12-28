@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 399
+- **Total Repositories**: 402
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-24
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,863 | 2026-08-05 | 7 |
+| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,738 | 2026-08-03 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gastownhall/gascity](../repos/gastownhall/gascity.md) | ⭐ 1,720 | 2026-08-05 | 2 |
+| [bettercap/bettercap](../repos/bettercap/bettercap.md) | ⭐ 20,527 | 2026-08-03 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,480 | 2026-08-11 | 14 |
+| [gotenberg/gotenberg](../repos/gotenberg/gotenberg.md) | ⭐ 13,859 | 2026-08-19 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rancher/rancher](../repos/rancher/rancher.md) | ⭐ 26,502 | 2026-08-11 | 6 |
+| [projectdiscovery/katana](../repos/projectdiscovery/katana.md) | ⭐ 18,061 | 2026-09-10 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 62,129 | 2026-08-20 | 32 |
+| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 56,269 | 2026-12-11 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opencost/opencost](../repos/opencost/opencost.md) | ⭐ 6,874 | 2026-08-27 | 2 |
+| [kubeflow/pipelines](../repos/kubeflow/pipelines.md) | ⭐ 4,304 | 2026-12-14 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [karmada-io/karmada](../repos/karmada-io/karmada.md) | ⭐ 5,800 | 2026-09-19 | 2 |
+| [Silo-Server/silo-server](../repos/Silo-Server/silo-server.md) | ⭐ 1,608 | 2026-12-20 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openbkn-ai/bkn-foundry](../repos/openbkn-ai/bkn-foundry.md) | ⭐ 2,867 | 2026-09-22 | 4 |
+| [margbug01/OpenBar](../repos/margbug01/OpenBar.md) | ⭐ 1,172 | 2026-12-27 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [helm/helm](../repos/helm/helm.md) | ⭐ 30,836 | 2026-10-06 | 11 |
+| [charmbracelet/vhs](../repos/charmbracelet/vhs.md) | ⭐ 21,693 | 2026-12-28 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [go-git/go-git](../repos/go-git/go-git.md) | ⭐ 7,885 | 2026-10-26 | 2 |
+| [charmbracelet/gum](../repos/charmbracelet/gum.md) | ⭐ 24,824 | 2026-12-28 | 1 |
 
 
 ---
@@ -105,8 +105,8 @@
 | [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 61,875 | 2026-08-01 | 50 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
+| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 56,269 | 2026-12-11 | 9 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | 2026-08-01 | 28 |
-| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 53,707 | 2026-12-11 | 8 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,795 | 2026-08-22 | 9 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.010Z*
+*Last updated: 2026-12-28T21:01:01.353Z*

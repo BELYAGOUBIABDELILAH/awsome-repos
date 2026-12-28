@@ -14,13 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,713 | 2026-08-03 | 71 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,118 | 2026-08-04 | 11 |
 
+*No Common Lisp repositories trending today*
 
 ---
 
@@ -71,4 +66,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:18.987Z*
+*Last updated: 2026-12-28T21:01:01.341Z*

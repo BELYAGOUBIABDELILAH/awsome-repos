@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | ⭐ 38,617 | 2026-08-01 | 39 |
+| [OpenRA/OpenRA](../repos/OpenRA/OpenRA.md) | ⭐ 18,038 | 2026-08-01 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jackett/Jackett](../repos/Jackett/Jackett.md) | ⭐ 16,548 | 2026-08-02 | 14 |
+| [tModLoader/tModLoader](../repos/tModLoader/tModLoader.md) | ⭐ 5,914 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JosefNemec/Playnite](../repos/JosefNemec/Playnite.md) | ⭐ 14,852 | 2026-08-02 | 10 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 61,037 | 2026-08-02 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | ⭐ 19,280 | 2026-08-02 | 35 |
+| [Sonarr/Sonarr](../repos/Sonarr/Sonarr.md) | ⭐ 18,181 | 2026-08-03 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,574 | 2026-08-04 | 36 |
+| [SplitScreen-Me/splitscreenme-nucleus](../repos/SplitScreen-Me/splitscreenme-nucleus.md) | ⭐ 2,237 | 2026-10-13 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/AspNetCore.Docs](../repos/dotnet/AspNetCore.Docs.md) | ⭐ 13,153 | 2026-08-06 | 2 |
+| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 12,396 | 2026-11-04 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LibreHardwareMonitor/LibreHardwareMonitor](../repos/LibreHardwareMonitor/LibreHardwareMonitor.md) | ⭐ 9,752 | 2026-08-09 | 8 |
+| [VlcekM/MeitouClient](../repos/VlcekM/MeitouClient.md) | ⭐ 598 | 2026-12-15 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PCL-Community/PCL-CE](../repos/PCL-Community/PCL-CE.md) | ⭐ 5,354 | 2026-09-14 | 9 |
+| [Fable2Recomp/Fable-Return-to-Albion](../repos/Fable2Recomp/Fable-Return-to-Albion.md) | ⭐ 781 | 2026-12-19 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [selvoxel/corestrap](../repos/selvoxel/corestrap.md) | ⭐ 3,328 | 2026-12-06 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [VlcekM/MeitouClient](../repos/VlcekM/MeitouClient.md) | ⭐ 585 | 2026-12-15 | 9 |
+| [Scighost/Starward](../repos/Scighost/Starward.md) | ⭐ 4,674 | 2026-12-26 | 3 |
 
 
 ---
@@ -89,7 +86,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 123,814 | 2026-08-02 | 55 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 60,947 | 2026-08-02 | 34 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 61,037 | 2026-08-02 | 35 |
 | [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,585 | 2026-08-06 | 31 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,443 | 2026-08-01 | 22 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,469 | 2026-08-14 | 12 |
@@ -123,8 +120,8 @@
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 36 | ⭐ 8,471 | 2026-08-02 | 2026-12-21 |
 | [dotnet/runtime](../repos/dotnet/runtime.md) | 36 | ⭐ 18,574 | 2026-08-04 | 2026-12-27 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 35 | ⭐ 61,037 | 2026-08-02 | 2026-12-28 |
 | [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 35 | ⭐ 19,280 | 2026-08-02 | 2026-12-27 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 34 | ⭐ 60,947 | 2026-08-02 | 2026-12-26 |
 
 ---
 
@@ -233,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:18.964Z*
+*Last updated: 2026-12-28T21:01:01.328Z*

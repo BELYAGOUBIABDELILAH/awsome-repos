@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenAPITools/openapi-generator](../repos/OpenAPITools/openapi-generator.md) | ⭐ 26,946 | 2026-08-01 | 15 |
+| [Anuken/Mindustry](../repos/Anuken/Mindustry.md) | ⭐ 30,265 | 2026-08-02 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [adityatandon15/Low-Level-Design-Course](../repos/adityatandon15/Low-Level-Design-Course.md) | ⭐ 1,544 | 2026-08-03 | 12 |
+| [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,689 | 2026-08-02 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,155 | 2026-08-04 | 33 |
+| [woheller69/FreeDroidWarn](../repos/woheller69/FreeDroidWarn.md) | ⭐ 4,016 | 2026-08-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/paimon](../repos/apache/paimon.md) | ⭐ 3,479 | 2026-08-04 | 4 |
+| [MojoLauncher/MojoLauncher](../repos/MojoLauncher/MojoLauncher.md) | ⭐ 1,158 | 2026-08-02 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,396 | 2026-08-08 | 16 |
+| [ashishps1/awesome-low-level-design](../repos/ashishps1/awesome-low-level-design.md) | ⭐ 28,686 | 2026-08-02 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [languagetool-org/languagetool](../repos/languagetool-org/languagetool.md) | ⭐ 15,418 | 2026-08-09 | 4 |
+| [bazelbuild/bazel](../repos/bazelbuild/bazel.md) | ⭐ 26,263 | 2026-08-02 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ReChronoRain/HyperCeiler](../repos/ReChronoRain/HyperCeiler.md) | ⭐ 6,053 | 2026-08-10 | 12 |
+| [apache/druid](../repos/apache/druid.md) | ⭐ 14,111 | 2026-08-03 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FCL-Team/FoldCraftLauncher](../repos/FCL-Team/FoldCraftLauncher.md) | ⭐ 5,460 | 2026-08-17 | 17 |
+| [ReChronoRain/HyperCeiler](../repos/ReChronoRain/HyperCeiler.md) | ⭐ 6,067 | 2026-08-10 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/seatunnel](../repos/apache/seatunnel.md) | ⭐ 9,913 | 2026-08-19 | 27 |
+| [AndreyPavlenko/Fermata](../repos/AndreyPavlenko/Fermata.md) | ⭐ 1,664 | 2026-08-23 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jenkinsci/jenkins](../repos/jenkinsci/jenkins.md) | ⭐ 26,869 | 2026-09-01 | 15 |
+| [apache/fineract](../repos/apache/fineract.md) | ⭐ 2,777 | 2026-08-27 | 26 |
 
 
 ---
@@ -58,10 +58,10 @@
 | [SysAdminDoc/HushGram](../repos/SysAdminDoc/HushGram.md) | ⭐ 591 | 2026-12-05 | HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Leviidev/Husk](../repos/Leviidev/Husk.md) | ⭐ 3,779 | 2026-12-08 | Run Android on iOS. Natively or Emulated. |
+| [Leviidev/Husk](../repos/Leviidev/Husk.md) | ⭐ 3,907 | 2026-12-08 | Run Android on iOS. Natively or Emulated. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [ghorbelhamdi/buddy-android](../repos/ghorbelhamdi/buddy-android.md) | ⭐ 753 | 2026-12-09 | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigrav... |
+| [ghorbelhamdi/buddy-android](../repos/ghorbelhamdi/buddy-android.md) | ⭐ 772 | 2026-12-09 | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigrav... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [KyleBeep/Legacy-Connector](../repos/KyleBeep/Legacy-Connector.md) | ⭐ 153 | 2026-12-12 | Run unmodified legacy Forge mods on NeoForge 1.21.1: 1.7.10, 1.12.2 and 1.6.4 (beta); 1.2.5, 1.5.... |
@@ -101,7 +101,7 @@
 | [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,841 | 2026-08-07 | 17 |
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
 | [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 44,049 | 2026-08-05 | 25 |
-| [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,394 | 2026-08-02 | 18 |
+| [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,689 | 2026-08-02 | 19 |
 | [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,963 | 2026-08-06 | 20 |
 | [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,749 | 2026-08-22 | 9 |
 | [PhilJay/MPAndroidChart](../repos/PhilJay/MPAndroidChart.md) | ⭐ 38,169 | 2026-09-21 | 1 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.025Z*
+*Last updated: 2026-12-28T21:01:01.361Z*

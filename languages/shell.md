@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 175
+- **Total Repositories**: 176
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,795 | 2026-08-01 | 90 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | ⭐ 2,560 | 2026-08-01 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [marcusquinn/aidevops](../repos/marcusquinn/aidevops.md) | ⭐ 490 | 2026-08-04 | 6 |
+| [google/oss-fuzz](../repos/google/oss-fuzz.md) | ⭐ 13,065 | 2026-08-04 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,734 | 2026-08-07 | 17 |
+| [hestiacp/hestiacp](../repos/hestiacp/hestiacp.md) | ⭐ 4,635 | 2026-08-06 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [linux-surface/linux-surface](../repos/linux-surface/linux-surface.md) | ⭐ 8,013 | 2026-08-10 | 7 |
+| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 4,455 | 2026-08-14 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wondelai/skills](../repos/wondelai/skills.md) | ⭐ 4,264 | 2026-08-14 | 15 |
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,279 | 2026-10-11 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rawfilejson/awesome-osint-arsenal](../repos/rawfilejson/awesome-osint-arsenal.md) | ⭐ 4,871 | 2026-08-19 | 22 |
+| [VivaLaVent/ps5-bazzite-deck](../repos/VivaLaVent/ps5-bazzite-deck.md) | ⭐ 721 | 2026-12-21 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,269 | 2026-10-11 | 19 |
+| [yetone/alma-releases](../repos/yetone/alma-releases.md) | ⭐ 861 | 2026-12-26 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yetone/alma-releases](../repos/yetone/alma-releases.md) | ⭐ 857 | 2026-12-26 | 2 |
+| [Marker284/yandex-station-extended](../repos/Marker284/yandex-station-extended.md) | ⭐ 1,398 | 2026-12-27 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Marker284/yandex-station-extended](../repos/Marker284/yandex-station-extended.md) | ⭐ 1,382 | 2026-12-27 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rbenv/ruby-build](../repos/rbenv/ruby-build.md) | ⭐ 3,992 | 2026-12-27 | 1 |
+| [nzp-team/nzportable](../repos/nzp-team/nzportable.md) | ⭐ 914 | 2026-12-28 | 1 |
 
 
 ---
@@ -116,10 +113,10 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 90 | ⭐ 96,795 | 2026-08-01 | 2026-12-27 |
-| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 35 | ⭐ 2,531 | 2026-08-01 | 2026-12-25 |
+| [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 36 | ⭐ 2,560 | 2026-08-01 | 2026-12-28 |
 | [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 32 | ⭐ 9,647 | 2026-08-12 | 2026-12-14 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 31 | ⭐ 3,737 | 2026-08-05 | 2026-12-18 |
-| [google/oss-fuzz](../repos/google/oss-fuzz.md) | 29 | ⭐ 13,034 | 2026-08-04 | 2026-12-17 |
+| [google/oss-fuzz](../repos/google/oss-fuzz.md) | 30 | ⭐ 13,065 | 2026-08-04 | 2026-12-28 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | 25 | ⭐ 49,046 | 2026-08-29 | 2026-12-25 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | 24 | ⭐ 30,022 | 2026-09-02 | 2026-12-26 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
@@ -233,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.091Z*
+*Last updated: 2026-12-28T21:01:01.399Z*

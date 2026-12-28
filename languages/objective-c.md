@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 121
+- **Total Repositories**: 123
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-08-12
 
@@ -16,34 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,117 | 2026-08-01 | 47 |
+| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,124 | 2026-08-01 | 48 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aws-amplify/aws-sdk-ios](../repos/aws-amplify/aws-sdk-ios.md) | ⭐ 1,700 | 2026-08-01 | 20 |
+| [aws-amplify/aws-sdk-ios](../repos/aws-amplify/aws-sdk-ios.md) | ⭐ 1,700 | 2026-08-01 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [geode-sdk/ios-launcher](../repos/geode-sdk/ios-launcher.md) | ⭐ 812 | 2026-08-02 | 42 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,121 | 2026-08-03 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iodefog/VipVideo](../repos/iodefog/VipVideo.md) | ⭐ 6,590 | 2026-08-02 | 43 |
+| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | ⭐ 4,520 | 2026-08-05 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PojavLauncherTeam/PojavLauncher_iOS](../repos/PojavLauncherTeam/PojavLauncher_iOS.md) | ⭐ 3,305 | 2026-08-02 | 31 |
+| [MacPass/MacPass](../repos/MacPass/MacPass.md) | ⭐ 6,913 | 2026-09-07 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [newmarcel/KeepingYouAwake](../repos/newmarcel/KeepingYouAwake.md) | ⭐ 7,146 | 2026-08-02 | 14 |
+| [nfzerox/VirtualMacOniPad](../repos/nfzerox/VirtualMacOniPad.md) | ⭐ 2,274 | 2026-10-03 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,119 | 2026-08-03 | 44 |
+| [NeoFreeBird/app](../repos/NeoFreeBird/app.md) | ⭐ 2,366 | 2026-10-13 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [realm/realm-swift](../repos/realm/realm-swift.md) | ⭐ 16,609 | 2026-08-04 | 62 |
+| [34306/FilzaJailed27](../repos/34306/FilzaJailed27.md) | ⭐ 855 | 2026-12-28 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FLEXTool/FLEX](../repos/FLEXTool/FLEX.md) | ⭐ 14,662 | 2026-08-04 | 8 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [alexzielenski/Mousecape](../repos/alexzielenski/Mousecape.md) | ⭐ 2,123 | 2026-08-09 | 11 |
+| [kolbicz/Cyanide](../repos/kolbicz/Cyanide.md) | ⭐ 228 | 2026-12-28 | 1 |
 
 
 ---
@@ -74,6 +71,12 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Torrekie/Battman](../repos/Torrekie/Battman.md) | ⭐ 240 | 2026-12-27 | Battman the Battery Manager |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [34306/FilzaJailed27](../repos/34306/FilzaJailed27.md) | ⭐ 855 | 2026-12-28 | FilzaJailed27, support iOS 17.0-26.0.1 &amp; 27.0-27.2.1. This repo open source the tweak inject into... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [kolbicz/Cyanide](../repos/kolbicz/Cyanide.md) | ⭐ 228 | 2026-12-28 | iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkS... |
 
 
 ---
@@ -94,7 +97,7 @@
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
 | [FLEXTool/FLEX](../repos/FLEXTool/FLEX.md) | ⭐ 14,662 | 2026-08-04 | 8 |
 | [marcuswestin/WebViewJavascriptBridge](../repos/marcuswestin/WebViewJavascriptBridge.md) | ⭐ 14,308 | 2026-09-13 | 1 |
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,119 | 2026-08-03 | 44 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,121 | 2026-08-03 | 45 |
 | [ccgus/fmdb](../repos/ccgus/fmdb.md) | ⭐ 13,815 | 2026-08-28 | 3 |
 | [CoderMJLee/MJRefresh](../repos/CoderMJLee/MJRefresh.md) | ⭐ 13,810 | 2026-09-01 | 1 |
 | [eczarny/spectacle](../repos/eczarny/spectacle.md) | ⭐ 13,632 | 2026-09-19 | 1 |
@@ -117,8 +120,8 @@
 | [realm/realm-swift](../repos/realm/realm-swift.md) | 62 | ⭐ 16,609 | 2026-08-04 | 2026-12-27 |
 | [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 54 | ⭐ 2,051 | 2026-08-08 | 2026-12-24 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | 52 | ⭐ 22,995 | 2026-08-02 | 2026-12-21 |
+| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 51 | ⭐ 4,520 | 2026-08-05 | 2026-12-28 |
 | [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 50 | ⭐ 680 | 2026-08-04 | 2026-12-24 |
-| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 50 | ⭐ 4,518 | 2026-08-05 | 2026-12-22 |
 
 ---
 
@@ -227,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.056Z*
+*Last updated: 2026-12-28T21:01:01.380Z*

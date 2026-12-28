@@ -1,6 +1,6 @@
 # ZhFahim&#x2F;anchor
 
-> Offline first, self hostable note taking application
+> Open-source, offline-first note-taking for Android, iOS and web. Self-hosted, private and synced across your devices.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;ZhFahim&#x2F;anchor) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 1,711 |
-| **Forks** | 🍴 72 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 2,136 |
+| **Forks** | 🍴 94 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 12, 2026 |
-| **Last Seen** | Nov 12, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Dart or similar-topics*
+*Similar: Check repositories in Dart or android*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-
+[`android`](../../topics/android.md) [`checklist`](../../topics/checklist.md) [`flutter`](../../topics/flutter.md) [`google-keep`](../../topics/google-keep.md) [`google-keep-alternative`](../../topics/google-keep-alternative.md) [`homelab`](../../topics/homelab.md) [`ios`](../../topics/ios.md) [`mcp-server`](../../topics/mcp-server.md) [`note-taking`](../../topics/note-taking.md) [`note-taking-app`](../../topics/note-taking-app.md) [`notes`](../../topics/notes.md) [`notes-app`](../../topics/notes-app.md) [`offline-first`](../../topics/offline-first.md) [`open-source`](../../topics/open-source.md) [`privacy`](../../topics/privacy.md) [`pwa`](../../topics/pwa.md) [`reminders`](../../topics/reminders.md) [`self-hosted`](../../topics/self-hosted.md) [`selfhosted`](../../topics/selfhosted.md) [`sync`](../../topics/sync.md) 
 
 ### Curated Categories
-`General` 
+`Backend Development` `Mobile Development` `Systems Programming` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-27T21:01:26.538Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-28T21:01:05.929Z*  
+*Data from 2 trending reports*

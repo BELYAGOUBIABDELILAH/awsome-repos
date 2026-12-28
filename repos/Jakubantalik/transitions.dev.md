@@ -1,6 +1,6 @@
 # Jakubantalik&#x2F;transitions.dev
 
-> UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.
+> UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;Jakubantalik&#x2F;transitions.dev) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | Other |
-| **Stars** | ⭐ 7,949 |
-| **Forks** | 🍴 369 |
-| **Trending Days** | 21 |
+| **Stars** | ⭐ 8,548 |
+| **Forks** | 🍴 399 |
+| **Trending Days** | 22 |
 | **Peak Rank** | #17 |
 
 | **First Seen** | Aug 11, 2026 |
-| **Last Seen** | Dec 24, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #17
-- **Trending Days**: 21
+- **Trending Days**: 22
 - **Longest Streak**: 4 days
 
 ---
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:23.796Z*  
-*Data from 21 trending reports*
+*Last updated: 2026-12-28T21:01:04.175Z*  
+*Data from 22 trending reports*

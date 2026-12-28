@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 424
+- **Total Repositories**: 425
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/whisper](../repos/openai/whisper.md) | ⭐ 116,214 | 2026-07-31 | 10 |
+| [openai/whisper](../repos/openai/whisper.md) | ⭐ 116,679 | 2026-07-31 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 126,483 | 2026-08-01 | 16 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | 2026-08-01 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [goldmansachs/gs-quant](../repos/goldmansachs/gs-quant.md) | ⭐ 15,184 | 2026-08-28 | 2 |
+| [SimplifyJobs/Summer2027-Internships](../repos/SimplifyJobs/Summer2027-Internships.md) | ⭐ 48,898 | 2026-08-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opendatalab/MinerU](../repos/opendatalab/MinerU.md) | ⭐ 87,059 | 2026-09-19 | 3 |
+| [goldmansachs/gs-quant](../repos/goldmansachs/gs-quant.md) | ⭐ 15,227 | 2026-08-28 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fastapi/fastapi](../repos/fastapi/fastapi.md) | ⭐ 105,800 | 2026-10-19 | 4 |
+| [OpenBMB/VoxCPM](../repos/OpenBMB/VoxCPM.md) | ⭐ 45,194 | 2026-09-14 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 20,889 | 2026-11-04 | 6 |
+| [opendatalab/MinerU](../repos/opendatalab/MinerU.md) | ⭐ 88,189 | 2026-09-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 8,849 | 2026-11-14 | 4 |
+| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 22,502 | 2026-11-04 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nextlevelbuilder/ui-ux-pro-max-skill](../repos/nextlevelbuilder/ui-ux-pro-max-skill.md) | ⭐ 173,776 | 2026-12-04 | 8 |
+| [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 10,569 | 2026-11-14 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/graphrag](../repos/microsoft/graphrag.md) | ⭐ 37,532 | 2026-12-07 | 3 |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 27,851 | 2026-12-06 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kalil0321/reverse-api-engineer](../repos/kalil0321/reverse-api-engineer.md) | ⭐ 13,819 | 2026-12-20 | 7 |
+| [Jakeschincariol/youtube-agent-skill](../repos/Jakeschincariol/youtube-agent-skill.md) | ⭐ 12,257 | 2026-12-14 | 3 |
 
 
 ---
@@ -73,7 +73,7 @@
 | [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 14,490 | 2026-12-06 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agen... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 19,036 | 2026-12-06 | Autonomous Hacking Agent for Red Team |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 27,851 | 2026-12-06 | Autonomous Hacking Agent for Red Team |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ml-explore/mlx-lm](../repos/ml-explore/mlx-lm.md) | ⭐ 7,864 | 2026-12-06 | Run LLMs with MLX |
@@ -107,7 +107,7 @@
 | [Comfy-Org/ComfyUI](../repos/Comfy-Org/ComfyUI.md) | ⭐ 141,991 | 2026-08-05 | 13 |
 | [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | ⭐ 139,731 | 2026-08-01 | 19 |
 | [krahets/hello-algo](../repos/krahets/hello-algo.md) | ⭐ 132,217 | 2026-08-04 | 17 |
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 126,483 | 2026-08-01 | 16 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | 2026-08-01 | 17 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:19.070Z*
+*Last updated: 2026-12-28T21:01:01.388Z*

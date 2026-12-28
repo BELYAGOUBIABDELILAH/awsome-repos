@@ -13,12 +13,12 @@
 | **Language** | CoffeeScript |
 | **License** | MIT |
 | **Stars** | ⭐ 16,107 |
-| **Forks** | 🍴 1,006 |
-| **Trending Days** | 62 |
+| **Forks** | 🍴 1,004 |
+| **Trending Days** | 63 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 21, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 62
+- **Trending Days**: 63
 - **Longest Streak**: 9 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:22.149Z*  
-*Data from 62 trending reports*
+*Last updated: 2026-12-28T21:01:03.135Z*  
+*Data from 63 trending reports*

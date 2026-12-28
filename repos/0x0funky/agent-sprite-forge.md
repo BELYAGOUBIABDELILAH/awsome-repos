@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 8,849 |
-| **Forks** | 🍴 816 |
-| **Trending Days** | 4 |
-| **Peak Rank** | #2 |
+| **Stars** | ⭐ 10,569 |
+| **Forks** | 🍴 915 |
+| **Trending Days** | 5 |
+| **Peak Rank** | #1 |
 
 | **First Seen** | Nov 14, 2026 |
-| **Last Seen** | Dec 27, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -46,12 +46,13 @@
 **Dec 25, 2026** — Rank #14 (+127 ⭐)  
 **Dec 26, 2026** — Rank #2 (+519 ⭐)  
 **Dec 27, 2026** — Rank #2 (+770 ⭐)  
+**Dec 28, 2026** — Rank #1 (+1490 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #2
-- **Trending Days**: 4
-- **Longest Streak**: 3 days
+- **Peak Rank**: #1
+- **Trending Days**: 5
+- **Longest Streak**: 4 days
 
 ---
 
@@ -72,8 +73,8 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -88,11 +89,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 75&#x2F;100
-- **Historical Rank**: Top 5 (Peak: #2)
+- **Trending Score**: 95&#x2F;100
+- **Historical Rank**: Reached #1
 
 
 ---
 
-*Last updated: 2026-12-27T21:01:26.567Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-28T21:01:05.948Z*  
+*Data from 5 trending reports*

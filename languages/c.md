@@ -16,43 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [libuv/libuv](../repos/libuv/libuv.md) | ⭐ 27,417 | 2026-08-01 | 17 |
+| [lz4/lz4](../repos/lz4/lz4.md) | ⭐ 13,013 | 2026-08-05 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mgba-emu/mgba](../repos/mgba-emu/mgba.md) | ⭐ 7,745 | 2026-08-03 | 3 |
+| [opa334/Dopamine](../repos/opa334/Dopamine.md) | ⭐ 7,754 | 2026-08-08 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flipperdevices/flipperzero-firmware](../repos/flipperdevices/flipperzero-firmware.md) | ⭐ 17,271 | 2026-08-03 | 18 |
+| [arendst/Tasmota](../repos/arendst/Tasmota.md) | ⭐ 25,133 | 2026-08-09 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 36,561 | 2026-08-04 | 12 |
+| [reactos/reactos](../repos/reactos/reactos.md) | ⭐ 18,734 | 2026-08-16 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [radareorg/radare2](../repos/radareorg/radare2.md) | ⭐ 25,737 | 2026-08-05 | 12 |
+| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 3,477 | 2026-11-19 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FRRouting/frr](../repos/FRRouting/frr.md) | ⭐ 4,437 | 2026-08-05 | 13 |
+| [isod89/sloop-fm1](../repos/isod89/sloop-fm1.md) | ⭐ 1,093 | 2026-12-12 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opa334/Dopamine](../repos/opa334/Dopamine.md) | ⭐ 7,739 | 2026-08-08 | 16 |
+| [wasm-micro-runtime/wasm-micro-runtime](../repos/wasm-micro-runtime/wasm-micro-runtime.md) | ⭐ 6,281 | 2026-12-17 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 3,410 | 2026-11-19 | 18 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Gamer92000/echo-dot-assist](../repos/Gamer92000/echo-dot-assist.md) | ⭐ 4,203 | 2026-12-04 | 15 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Cyridd/cmpunlocker](../repos/Cyridd/cmpunlocker.md) | ⭐ 200 | 2026-12-27 | 1 |
+| [mruby/mruby](../repos/mruby/mruby.md) | ⭐ 5,631 | 2026-12-25 | 2 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [ESPARGOS/esp-sdr](../repos/ESPARGOS/esp-sdr.md) | ⭐ 2,027 | 2026-11-28 | ESP-SDR uses the undocumented raw I&#x2F;Q capture functionality of ESP32 family chips to turn them in... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [facebookincubator/muse-gadget-sdk](../repos/facebookincubator/muse-gadget-sdk.md) | ⭐ 3,200 | 2026-12-04 | Open source SDK to build Muse gadgets |
@@ -80,6 +71,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [drakmor/nanoDNS](../repos/drakmor/nanoDNS.md) | ⭐ 847 | 2026-12-07 | Playstation 4&#x2F;5 DNS proxy server |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [mstewart248/Q2RTX-MOD](../repos/mstewart248/Q2RTX-MOD.md) | ⭐ 110 | 2026-12-09 | Quake2 RTX  |
 
 
 ---
@@ -233,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:18.957Z*
+*Last updated: 2026-12-28T21:01:01.326Z*

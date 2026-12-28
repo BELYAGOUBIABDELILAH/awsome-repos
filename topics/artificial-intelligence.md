@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 1299
+- **Total Repositories**: 1307
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-27
-- **Average Stars**: 18163
+- **Average Stars**: 18083
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,378 | C++ |  |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 126,483 | Python |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,674 | PHP |  |
+| [spree/spree](../repos/spree/spree.md) | ⭐ 15,912 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,954 | Ruby |  |
+| [apache/texera](../repos/apache/texera.md) | ⭐ 345 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,859 | Scala |  |
-| Repository | Stars | Language | Last Trending |
-|------------|-------|----------|---------------|
-| [deanpeters/Product-Manager-Skills](../repos/deanpeters/Product-Manager-Skills.md) | ⭐ 8,483 | HTML |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,867 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
 | [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | ⭐ 135 | Julia |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,481 | Lua |  |
+| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,485 | Lua |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,103 | Clojure |  |
+| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,568 | Lua |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,130 | OCaml |  |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,309 | Haskell |  |
+| Repository | Stars | Language | Last Trending |
+|------------|-------|----------|---------------|
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,114 | Clojure |  |
 
 
 ---
@@ -79,7 +79,7 @@
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | Python | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 126,483 | Python | 1 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | Python | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | TypeScript | 3 |
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-28](../archive/2026/12/2026-12-28.md)
+- 86 repositories trending
+- Top: Panniantong&#x2F;Agent-Reach
+
 ### [2026-12-27](../archive/2026/12/2026-12-27.md)
 - 91 repositories trending
 - Top: morluto&#x2F;rea
@@ -158,10 +162,6 @@
 - 78 repositories trending
 - Top: stablyai&#x2F;orca
 
-### [2026-12-21](../archive/2026/12/2026-12-21.md)
-- 76 repositories trending
-- Top: pbakaus&#x2F;impeccable
-
 
 ---
 
@@ -171,16 +171,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 127 days | 2026-08-01 | 2026-12-27 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 121 days | 2026-08-01 | 2026-12-27 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 113 days | 2026-08-01 | 2026-12-27 |
-| [vim/vim](../repos/vim/vim.md) | 99 days | 2026-08-01 | 2026-12-27 |
-| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 95 days | 2026-08-01 | 2026-12-27 |
+| [apache/spark](../repos/apache/spark.md) | 128 days | 2026-08-01 | 2026-12-28 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 122 days | 2026-08-01 | 2026-12-28 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 114 days | 2026-08-01 | 2026-12-28 |
+| [vim/vim](../repos/vim/vim.md) | 100 days | 2026-08-01 | 2026-12-28 |
+| [ocaml/ocaml](../repos/ocaml/ocaml.md) | 96 days | 2026-08-01 | 2026-12-28 |
 | [joernio/joern](../repos/joernio/joern.md) | 93 days | 2026-08-01 | 2026-12-22 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 81 days | 2026-08-02 | 2026-12-27 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 79 days | 2026-08-01 | 2026-12-27 |
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 78 days | 2026-08-01 | 2026-12-26 |
-| [rails/rails](../repos/rails/rails.md) | 78 days | 2026-08-02 | 2026-12-27 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 82 days | 2026-08-02 | 2026-12-28 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 80 days | 2026-08-01 | 2026-12-28 |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 79 days | 2026-08-01 | 2026-12-28 |
+| [rails/rails](../repos/rails/rails.md) | 79 days | 2026-08-02 | 2026-12-28 |
 
 ---
 
@@ -188,9 +188,9 @@
 
 ### Language Breakdown
 - **Python**: 204 repositories (16%)
-- **TypeScript**: 163 repositories (13%)
+- **TypeScript**: 166 repositories (13%)
 - **Go**: 152 repositories (12%)
-- **Rust**: 81 repositories (6%)
+- **Rust**: 82 repositories (6%)
 - **JavaScript**: 74 repositories (6%)
 
 ### Trending Frequency
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:18.424Z*
+*Last updated: 2026-12-28T21:01:01.067Z*

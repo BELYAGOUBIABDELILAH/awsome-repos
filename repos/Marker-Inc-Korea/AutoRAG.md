@@ -1,6 +1,6 @@
 # Marker-Inc-Korea&#x2F;AutoRAG
 
-> Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.
+> Local RAG that overfits to your files, emails &amp; chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office&#x2F;HWP, audio, Slack, Discord &amp; coding sessions — no Docker.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;Marker-Inc-Korea&#x2F;AutoRAG) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 7,003 |
-| **Forks** | 🍴 607 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 6,221 |
+| **Forks** | 🍴 581 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 7, 2026 |
-| **Last Seen** | Dec 14, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`agentic-rag`](../../topics/agentic-rag.md) [`ai-agents`](../../topics/ai-agents.md) [`document-parser`](../../topics/document-parser.md) [`embeddings`](../../topics/embeddings.md) [`hybrid-search`](../../topics/hybrid-search.md) [`knowledge-base`](../../topics/knowledge-base.md) [`librarian`](../../topics/librarian.md) [`llm`](../../topics/llm.md) [`local-first`](../../topics/local-first.md) [`mcp`](../../topics/mcp.md) [`mcp-server`](../../topics/mcp-server.md) [`memory`](../../topics/memory.md) [`open-source`](../../topics/open-source.md) [`rag`](../../topics/rag.md) [`retrieval-augmented-generation`](../../topics/retrieval-augmented-generation.md) [`second-brain`](../../topics/second-brain.md) [`semantic-search`](../../topics/semantic-search.md) 
+[`agentic-rag`](../../topics/agentic-rag.md) [`ai-agents`](../../topics/ai-agents.md) [`claude-code`](../../topics/claude-code.md) [`document-parser`](../../topics/document-parser.md) [`embeddings`](../../topics/embeddings.md) [`file-search`](../../topics/file-search.md) [`finder-alternative`](../../topics/finder-alternative.md) [`fine-tuning`](../../topics/fine-tuning.md) [`knowledge-base`](../../topics/knowledge-base.md) [`learning-to-rank`](../../topics/learning-to-rank.md) [`local-first`](../../topics/local-first.md) [`local-first-ai`](../../topics/local-first-ai.md) [`local-rag`](../../topics/local-rag.md) [`lora`](../../topics/lora.md) [`macos`](../../topics/macos.md) [`mcp-server`](../../topics/mcp-server.md) [`memory`](../../topics/memory.md) [`rag`](../../topics/rag.md) [`semantic-search`](../../topics/semantic-search.md) [`windows`](../../topics/windows.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Backend Development` `Systems Programming` 
+`Artificial Intelligence` `Large Language Models` `Backend Development` `Systems Programming` `Education &amp; Learning` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 35&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-27T21:01:26.432Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-28T21:01:05.864Z*  
+*Data from 3 trending reports*

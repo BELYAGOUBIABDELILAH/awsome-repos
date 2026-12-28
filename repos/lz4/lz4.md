@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | Other |
-| **Stars** | ⭐ 12,998 |
-| **Forks** | 🍴 1,722 |
-| **Trending Days** | 10 |
+| **Stars** | ⭐ 13,013 |
+| **Forks** | 🍴 1,727 |
+| **Trending Days** | 11 |
 | **Peak Rank** | #8 |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Dec 26, 2026 |
+| **Last Seen** | Dec 28, 2026 |
 
 
 ---
@@ -49,7 +49,7 @@
 ### Highlights
 
 - **Peak Rank**: #8
-- **Trending Days**: 10
+- **Trending Days**: 11
 - **Longest Streak**: 3 days
 
 ---
@@ -93,5 +93,5 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:22.999Z*  
-*Data from 10 trending reports*
+*Last updated: 2026-12-28T21:01:03.699Z*  
+*Data from 11 trending reports*

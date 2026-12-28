@@ -74,7 +74,7 @@
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
-| **Maturity** | Experimental | New project, evolving rapidly |
+| **Maturity** | Stable | Established project |
 | **Maintenance** | Slow | Occasional updates |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:23.715Z*  
+*Last updated: 2026-12-28T21:01:04.125Z*  
 *Data from 8 trending reports*

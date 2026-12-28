@@ -16,16 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | ⭐ 1,519 | 2026-08-01 | 76 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 73,407 | 2026-08-02 | 70 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [devicons/devicon](../repos/devicons/devicon.md) | ⭐ 11,902 | 2026-08-04 | 13 |
+| [ZoranPandovski/awesome-testing-tools](../repos/ZoranPandovski/awesome-testing-tools.md) | ⭐ 393 | 2026-08-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jerrykuku/luci-theme-argon](../repos/jerrykuku/luci-theme-argon.md) | ⭐ 5,753 | 2026-10-17 | 11 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [breatheco-de/breatheco-de](../repos/breatheco-de/breatheco-de.md) | ⭐ 2,084 | 2026-12-07 | 2 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,616 | 2026-09-02 | 23 |
 
 
 ---
@@ -59,7 +56,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,161 | 2026-08-06 | 51 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 72,506 | 2026-08-02 | 69 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 73,407 | 2026-08-02 | 70 |
 | [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,480 | 2026-08-01 | 15 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,532 | 2026-08-04 | 37 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
@@ -73,7 +70,7 @@
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
 | [jdan/98.css](../repos/jdan/98.css.md) | ⭐ 11,557 | 2026-08-09 | 3 |
 | [StylishThemes/GitHub-Dark](../repos/StylishThemes/GitHub-Dark.md) | ⭐ 9,966 | 2026-08-19 | 3 |
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,587 | 2026-09-02 | 22 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,616 | 2026-09-02 | 23 |
 | [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,521 | 2026-08-01 | 23 |
 | [troxler/awesome-css-frameworks](../repos/troxler/awesome-css-frameworks.md) | ⭐ 9,495 | 2026-08-23 | 2 |
 | [barryclark/jekyll-now](../repos/barryclark/jekyll-now.md) | ⭐ 8,407 | 2026-08-03 | 8 |
@@ -86,7 +83,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 76 | ⭐ 1,519 | 2026-08-01 | 2026-12-27 |
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 69 | ⭐ 72,506 | 2026-08-02 | 2026-12-24 |
+| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 70 | ⭐ 73,407 | 2026-08-02 | 2026-12-28 |
 | [animate-css/animate.css](../repos/animate-css/animate.css.md) | 51 | ⭐ 83,161 | 2026-08-06 | 2026-12-22 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 51 | ⭐ 12,688 | 2026-08-10 | 2026-12-13 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 42 | ⭐ 927 | 2026-08-01 | 2026-12-12 |
@@ -189,4 +186,4 @@
 
 ---
 
-*Last updated: 2026-12-27T21:01:18.971Z*
+*Last updated: 2026-12-28T21:01:01.333Z*
