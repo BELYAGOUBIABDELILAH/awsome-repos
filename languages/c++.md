@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 348
+- **Total Repositories**: 349
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-27
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,810 | 2026-08-01 | 12 |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,874 | 2026-08-01 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [qbittorrent/qBittorrent](../repos/qbittorrent/qBittorrent.md) | ⭐ 43,220 | 2026-08-02 | 13 |
+| [orailnoor/cross-platform-llm-client](../repos/orailnoor/cross-platform-llm-client.md) | ⭐ 3,026 | 2026-08-04 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 35,275 | 2026-08-03 | 22 |
+| [google/or-tools](../repos/google/or-tools.md) | ⭐ 16,878 | 2026-08-05 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenRCT2/OpenRCT2](../repos/OpenRCT2/OpenRCT2.md) | ⭐ 16,736 | 2026-08-03 | 8 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 43,158 | 2026-08-09 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/or-tools](../repos/google/or-tools.md) | ⭐ 16,463 | 2026-08-05 | 10 |
+| [simdjson/simdjson](../repos/simdjson/simdjson.md) | ⭐ 24,947 | 2026-08-20 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [xbmc/xbmc](../repos/xbmc/xbmc.md) | ⭐ 21,694 | 2026-08-10 | 5 |
+| [gcc-mirror/gcc](../repos/gcc-mirror/gcc.md) | ⭐ 11,456 | 2026-08-20 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/filament](../repos/google/filament.md) | ⭐ 21,386 | 2026-08-27 | 3 |
+| [google/filament](../repos/google/filament.md) | ⭐ 21,458 | 2026-08-27 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,088 | 2026-10-06 | 36 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,120 | 2026-10-06 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [M-Abozaid/esp32-c3-adblock](../repos/M-Abozaid/esp32-c3-adblock.md) | ⭐ 3,995 | 2026-10-06 | 4 |
+| [dolphin-emu/dolphin](../repos/dolphin-emu/dolphin.md) | ⭐ 16,047 | 2026-11-05 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dolphin-emu/dolphin](../repos/dolphin-emu/dolphin.md) | ⭐ 16,035 | 2026-11-05 | 2 |
+| [recastnavigation/recastnavigation](../repos/recastnavigation/recastnavigation.md) | ⭐ 9,059 | 2026-12-08 | 2 |
 
 
 ---
@@ -61,7 +61,7 @@
 | [phforner0/Xendroid-Plus](../repos/phforner0/Xendroid-Plus.md) | ⭐ 349 | 2026-12-08 | Xendroid+ is an enhanced fork of Xendroid, built to advance Xbox 360 emulation on Android. It exp... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [recastnavigation/recastnavigation](../repos/recastnavigation/recastnavigation.md) | ⭐ 8,551 | 2026-12-08 | Industry-standard navigation-mesh toolset for games |
+| [recastnavigation/recastnavigation](../repos/recastnavigation/recastnavigation.md) | ⭐ 9,059 | 2026-12-08 | Industry-standard navigation-mesh toolset for games |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [handy-computer/transcribe.cpp](../repos/handy-computer/transcribe.cpp.md) | ⭐ 2,266 | 2026-12-09 |  ggml speech-to-text inference for 16+ model families |
@@ -98,7 +98,7 @@
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,044 | 2026-08-12 | 9 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,088 | 2026-10-06 | 36 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,120 | 2026-10-06 | 37 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
@@ -120,10 +120,10 @@
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 45 | ⭐ 140,259 | 2026-08-01 | 2026-12-22 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 38 | ⭐ 200,378 | 2026-07-30 | 2026-12-27 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 37 | ⭐ 64,120 | 2026-10-06 | 2026-12-29 |
 | [google/googletest](../repos/google/googletest.md) | 36 | ⭐ 39,916 | 2026-08-04 | 2026-12-22 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 36 | ⭐ 64,088 | 2026-10-06 | 2026-12-28 |
 | [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | 32 | ⭐ 43,045 | 2026-08-09 | 2026-12-27 |
+| [microsoft/BitNet](../repos/microsoft/BitNet.md) | 33 | ⭐ 43,158 | 2026-08-09 | 2026-12-29 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 29 | ⭐ 72,259 | 2026-08-01 | 2026-12-22 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.331Z*
+*Last updated: 2026-12-29T21:01:11.249Z*

@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 503
+- **Total Repositories**: 506
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-27
-- **Average Stars**: 22116
+- **Average Stars**: 22072
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby |  |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 277,416 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,867 | Scala |  |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 17,285 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,906 | Dart |  |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 116,913 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,568 | Lua |  |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,011 | Rust |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,171 | Clojure |  |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,246 | Go |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [MinaProtocol/mina](../repos/MinaProtocol/mina.md) | ⭐ 2,130 | OCaml |  |
+| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,710 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,572 | Perl |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,869 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,632 | Vim Script |  |
+| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,578 | Lua |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | ⭐ 1,066 | Solidity |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,180 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | ⭐ 27,400 | Solidity |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,637 | Vim Script |  |
 
 
 ---
@@ -55,7 +55,7 @@
 |------------|-------|----------|------------|---------------|
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 512,620 | TypeScript | 2026-10-06 | 14 |
 | [donnemartin/system-design-primer](../repos/donnemartin/system-design-primer.md) | ⭐ 377,251 | Python | 2026-08-03 | 7 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | Python | 2026-08-01 | 23 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 277,416 | Python | 2026-08-01 | 24 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | TypeScript | 2026-08-07 | 22 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | TypeScript | 2026-08-11 | 10 |
 | [Significant-Gravitas/AutoGPT](../repos/Significant-Gravitas/AutoGPT.md) | ⭐ 187,775 | Python | 2026-08-06 | 9 |
@@ -70,31 +70,31 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | Python | 1 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 277,416 | Python | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | TypeScript | 3 |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 17,285 | Python | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,067 | Go | 2 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 116,913 | TypeScript | 1 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,011 | Rust | 1 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,246 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 34,306 | C# | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,674 | PHP | 4 |
+| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,710 | PHP | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,727 | Scala | 1 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,264 | Scala | 1 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,867 | Scala | 5 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,869 | Scala | 6 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [flutter/flutter](../repos/flutter/flutter.md) | ⭐ 181,906 | Dart | 5 |
@@ -114,7 +114,7 @@
 | [testssl/testssl.sh](../repos/testssl/testssl.sh.md) | ⭐ 9,326 | Shell | 2026-12-04 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 27,851 | Python | 2026-12-06 |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 30,117 | Python | 2026-12-06 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [nickrunning/wechat-selkies](../repos/nickrunning/wechat-selkies.md) | ⭐ 4,946 | Python | 2026-12-06 |
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-29](../archive/2026/12/2026-12-29.md)
+- 35 repositories trending
+- Top: NousResearch&#x2F;hermes-agent
+
 ### [2026-12-28](../archive/2026/12/2026-12-28.md)
 - 40 repositories trending
 - Top: flutter&#x2F;flutter
@@ -158,10 +162,6 @@
 - 40 repositories trending
 - Top: n8n-io&#x2F;n8n
 
-### [2026-12-22](../archive/2026/12/2026-12-22.md)
-- 32 repositories trending
-- Top: pbakaus&#x2F;impeccable
-
 
 ---
 
@@ -171,14 +171,14 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 128 days | 2026-08-01 | 2026-12-28 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 128 days | 2026-08-01 | 2026-12-28 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 125 days | 2026-08-01 | 2026-12-28 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 125 days | 2026-08-01 | 2026-12-28 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 124 days | 2026-08-01 | 2026-12-28 |
-| [vim/vim](../repos/vim/vim.md) | 100 days | 2026-08-01 | 2026-12-28 |
+| [apache/spark](../repos/apache/spark.md) | 129 days | 2026-08-01 | 2026-12-29 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 129 days | 2026-08-01 | 2026-12-29 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 126 days | 2026-08-01 | 2026-12-29 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 126 days | 2026-08-01 | 2026-12-29 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 125 days | 2026-08-01 | 2026-12-29 |
+| [vim/vim](../repos/vim/vim.md) | 101 days | 2026-08-01 | 2026-12-29 |
 | [joernio/joern](../repos/joernio/joern.md) | 93 days | 2026-08-01 | 2026-12-22 |
-| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 87 days | 2026-08-01 | 2026-12-28 |
+| [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 88 days | 2026-08-01 | 2026-12-29 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 80 days | 2026-08-01 | 2026-12-28 |
 | [OpenKore/openkore](../repos/OpenKore/openkore.md) | 73 days | 2026-08-01 | 2026-12-28 |
 
@@ -189,8 +189,8 @@
 ### Language Breakdown
 - **TypeScript**: 72 repositories (14%)
 - **Python**: 72 repositories (14%)
-- **C**: 47 repositories (9%)
-- **Go**: 43 repositories (9%)
+- **C**: 48 repositories (9%)
+- **Go**: 43 repositories (8%)
 - **Rust**: 42 repositories (8%)
 
 ### Trending Frequency
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.151Z*
+*Last updated: 2026-12-29T21:01:10.992Z*

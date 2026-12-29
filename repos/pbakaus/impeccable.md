@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 130,493 |
-| **Forks** | 🍴 7,980 |
-| **Trending Days** | 34 |
+| **Stars** | ⭐ 132,884 |
+| **Forks** | 🍴 8,143 |
+| **Trending Days** | 35 |
 | **Peak Rank** | #2 |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Dec 24, 2026 |
+| **Last Seen** | Dec 29, 2026 |
 
 
 ---
@@ -43,7 +43,6 @@
 
 ## Trending Timeline
 
-**Sep 25, 2026** — Rank #15 (+326 ⭐)  
 **Oct 1, 2026** — Rank #14 (+602 ⭐)  
 **Oct 2, 2026** — Rank #5 (+717 ⭐)  
 **Oct 3, 2026** — Rank #2 (+705 ⭐)  
@@ -53,11 +52,12 @@
 **Oct 27, 2026** — Rank #5 (+1458 ⭐)  
 **Oct 28, 2026** — Rank #7 (+1471 ⭐)  
 **Oct 29, 2026** — Rank #3 (+2881 ⭐)  
+**Dec 29, 2026** — Rank #9 (+528 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #2
-- **Trending Days**: 34
+- **Trending Days**: 35
 - **Longest Streak**: 5 days
 
 ---
@@ -80,7 +80,7 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 130,493+ stars, strong contributor base |
+| **Community** | Very Active | 132,884+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Hard | Requires domain expertise |
@@ -101,5 +101,5 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:03.671Z*  
-*Data from 34 trending reports*
+*Last updated: 2026-12-29T21:01:14.531Z*  
+*Data from 35 trending reports*

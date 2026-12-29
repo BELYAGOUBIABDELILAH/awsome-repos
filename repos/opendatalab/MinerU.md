@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | Other |
-| **Stars** | ⭐ 88,189 |
-| **Forks** | 🍴 7,153 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 89,009 |
+| **Forks** | 🍴 7,191 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #6 |
 
 | **First Seen** | Sep 19, 2026 |
-| **Last Seen** | Dec 28, 2026 |
+| **Last Seen** | Dec 29, 2026 |
 
 
 ---
@@ -50,15 +50,15 @@
 ### Highlights
 
 - **Peak Rank**: #6
-- **Trending Days**: 4
-- **Longest Streak**: 3 days
+- **Trending Days**: 5
+- **Longest Streak**: 4 days
 
 ---
 
 ## Categories
 
 ### Topics
-[`ai4science`](../../topics/ai4science.md) [`document-analysis`](../../topics/document-analysis.md) [`docx`](../../topics/docx.md) [`extract-data`](../../topics/extract-data.md) [`layout-analysis`](../../topics/layout-analysis.md) [`ocr`](../../topics/ocr.md) [`parser`](../../topics/parser.md) [`pdf`](../../topics/pdf.md) [`pdf-converter`](../../topics/pdf-converter.md) [`pdf-extractor-llm`](../../topics/pdf-extractor-llm.md) [`pdf-extractor-pretrain`](../../topics/pdf-extractor-pretrain.md) [`pdf-extractor-rag`](../../topics/pdf-extractor-rag.md) [`pdf-parser`](../../topics/pdf-parser.md) [`pptx`](../../topics/pptx.md) [`python`](../../topics/python.md) [`xlsx`](../../topics/xlsx.md) 
+[`ai4science`](../../topics/ai4science.md) [`document-analysis`](../../topics/document-analysis.md) [`docx`](../../topics/docx.md) [`extract-data`](../../topics/extract-data.md) [`iwork`](../../topics/iwork.md) [`layout-analysis`](../../topics/layout-analysis.md) [`ocr`](../../topics/ocr.md) [`parser`](../../topics/parser.md) [`pdf`](../../topics/pdf.md) [`pdf-converter`](../../topics/pdf-converter.md) [`pdf-extractor-llm`](../../topics/pdf-extractor-llm.md) [`pdf-extractor-pretrain`](../../topics/pdf-extractor-pretrain.md) [`pdf-extractor-rag`](../../topics/pdf-extractor-rag.md) [`pdf-parser`](../../topics/pdf-parser.md) [`pptx`](../../topics/pptx.md) [`python`](../../topics/python.md) [`wps`](../../topics/wps.md) [`xlsx`](../../topics/xlsx.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Large Language Models` `Systems Programming` 
@@ -88,11 +88,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 75&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: Top 10 (Peak: #6)
 
 
 ---
 
-*Last updated: 2026-12-28T21:01:05.175Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-29T21:01:16.909Z*  
+*Data from 5 trending reports*

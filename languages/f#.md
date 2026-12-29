@@ -14,13 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [dotnet/fsharp](../repos/dotnet/fsharp.md) | ⭐ 4,366 | 2026-08-01 | 72 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [fable-compiler/Fable](../repos/fable-compiler/Fable.md) | ⭐ 3,170 | 2026-10-07 | 18 |
 
+*No F# repositories trending today*
 
 ---
 
@@ -68,4 +63,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.350Z*
+*Last updated: 2026-12-29T21:01:11.278Z*

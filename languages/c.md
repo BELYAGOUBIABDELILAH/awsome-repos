@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 275
+- **Total Repositories**: 278
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-16
 
@@ -16,28 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lz4/lz4](../repos/lz4/lz4.md) | ⭐ 13,013 | 2026-08-05 | 11 |
+| [flipperdevices/flipperzero-firmware](../repos/flipperdevices/flipperzero-firmware.md) | ⭐ 17,299 | 2026-08-03 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opa334/Dopamine](../repos/opa334/Dopamine.md) | ⭐ 7,754 | 2026-08-08 | 17 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,456 | 2026-08-06 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [arendst/Tasmota](../repos/arendst/Tasmota.md) | ⭐ 25,133 | 2026-08-09 | 8 |
+| [espressif/esp-idf](../repos/espressif/esp-idf.md) | ⭐ 19,873 | 2026-08-12 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [reactos/reactos](../repos/reactos/reactos.md) | ⭐ 18,734 | 2026-08-16 | 11 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 57,959 | 2026-09-01 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 3,477 | 2026-11-19 | 19 |
+| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 3,539 | 2026-11-19 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [isod89/sloop-fm1](../repos/isod89/sloop-fm1.md) | ⭐ 1,093 | 2026-12-12 | 2 |
+| [drakmor/nanoDNS](../repos/drakmor/nanoDNS.md) | ⭐ 929 | 2026-12-07 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wasm-micro-runtime/wasm-micro-runtime](../repos/wasm-micro-runtime/wasm-micro-runtime.md) | ⭐ 6,281 | 2026-12-17 | 2 |
+| [Revivedx/SavageWindRecomp](../repos/Revivedx/SavageWindRecomp.md) | ⭐ 6,331 | 2026-12-17 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mruby/mruby](../repos/mruby/mruby.md) | ⭐ 5,631 | 2026-12-25 | 2 |
+| [EchoStretch/ps5-app-dumper](../repos/EchoStretch/ps5-app-dumper.md) | ⭐ 255 | 2026-12-29 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [vladelaina/BongoCat](../repos/vladelaina/BongoCat.md) | ⭐ 4,454 | 2026-12-29 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [effekseer/Effekseer](../repos/effekseer/Effekseer.md) | ⭐ 2,995 | 2026-12-29 | 1 |
 
 
 ---
@@ -70,7 +76,7 @@
 | [LumaTeam/Luma3DS](../repos/LumaTeam/Luma3DS.md) | ⭐ 6,969 | 2026-12-07 | Nintendo 3DS &quot;Custom Firmware&quot; |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [drakmor/nanoDNS](../repos/drakmor/nanoDNS.md) | ⭐ 847 | 2026-12-07 | Playstation 4&#x2F;5 DNS proxy server |
+| [drakmor/nanoDNS](../repos/drakmor/nanoDNS.md) | ⭐ 929 | 2026-12-07 | Playstation 4&#x2F;5 DNS proxy server |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [mstewart248/Q2RTX-MOD](../repos/mstewart248/Q2RTX-MOD.md) | ⭐ 110 | 2026-12-09 | Quake2 RTX  |
@@ -88,7 +94,7 @@
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 81,389 | 2026-08-02 | 24 |
 | [redis/redis](../repos/redis/redis.md) | ⭐ 78,057 | 2026-08-04 | 15 |
 | [git/git](../repos/git/git.md) | ⭐ 64,907 | 2026-08-05 | 12 |
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 56,973 | 2026-09-01 | 34 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 57,959 | 2026-09-01 | 35 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | ⭐ 50,378 | 2026-08-07 | 32 |
 | [php/php-src](../repos/php/php-src.md) | ⭐ 42,020 | 2026-08-01 | 35 |
 | [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,613 | 2026-08-08 | 6 |
@@ -110,15 +116,15 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 59 | ⭐ 18,500 | 2026-08-01 | 2026-12-25 |
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 51 | ⭐ 17,376 | 2026-08-06 | 2026-12-17 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 52 | ⭐ 17,456 | 2026-08-06 | 2026-12-29 |
 | [php/php-src](../repos/php/php-src.md) | 35 | ⭐ 42,020 | 2026-08-01 | 2026-12-20 |
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | 34 | ⭐ 56,973 | 2026-09-01 | 2026-12-17 |
+| [JustVugg/colibri](../repos/JustVugg/colibri.md) | 35 | ⭐ 57,959 | 2026-09-01 | 2026-12-29 |
 | [madler/zlib](../repos/madler/zlib.md) | 32 | ⭐ 7,431 | 2026-08-07 | 2026-12-18 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | 32 | ⭐ 50,378 | 2026-08-07 | 2026-12-25 |
 | [pgvector/pgvector](../repos/pgvector/pgvector.md) | 30 | ⭐ 24,109 | 2026-08-12 | 2026-12-24 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | 27 | ⭐ 142,890 | 2026-08-01 | 2026-12-24 |
 | [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | 27 | ⭐ 17,201 | 2026-08-01 | 2026-12-13 |
-| [espressif/esp-idf](../repos/espressif/esp-idf.md) | 25 | ⭐ 19,668 | 2026-08-12 | 2026-12-03 |
+| [espressif/esp-idf](../repos/espressif/esp-idf.md) | 26 | ⭐ 19,873 | 2026-08-12 | 2026-12-29 |
 
 ---
 
@@ -227,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.326Z*
+*Last updated: 2026-12-29T21:01:11.237Z*

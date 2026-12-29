@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sparkle-project/Sparkle](../repos/sparkle-project/Sparkle.md) | ⭐ 10,124 | 2026-08-01 | 48 |
+| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | 2026-08-01 | 89 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aws-amplify/aws-sdk-ios](../repos/aws-amplify/aws-sdk-ios.md) | ⭐ 1,700 | 2026-08-01 | 21 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 89 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,121 | 2026-08-03 | 45 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 90 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | ⭐ 4,520 | 2026-08-05 | 51 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 88 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MacPass/MacPass](../repos/MacPass/MacPass.md) | ⭐ 6,913 | 2026-09-07 | 6 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | 2026-08-01 | 76 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nfzerox/VirtualMacOniPad](../repos/nfzerox/VirtualMacOniPad.md) | ⭐ 2,274 | 2026-10-03 | 19 |
+| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,334 | 2026-08-04 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NeoFreeBird/app](../repos/NeoFreeBird/app.md) | ⭐ 2,366 | 2026-10-13 | 18 |
+| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | ⭐ 680 | 2026-08-04 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [34306/FilzaJailed27](../repos/34306/FilzaJailed27.md) | ⭐ 855 | 2026-12-28 | 1 |
+| [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | ⭐ 2,051 | 2026-08-08 | 55 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kolbicz/Cyanide](../repos/kolbicz/Cyanide.md) | ⭐ 228 | 2026-12-28 | 1 |
+| [uber/ios-snapshot-test-case](../repos/uber/ios-snapshot-test-case.md) | ⭐ 1,867 | 2026-08-22 | 10 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [nfzerox/VirtualMacOniPad](../repos/nfzerox/VirtualMacOniPad.md) | ⭐ 2,284 | 2026-10-03 | 20 |
 
 
 ---
@@ -67,16 +70,16 @@
 | [jonathanlu98/bluebloom](../repos/jonathanlu98/bluebloom.md) | ⭐ 241 | 2026-12-22 | macOS menu bar app that streams your Mac&#39;s audio to Bluetooth headphones with LDAC, aptX HD, aptX... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [dompling/LC-SS-widget-export](../repos/dompling/LC-SS-widget-export.md) | ⭐ 383 | 2026-12-26 | LC + LCFloatingMenu  |
+| [dompling/LC-SS-widget-export](../repos/dompling/LC-SS-widget-export.md) | ⭐ 409 | 2026-12-26 | LC + LCFloatingMenu  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Torrekie/Battman](../repos/Torrekie/Battman.md) | ⭐ 240 | 2026-12-27 | Battman the Battery Manager |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [34306/FilzaJailed27](../repos/34306/FilzaJailed27.md) | ⭐ 855 | 2026-12-28 | FilzaJailed27, support iOS 17.0-26.0.1 &amp; 27.0-27.2.1. This repo open source the tweak inject into... |
+| [34306/FilzaJailed27](../repos/34306/FilzaJailed27.md) | ⭐ 876 | 2026-12-28 | FilzaJailed27, support iOS 17.0-26.0.1 &amp; 27.0-27.2.1. This repo open source the tweak inject into... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [kolbicz/Cyanide](../repos/kolbicz/Cyanide.md) | ⭐ 228 | 2026-12-28 | iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkS... |
+| [kolbicz/Cyanide](../repos/kolbicz/Cyanide.md) | ⭐ 240 | 2026-12-28 | iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkS... |
 
 
 ---
@@ -87,7 +90,7 @@
 |------------|-------|------------|---------------|
 | [dcloudio/uni-app](../repos/dcloudio/uni-app.md) | ⭐ 41,600 | 2026-08-12 | 1 |
 | [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) | ⭐ 33,302 | 2026-08-02 | 8 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,608 | 2026-08-01 | 75 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,610 | 2026-08-01 | 76 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,995 | 2026-08-02 | 52 |
 | [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 18,271 | 2026-12-13 | 10 |
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
@@ -101,7 +104,7 @@
 | [ccgus/fmdb](../repos/ccgus/fmdb.md) | ⭐ 13,815 | 2026-08-28 | 3 |
 | [CoderMJLee/MJRefresh](../repos/CoderMJLee/MJRefresh.md) | ⭐ 13,810 | 2026-09-01 | 1 |
 | [eczarny/spectacle](../repos/eczarny/spectacle.md) | ⭐ 13,632 | 2026-09-19 | 1 |
-| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,334 | 2026-08-04 | 39 |
+| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,334 | 2026-08-04 | 40 |
 | [Instagram/IGListKit](../repos/Instagram/IGListKit.md) | ⭐ 13,093 | 2026-08-02 | 3 |
 | [SVProgressHUD/SVProgressHUD](../repos/SVProgressHUD/SVProgressHUD.md) | ⭐ 12,433 | 2026-08-06 | 10 |
 | [git-up/GitUp](../repos/git-up/GitUp.md) | ⭐ 12,162 | 2026-08-07 | 16 |
@@ -112,16 +115,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 89 | ⭐ 62 | 2026-08-01 | 2026-12-25 |
-| [google/promises](../repos/google/promises.md) | 88 | ⭐ 3,828 | 2026-08-01 | 2026-12-25 |
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 88 | ⭐ 136 | 2026-08-01 | 2026-12-25 |
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 87 | ⭐ 293 | 2026-08-01 | 2026-12-25 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 75 | ⭐ 25,608 | 2026-08-01 | 2026-12-26 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 90 | ⭐ 62 | 2026-08-01 | 2026-12-29 |
+| [google/promises](../repos/google/promises.md) | 89 | ⭐ 3,828 | 2026-08-01 | 2026-12-29 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 89 | ⭐ 136 | 2026-08-01 | 2026-12-29 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 88 | ⭐ 293 | 2026-08-01 | 2026-12-29 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 76 | ⭐ 25,610 | 2026-08-01 | 2026-12-29 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | 62 | ⭐ 16,609 | 2026-08-04 | 2026-12-27 |
-| [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 54 | ⭐ 2,051 | 2026-08-08 | 2026-12-24 |
+| [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 55 | ⭐ 2,051 | 2026-08-08 | 2026-12-29 |
 | [opa334/TrollStore](../repos/opa334/TrollStore.md) | 52 | ⭐ 22,995 | 2026-08-02 | 2026-12-21 |
+| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 51 | ⭐ 680 | 2026-08-04 | 2026-12-29 |
 | [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 51 | ⭐ 4,520 | 2026-08-05 | 2026-12-28 |
-| [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 50 | ⭐ 680 | 2026-08-04 | 2026-12-24 |
 
 ---
 
@@ -230,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.380Z*
+*Last updated: 2026-12-29T21:01:11.324Z*

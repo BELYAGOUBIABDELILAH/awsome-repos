@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 95,677 |
-| **Forks** | 🍴 11,644 |
-| **Trending Days** | 17 |
-| **Peak Rank** | #9 |
+| **Stars** | ⭐ 96,598 |
+| **Forks** | 🍴 11,847 |
+| **Trending Days** | 18 |
+| **Peak Rank** | #6 |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Dec 18, 2026 |
+| **Last Seen** | Dec 29, 2026 |
 
 
 ---
@@ -45,11 +45,12 @@
 
 **Aug 12, 2026** — Rank #9 (+182 ⭐)  
 **Aug 14, 2026** — Rank #10 (+474 ⭐)  
+**Dec 29, 2026** — Rank #6 (+273 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #9
-- **Trending Days**: 17
+- **Peak Rank**: #6
+- **Trending Days**: 18
 - **Longest Streak**: 2 days
 
 ---
@@ -74,7 +75,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -88,10 +89,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: Top 10 (Peak: #9)
+- **Historical Rank**: Top 10 (Peak: #6)
 
 
 ---
 
-*Last updated: 2026-12-28T21:01:03.778Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-12-29T21:01:14.691Z*  
+*Data from 18 trending reports*

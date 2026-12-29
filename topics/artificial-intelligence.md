@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 1307
+- **Total Repositories**: 1317
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-27
-- **Average Stars**: 18083
+- **Average Stars**: 18013
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | Python |  |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 277,416 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby |  |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 17,285 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [spree/spree](../repos/spree/spree.md) | ⭐ 15,912 | Ruby |  |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 130,100 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/texera](../repos/apache/texera.md) | ⭐ 345 | Scala |  |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 116,913 | TypeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,867 | Scala |  |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,011 | Rust |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | ⭐ 135 | Julia |  |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,246 | Go |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,485 | Lua |  |
+| [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,710 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Kong/kong](../repos/Kong/kong.md) | ⭐ 44,568 | Lua |  |
+| [rubysec/ruby-advisory-db](../repos/rubysec/ruby-advisory-db.md) | ⭐ 1,087 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,309 | Haskell |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,869 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,114 | Clojure |  |
+| [apache/apisix](../repos/apache/apisix.md) | ⭐ 17,489 | Lua |  |
 
 
 ---
@@ -54,7 +54,7 @@
 | Repository | Stars | Language | First Seen | Trending Days |
 |------------|-------|----------|------------|---------------|
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 512,620 | TypeScript | 2026-10-06 | 14 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | Python | 2026-08-01 | 23 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 277,416 | Python | 2026-08-01 | 24 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | Python | 2026-11-12 | 1 |
 | [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | TypeScript | 2026-08-07 | 22 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | TypeScript | 2026-08-11 | 10 |
@@ -73,25 +73,25 @@
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | ⭐ 200,378 | C++ | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 86,763 | Python | 1 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 277,416 | Python | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | Python | 1 |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 17,285 | Python | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | Python | 2 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 130,100 | Python | 3 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | TypeScript | 3 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 116,913 | TypeScript | 1 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,011 | Rust | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,067 | Go | 2 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | ⭐ 140,259 | C++ | 1 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,246 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [electron/electron](../repos/electron/electron.md) | ⭐ 124,640 | C++ | 1 |
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-29](../archive/2026/12/2026-12-29.md)
+- 94 repositories trending
+- Top: NousResearch&#x2F;hermes-agent
+
 ### [2026-12-28](../archive/2026/12/2026-12-28.md)
 - 86 repositories trending
 - Top: Panniantong&#x2F;Agent-Reach
@@ -158,10 +162,6 @@
 - 82 repositories trending
 - Top: n8n-io&#x2F;n8n
 
-### [2026-12-22](../archive/2026/12/2026-12-22.md)
-- 78 repositories trending
-- Top: stablyai&#x2F;orca
-
 
 ---
 
@@ -171,32 +171,32 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 128 days | 2026-08-01 | 2026-12-28 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 122 days | 2026-08-01 | 2026-12-28 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 114 days | 2026-08-01 | 2026-12-28 |
-| [vim/vim](../repos/vim/vim.md) | 100 days | 2026-08-01 | 2026-12-28 |
+| [apache/spark](../repos/apache/spark.md) | 129 days | 2026-08-01 | 2026-12-29 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 123 days | 2026-08-01 | 2026-12-29 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 115 days | 2026-08-01 | 2026-12-29 |
+| [vim/vim](../repos/vim/vim.md) | 101 days | 2026-08-01 | 2026-12-29 |
 | [ocaml/ocaml](../repos/ocaml/ocaml.md) | 96 days | 2026-08-01 | 2026-12-28 |
 | [joernio/joern](../repos/joernio/joern.md) | 93 days | 2026-08-01 | 2026-12-22 |
-| [firezone/firezone](../repos/firezone/firezone.md) | 82 days | 2026-08-02 | 2026-12-28 |
+| [firezone/firezone](../repos/firezone/firezone.md) | 83 days | 2026-08-02 | 2026-12-29 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 80 days | 2026-08-01 | 2026-12-28 |
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 79 days | 2026-08-01 | 2026-12-28 |
-| [rails/rails](../repos/rails/rails.md) | 79 days | 2026-08-02 | 2026-12-28 |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 80 days | 2026-08-01 | 2026-12-29 |
+| [rails/rails](../repos/rails/rails.md) | 80 days | 2026-08-02 | 2026-12-29 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Python**: 204 repositories (16%)
-- **TypeScript**: 166 repositories (13%)
-- **Go**: 152 repositories (12%)
-- **Rust**: 82 repositories (6%)
-- **JavaScript**: 74 repositories (6%)
+- **Python**: 204 repositories (15%)
+- **TypeScript**: 167 repositories (13%)
+- **Go**: 154 repositories (12%)
+- **Rust**: 83 repositories (6%)
+- **JavaScript**: 75 repositories (6%)
 
 ### Trending Frequency
-- **Daily Average**: 80.3 repositories
+- **Daily Average**: 80.4 repositories
 - **Peak Day**: 2026-08-19 (149 repositories)
-- **Growth Rate**: 13% this month
+- **Growth Rate**: 14% this month
 
 ---
 
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.067Z*
+*Last updated: 2026-12-29T21:01:10.876Z*

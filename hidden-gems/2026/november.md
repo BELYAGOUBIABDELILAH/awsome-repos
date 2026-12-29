@@ -7,7 +7,7 @@
 ## November 2026
 
 **Period**: 2026-11-01 to 2026-11-28  
-**Gems Found**: 211
+**Gems Found**: 209
 
 ---
 
@@ -79,7 +79,7 @@
 |---|---|
 | ⭐ **Stars** | 3,655 |
 | 💻 **Language** | Python |
-| 🏆 **Gem Score** | 90/100 |
+| 🏆 **Gem Score** | 89/100 |
 | 📈 **Trending Days** | 6 |
 | 📅 **First Seen** | Nov 12, 2026 |
 
@@ -231,27 +231,7 @@
 
 ---
 
-### 12. [antithesishq&#x2F;bombadil](../../repos/antithesishq/bombadil.md)
-
-**Property-based testing for web and terminal UIs**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,696 |
-| 💻 **Language** | Rust |
-| 🏆 **Gem Score** | 83/100 |
-| 📈 **Trending Days** | 3 |
-| 📅 **First Seen** | Nov 15, 2026 |
-
-**Why it's a gem**: High growth velocity (+252 stars&#x2F;day) • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/antithesishq/bombadil.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;antithesishq&#x2F;bombadil)
-
----
-
-### 13. [YuKongA&#x2F;ghostlock-app](../../repos/YuKongA/ghostlock-app.md)
+### 12. [YuKongA&#x2F;ghostlock-app](../../repos/YuKongA/ghostlock-app.md)
 
 **GhostLock One-Tap Execution App (CVE-2026-43499)**
 
@@ -268,6 +248,26 @@
 **Best for**: 
 
 [View Passport](../../repos/YuKongA/ghostlock-app.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;YuKongA&#x2F;ghostlock-app)
+
+---
+
+### 13. [antithesishq&#x2F;bombadil](../../repos/antithesishq/bombadil.md)
+
+**Property-based testing for web and terminal UIs**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,696 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 82/100 |
+| 📈 **Trending Days** | 3 |
+| 📅 **First Seen** | Nov 15, 2026 |
+
+**Why it's a gem**: High growth velocity (+252 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/antithesishq/bombadil.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;antithesishq&#x2F;bombadil)
 
 ---
 
@@ -291,27 +291,7 @@
 
 ---
 
-### 15. [MakazhanAlpamys&#x2F;Soup](../../repos/MakazhanAlpamys/Soup.md)
-
-**Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 10,059 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 81/100 |
-| 📈 **Trending Days** | 10 |
-| 📅 **First Seen** | Aug 15, 2026 |
-
-**Why it's a gem**: High growth velocity (+256 stars&#x2F;day) • Trending 10 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/MakazhanAlpamys/Soup.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;MakazhanAlpamys&#x2F;Soup)
-
----
-
-### 16. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
+### 15. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
 
 **An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.**
 
@@ -331,7 +311,7 @@
 
 ---
 
-### 17. [yynxxxxx&#x2F;Codex-X](../../repos/yynxxxxx/Codex-X.md)
+### 16. [yynxxxxx&#x2F;Codex-X](../../repos/yynxxxxx/Codex-X.md)
 
 **OpenAI Codex 桌面端&#x2F;CLI 的可视化管理工具，具有Provider&#x2F;API 切换、会话同步、提示词注入、Skills&#x2F;MCP 管理、TOML 配置可视化的跨平台工具。**
 
@@ -351,27 +331,7 @@
 
 ---
 
-### 18. [iFurySt&#x2F;open-computer-use](../../repos/iFurySt/open-computer-use.md)
-
-**👾 Open Computer Use – Open-Source Alternative to Codex Computer Use**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 2,963 |
-| 💻 **Language** | Swift |
-| 🏆 **Gem Score** | 81/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Oct 18, 2026 |
-
-**Why it's a gem**: Trending 6 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/iFurySt/open-computer-use.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;iFurySt&#x2F;open-computer-use)
-
----
-
-### 19. [liguobao&#x2F;ds-harness-remote](../../repos/liguobao/ds-harness-remote.md)
+### 17. [liguobao&#x2F;ds-harness-remote](../../repos/liguobao/ds-harness-remote.md)
 
 **基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)**
 
@@ -391,7 +351,27 @@
 
 ---
 
-### 20. [backnotprop&#x2F;plannotator](../../repos/backnotprop/plannotator.md)
+### 18. [MakazhanAlpamys&#x2F;Soup](../../repos/MakazhanAlpamys/Soup.md)
+
+**Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 10,059 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 80/100 |
+| 📈 **Trending Days** | 10 |
+| 📅 **First Seen** | Aug 15, 2026 |
+
+**Why it's a gem**: High growth velocity (+256 stars&#x2F;day) • Trending 10 times • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/MakazhanAlpamys/Soup.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;MakazhanAlpamys&#x2F;Soup)
+
+---
+
+### 19. [backnotprop&#x2F;plannotator](../../repos/backnotprop/plannotator.md)
 
 **The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. **
 
@@ -411,6 +391,26 @@
 
 ---
 
+### 20. [wasi-master&#x2F;wmkeyboard](../../repos/wasi-master/wmkeyboard.md)
+
+**A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 930 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 80/100 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Oct 11, 2026 |
+
+**Why it's a gem**: Trending 6 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/wasi-master/wmkeyboard.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wasi-master&#x2F;wmkeyboard)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-28T21:01:06.644Z*  
+*Generated: 2026-12-29T21:01:19.674Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

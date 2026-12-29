@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 398
+- **Total Repositories**: 400
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-27
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 147,878 | 2026-08-02 | 9 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 116,913 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 70,069 | 2026-08-07 | 27 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 70,436 | 2026-08-07 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 115,610 | 2026-08-08 | 30 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,301 | 2026-08-08 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 85,541 | 2026-08-10 | 25 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 85,618 | 2026-08-10 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [garrytan/gbrain](../repos/garrytan/gbrain.md) | ⭐ 34,941 | 2026-08-11 | 8 |
+| [remotion-dev/remotion](../repos/remotion-dev/remotion.md) | ⭐ 82,314 | 2026-08-16 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HeyPuter/puter](../repos/HeyPuter/puter.md) | ⭐ 44,458 | 2026-08-24 | 2 |
+| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 28,423 | 2026-09-13 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [anthropics/claude-code-action](../repos/anthropics/claude-code-action.md) | ⭐ 11,281 | 2026-08-29 | 6 |
+| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 2,864 | 2026-10-12 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 28,064 | 2026-09-13 | 19 |
+| [langfuse/langfuse](../repos/langfuse/langfuse.md) | ⭐ 39,191 | 2026-12-05 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 2,681 | 2026-10-12 | 12 |
+| [BytePioneer-AI/codex-host](../repos/BytePioneer-AI/codex-host.md) | ⭐ 4,648 | 2026-12-09 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [croffasia/itsaplan](../repos/croffasia/itsaplan.md) | ⭐ 3,534 | 2026-10-19 | 18 |
+| [MiniMax-AI/minimax-code](../repos/MiniMax-AI/minimax-code.md) | ⭐ 4,486 | 2026-12-10 | 5 |
 
 
 ---
@@ -73,7 +73,7 @@
 | [trailhq/Trail-Code](../repos/trailhq/Trail-Code.md) | ⭐ 11,643 | 2026-12-05 | One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [langfuse/langfuse](../repos/langfuse/langfuse.md) | ⭐ 38,242 | 2026-12-05 | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt&#x2F;skill ... |
+| [langfuse/langfuse](../repos/langfuse/langfuse.md) | ⭐ 39,191 | 2026-12-05 | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt&#x2F;skill ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [raycast/extensions](../repos/raycast/extensions.md) | ⭐ 7,876 | 2026-12-07 | Everything you need to extend Raycast. |
@@ -102,8 +102,8 @@
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,970 | 2026-08-08 | 21 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 124,775 | 2026-08-02 | 14 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 123,592 | 2026-08-17 | 10 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 115,610 | 2026-08-08 | 30 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 113,227 | 2026-08-01 | 25 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 116,913 | 2026-08-01 | 26 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,301 | 2026-08-08 | 31 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,621 | 2026-10-15 | 4 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,613 | 2026-08-04 | 10 |
@@ -118,13 +118,13 @@
 | [cursor/plugins](../repos/cursor/plugins.md) | 44 | ⭐ 25,278 | 2026-08-01 | 2026-12-15 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 42 | ⭐ 80,853 | 2026-08-01 | 2026-12-22 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 36 | ⭐ 215,134 | 2026-08-11 | 2026-12-26 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 30 | ⭐ 115,610 | 2026-08-08 | 2026-12-28 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 31 | ⭐ 116,301 | 2026-08-08 | 2026-12-29 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 29 | ⭐ 129,666 | 2026-08-07 | 2026-12-25 |
+| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 28 | ⭐ 70,436 | 2026-08-07 | 2026-12-29 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 27 | ⭐ 160,316 | 2026-08-07 | 2026-12-24 |
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 27 | ⭐ 70,069 | 2026-08-07 | 2026-12-28 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
-| [ChromeDevTools/chrome-devtools-mcp](../repos/ChromeDevTools/chrome-devtools-mcp.md) | 25 | ⭐ 62,184 | 2026-08-01 | 2026-12-08 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 25 | ⭐ 113,227 | 2026-08-01 | 2026-12-26 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 26 | ⭐ 116,913 | 2026-08-01 | 2026-12-29 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 26 | ⭐ 85,618 | 2026-08-10 | 2026-12-29 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.405Z*
+*Last updated: 2026-12-29T21:01:11.362Z*

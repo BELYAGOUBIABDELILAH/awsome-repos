@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | CC-BY-4.0 |
-| **Stars** | ⭐ 1,398 |
-| **Forks** | 🍴 185 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 1,412 |
+| **Forks** | 🍴 188 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 27, 2026 |
-| **Last Seen** | Dec 28, 2026 |
+| **Last Seen** | Dec 29, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
-- **Longest Streak**: 2 days
+- **Trending Days**: 3
+- **Longest Streak**: 3 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 60&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-28T21:01:06.431Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-29T21:01:19.280Z*  
+*Data from 3 trending reports*

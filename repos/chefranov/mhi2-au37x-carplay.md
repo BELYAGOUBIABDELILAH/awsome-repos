@@ -1,6 +1,6 @@
 # chefranov&#x2F;mhi2-au37x-carplay
 
-> CarPlay map, route guidance and album art on the Audi Virtual Cockpit, plus MMI touchpad D-pad. MIB2 High, A3&#x2F;S3&#x2F;RS3 8V and Q2
+> CarPlay map, turn-by-turn arrows, album art and calls on the Audi Virtual Cockpit, wireless CarPlay, MMI touchpad and keys. MIB2 High (MHI2), A3&#x2F;S3&#x2F;RS3 8V and Q2
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;chefranov&#x2F;mhi2-au37x-carplay) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Shell |
 | **License** | Other |
-| **Stars** | ⭐ 141 |
-| **Forks** | 🍴 9 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 211 |
+| **Forks** | 🍴 15 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 12, 2026 |
-| **Last Seen** | Nov 12, 2026 |
+| **Last Seen** | Dec 29, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-28T21:01:05.929Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-29T21:01:18.466Z*  
+*Data from 2 trending reports*

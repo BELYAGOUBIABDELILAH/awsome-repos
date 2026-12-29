@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | MIT |
-| **Stars** | ⭐ 36,564 |
-| **Forks** | 🍴 6,045 |
-| **Trending Days** | 37 |
+| **Stars** | ⭐ 37,214 |
+| **Forks** | 🍴 6,226 |
+| **Trending Days** | 38 |
 | **Peak Rank** | #8 |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Dec 19, 2026 |
+| **Last Seen** | Dec 29, 2026 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #8
-- **Trending Days**: 37
+- **Trending Days**: 38
 - **Longest Streak**: 13 days
 
 ---
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:03.781Z*  
-*Data from 37 trending reports*
+*Last updated: 2026-12-29T21:01:14.696Z*  
+*Data from 38 trending reports*

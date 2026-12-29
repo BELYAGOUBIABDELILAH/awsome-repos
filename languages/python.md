@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 425
+- **Total Repositories**: 426
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-11-03
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/whisper](../repos/openai/whisper.md) | ⭐ 116,679 | 2026-07-31 | 11 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 277,416 | 2026-08-01 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | 2026-08-01 | 17 |
+| [0x4m4/hexstrike-ai](../repos/0x4m4/hexstrike-ai.md) | ⭐ 17,285 | 2026-08-01 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SimplifyJobs/Summer2027-Internships](../repos/SimplifyJobs/Summer2027-Internships.md) | ⭐ 48,898 | 2026-08-02 | 8 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 130,100 | 2026-08-01 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [goldmansachs/gs-quant](../repos/goldmansachs/gs-quant.md) | ⭐ 15,227 | 2026-08-28 | 3 |
+| [bytedance/deer-flow](../repos/bytedance/deer-flow.md) | ⭐ 87,450 | 2026-08-02 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenBMB/VoxCPM](../repos/OpenBMB/VoxCPM.md) | ⭐ 45,194 | 2026-09-14 | 7 |
+| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | ⭐ 82,750 | 2026-08-03 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opendatalab/MinerU](../repos/opendatalab/MinerU.md) | ⭐ 88,189 | 2026-09-19 | 4 |
+| [usestrix/strix](../repos/usestrix/strix.md) | ⭐ 83,235 | 2026-08-04 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Thysrael/Horizon](../repos/Thysrael/Horizon.md) | ⭐ 22,502 | 2026-11-04 | 7 |
+| [ComposioHQ/awesome-claude-skills](../repos/ComposioHQ/awesome-claude-skills.md) | ⭐ 82,462 | 2026-08-06 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [0x0funky/agent-sprite-forge](../repos/0x0funky/agent-sprite-forge.md) | ⭐ 10,569 | 2026-11-14 | 5 |
+| [OpenBMB/VoxCPM](../repos/OpenBMB/VoxCPM.md) | ⭐ 46,109 | 2026-09-14 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 27,851 | 2026-12-06 | 10 |
+| [opendatalab/MinerU](../repos/opendatalab/MinerU.md) | ⭐ 89,009 | 2026-09-19 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Jakeschincariol/youtube-agent-skill](../repos/Jakeschincariol/youtube-agent-skill.md) | ⭐ 12,257 | 2026-12-14 | 3 |
+| [google/langextract](../repos/google/langextract.md) | ⭐ 40,107 | 2026-09-25 | 2 |
 
 
 ---
@@ -73,7 +73,7 @@
 | [RinDig/icm-architect](../repos/RinDig/icm-architect.md) | ⭐ 14,490 | 2026-12-06 | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agen... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 27,851 | 2026-12-06 | Autonomous Hacking Agent for Red Team |
+| [BitterSecurity/Decepticon](../repos/BitterSecurity/Decepticon.md) | ⭐ 30,117 | 2026-12-06 | Autonomous Hacking Agent for Red Team |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ml-explore/mlx-lm](../repos/ml-explore/mlx-lm.md) | ⭐ 7,864 | 2026-12-06 | Run LLMs with MLX |
@@ -92,7 +92,7 @@
 | [donnemartin/system-design-primer](../repos/donnemartin/system-design-primer.md) | ⭐ 377,251 | 2026-08-03 | 7 |
 | [vinta/awesome-python](../repos/vinta/awesome-python.md) | ⭐ 338,836 | 2026-09-07 | 2 |
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | 2026-08-08 | 4 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 276,197 | 2026-08-01 | 23 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 277,416 | 2026-08-01 | 24 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | 2026-11-12 | 1 |
 | [yt-dlp/yt-dlp](../repos/yt-dlp/yt-dlp.md) | ⭐ 213,661 | 2026-08-02 | 9 |
 | [anthropics/skills](../repos/anthropics/skills.md) | ⭐ 211,674 | 2026-08-11 | 14 |
@@ -107,7 +107,7 @@
 | [Comfy-Org/ComfyUI](../repos/Comfy-Org/ComfyUI.md) | ⭐ 141,991 | 2026-08-05 | 13 |
 | [harry0703/MoneyPrinterTurbo](../repos/harry0703/MoneyPrinterTurbo.md) | ⭐ 139,731 | 2026-08-01 | 19 |
 | [krahets/hello-algo](../repos/krahets/hello-algo.md) | ⭐ 132,217 | 2026-08-04 | 17 |
-| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 128,488 | 2026-08-01 | 17 |
+| [Panniantong/Agent-Reach](../repos/Panniantong/Agent-Reach.md) | ⭐ 130,100 | 2026-08-01 | 18 |
 
 ---
 
@@ -121,8 +121,8 @@
 | [HKUDS/CLI-Anything](../repos/HKUDS/CLI-Anything.md) | 28 | ⭐ 70,466 | 2026-08-15 | 2026-12-03 |
 | [github/copilot-cli](../repos/github/copilot-cli.md) | 26 | ⭐ 11,544 | 2026-08-04 | 2026-12-09 |
 | [p-e-w/heretic](../repos/p-e-w/heretic.md) | 26 | ⭐ 49,444 | 2026-08-29 | 2026-12-21 |
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 23 | ⭐ 276,197 | 2026-08-01 | 2026-12-25 |
-| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 23 | ⭐ 80,438 | 2026-08-03 | 2026-12-15 |
+| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | 24 | ⭐ 277,416 | 2026-08-01 | 2026-12-29 |
+| [Alishahryar1/free-claude-code](../repos/Alishahryar1/free-claude-code.md) | 24 | ⭐ 82,750 | 2026-08-03 | 2026-12-29 |
 | [Imbad0202/academic-research-skills](../repos/Imbad0202/academic-research-skills.md) | 23 | ⭐ 60,374 | 2026-09-01 | 2026-12-10 |
 | [superdesigndev/treg](../repos/superdesigndev/treg.md) | 22 | ⭐ 10,181 | 2026-09-22 | 2026-12-03 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.388Z*
+*Last updated: 2026-12-29T21:01:11.337Z*

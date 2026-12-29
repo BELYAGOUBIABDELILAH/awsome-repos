@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 240
+- **Total Repositories**: 241
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-26
+- **Last Updated**: 2026-12-29
 
 ---
 
@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenRA/OpenRA](../repos/OpenRA/OpenRA.md) | ⭐ 18,038 | 2026-08-01 | 11 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 124,058 | 2026-08-02 | 56 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tModLoader/tModLoader](../repos/tModLoader/tModLoader.md) | ⭐ 5,914 | 2026-08-02 | 13 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 61,086 | 2026-08-02 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 61,037 | 2026-08-02 | 35 |
+| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 28,215 | 2026-08-02 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sonarr/Sonarr](../repos/Sonarr/Sonarr.md) | ⭐ 18,181 | 2026-08-03 | 24 |
+| [Sonarr/Sonarr](../repos/Sonarr/Sonarr.md) | ⭐ 18,197 | 2026-08-03 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SplitScreen-Me/splitscreenme-nucleus](../repos/SplitScreen-Me/splitscreenme-nucleus.md) | ⭐ 2,237 | 2026-10-13 | 2 |
+| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,711 | 2026-08-06 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JiaFeiMiao-K-Cat/DiscImageStudio](../repos/JiaFeiMiao-K-Cat/DiscImageStudio.md) | ⭐ 12,396 | 2026-11-04 | 10 |
+| [LibreHardwareMonitor/LibreHardwareMonitor](../repos/LibreHardwareMonitor/LibreHardwareMonitor.md) | ⭐ 9,782 | 2026-08-09 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [VlcekM/MeitouClient](../repos/VlcekM/MeitouClient.md) | ⭐ 598 | 2026-12-15 | 10 |
+| [snownico0722/PaperTodo](../repos/snownico0722/PaperTodo.md) | ⭐ 3,017 | 2026-08-19 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Fable2Recomp/Fable-Return-to-Albion](../repos/Fable2Recomp/Fable-Return-to-Albion.md) | ⭐ 781 | 2026-12-19 | 3 |
+| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,546 | 2026-08-27 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Scighost/Starward](../repos/Scighost/Starward.md) | ⭐ 4,674 | 2026-12-26 | 3 |
+| [RayrenSX/iPhoneMirror](../repos/RayrenSX/iPhoneMirror.md) | ⭐ 2,924 | 2026-09-24 | 5 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [FPNDev/wpods](../repos/FPNDev/wpods.md) | ⭐ 394 | 2026-12-29 | 1 |
 
 
 ---
@@ -85,9 +88,9 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 123,814 | 2026-08-02 | 55 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 61,037 | 2026-08-02 | 35 |
-| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,585 | 2026-08-06 | 31 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 124,058 | 2026-08-02 | 56 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 61,086 | 2026-08-02 | 36 |
+| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,711 | 2026-08-06 | 32 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,443 | 2026-08-01 | 22 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,469 | 2026-08-14 | 12 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,794 | 2026-08-03 | 21 |
@@ -99,9 +102,9 @@
 | [dnSpy/dnSpy](../repos/dnSpy/dnSpy.md) | ⭐ 29,693 | 2026-08-08 | 2 |
 | [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,917 | 2026-08-05 | 20 |
 | [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,513 | 2026-08-10 | 16 |
-| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 27,898 | 2026-08-02 | 17 |
+| [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 28,215 | 2026-08-02 | 18 |
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,419 | 2026-08-01 | 16 |
-| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,087 | 2026-08-27 | 13 |
+| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,546 | 2026-08-27 | 14 |
 | [dotnet-architecture/eShopOnContainers](../repos/dotnet-architecture/eShopOnContainers.md) | ⭐ 24,252 | 2026-12-11 | 1 |
 | [dotnet/maui](../repos/dotnet/maui.md) | ⭐ 23,316 | 2026-08-04 | 5 |
 | [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,812 | 2026-08-01 | 30 |
@@ -113,14 +116,14 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [dotnet/skills](../repos/dotnet/skills.md) | 57 | ⭐ 6,613 | 2026-08-03 | 2026-12-22 |
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 55 | ⭐ 123,814 | 2026-08-02 | 2026-12-26 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 56 | ⭐ 124,058 | 2026-08-02 | 2026-12-29 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 45 | ⭐ 34,306 | 2026-08-01 | 2026-12-24 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
 | [dotnet/aspnetcore](../repos/dotnet/aspnetcore.md) | 39 | ⭐ 38,617 | 2026-08-01 | 2026-12-27 |
 | [SubtitleEdit/subtitleedit](../repos/SubtitleEdit/subtitleedit.md) | 38 | ⭐ 15,215 | 2026-08-01 | 2026-12-03 |
 | [builtbybel/FluentCleaner](../repos/builtbybel/FluentCleaner.md) | 36 | ⭐ 8,471 | 2026-08-02 | 2026-12-21 |
+| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 36 | ⭐ 61,086 | 2026-08-02 | 2026-12-29 |
 | [dotnet/runtime](../repos/dotnet/runtime.md) | 36 | ⭐ 18,574 | 2026-08-04 | 2026-12-27 |
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | 35 | ⭐ 61,037 | 2026-08-02 | 2026-12-28 |
 | [babalae/better-genshin-impact](../repos/babalae/better-genshin-impact.md) | 35 | ⭐ 19,280 | 2026-08-02 | 2026-12-27 |
 
 ---
@@ -230,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.328Z*
+*Last updated: 2026-12-29T21:01:11.245Z*

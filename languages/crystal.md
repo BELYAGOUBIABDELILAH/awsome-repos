@@ -14,13 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [iv-org/invidious](../repos/iv-org/invidious.md) | ⭐ 26,474 | 2026-08-01 | 76 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 192 | 2026-11-13 | 5 |
 
+*No Crystal repositories trending today*
 
 ---
 
@@ -70,4 +65,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.342Z*
+*Last updated: 2026-12-29T21:01:11.266Z*

@@ -16,22 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | ⭐ 5,095 | 2026-08-04 | 59 |
+| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 902 | 2026-08-01 | 65 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | ⭐ 3,932 | 2026-08-04 | 51 |
+| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | 2026-09-08 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | ⭐ 7,041 | 2026-08-04 | 47 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | 2026-09-08 | 11 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [benjjneb/dada2](../repos/benjjneb/dada2.md) | ⭐ 562 | 2026-10-11 | 17 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,300 | 2026-12-21 | 7 |
+| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,300 | 2026-12-21 | 8 |
 
 
 ---
@@ -79,7 +70,7 @@
 | [jokergoo/ComplexHeatmap](../repos/jokergoo/ComplexHeatmap.md) | ⭐ 1,554 | 2026-09-01 | 1 |
 | [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 37 |
 | [tidyverse/tidyr](../repos/tidyverse/tidyr.md) | ⭐ 1,446 | 2026-11-06 | 2 |
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,300 | 2026-12-21 | 7 |
+| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,300 | 2026-12-21 | 8 |
 | [rstudio/renv](../repos/rstudio/renv.md) | ⭐ 1,166 | 2026-08-06 | 2 |
 | [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | 2026-11-06 | 1 |
 | [allisonhorst/palmerpenguins](../repos/allisonhorst/palmerpenguins.md) | ⭐ 1,020 | 2026-10-06 | 3 |
@@ -95,7 +86,7 @@
 | [swirldev/swirl_courses](../repos/swirldev/swirl_courses.md) | 76 | ⭐ 4,632 | 2026-08-01 | 2026-12-17 |
 | [nflverse/nflverse-data](../repos/nflverse/nflverse-data.md) | 76 | ⭐ 456 | 2026-08-08 | 2026-12-07 |
 | [satijalab/seurat](../repos/satijalab/seurat.md) | 75 | ⭐ 2,832 | 2026-08-01 | 2026-12-27 |
-| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 64 | ⭐ 901 | 2026-08-01 | 2026-12-24 |
+| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | 65 | ⭐ 902 | 2026-08-01 | 2026-12-29 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 60 | ⭐ 5,710 | 2026-08-02 | 2026-12-27 |
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 59 | ⭐ 5,095 | 2026-08-04 | 2026-12-28 |
 | [Rdatatable/data.table](../repos/Rdatatable/data.table.md) | 51 | ⭐ 3,932 | 2026-08-04 | 2026-12-28 |
@@ -153,4 +144,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.390Z*
+*Last updated: 2026-12-29T21:01:11.340Z*

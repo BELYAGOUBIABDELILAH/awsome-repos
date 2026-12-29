@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 46
+- **Total Repositories**: 47
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-28
+- **Last Updated**: 2026-12-29
 
 ---
 
@@ -16,34 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,806 | 2026-08-01 | 96 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,639 | 2026-08-01 | 112 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [haskell/cabal](../repos/haskell/cabal.md) | ⭐ 1,759 | 2026-08-01 | 48 |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,314 | 2026-08-01 | 80 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,624 | 2026-08-01 | 111 |
+| [IntersectMBO/cardano-ledger](../repos/IntersectMBO/cardano-ledger.md) | ⭐ 297 | 2026-08-02 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | ⭐ 3,172 | 2026-08-01 | 66 |
+| [channable/icepeak](../repos/channable/icepeak.md) | ⭐ 136 | 2026-09-25 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,309 | 2026-08-01 | 79 |
+| [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | ⭐ 4,882 | 2026-09-29 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IntersectMBO/cardano-ledger](../repos/IntersectMBO/cardano-ledger.md) | ⭐ 297 | 2026-08-02 | 14 |
+| [GaloisInc/daedalus](../repos/GaloisInc/daedalus.md) | ⭐ 99 | 2026-12-26 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agda/agda](../repos/agda/agda.md) | ⭐ 3,015 | 2026-08-03 | 45 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [cardano-foundation/cardano-wallet](../repos/cardano-foundation/cardano-wallet.md) | ⭐ 823 | 2026-08-03 | 11 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [commercialhaskell/stack](../repos/commercialhaskell/stack.md) | ⭐ 4,090 | 2026-08-05 | 31 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [IntersectMBO/plutus](../repos/IntersectMBO/plutus.md) | ⭐ 1,636 | 2026-08-05 | 9 |
+| [IntersectMBO/cardano-db-sync](../repos/IntersectMBO/cardano-db-sync.md) | ⭐ 323 | 2026-12-29 | 1 |
 
 
 ---
@@ -74,6 +65,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [GaloisInc/daedalus](../repos/GaloisInc/daedalus.md) | ⭐ 99 | 2026-12-26 | The Daedalus data description language |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [IntersectMBO/cardano-db-sync](../repos/IntersectMBO/cardano-db-sync.md) | ⭐ 323 | 2026-12-29 | A component that follows the Cardano chain and stores blocks and transactions in PostgreSQL |
 
 
 ---
@@ -82,14 +76,14 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,624 | 2026-08-01 | 111 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,639 | 2026-08-01 | 112 |
 | [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,806 | 2026-08-01 | 96 |
 | [purescript/purescript](../repos/purescript/purescript.md) | ⭐ 8,943 | 2026-08-08 | 11 |
 | [elm/compiler](../repos/elm/compiler.md) | ⭐ 7,931 | 2026-08-09 | 6 |
 | [unisonweb/unison](../repos/unisonweb/unison.md) | ⭐ 6,856 | 2026-08-06 | 21 |
 | [carp-lang/Carp](../repos/carp-lang/Carp.md) | ⭐ 6,100 | 2026-09-04 | 2 |
 | [digitallyinduced/ihp](../repos/digitallyinduced/ihp.md) | ⭐ 5,330 | 2026-08-02 | 1 |
-| [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | ⭐ 4,883 | 2026-09-29 | 35 |
+| [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | ⭐ 4,882 | 2026-09-29 | 36 |
 | [commercialhaskell/stack](../repos/commercialhaskell/stack.md) | ⭐ 4,090 | 2026-08-05 | 31 |
 | [HigherOrderCO/Kind](../repos/HigherOrderCO/Kind.md) | ⭐ 3,768 | 2026-12-05 | 1 |
 | [input-output-hk/cardano-sl](../repos/input-output-hk/cardano-sl.md) | ⭐ 3,733 | 2026-12-21 | 3 |
@@ -101,7 +95,7 @@
 | [wireapp/wire-server](../repos/wireapp/wire-server.md) | ⭐ 2,783 | 2026-08-04 | 2 |
 | [diku-dk/futhark](../repos/diku-dk/futhark.md) | ⭐ 2,778 | 2026-08-02 | 1 |
 | [nammayatri/nammayatri](../repos/nammayatri/nammayatri.md) | ⭐ 2,607 | 2026-08-03 | 25 |
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,309 | 2026-08-01 | 79 |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | ⭐ 2,314 | 2026-08-01 | 80 |
 
 ---
 
@@ -109,14 +103,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 111 | ⭐ 40,624 | 2026-08-01 | 2026-12-28 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 112 | ⭐ 40,639 | 2026-08-01 | 2026-12-29 |
 | [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | 96 | ⭐ 27,806 | 2026-08-01 | 2026-12-28 |
-| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 79 | ⭐ 2,309 | 2026-08-01 | 2026-12-28 |
+| [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 80 | ⭐ 2,314 | 2026-08-01 | 2026-12-29 |
 | [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | 66 | ⭐ 3,172 | 2026-08-01 | 2026-12-28 |
 | [mtolly/onyx](../repos/mtolly/onyx.md) | 50 | ⭐ 321 | 2026-08-08 | 2026-12-28 |
 | [haskell/cabal](../repos/haskell/cabal.md) | 48 | ⭐ 1,759 | 2026-08-01 | 2026-12-28 |
 | [agda/agda](../repos/agda/agda.md) | 45 | ⭐ 3,015 | 2026-08-03 | 2026-12-28 |
-| [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | 35 | ⭐ 4,883 | 2026-09-29 | 2026-12-28 |
+| [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | 36 | ⭐ 4,882 | 2026-09-29 | 2026-12-29 |
 | [reanimate/reanimate](../repos/reanimate/reanimate.md) | 35 | ⭐ 1,549 | 2026-11-02 | 2026-12-28 |
 | [haskell/haskell-language-server](../repos/haskell/haskell-language-server.md) | 31 | ⭐ 2,968 | 2026-08-01 | 2026-12-21 |
 
@@ -170,7 +164,8 @@
 - [crytic/echidna](../repos/crytic/echidna.md) - Ethereum smart contract fuzzer
 - [input-output-hk/cardano-sl](../repos/input-output-hk/cardano-sl.md) - Cryptographic currency implementing Ouroboros PoS protocol
 - [GaloisInc/daedalus](../repos/GaloisInc/daedalus.md) - The Daedalus data description language
+- [IntersectMBO/cardano-db-sync](../repos/IntersectMBO/cardano-db-sync.md) - A component that follows the Cardano chain and stores blocks and transactions in PostgreSQL
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.359Z*
+*Last updated: 2026-12-29T21:01:11.294Z*

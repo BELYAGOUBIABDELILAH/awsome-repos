@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 411
+- **Total Repositories**: 418
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-27
-- **Average Stars**: 17295
+- **Average Stars**: 17137
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,810 | C++ |  |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,874 | C++ |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [OpenRA/OpenRA](../repos/OpenRA/OpenRA.md) | ⭐ 18,038 | C# |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,869 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby |  |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,105 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,867 | Scala |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,637 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,114 | Clojure |  |
+| [vlang/v](../repos/vlang/v.md) | ⭐ 38,323 | V |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,572 | Perl |  |
+| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,025 | CoffeeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,632 | Vim Script |  |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,226 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [pret/pokered](../repos/pret/pokered.md) | ⭐ 5,080 | Assembly |  |
+| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,816 | CSS |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [pret/pokecrystal](../repos/pret/pokecrystal.md) | ⭐ 2,585 | Assembly |  |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,222 | Assembly |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | ⭐ 1,720 | Assembly |  |
+| [cemu-project/cemu_graphic_packs](../repos/cemu-project/cemu_graphic_packs.md) | ⭐ 1,487 | Assembly |  |
 
 
 ---
@@ -60,7 +60,7 @@
 | [golang/go](../repos/golang/go.md) | ⭐ 138,374 | Go | 2026-07-31 | 23 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | Go | 2026-08-04 | 18 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | C++ | 2026-08-01 | 15 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 115,610 | TypeScript | 2026-08-08 | 30 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,301 | TypeScript | 2026-08-08 | 31 |
 | [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 91,052 | Go | 2026-08-03 | 8 |
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,863 | Go | 2026-08-05 | 7 |
 
@@ -73,7 +73,7 @@
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 191,282 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,810 | C++ | 3 |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,874 | C++ | 4 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,419 | C# | 1 |
@@ -88,16 +88,16 @@
 | [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,926 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,727 | Scala | 1 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,869 | Scala | 6 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,867 | Scala | 5 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,114 | Clojure | 5 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,105 | Clojure | 6 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,500 | C | 2 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [OpenKore/openkore](../repos/OpenKore/openkore.md) | ⭐ 1,572 | Perl | 2 |
 
 ---
 
@@ -129,7 +129,7 @@
 | [go-gorm/gorm](../repos/go-gorm/gorm.md) | ⭐ 40,030 | Go | 2026-12-08 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [recastnavigation/recastnavigation](../repos/recastnavigation/recastnavigation.md) | ⭐ 8,551 | C++ | 2026-12-08 |
+| [recastnavigation/recastnavigation](../repos/recastnavigation/recastnavigation.md) | ⭐ 9,059 | C++ | 2026-12-08 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
 | [Vincentwei1021/video-talkcraft](../repos/Vincentwei1021/video-talkcraft.md) | ⭐ 2,737 | HTML | 2026-12-08 |
@@ -137,6 +137,10 @@
 ---
 
 ## 📅 Recent History
+
+### [2026-12-29](../archive/2026/12/2026-12-29.md)
+- 32 repositories trending
+- Top: heygen-com&#x2F;hyperframes
 
 ### [2026-12-28](../archive/2026/12/2026-12-28.md)
 - 37 repositories trending
@@ -158,10 +162,6 @@
 - 29 repositories trending
 - Top: ollama&#x2F;ollama
 
-### [2026-12-22](../archive/2026/12/2026-12-22.md)
-- 21 repositories trending
-- Top: git&#x2F;git
-
 
 ---
 
@@ -171,16 +171,16 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 128 days | 2026-08-01 | 2026-12-28 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 122 days | 2026-08-01 | 2026-12-28 |
-| [vlang/v](../repos/vlang/v.md) | 121 days | 2026-08-01 | 2026-12-28 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | 110 days | 2026-08-02 | 2026-12-28 |
-| [vim/vim](../repos/vim/vim.md) | 100 days | 2026-08-01 | 2026-12-28 |
+| [apache/spark](../repos/apache/spark.md) | 129 days | 2026-08-01 | 2026-12-29 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 123 days | 2026-08-01 | 2026-12-29 |
+| [vlang/v](../repos/vlang/v.md) | 122 days | 2026-08-01 | 2026-12-29 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | 111 days | 2026-08-02 | 2026-12-29 |
+| [vim/vim](../repos/vim/vim.md) | 101 days | 2026-08-01 | 2026-12-29 |
 | [joernio/joern](../repos/joernio/joern.md) | 93 days | 2026-08-01 | 2026-12-22 |
 | [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 90 days | 2026-08-01 | 2026-12-28 |
 | [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | 82 days | 2026-08-01 | 2026-12-26 |
 | [ruby/ruby](../repos/ruby/ruby.md) | 80 days | 2026-08-01 | 2026-12-28 |
-| [ebitengine/purego](../repos/ebitengine/purego.md) | 75 days | 2026-08-04 | 2026-12-26 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | 76 days | 2026-08-04 | 2026-12-29 |
 
 ---
 
@@ -188,15 +188,15 @@
 
 ### Language Breakdown
 - **Go**: 86 repositories (21%)
-- **C++**: 60 repositories (15%)
-- **C**: 47 repositories (11%)
+- **C++**: 61 repositories (15%)
+- **C**: 49 repositories (12%)
 - **C#**: 30 repositories (7%)
 - **R**: 18 repositories (4%)
 
 ### Trending Frequency
 - **Daily Average**: 30.4 repositories
 - **Peak Day**: 2026-08-24 (49 repositories)
-- **Growth Rate**: 12% this month
+- **Growth Rate**: 14% this month
 
 ---
 
@@ -310,4 +310,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.177Z*
+*Last updated: 2026-12-29T21:01:11.032Z*

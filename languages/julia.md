@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 33
+- **Total Repositories**: 34
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-28
 
@@ -16,31 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 748 | 2026-08-01 | 93 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 748 | 2026-08-01 | 94 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | ⭐ 135 | 2026-08-01 | 17 |
+| [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 597 | 2026-09-09 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CliMA/ClimaCore.jl](../repos/CliMA/ClimaCore.jl.md) | ⭐ 120 | 2026-08-01 | 15 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | ⭐ 1,482 | 2026-08-02 | 52 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [trixi-framework/Trixi.jl](../repos/trixi-framework/Trixi.jl.md) | ⭐ 745 | 2026-08-07 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 749 | 2026-08-12 | 6 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [FluxML/Flux.jl](../repos/FluxML/Flux.jl.md) | ⭐ 4,756 | 2026-10-29 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [JuliaReach/LazySets.jl](../repos/JuliaReach/LazySets.jl.md) | ⭐ 259 | 2026-12-27 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [JuliaData/DataFrames.jl](../repos/JuliaData/DataFrames.jl.md) | ⭐ 1,848 | 2026-12-27 | 2 |
+| [JuliaTopOpt/TopOpt.jl](../repos/JuliaTopOpt/TopOpt.jl.md) | ⭐ 232 | 2026-12-29 | 1 |
 
 
 ---
@@ -68,6 +50,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [JuliaData/DataFrames.jl](../repos/JuliaData/DataFrames.jl.md) | ⭐ 1,848 | 2026-12-27 | In-memory tabular data in Julia |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [JuliaTopOpt/TopOpt.jl](../repos/JuliaTopOpt/TopOpt.jl.md) | ⭐ 232 | 2026-12-29 | A package for binary and continuous, single and multi-material, truss and continuum, 2D and 3D to... |
 
 
 ---
@@ -86,16 +71,16 @@
 | [JuliaGPU/CUDA.jl](../repos/JuliaGPU/CUDA.jl.md) | ⭐ 1,443 | 2026-08-12 | 2 |
 | [JuliaStats/Distributions.jl](../repos/JuliaStats/Distributions.jl.md) | ⭐ 1,207 | 2026-08-12 | 2 |
 | [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 749 | 2026-08-12 | 6 |
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 748 | 2026-08-01 | 93 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 748 | 2026-08-01 | 94 |
 | [trixi-framework/Trixi.jl](../repos/trixi-framework/Trixi.jl.md) | ⭐ 745 | 2026-08-07 | 4 |
-| [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 597 | 2026-09-09 | 3 |
+| [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 597 | 2026-09-09 | 4 |
 | [JuliaGPU/KernelAbstractions.jl](../repos/JuliaGPU/KernelAbstractions.jl.md) | ⭐ 537 | 2026-10-11 | 5 |
 | [EnzymeAD/Reactant.jl](../repos/EnzymeAD/Reactant.jl.md) | ⭐ 355 | 2026-08-07 | 3 |
 | [aviatesk/JETLS.jl](../repos/aviatesk/JETLS.jl.md) | ⭐ 326 | 2026-10-25 | 3 |
 | [Sienna-Platform/PowerSimulations.jl](../repos/Sienna-Platform/PowerSimulations.jl.md) | ⭐ 320 | 2026-12-22 | 2 |
 | [JuliaGraphs/GraphNeuralNetworks.jl](../repos/JuliaGraphs/GraphNeuralNetworks.jl.md) | ⭐ 315 | 2026-12-07 | 2 |
 | [JuliaReach/LazySets.jl](../repos/JuliaReach/LazySets.jl.md) | ⭐ 259 | 2026-12-27 | 2 |
-| [FourierFlows/FourierFlows.jl](../repos/FourierFlows/FourierFlows.jl.md) | ⭐ 219 | 2026-11-11 | 2 |
+| [JuliaTopOpt/TopOpt.jl](../repos/JuliaTopOpt/TopOpt.jl.md) | ⭐ 232 | 2026-12-29 | 1 |
 
 ---
 
@@ -103,7 +88,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 93 | ⭐ 748 | 2026-08-01 | 2026-12-28 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 94 | ⭐ 748 | 2026-08-01 | 2026-12-29 |
 | [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 52 | ⭐ 1,482 | 2026-08-02 | 2026-12-28 |
 | [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 18 | ⭐ 56 | 2026-11-09 | 2026-12-03 |
 | [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | 17 | ⭐ 135 | 2026-08-01 | 2026-12-28 |
@@ -151,7 +136,8 @@
 - [JuliaAI/MLJ.jl](../repos/JuliaAI/MLJ.jl.md) - A Julia machine learning framework
 - [JuliaReach/LazySets.jl](../repos/JuliaReach/LazySets.jl.md) - Scalable symbolic-numeric set computations in Julia
 - [JuliaData/DataFrames.jl](../repos/JuliaData/DataFrames.jl.md) - In-memory tabular data in Julia
+- [JuliaTopOpt/TopOpt.jl](../repos/JuliaTopOpt/TopOpt.jl.md) - A package for binary and continuous, single and multi-material, truss and continuum, 2D and 3D to...
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.365Z*
+*Last updated: 2026-12-29T21:01:11.302Z*

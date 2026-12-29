@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 220
+- **Total Repositories**: 223
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-26
 
@@ -16,31 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,792 | 2026-08-03 | 23 |
+| [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,801 | 2026-08-02 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ZalithLauncher/ZalithLauncher2](../repos/ZalithLauncher/ZalithLauncher2.md) | ⭐ 2,532 | 2026-08-04 | 21 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,805 | 2026-08-03 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 38,148 | 2026-08-08 | 32 |
+| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,708 | 2026-08-04 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MorpheApp/morphe-manager](../repos/MorpheApp/morphe-manager.md) | ⭐ 12,169 | 2026-12-05 | 6 |
+| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,397 | 2026-11-19 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [romanvht/ByeByeDPI](../repos/romanvht/ByeByeDPI.md) | ⭐ 7,709 | 2026-12-06 | 4 |
+| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,175 | 2026-12-24 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Varun7009/Obsidian-Music](../repos/Varun7009/Obsidian-Music.md) | ⭐ 659 | 2026-12-19 | 3 |
+| [benbishop028-arch/Horizon-Maps](../repos/benbishop028-arch/Horizon-Maps.md) | ⭐ 415 | 2026-12-29 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [feice11/mochi-compose](../repos/feice11/mochi-compose.md) | ⭐ 468 | 2026-12-27 | 2 |
+| [komikku-app/komikku](../repos/komikku-app/komikku.md) | ⭐ 5,242 | 2026-12-29 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ShuiGongYU/Melodia](../repos/ShuiGongYU/Melodia.md) | ⭐ 727 | 2026-12-28 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [wingedpanther/cleanmytv](../repos/wingedpanther/cleanmytv.md) | ⭐ 1,150 | 2026-12-28 | 1 |
+| [weenas/castbay](../repos/weenas/castbay.md) | ⭐ 305 | 2026-12-29 | 1 |
 
 
 ---
@@ -88,7 +85,7 @@
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,570 | 2026-08-02 | 29 |
 | [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
-| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,805 | 2026-08-04 | 16 |
+| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,708 | 2026-08-04 | 17 |
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,929 | 2026-08-03 | 21 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 38,148 | 2026-08-08 | 32 |
@@ -96,8 +93,8 @@
 | [pppscn/SmsForwarder](../repos/pppscn/SmsForwarder.md) | ⭐ 29,523 | 2026-08-11 | 22 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | ⭐ 26,409 | 2026-08-01 | 24 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | ⭐ 25,583 | 2026-08-12 | 25 |
+| [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,801 | 2026-08-02 | 7 |
 | [android/compose-samples](../repos/android/compose-samples.md) | ⭐ 23,614 | 2026-08-05 | 8 |
-| [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,173 | 2026-08-02 | 6 |
 | [open-ani/animeko](../repos/open-ani/animeko.md) | ⭐ 22,867 | 2026-09-07 | 12 |
 | [android/nowinandroid](../repos/android/nowinandroid.md) | ⭐ 22,074 | 2026-08-01 | 12 |
 | [JetBrains/intellij-community](../repos/JetBrains/intellij-community.md) | ⭐ 20,823 | 2026-08-25 | 10 |
@@ -120,7 +117,7 @@
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 25 | ⭐ 3,453 | 2026-08-09 | 2026-12-26 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 24 | ⭐ 26,409 | 2026-08-01 | 2026-12-21 |
-| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | 23 | ⭐ 11,792 | 2026-08-03 | 2026-12-28 |
+| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | 24 | ⭐ 11,805 | 2026-08-03 | 2026-12-29 |
 | [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
 
 ---
@@ -230,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.369Z*
+*Last updated: 2026-12-29T21:01:11.307Z*

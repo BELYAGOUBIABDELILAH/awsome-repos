@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 16
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-28
+- **Last Updated**: 2026-12-29
 
 ---
 
@@ -16,10 +16,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,033 | 2026-08-01 | 114 |
+| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,350 | 2026-08-01 | 88 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [processone/ejabberd](../repos/processone/ejabberd.md) | ⭐ 6,768 | 2026-08-08 | 63 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,035 | 2026-08-01 | 115 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [apache/couchdb](../repos/apache/couchdb.md) | ⭐ 7,032 | 2026-08-03 | 53 |
 
 
 ---
@@ -35,10 +38,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,033 | 2026-08-01 | 114 |
-| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,349 | 2026-08-01 | 87 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,035 | 2026-08-01 | 115 |
+| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,350 | 2026-08-01 | 88 |
 | [ninenines/cowboy](../repos/ninenines/cowboy.md) | ⭐ 7,526 | 2026-08-03 | 26 |
-| [apache/couchdb](../repos/apache/couchdb.md) | ⭐ 7,023 | 2026-08-03 | 52 |
+| [apache/couchdb](../repos/apache/couchdb.md) | ⭐ 7,032 | 2026-08-03 | 53 |
 | [processone/ejabberd](../repos/processone/ejabberd.md) | ⭐ 6,768 | 2026-08-08 | 63 |
 | [erlang/rebar3](../repos/erlang/rebar3.md) | ⭐ 1,824 | 2026-08-03 | 10 |
 | [ninenines/ranch](../repos/ninenines/ranch.md) | ⭐ 1,244 | 2026-08-02 | 8 |
@@ -58,10 +61,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [emqx/emqx](../repos/emqx/emqx.md) | 114 | ⭐ 17,033 | 2026-08-01 | 2026-12-28 |
-| [erlang/otp](../repos/erlang/otp.md) | 87 | ⭐ 12,349 | 2026-08-01 | 2026-12-26 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 115 | ⭐ 17,035 | 2026-08-01 | 2026-12-29 |
+| [erlang/otp](../repos/erlang/otp.md) | 88 | ⭐ 12,350 | 2026-08-01 | 2026-12-29 |
 | [processone/ejabberd](../repos/processone/ejabberd.md) | 63 | ⭐ 6,768 | 2026-08-08 | 2026-12-28 |
-| [apache/couchdb](../repos/apache/couchdb.md) | 52 | ⭐ 7,023 | 2026-08-03 | 2026-12-14 |
+| [apache/couchdb](../repos/apache/couchdb.md) | 53 | ⭐ 7,032 | 2026-08-03 | 2026-12-29 |
 | [blt/port_compiler](../repos/blt/port_compiler.md) | 28 | ⭐ 70 | 2026-08-01 | 2026-12-05 |
 | [WhatsApp/erlfmt](../repos/WhatsApp/erlfmt.md) | 28 | ⭐ 470 | 2026-08-01 | 2026-12-11 |
 | [ninenines/cowboy](../repos/ninenines/cowboy.md) | 26 | ⭐ 7,526 | 2026-08-03 | 2026-12-08 |
@@ -92,4 +95,4 @@
 
 ---
 
-*Last updated: 2026-12-28T21:01:01.348Z*
+*Last updated: 2026-12-29T21:01:11.276Z*
