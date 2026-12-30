@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Swift |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 16,184 |
-| **Forks** | 🍴 1,555 |
-| **Trending Days** | 40 |
+| **Stars** | ⭐ 16,238 |
+| **Forks** | 🍴 1,563 |
+| **Trending Days** | 41 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 29, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 40
+- **Trending Days**: 41
 - **Longest Streak**: 6 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:13.545Z*  
-*Data from 40 trending reports*
+*Last updated: 2026-12-30T23:44:51.105Z*  
+*Data from 41 trending reports*

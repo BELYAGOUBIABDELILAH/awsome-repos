@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 143
+- **Total Repositories**: 145
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,22 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [op7418/guizang-ppt-skill](../repos/op7418/guizang-ppt-skill.md) | ⭐ 31,872 | 2026-08-04 | 21 |
+| [datawhalechina/Agent-Learning-Hub](../repos/datawhalechina/Agent-Learning-Hub.md) | ⭐ 10,468 | 2026-09-03 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,803 | 2026-08-19 | 17 |
+| [Guyungy/damaihelper](../repos/Guyungy/damaihelper.md) | ⭐ 6,411 | 2026-09-09 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ProletRevDicta/Prolet](../repos/ProletRevDicta/Prolet.md) | ⭐ 2,038 | 2026-11-03 | 3 |
+| [ProletRevDicta/Prolet](../repos/ProletRevDicta/Prolet.md) | ⭐ 2,052 | 2026-11-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 80,408 | 2026-11-13 | 12 |
+| [Azure/Azure-Sentinel](../repos/Azure/Azure-Sentinel.md) | ⭐ 6,311 | 2026-11-03 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-knowledge-format/open-knowledge-format](../repos/open-knowledge-format/open-knowledge-format.md) | ⭐ 946 | 2026-12-10 | 5 |
+| [thisnick/agent-wechat](../repos/thisnick/agent-wechat.md) | ⭐ 5,764 | 2026-12-25 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cdyforever/how-to-live-better](../repos/cdyforever/how-to-live-better.md) | ⭐ 15,787 | 2026-12-28 | 2 |
+| [Barty-Bart/motion-graphics](../repos/Barty-Bart/motion-graphics.md) | ⭐ 2,023 | 2026-12-30 | 1 |
 
 
 ---
@@ -193,7 +193,7 @@
 - [aoaostar/legado](../repos/aoaostar/legado.md) - 阅读APP书源
 - [omacom/omarchy-site](../repos/omacom/omarchy-site.md) - Beautiful, Modern &amp; Opinionated Linux by DHH
 - [wdndev/llm_interview_note](../repos/wdndev/llm_interview_note.md) - 主要记录大语言大模型（LLMs） 算法（应用）工程师相关的知识及面试题
-- [Guyungy/damaihelper](../repos/Guyungy/damaihelper.md) - 支持大麦网，淘票票、缤玩岛等多个平台，演唱会演出抢票脚本
+- [Guyungy/damaihelper](../repos/Guyungy/damaihelper.md) - DamaiHelper AI · 开源大麦抢票助手｜AI 偏好识别、场次与票档备选、定时启动 Chrome 选票、海报 OCR、可选 Ollama。本机执行，手动确认订单。
 - [withmarbleapp/os-taxonomy](../repos/withmarbleapp/os-taxonomy.md) - 
 - [horilla/horilla-hr](../repos/horilla/horilla-hr.md) - Horilla is a free and open source HR software.
 - [comfyanonymous/ComfyUI_examples](../repos/comfyanonymous/ComfyUI_examples.md) - Examples of ComfyUI workflows
@@ -221,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.290Z*
+*Last updated: 2026-12-30T23:44:47.912Z*

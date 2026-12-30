@@ -16,28 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MatsuriDayo/NekoBoxForAndroid](../repos/MatsuriDayo/NekoBoxForAndroid.md) | ⭐ 23,801 | 2026-08-02 | 7 |
+| [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | ⭐ 5,366 | 2026-08-05 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | ⭐ 11,805 | 2026-08-03 | 24 |
+| [Davidona/StreamVault-IPTV](../repos/Davidona/StreamVault-IPTV.md) | ⭐ 1,208 | 2026-08-12 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,708 | 2026-08-04 | 17 |
+| [shiaho777/web-to-app](../repos/shiaho777/web-to-app.md) | ⭐ 7,756 | 2026-08-16 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,397 | 2026-11-19 | 16 |
+| [PimpinPumpkin/Vela](../repos/PimpinPumpkin/Vela.md) | ⭐ 3,223 | 2026-10-06 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,175 | 2026-12-24 | 3 |
+| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,434 | 2026-11-19 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [benbishop028-arch/Horizon-Maps](../repos/benbishop028-arch/Horizon-Maps.md) | ⭐ 415 | 2026-12-29 | 1 |
+| [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 590 | 2026-12-07 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [komikku-app/komikku](../repos/komikku-app/komikku.md) | ⭐ 5,242 | 2026-12-29 | 1 |
+| [ModinMobileSTS/SlayTheAmethystModded](../repos/ModinMobileSTS/SlayTheAmethystModded.md) | ⭐ 725 | 2026-12-22 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [weenas/castbay](../repos/weenas/castbay.md) | ⭐ 305 | 2026-12-29 | 1 |
+| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,314 | 2026-12-24 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [benbishop028-arch/Horizon-Maps](../repos/benbishop028-arch/Horizon-Maps.md) | ⭐ 430 | 2026-12-29 | 2 |
 
 
 ---
@@ -67,7 +70,7 @@
 | [romanvht/ByeByeDPI](../repos/romanvht/ByeByeDPI.md) | ⭐ 7,709 | 2026-12-06 | Приложение локально запускает ByeDPI и перенаправляет весь трафик через него |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 401 | 2026-12-07 | On-device, ComfyUI-style node graph for image&#x2F;video diffusion on Android. Run MiniMax H3 and WAN ... |
+| [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 590 | 2026-12-07 | Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,165 | 2026-12-08 | A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods. |
@@ -118,7 +121,7 @@
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
 | [mihonapp/mihon](../repos/mihonapp/mihon.md) | 24 | ⭐ 26,409 | 2026-08-01 | 2026-12-21 |
 | [recloudstream/cloudstream](../repos/recloudstream/cloudstream.md) | 24 | ⭐ 11,805 | 2026-08-03 | 2026-12-29 |
-| [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 22 | ⭐ 4,713 | 2026-08-05 | 2026-12-03 |
+| [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | 23 | ⭐ 5,366 | 2026-08-05 | 2026-12-30 |
 
 ---
 
@@ -227,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.307Z*
+*Last updated: 2026-12-30T23:44:47.931Z*

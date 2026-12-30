@@ -16,13 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rdpeng/ProgrammingAssignment2](../repos/rdpeng/ProgrammingAssignment2.md) | ⭐ 902 | 2026-08-01 | 65 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | 2026-09-08 | 12 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,300 | 2026-12-21 | 8 |
+| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 260 | 2026-09-08 | 13 |
 
 
 ---
@@ -144,4 +138,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.340Z*
+*Last updated: 2026-12-30T23:44:47.965Z*

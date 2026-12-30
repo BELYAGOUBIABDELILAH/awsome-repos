@@ -2,7 +2,7 @@
 
 > AI Agent 学习路线与资料库收集
 
-[View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;datawhalechina&#x2F;Agent-Learning-Hub) 
+[View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;datawhalechina&#x2F;agent-learning-hub) 
 
 ---
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | MIT |
-| **Stars** | ⭐ 10,350 |
-| **Forks** | 🍴 1,020 |
-| **Trending Days** | 17 |
+| **Stars** | ⭐ 10,468 |
+| **Forks** | 🍴 1,030 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 3, 2026 |
-| **Last Seen** | Dec 25, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 17
+- **Trending Days**: 18
 - **Longest Streak**: 3 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:16.443Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-12-30T23:44:54.208Z*  
+*Data from 18 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | MIT |
-| **Stars** | ⭐ 42,724 |
-| **Forks** | 🍴 6,096 |
-| **Trending Days** | 63 |
+| **Stars** | ⭐ 42,731 |
+| **Forks** | 🍴 6,097 |
+| **Trending Days** | 64 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 28, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 63
+- **Trending Days**: 64
 - **Longest Streak**: 7 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`android`](../../topics/android.md) [`apps`](../../topics/apps.md) [`automation`](../../topics/automation.md) [`deployment`](../../topics/deployment.md) [`fastlane`](../../topics/fastlane.md) [`hacktoberfest`](../../topics/hacktoberfest.md) [`ios`](../../topics/ios.md) [`mobile`](../../topics/mobile.md) [`ruby`](../../topics/ruby.md) [`screenshots`](../../topics/screenshots.md) 
+[`android`](../../topics/android.md) [`apps`](../../topics/apps.md) [`automation`](../../topics/automation.md) [`deployment`](../../topics/deployment.md) [`fastlane`](../../topics/fastlane.md) [`ios`](../../topics/ios.md) [`mobile`](../../topics/mobile.md) [`ruby`](../../topics/ruby.md) [`screenshots`](../../topics/screenshots.md) 
 
 ### Curated Categories
 `Mobile Development` `DevOps &amp; CI&#x2F;CD` `Systems Programming` `Automation` 
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:14.403Z*  
-*Data from 63 trending reports*
+*Last updated: 2026-12-30T23:44:52.131Z*  
+*Data from 64 trending reports*

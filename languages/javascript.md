@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 225
+- **Total Repositories**: 227
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,22 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 127,404 | 2026-08-05 | 48 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 127,574 | 2026-08-05 | 49 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 91,101 | 2026-08-28 | 24 |
+| [poteto/hiring-without-whiteboards](../repos/poteto/hiring-without-whiteboards.md) | ⭐ 54,936 | 2026-08-26 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jgraph/drawio](../repos/jgraph/drawio.md) | ⭐ 10,109 | 2026-09-02 | 2 |
+| [DavidHDev/react-bits](../repos/DavidHDev/react-bits.md) | ⭐ 55,579 | 2026-10-28 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HeyPuter/everything](../repos/HeyPuter/everything.md) | ⭐ 17,231 | 2026-12-27 | 3 |
+| [rorygallagher2024/glasshouse](../repos/rorygallagher2024/glasshouse.md) | ⭐ 3,130 | 2026-12-10 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kingcharleslzy-ai/dsh-purge](../repos/kingcharleslzy-ai/dsh-purge.md) | ⭐ 23,045 | 2026-12-29 | 1 |
+| [InukaAsith/TwinDesk](../repos/InukaAsith/TwinDesk.md) | ⭐ 8,559 | 2026-12-21 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [liabru/matter-js](../repos/liabru/matter-js.md) | ⭐ 18,893 | 2026-12-29 | 1 |
+| [HeyPuter/everything](../repos/HeyPuter/everything.md) | ⭐ 18,742 | 2026-12-27 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [heydamir/unslop](../repos/heydamir/unslop.md) | ⭐ 35,576 | 2026-12-30 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [markedjs/marked](../repos/markedjs/marked.md) | ⭐ 37,389 | 2026-12-30 | 1 |
 
 
 ---
@@ -49,7 +55,7 @@
 | [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,911 | 2026-12-08 | Simple HTML5 Charts using the &lt;canvas&gt; tag |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [rorygallagher2024/glasshouse](../repos/rorygallagher2024/glasshouse.md) | ⭐ 2,608 | 2026-12-10 | For rooted LG webOS TVs: a live dashboard, privacy control, debloating, an ad &amp; telemetry blocker... |
+| [rorygallagher2024/glasshouse](../repos/rorygallagher2024/glasshouse.md) | ⭐ 3,130 | 2026-12-10 | Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launc... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [serhii-londar/open-source-mac-os-apps](../repos/serhii-londar/open-source-mac-os-apps.md) | ⭐ 52,680 | 2026-12-11 | 🚀 Awesome list of open source applications for macOS. https:&#x2F;&#x2F;serhii-londar.github.io&#x2F;open-sourc... |
@@ -81,7 +87,7 @@
 | [Snailclimb/JavaGuide](../repos/Snailclimb/JavaGuide.md) | ⭐ 158,907 | 2026-08-06 | 4 |
 | [airbnb/javascript](../repos/airbnb/javascript.md) | ⭐ 148,139 | 2026-08-12 | 2 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 144,071 | 2026-07-30 | 16 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 127,404 | 2026-08-05 | 48 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 127,574 | 2026-08-05 | 49 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 110,265 | 2026-08-04 | 28 |
 | [react/create-react-app](../repos/react/create-react-app.md) | ⭐ 103,296 | 2026-08-06 | 1 |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft/Web-Dev-For-Beginners.md) | ⭐ 97,290 | 2026-08-06 | 4 |
@@ -104,7 +110,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [frappe/crm](../repos/frappe/crm.md) | 72 | ⭐ 4,120 | 2026-08-01 | 2026-12-11 |
-| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 48 | ⭐ 127,404 | 2026-08-05 | 2026-12-29 |
+| [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 49 | ⭐ 127,574 | 2026-08-05 | 2026-12-30 |
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
 | [tt-a1i/archify](../repos/tt-a1i/archify.md) | 28 | ⭐ 110,265 | 2026-08-04 | 2026-12-14 |
@@ -221,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.300Z*
+*Last updated: 2026-12-30T23:44:47.923Z*

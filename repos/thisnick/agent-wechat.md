@@ -1,6 +1,6 @@
 # thisnick&#x2F;agent-wechat
 
-> Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端
+> Paused. Updates: thisnick.me&#x2F;updates
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;thisnick&#x2F;agent-wechat) 
 
@@ -10,15 +10,15 @@
 
 | | |
 |---|---|
-| **Language** | Rust |
+| **Language** | HTML |
 | **License** | MIT |
-| **Stars** | ⭐ 5,060 |
-| **Forks** | 🍴 2,103 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 5,764 |
+| **Forks** | 🍴 2,328 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Dec 25, 2026 |
-| **Last Seen** | Dec 29, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Rust or similar-topics*
+*Similar: Check repositories in HTML or similar-topics*
 
 ---
 
@@ -45,12 +45,13 @@
 
 **Dec 28, 2026** — Rank #3 (+873 ⭐)  
 **Dec 29, 2026** — Rank #4 (+1875 ⭐)  
+**Dec 30, 2026** — Rank #8 (+978 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 4
-- **Longest Streak**: 3 days
+- **Trending Days**: 5
+- **Longest Streak**: 4 days
 
 ---
 
@@ -70,12 +71,12 @@
 
 | Aspect | Rating | Details |
 |--------|--------|---------|
-| **Difficulty** | Advanced | Requires systems programming knowledge |
+| **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 5,060+ stars, strong contributor base |
+| **Community** | Very Active | 5,764+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
-| **Learning Curve** | Hard | Requires domain expertise |
+| **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
 - General purpose
@@ -83,15 +84,15 @@
 #### Works Great With
 
 #### Alternatives
-- Check similar projects in Rust
+- Check similar projects in HTML
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 75&#x2F;100
+- **Trending Score**: 95&#x2F;100
 - **Historical Rank**: Top 5 (Peak: #3)
 
 
 ---
 
-*Last updated: 2026-12-29T21:01:19.195Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-30T23:44:56.669Z*  
+*Data from 5 trending reports*

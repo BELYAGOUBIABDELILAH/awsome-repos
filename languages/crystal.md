@@ -14,8 +14,10 @@
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 199 | 2026-11-13 | 6 |
 
-*No Crystal repositories trending today*
 
 ---
 
@@ -36,7 +38,7 @@
 | [amberframework/amber](../repos/amberframework/amber.md) | ⭐ 2,604 | 2026-10-19 | 2 |
 | [owasp-noir/noir](../repos/owasp-noir/noir.md) | ⭐ 1,685 | 2026-08-06 | 21 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | ⭐ 1,030 | 2026-10-02 | 8 |
-| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 192 | 2026-11-13 | 5 |
+| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 199 | 2026-11-13 | 6 |
 | [shardbox/catalog](../repos/shardbox/catalog.md) | ⭐ 34 | 2026-12-19 | 1 |
 
 ---
@@ -48,7 +50,7 @@
 | [iv-org/invidious](../repos/iv-org/invidious.md) | 76 | ⭐ 26,474 | 2026-08-01 | 2026-12-28 |
 | [owasp-noir/noir](../repos/owasp-noir/noir.md) | 21 | ⭐ 1,685 | 2026-08-06 | 2026-12-26 |
 | [cloudamqp/lavinmq](../repos/cloudamqp/lavinmq.md) | 8 | ⭐ 1,030 | 2026-10-02 | 2026-10-13 |
-| [iyilang/iyi](../repos/iyilang/iyi.md) | 5 | ⭐ 192 | 2026-11-13 | 2026-12-28 |
+| [iyilang/iyi](../repos/iyilang/iyi.md) | 6 | ⭐ 199 | 2026-11-13 | 2026-12-30 |
 | [amberframework/amber](../repos/amberframework/amber.md) | 2 | ⭐ 2,604 | 2026-10-19 | 2026-12-18 |
 | [shardbox/catalog](../repos/shardbox/catalog.md) | 1 | ⭐ 34 | 2026-12-19 | 2026-12-19 |
 
@@ -65,4 +67,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.266Z*
+*Last updated: 2026-12-30T23:44:47.888Z*

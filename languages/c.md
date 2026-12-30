@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 278
+- **Total Repositories**: 279
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-16
 
@@ -16,34 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flipperdevices/flipperzero-firmware](../repos/flipperdevices/flipperzero-firmware.md) | ⭐ 17,299 | 2026-08-03 | 19 |
+| [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,320 | 2026-08-03 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,456 | 2026-08-06 | 52 |
+| [FRRouting/frr](../repos/FRRouting/frr.md) | ⭐ 4,444 | 2026-08-05 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [espressif/esp-idf](../repos/espressif/esp-idf.md) | ⭐ 19,873 | 2026-08-12 | 26 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,461 | 2026-08-06 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 57,959 | 2026-09-01 | 35 |
+| [FreeRDP/FreeRDP](../repos/FreeRDP/FreeRDP.md) | ⭐ 14,227 | 2026-08-20 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LiberNT/LiberNT](../repos/LiberNT/LiberNT.md) | ⭐ 3,539 | 2026-11-19 | 20 |
+| [apache/nuttx](../repos/apache/nuttx.md) | ⭐ 4,191 | 2026-09-13 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [drakmor/nanoDNS](../repos/drakmor/nanoDNS.md) | ⭐ 929 | 2026-12-07 | 3 |
+| [vladelaina/BongoCat](../repos/vladelaina/BongoCat.md) | ⭐ 4,474 | 2026-12-29 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Revivedx/SavageWindRecomp](../repos/Revivedx/SavageWindRecomp.md) | ⭐ 6,331 | 2026-12-17 | 2 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [EchoStretch/ps5-app-dumper](../repos/EchoStretch/ps5-app-dumper.md) | ⭐ 255 | 2026-12-29 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [vladelaina/BongoCat](../repos/vladelaina/BongoCat.md) | ⭐ 4,454 | 2026-12-29 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [effekseer/Effekseer](../repos/effekseer/Effekseer.md) | ⭐ 2,995 | 2026-12-29 | 1 |
+| [pjsip/pjproject](../repos/pjsip/pjproject.md) | ⭐ 2,728 | 2026-12-30 | 1 |
 
 
 ---
@@ -100,7 +91,7 @@
 | [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,613 | 2026-08-08 | 6 |
 | [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,488 | 2026-08-02 | 13 |
 | [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 36,561 | 2026-08-04 | 12 |
-| [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,235 | 2026-08-03 | 10 |
+| [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,320 | 2026-08-03 | 11 |
 | [valinet/ExplorerPatcher](../repos/valinet/ExplorerPatcher.md) | ⭐ 34,527 | 2026-09-06 | 6 |
 | [nginx/nginx](../repos/nginx/nginx.md) | ⭐ 34,343 | 2026-08-02 | 23 |
 | [kingToolbox/WindTerm](../repos/kingToolbox/WindTerm.md) | ⭐ 32,509 | 2026-08-01 | 6 |
@@ -116,7 +107,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 59 | ⭐ 18,500 | 2026-08-01 | 2026-12-25 |
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 52 | ⭐ 17,456 | 2026-08-06 | 2026-12-29 |
+| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 53 | ⭐ 17,461 | 2026-08-06 | 2026-12-30 |
 | [php/php-src](../repos/php/php-src.md) | 35 | ⭐ 42,020 | 2026-08-01 | 2026-12-20 |
 | [JustVugg/colibri](../repos/JustVugg/colibri.md) | 35 | ⭐ 57,959 | 2026-09-01 | 2026-12-29 |
 | [madler/zlib](../repos/madler/zlib.md) | 32 | ⭐ 7,431 | 2026-08-07 | 2026-12-18 |
@@ -233,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.237Z*
+*Last updated: 2026-12-30T23:44:47.861Z*

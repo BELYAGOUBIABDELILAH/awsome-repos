@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 400
+- **Total Repositories**: 401
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-27
+- **Last Updated**: 2026-12-30
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 116,913 | 2026-08-01 | 26 |
+| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 32,473 | 2026-08-01 | 45 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | ⭐ 70,436 | 2026-08-07 | 28 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 118,295 | 2026-08-01 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,301 | 2026-08-08 | 31 |
+| [EveryInc/compound-engineering-plugin](../repos/EveryInc/compound-engineering-plugin.md) | ⭐ 26,590 | 2026-08-04 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 85,618 | 2026-08-10 | 26 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 226,247 | 2026-08-07 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [remotion-dev/remotion](../repos/remotion-dev/remotion.md) | ⭐ 82,314 | 2026-08-16 | 6 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,985 | 2026-08-08 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thesysdev/openui](../repos/thesysdev/openui.md) | ⭐ 28,423 | 2026-09-13 | 20 |
+| [vercel-labs/skills](../repos/vercel-labs/skills.md) | ⭐ 45,804 | 2026-08-10 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 2,864 | 2026-10-12 | 13 |
+| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 96,563 | 2026-08-28 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langfuse/langfuse](../repos/langfuse/langfuse.md) | ⭐ 39,191 | 2026-12-05 | 2 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 517,050 | 2026-10-06 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BytePioneer-AI/codex-host](../repos/BytePioneer-AI/codex-host.md) | ⭐ 4,648 | 2026-12-09 | 3 |
+| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 3,068 | 2026-10-12 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MiniMax-AI/minimax-code](../repos/MiniMax-AI/minimax-code.md) | ⭐ 4,486 | 2026-12-10 | 5 |
+| [CopilotKit/OpenBot](../repos/CopilotKit/OpenBot.md) | ⭐ 17,162 | 2026-10-22 | 9 |
 
 
 ---
@@ -61,7 +61,7 @@
 | [e2e-inc/e2e](../repos/e2e-inc/e2e.md) | ⭐ 15,363 | 2026-12-04 | e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locato... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 940 | 2026-12-04 | 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor ... |
+| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 1,641 | 2026-12-04 | 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Hao0321/Editkin](../repos/Hao0321/Editkin.md) | ⭐ 1,224 | 2026-12-04 | Community source for Editkin, a local-first video editor with an editable timeline and structured... |
@@ -88,8 +88,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 512,620 | 2026-10-06 | 14 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 216,159 | 2026-08-07 | 22 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 517,050 | 2026-10-06 | 15 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 226,247 | 2026-08-07 | 23 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | 2026-08-11 | 10 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 215,134 | 2026-08-11 | 36 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
@@ -102,8 +102,8 @@
 | [TauricResearch/TradingAgents](../repos/TauricResearch/TradingAgents.md) | ⭐ 126,970 | 2026-08-08 | 21 |
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 124,775 | 2026-08-02 | 14 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 123,592 | 2026-08-17 | 10 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 116,913 | 2026-08-01 | 26 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,301 | 2026-08-08 | 31 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 118,295 | 2026-08-01 | 27 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,985 | 2026-08-08 | 32 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,621 | 2026-10-15 | 4 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,613 | 2026-08-04 | 10 |
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [cursor/plugins](../repos/cursor/plugins.md) | 44 | ⭐ 25,278 | 2026-08-01 | 2026-12-15 |
+| [cursor/plugins](../repos/cursor/plugins.md) | 45 | ⭐ 32,473 | 2026-08-01 | 2026-12-30 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 42 | ⭐ 80,853 | 2026-08-01 | 2026-12-22 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 36 | ⭐ 215,134 | 2026-08-11 | 2026-12-26 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 31 | ⭐ 116,301 | 2026-08-08 | 2026-12-29 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 32 | ⭐ 116,985 | 2026-08-08 | 2026-12-30 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 29 | ⭐ 129,666 | 2026-08-07 | 2026-12-25 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 28 | ⭐ 70,436 | 2026-08-07 | 2026-12-29 |
+| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 27 | ⭐ 118,295 | 2026-08-01 | 2026-12-30 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 27 | ⭐ 160,316 | 2026-08-07 | 2026-12-24 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 26 | ⭐ 116,913 | 2026-08-01 | 2026-12-29 |
 | [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 26 | ⭐ 85,618 | 2026-08-10 | 2026-12-29 |
 
 ---
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.362Z*
+*Last updated: 2026-12-30T23:44:47.989Z*

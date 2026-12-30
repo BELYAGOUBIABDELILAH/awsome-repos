@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Hack |
 | **License** | Other |
-| **Stars** | ⭐ 1,472 |
+| **Stars** | ⭐ 1,478 |
 | **Forks** | 🍴 96 |
-| **Trending Days** | 7 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 8, 2026 |
-| **Last Seen** | Dec 22, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 4 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:18.797Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-30T23:44:56.279Z*  
+*Data from 8 trending reports*

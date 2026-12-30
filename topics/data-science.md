@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,869 | Scala |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,947 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,180 | Clojure |  |
+| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,267 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,637 | Vim Script |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,876 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [fieldtrip/fieldtrip](../repos/fieldtrip/fieldtrip.md) | ⭐ 996 | MATLAB |  |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,186 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,314 | Vue |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,647 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [openai/tart](../repos/openai/tart.md) | ⭐ 8,514 | Swift |  |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,319 | Vue |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [aishwaryanr/awesome-generative-ai-guide](../repos/aishwaryanr/awesome-generative-ai-guide.md) | ⭐ 30,803 | HTML |  |
+| [FreeRDP/FreeRDP](../repos/FreeRDP/FreeRDP.md) | ⭐ 14,227 | C |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 259 | R |  |
+| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 260 | R |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,300 | R |  |
+| [fortran-lang/stdlib](../repos/fortran-lang/stdlib.md) | ⭐ 1,380 | Fortran |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vladelaina/BongoCat](../repos/vladelaina/BongoCat.md) | ⭐ 4,454 | C |  |
+| [vladelaina/BongoCat](../repos/vladelaina/BongoCat.md) | ⭐ 4,474 | C |  |
 
 
 ---
@@ -70,22 +70,25 @@
 
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby | 4 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,947 | Ruby | 1 |
+| Repository | Stars | Language | Days Trending |
+|------------|-------|----------|---------------|
+| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,267 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [apache/texera](../repos/apache/texera.md) | ⭐ 345 | Scala | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,869 | Scala | 6 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,876 | Scala | 7 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,180 | Clojure | 6 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,186 | Clojure | 7 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,500 | C | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,637 | Vim Script | 6 |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,647 | Vim Script | 7 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [fieldtrip/fieldtrip](../repos/fieldtrip/fieldtrip.md) | ⭐ 996 | MATLAB | 2 |
@@ -95,9 +98,6 @@
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [rstudio/shiny](../repos/rstudio/shiny.md) | ⭐ 5,710 | R | 3 |
-| Repository | Stars | Language | Days Trending |
-|------------|-------|----------|---------------|
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,314 | Vue | 2 |
 
 ---
 
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-30](../archive/2026/12/2026-12-30.md)
+- 10 repositories trending
+- Top: metabase&#x2F;metabase
+
 ### [2026-12-29](../archive/2026/12/2026-12-29.md)
 - 10 repositories trending
 - Top: metabase&#x2F;metabase
@@ -171,15 +175,15 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 129 days | 2026-08-01 | 2026-12-29 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 126 days | 2026-08-01 | 2026-12-29 |
-| [vim/vim](../repos/vim/vim.md) | 101 days | 2026-08-01 | 2026-12-29 |
+| [apache/spark](../repos/apache/spark.md) | 130 days | 2026-08-01 | 2026-12-30 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 127 days | 2026-08-01 | 2026-12-30 |
+| [vim/vim](../repos/vim/vim.md) | 102 days | 2026-08-01 | 2026-12-30 |
 | [joernio/joern](../repos/joernio/joern.md) | 93 days | 2026-08-01 | 2026-12-22 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 80 days | 2026-08-01 | 2026-12-28 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 81 days | 2026-08-01 | 2026-12-30 |
 | [rstudio/shiny](../repos/rstudio/shiny.md) | 60 days | 2026-08-02 | 2026-12-27 |
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | 59 days | 2026-08-01 | 2026-12-25 |
 | [tidyverse/dplyr](../repos/tidyverse/dplyr.md) | 59 days | 2026-08-04 | 2026-12-28 |
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 57 days | 2026-08-02 | 2026-12-29 |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 58 days | 2026-08-02 | 2026-12-30 |
 | [tidyverse/ggplot2](../repos/tidyverse/ggplot2.md) | 47 days | 2026-08-04 | 2026-12-28 |
 
 ---
@@ -310,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:10.925Z*
+*Last updated: 2026-12-30T23:44:47.500Z*

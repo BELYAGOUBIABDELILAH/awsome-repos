@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Solidity |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 229 |
+| **Stars** | ⭐ 230 |
 | **Forks** | 🍴 49 |
-| **Trending Days** | 125 |
+| **Trending Days** | 126 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 29, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 125
+- **Trending Days**: 126
 - **Longest Streak**: 29 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:13.809Z*  
-*Data from 125 trending reports*
+*Last updated: 2026-12-30T23:44:51.440Z*  
+*Data from 126 trending reports*

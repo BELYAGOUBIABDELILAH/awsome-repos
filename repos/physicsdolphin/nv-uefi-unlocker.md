@@ -1,6 +1,6 @@
 # physicsdolphin&#x2F;nv-uefi-unlocker
 
-> UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC&#x2F;WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.
+> UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC&#x2F;TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC&#x2F;WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;physicsdolphin&#x2F;nv-uefi-unlocker) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | GPL-2.0 |
-| **Stars** | ⭐ 4,320 |
-| **Forks** | 🍴 367 |
-| **Trending Days** | 1 |
-| **Peak Rank** | #N&#x2F;A |
+| **Stars** | ⭐ 5,695 |
+| **Forks** | 🍴 443 |
+| **Trending Days** | 2 |
+| **Peak Rank** | #13 |
 
 | **First Seen** | Dec 29, 2026 |
-| **Last Seen** | Dec 29, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -37,25 +37,26 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Rust or ada*
+*Similar: Check repositories in Rust or ad10x*
 
 ---
 
 ## Trending Timeline
 
+**Dec 30, 2026** — Rank #13 (+1217 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
-- **Longest Streak**: 1 days
+- **Peak Rank**: #13
+- **Trending Days**: 2
+- **Longest Streak**: 2 days
 
 ---
 
 ## Categories
 
 ### Topics
-[`ada`](../../topics/ada.md) [`ampere`](../../topics/ampere.md) [`gpu-unlock`](../../topics/gpu-unlock.md) [`linux`](../../topics/linux.md) [`nv-uefi-unlocker`](../../topics/nv-uefi-unlocker.md) [`nvidia-gpu`](../../topics/nvidia-gpu.md) [`rebar`](../../topics/rebar.md) [`tensor`](../../topics/tensor.md) [`tpc`](../../topics/tpc.md) [`turing`](../../topics/turing.md) [`uefi`](../../topics/uefi.md) [`windows`](../../topics/windows.md) 
+[`ad10x`](../../topics/ad10x.md) [`ada`](../../topics/ada.md) [`ampere`](../../topics/ampere.md) [`ga10x`](../../topics/ga10x.md) [`gpc`](../../topics/gpc.md) [`gpu-unlock`](../../topics/gpu-unlock.md) [`linux`](../../topics/linux.md) [`nv-uefi-unlocker`](../../topics/nv-uefi-unlocker.md) [`nvidia-gpu`](../../topics/nvidia-gpu.md) [`rebar`](../../topics/rebar.md) [`tensor`](../../topics/tensor.md) [`tpc`](../../topics/tpc.md) [`tu10x`](../../topics/tu10x.md) [`tu11x`](../../topics/tu11x.md) [`turing`](../../topics/turing.md) [`uefi`](../../topics/uefi.md) [`uefi-boot`](../../topics/uefi-boot.md) [`windows`](../../topics/windows.md) 
 
 ### Curated Categories
 `Systems Programming` 
@@ -85,11 +86,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
-- **Historical Rank**: No ranking data
+- **Trending Score**: 40&#x2F;100
+- **Historical Rank**: Peak: #13
 
 
 ---
 
-*Last updated: 2026-12-29T21:01:19.332Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-30T23:44:56.808Z*  
+*Data from 2 trending reports*

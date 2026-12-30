@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 418
+- **Total Repositories**: 421
 - **First Seen**: 2026-07-31
-- **Last Updated**: 2026-12-27
-- **Average Stars**: 17137
+- **Last Updated**: 2026-12-30
+- **Average Stars**: 17097
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,874 | C++ |  |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,949 | C++ |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,869 | Scala |  |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,947 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,105 | Clojure |  |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,876 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vim/vim](../repos/vim/vim.md) | ⭐ 41,637 | Vim Script |  |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,106 | Clojure |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [vlang/v](../repos/vlang/v.md) | ⭐ 38,323 | V |  |
+| [vim/vim](../repos/vim/vim.md) | ⭐ 41,647 | Vim Script |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,025 | CoffeeScript |  |
+| [vlang/v](../repos/vlang/v.md) | ⭐ 38,329 | V |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,226 | Scala |  |
+| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,027 | CoffeeScript |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,816 | CSS |  |
+| [superplanehq/superplane](../repos/superplanehq/superplane.md) | ⭐ 11,193 | Go |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,222 | Assembly |  |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,237 | Scala |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [cemu-project/cemu_graphic_packs](../repos/cemu-project/cemu_graphic_packs.md) | ⭐ 1,487 | Assembly |  |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | ⭐ 4,224 | Assembly |  |
 
 
 ---
@@ -53,14 +53,14 @@
 
 | Repository | Stars | Language | First Seen | Trending Days |
 |------------|-------|----------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 512,620 | TypeScript | 2026-10-06 | 14 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 517,050 | TypeScript | 2026-10-06 | 15 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | Python | 2026-11-12 | 1 |
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 191,282 | Go | 2026-08-01 | 34 |
 | [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,302 | C | 2026-08-07 | 24 |
 | [golang/go](../repos/golang/go.md) | ⭐ 138,374 | Go | 2026-07-31 | 23 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | Go | 2026-08-04 | 18 |
 | [godotengine/godot](../repos/godotengine/godot.md) | ⭐ 122,349 | C++ | 2026-08-01 | 15 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,301 | TypeScript | 2026-08-08 | 31 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,985 | TypeScript | 2026-08-08 | 32 |
 | [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 91,052 | Go | 2026-08-03 | 8 |
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,863 | Go | 2026-08-05 | 7 |
 
@@ -73,7 +73,7 @@
 | [ollama/ollama](../repos/ollama/ollama.md) | ⭐ 191,282 | Go | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,874 | C++ | 4 |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,949 | C++ | 5 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,419 | C# | 1 |
@@ -82,16 +82,16 @@
 | [OpenRA/OpenRA](../repos/OpenRA/OpenRA.md) | ⭐ 18,038 | C# | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,957 | Ruby | 4 |
+| [ruby/ruby](../repos/ruby/ruby.md) | ⭐ 23,947 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [dependabot/dependabot-core](../repos/dependabot/dependabot-core.md) | ⭐ 5,926 | Ruby | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,869 | Scala | 6 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,876 | Scala | 7 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,105 | Clojure | 6 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,106 | Clojure | 7 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [semgrep/semgrep](../repos/semgrep/semgrep.md) | ⭐ 18,500 | C | 2 |
@@ -138,6 +138,10 @@
 
 ## 📅 Recent History
 
+### [2026-12-30](../archive/2026/12/2026-12-30.md)
+- 29 repositories trending
+- Top: morluto&#x2F;rea
+
 ### [2026-12-29](../archive/2026/12/2026-12-29.md)
 - 32 repositories trending
 - Top: heygen-com&#x2F;hyperframes
@@ -171,26 +175,26 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 129 days | 2026-08-01 | 2026-12-29 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 123 days | 2026-08-01 | 2026-12-29 |
-| [vlang/v](../repos/vlang/v.md) | 122 days | 2026-08-01 | 2026-12-29 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | 111 days | 2026-08-02 | 2026-12-29 |
-| [vim/vim](../repos/vim/vim.md) | 101 days | 2026-08-01 | 2026-12-29 |
+| [apache/spark](../repos/apache/spark.md) | 130 days | 2026-08-01 | 2026-12-30 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 124 days | 2026-08-01 | 2026-12-30 |
+| [vlang/v](../repos/vlang/v.md) | 123 days | 2026-08-01 | 2026-12-30 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | 112 days | 2026-08-02 | 2026-12-30 |
+| [vim/vim](../repos/vim/vim.md) | 102 days | 2026-08-01 | 2026-12-30 |
 | [joernio/joern](../repos/joernio/joern.md) | 93 days | 2026-08-01 | 2026-12-22 |
 | [Rangi42/polishedcrystal](../repos/Rangi42/polishedcrystal.md) | 90 days | 2026-08-01 | 2026-12-28 |
 | [Seafoam-Labs/Shelly-ALPM](../repos/Seafoam-Labs/Shelly-ALPM.md) | 82 days | 2026-08-01 | 2026-12-26 |
-| [ruby/ruby](../repos/ruby/ruby.md) | 80 days | 2026-08-01 | 2026-12-28 |
-| [ebitengine/purego](../repos/ebitengine/purego.md) | 76 days | 2026-08-04 | 2026-12-29 |
+| [ruby/ruby](../repos/ruby/ruby.md) | 81 days | 2026-08-01 | 2026-12-30 |
+| [ebitengine/purego](../repos/ebitengine/purego.md) | 77 days | 2026-08-04 | 2026-12-30 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Go**: 86 repositories (21%)
-- **C++**: 61 repositories (15%)
+- **Go**: 88 repositories (21%)
+- **C++**: 61 repositories (14%)
 - **C**: 49 repositories (12%)
-- **C#**: 30 repositories (7%)
+- **C#**: 31 repositories (7%)
 - **R**: 18 repositories (4%)
 
 ### Trending Frequency
@@ -244,7 +248,7 @@
 - [mojs/mojs](../repos/mojs/mojs.md) - The motion graphics toolbelt for the web
 - [Narcooo/inkos](../repos/Narcooo/inkos.md) - Story Creation AI Agent for novel, scripts, translation, interactive games, and IP content
 - [emilk/egui](../repos/emilk/egui.md) - egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native
-- [superplanehq/superplane](../repos/superplanehq/superplane.md) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](../repos/superplanehq/superplane.md) - Open source workflow engine for building your software factory.
 - [stretchr/testify](../repos/stretchr/testify.md) - A toolkit with common assertions and mocks that plays nicely with the standard library
 - [Anuken/Mindustry](../repos/Anuken/Mindustry.md) - The automation tower defense RTS
 - [xiaojieonly/Ehviewer_CN_SXJ](../repos/xiaojieonly/Ehviewer_CN_SXJ.md) - ehviewer，用爱发电，快乐前行
@@ -310,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.032Z*
+*Last updated: 2026-12-30T23:44:47.629Z*

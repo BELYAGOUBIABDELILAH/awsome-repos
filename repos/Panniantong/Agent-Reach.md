@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 130,100 |
-| **Forks** | 🍴 11,682 |
-| **Trending Days** | 18 |
+| **Stars** | ⭐ 131,194 |
+| **Forks** | 🍴 11,761 |
+| **Trending Days** | 19 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 29, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -56,7 +56,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 18
+- **Trending Days**: 19
 - **Longest Streak**: 4 days
 
 ---
@@ -79,7 +79,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 130,100+ stars, strong contributor base |
+| **Community** | Very Active | 131,194+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -100,5 +100,5 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:13.380Z*  
-*Data from 18 trending reports*
+*Last updated: 2026-12-30T23:44:50.906Z*  
+*Data from 19 trending reports*

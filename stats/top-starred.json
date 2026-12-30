@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:01:19.940Z",
+  "generated_at": "2026-12-30T23:44:57.409Z",
   "total_count": 100,
   "repositories": [
     {
@@ -17,10 +17,10 @@
       "full_name": "morluto/rea",
       "owner": "morluto",
       "name": "rea",
-      "stars": 512620,
+      "stars": 517050,
       "language": "TypeScript",
       "first_seen": "2026-10-06",
-      "trending_days": 14
+      "trending_days": 15
     },
     {
       "rank": 3,
@@ -67,10 +67,10 @@
       "full_name": "NousResearch/hermes-agent",
       "owner": "NousResearch",
       "name": "hermes-agent",
-      "stars": 277416,
+      "stars": 278131,
       "language": "Python",
       "first_seen": "2026-08-01",
-      "trending_days": 24
+      "trending_days": 25
     },
     {
       "rank": 8,
@@ -84,6 +84,16 @@
     },
     {
       "rank": 9,
+      "full_name": "firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "stars": 226247,
+      "language": "TypeScript",
+      "first_seen": "2026-08-07",
+      "trending_days": 23
+    },
+    {
+      "rank": 10,
       "full_name": "TheAlgorithms/Python",
       "owner": "TheAlgorithms",
       "name": "Python",
@@ -93,7 +103,7 @@
       "trending_days": 1
     },
     {
-      "rank": 10,
+      "rank": 11,
       "full_name": "multica-ai/andrej-karpathy-skills",
       "owner": "multica-ai",
       "name": "andrej-karpathy-skills",
@@ -103,7 +113,7 @@
       "trending_days": 5
     },
     {
-      "rank": 11,
+      "rank": 12,
       "full_name": "facebook/react",
       "owner": "facebook",
       "name": "react",
@@ -111,16 +121,6 @@
       "language": "JavaScript",
       "first_seen": "2026-07-30",
       "trending_days": 3
-    },
-    {
-      "rank": 12,
-      "full_name": "firecrawl/firecrawl",
-      "owner": "firecrawl",
-      "name": "firecrawl",
-      "stars": 216159,
-      "language": "TypeScript",
-      "first_seen": "2026-08-07",
-      "trending_days": 22
     },
     {
       "rank": 13,
@@ -447,10 +447,10 @@
       "full_name": "pbakaus/impeccable",
       "owner": "pbakaus",
       "name": "impeccable",
-      "stars": 132884,
+      "stars": 133883,
       "language": "Rust",
       "first_seen": "2026-08-05",
-      "trending_days": 35
+      "trending_days": 36
     },
     {
       "rank": 46,
@@ -464,6 +464,16 @@
     },
     {
       "rank": 47,
+      "full_name": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "stars": 131194,
+      "language": "Python",
+      "first_seen": "2026-08-01",
+      "trending_days": 19
+    },
+    {
+      "rank": 48,
       "full_name": "shadcn-ui/ui",
       "owner": "shadcn-ui",
       "name": "ui",
@@ -471,16 +481,6 @@
       "language": "TypeScript",
       "first_seen": "2026-07-31",
       "trending_days": 4
-    },
-    {
-      "rank": 48,
-      "full_name": "Panniantong/Agent-Reach",
-      "owner": "Panniantong",
-      "name": "Agent-Reach",
-      "stars": 130100,
-      "language": "Python",
-      "first_seen": "2026-08-01",
-      "trending_days": 18
     },
     {
       "rank": 49,
@@ -507,10 +507,10 @@
       "full_name": "addyosmani/agent-skills",
       "owner": "addyosmani",
       "name": "agent-skills",
-      "stars": 127404,
+      "stars": 127574,
       "language": "JavaScript",
       "first_seen": "2026-08-05",
-      "trending_days": 48
+      "trending_days": 49
     },
     {
       "rank": 52,
@@ -557,10 +557,10 @@
       "full_name": "2dust/v2rayN",
       "owner": "2dust",
       "name": "v2rayN",
-      "stars": 124058,
+      "stars": 124157,
       "language": "C#",
       "first_seen": "2026-08-02",
-      "trending_days": 56
+      "trending_days": 57
     },
     {
       "rank": 57,
@@ -607,13 +607,23 @@
       "full_name": "pingdotgg/t3code",
       "owner": "pingdotgg",
       "name": "t3code",
-      "stars": 116913,
+      "stars": 118295,
       "language": "TypeScript",
       "first_seen": "2026-08-01",
-      "trending_days": 26
+      "trending_days": 27
     },
     {
       "rank": 62,
+      "full_name": "heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "name": "hyperframes",
+      "stars": 116985,
+      "language": "TypeScript",
+      "first_seen": "2026-08-08",
+      "trending_days": 32
+    },
+    {
+      "rank": 63,
       "full_name": "openai/whisper",
       "owner": "openai",
       "name": "whisper",
@@ -621,16 +631,6 @@
       "language": "Python",
       "first_seen": "2026-07-31",
       "trending_days": 11
-    },
-    {
-      "rank": 63,
-      "full_name": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "name": "hyperframes",
-      "stars": 116301,
-      "language": "TypeScript",
-      "first_seen": "2026-08-08",
-      "trending_days": 31
     },
     {
       "rank": 64,
@@ -727,10 +727,10 @@
       "full_name": "localsend/localsend",
       "owner": "localsend",
       "name": "localsend",
-      "stars": 106704,
+      "stars": 107420,
       "language": "Dart",
       "first_seen": "2026-08-02",
-      "trending_days": 75
+      "trending_days": 76
     },
     {
       "rank": 74,
@@ -834,6 +834,16 @@
     },
     {
       "rank": 84,
+      "full_name": "cheaper-inference/OmniRoute",
+      "owner": "cheaper-inference",
+      "name": "OmniRoute",
+      "stars": 98053,
+      "language": "TypeScript",
+      "first_seen": "2026-11-02",
+      "trending_days": 8
+    },
+    {
+      "rank": 85,
       "full_name": "punkpeye/awesome-mcp-servers",
       "owner": "punkpeye",
       "name": "awesome-mcp-servers",
@@ -843,7 +853,7 @@
       "trending_days": 1
     },
     {
-      "rank": 85,
+      "rank": 86,
       "full_name": "oven-sh/bun",
       "owner": "oven-sh",
       "name": "bun",
@@ -853,7 +863,7 @@
       "trending_days": 12
     },
     {
-      "rank": 86,
+      "rank": 87,
       "full_name": "3b1b/manim",
       "owner": "3b1b",
       "name": "manim",
@@ -863,7 +873,7 @@
       "trending_days": 7
     },
     {
-      "rank": 87,
+      "rank": 88,
       "full_name": "microsoft/Web-Dev-For-Beginners",
       "owner": "microsoft",
       "name": "Web-Dev-For-Beginners",
@@ -873,37 +883,37 @@
       "trending_days": 4
     },
     {
-      "rank": 88,
-      "full_name": "cheaper-inference/OmniRoute",
-      "owner": "cheaper-inference",
-      "name": "OmniRoute",
-      "stars": 96993,
-      "language": "TypeScript",
-      "first_seen": "2026-11-02",
-      "trending_days": 7
-    },
-    {
       "rank": 89,
-      "full_name": "nvm-sh/nvm",
-      "owner": "nvm-sh",
-      "name": "nvm",
-      "stars": 96819,
-      "language": "Shell",
-      "first_seen": "2026-08-01",
-      "trending_days": 91
-    },
-    {
-      "rank": 90,
       "full_name": "infiniflow/ragflow",
       "owner": "infiniflow",
       "name": "ragflow",
-      "stars": 96598,
+      "stars": 97156,
       "language": "Go",
       "first_seen": "2026-08-06",
-      "trending_days": 18
+      "trending_days": 19
+    },
+    {
+      "rank": 90,
+      "full_name": "nvm-sh/nvm",
+      "owner": "nvm-sh",
+      "name": "nvm",
+      "stars": 96841,
+      "language": "Shell",
+      "first_seen": "2026-08-01",
+      "trending_days": 92
     },
     {
       "rank": 91,
+      "full_name": "koala73/worldmonitor",
+      "owner": "koala73",
+      "name": "worldmonitor",
+      "stars": 96563,
+      "language": "TypeScript",
+      "first_seen": "2026-08-28",
+      "trending_days": 17
+    },
+    {
+      "rank": 92,
       "full_name": "puppeteer/puppeteer",
       "owner": "puppeteer",
       "name": "puppeteer",
@@ -913,7 +923,7 @@
       "trending_days": 1
     },
     {
-      "rank": 92,
+      "rank": 93,
       "full_name": "ryanmcdermott/clean-code-javascript",
       "owner": "ryanmcdermott",
       "name": "clean-code-javascript",
@@ -921,16 +931,6 @@
       "language": "JavaScript",
       "first_seen": "2026-08-04",
       "trending_days": 1
-    },
-    {
-      "rank": 93,
-      "full_name": "koala73/worldmonitor",
-      "owner": "koala73",
-      "name": "worldmonitor",
-      "stars": 94737,
-      "language": "TypeScript",
-      "first_seen": "2026-08-28",
-      "trending_days": 16
     },
     {
       "rank": 94,

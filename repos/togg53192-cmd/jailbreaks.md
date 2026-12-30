@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Unknown |
 | **License** | Not specified |
-| **Stars** | ⭐ 8,787 |
-| **Forks** | 🍴 1,206 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 32,817 |
+| **Forks** | 🍴 6,794 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #10 |
 
 | **First Seen** | Oct 27, 2026 |
-| **Last Seen** | Oct 29, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -45,11 +45,12 @@
 
 **Oct 28, 2026** — Rank #10 (+1478 ⭐)  
 **Oct 29, 2026** — Rank #10 (+1610 ⭐)  
+**Dec 30, 2026** — Rank #16 (+1158 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #10
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 3 days
 
 ---
@@ -71,10 +72,10 @@
 | Aspect | Rating | Details |
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
-| **Documentation** | Limited | May require reading source code |
-| **Community** | Small | Niche but dedicated community |
+| **Documentation** | Average | Basic documentation available |
+| **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -86,12 +87,12 @@
 - Check similar projects in this category
 
 #### Metrics
-- **Hidden Gem**: ✓ Yes
-- **Trending Score**: 60&#x2F;100
+- **Hidden Gem**: ✗ No
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: Top 10 (Peak: #10)
 
 
 ---
 
-*Last updated: 2026-12-29T21:01:17.827Z*  
-*Data from 3 trending reports*
+*Last updated: 2026-12-30T23:44:55.646Z*  
+*Data from 4 trending reports*

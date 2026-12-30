@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 404
+- **Total Repositories**: 407
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-24
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,246 | 2026-08-01 | 35 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 62,471 | 2026-08-01 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,777 | 2026-08-03 | 8 |
+| [superplanehq/superplane](../repos/superplanehq/superplane.md) | ⭐ 11,193 | 2026-08-02 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [projectdiscovery/nuclei](../repos/projectdiscovery/nuclei.md) | ⭐ 34,120 | 2026-08-04 | 9 |
+| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,970 | 2026-08-04 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,947 | 2026-08-04 | 34 |
+| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 97,156 | 2026-08-06 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 96,598 | 2026-08-06 | 18 |
+| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 30,440 | 2026-08-12 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | ⭐ 37,214 | 2026-08-06 | 38 |
+| [open-telemetry/opentelemetry-collector-contrib](../repos/open-telemetry/opentelemetry-collector-contrib.md) | ⭐ 5,126 | 2026-08-26 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TencentCloud/CubeSandbox](../repos/TencentCloud/CubeSandbox.md) | ⭐ 13,773 | 2026-08-19 | 27 |
+| [skyhook-io/radar](../repos/skyhook-io/radar.md) | ⭐ 4,600 | 2026-09-22 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RuoJi6/ARTEX](../repos/RuoJi6/ARTEX.md) | ⭐ 4,557 | 2026-12-11 | 5 |
+| [Tencent/LoopForge](../repos/Tencent/LoopForge.md) | ⭐ 7,356 | 2026-11-11 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 58,033 | 2026-12-11 | 10 |
+| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 7,038 | 2026-12-03 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sqlc-dev/sqlc](../repos/sqlc-dev/sqlc.md) | ⭐ 18,698 | 2026-12-14 | 3 |
+| [RuoJi6/ARTEX](../repos/RuoJi6/ARTEX.md) | ⭐ 4,627 | 2026-12-11 | 6 |
 
 
 ---
@@ -52,7 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 6,522 | 2026-12-03 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English de... |
+| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 7,038 | 2026-12-03 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English de... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [grafana/agento11y](../repos/grafana/agento11y.md) | ⭐ 252 | 2026-12-05 | Actually Useful Agent Observability |
@@ -92,7 +92,7 @@
 | [golang/go](../repos/golang/go.md) | ⭐ 138,374 | 2026-07-31 | 23 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | 2026-08-04 | 18 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
-| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 96,598 | 2026-08-06 | 18 |
+| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 97,156 | 2026-08-06 | 19 |
 | [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 91,052 | 2026-08-03 | 8 |
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,863 | 2026-08-05 | 7 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
@@ -101,11 +101,11 @@
 | [moby/moby](../repos/moby/moby.md) | ⭐ 72,390 | 2026-08-04 | 10 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | 2026-08-07 | 2 |
 | [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,480 | 2026-08-11 | 14 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 62,471 | 2026-08-01 | 51 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 62,129 | 2026-08-20 | 32 |
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 61,875 | 2026-08-01 | 50 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 58,033 | 2026-12-11 | 10 |
+| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 59,608 | 2026-12-11 | 11 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | 2026-08-01 | 28 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,795 | 2026-08-22 | 9 |
 
@@ -115,12 +115,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | 50 | ⭐ 61,875 | 2026-08-01 | 2026-12-26 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | 51 | ⭐ 62,471 | 2026-08-01 | 2026-12-30 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 44 | ⭐ 9,306 | 2026-08-02 | 2026-12-24 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 38 | ⭐ 37,214 | 2026-08-06 | 2026-12-29 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 35 | ⭐ 40,246 | 2026-08-01 | 2026-12-29 |
+| [gastownhall/beads](../repos/gastownhall/beads.md) | 35 | ⭐ 29,970 | 2026-08-04 | 2026-12-30 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 34 | ⭐ 191,282 | 2026-08-01 | 2026-12-24 |
-| [gastownhall/beads](../repos/gastownhall/beads.md) | 34 | ⭐ 29,947 | 2026-08-04 | 2026-12-29 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 33 | ⭐ 41,212 | 2026-08-01 | 2026-12-19 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | 32 | ⭐ 62,129 | 2026-08-20 | 2026-12-27 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | 28 | ⭐ 54,153 | 2026-08-01 | 2026-12-24 |
@@ -149,7 +149,7 @@
 - [looplj/axonhub](../repos/looplj/axonhub.md) - ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cos...
 - [ys-ll/uniterm](../repos/ys-ll/uniterm.md) - All-in-one terminal covering 30+ protocols — SSH, RDP, SFTP, databases, Kubernetes and more. With...
 - [esengine/DeepSeek-Reasonix](../repos/esengine/DeepSeek-Reasonix.md) - DeepSeek-native AI coding agent for your terminal. Engineered around prefix-cache stability — lea...
-- [superplanehq/superplane](../repos/superplanehq/superplane.md) - Open source workflow engine for building and running your software factory.
+- [superplanehq/superplane](../repos/superplanehq/superplane.md) - Open source workflow engine for building your software factory.
 - [stretchr/testify](../repos/stretchr/testify.md) - A toolkit with common assertions and mocks that plays nicely with the standard library
 - [agent-substrate/substrate](../repos/agent-substrate/substrate.md) - Agent Substrate: the core system
 - [Solr159/JavBoss](../repos/Solr159/JavBoss.md) - 开箱即用的本地 JAV&#x2F;视频 刮削、管理、播放软件，支持命令行一键安装和 Docker 部署。只需简单添加目录，即可打造你的私人 JAV&#x2F;视频 媒体库，带给你顶级的浏览体验，懒人必备。| You...
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.284Z*
+*Last updated: 2026-12-30T23:44:47.906Z*

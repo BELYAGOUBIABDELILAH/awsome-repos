@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Fortran |
 | **License** | MIT |
-| **Stars** | ⭐ 1,349 |
-| **Forks** | 🍴 230 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 1,380 |
+| **Forks** | 🍴 258 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 8, 2026 |
-| **Last Seen** | Sep 8, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`blas`](../../topics/blas.md) [`fortran`](../../topics/fortran.md) [`fortran-library`](../../topics/fortran-library.md) [`fortran-package-manager`](../../topics/fortran-package-manager.md) [`fortran-stdlib`](../../topics/fortran-stdlib.md) [`hash`](../../topics/hash.md) [`lapack`](../../topics/lapack.md) [`linear-algebra`](../../topics/linear-algebra.md) [`numerical-methods`](../../topics/numerical-methods.md) [`numpy`](../../topics/numpy.md) [`probability-distribution`](../../topics/probability-distribution.md) [`quadrature`](../../topics/quadrature.md) [`rng`](../../topics/rng.md) [`sorting`](../../topics/sorting.md) [`statistics`](../../topics/statistics.md) [`stdlib`](../../topics/stdlib.md) [`strings`](../../topics/strings.md) 
+[`blas`](../../topics/blas.md) [`fortran`](../../topics/fortran.md) [`fortran-library`](../../topics/fortran-library.md) [`fortran-package-manager`](../../topics/fortran-package-manager.md) [`fortran-stdlib`](../../topics/fortran-stdlib.md) [`hash`](../../topics/hash.md) [`lapack`](../../topics/lapack.md) [`linear-algebra`](../../topics/linear-algebra.md) [`numerical-methods`](../../topics/numerical-methods.md) [`numpy`](../../topics/numpy.md) [`probability-distribution`](../../topics/probability-distribution.md) [`quadrature`](../../topics/quadrature.md) [`rng`](../../topics/rng.md) [`sorting`](../../topics/sorting.md) [`sparse-matrix`](../../topics/sparse-matrix.md) [`statistics`](../../topics/statistics.md) [`stdlib`](../../topics/stdlib.md) [`strings`](../../topics/strings.md) 
 
 ### Curated Categories
 `Data Science` `Systems Programming` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-29T21:01:16.671Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-30T23:44:54.415Z*  
+*Data from 2 trending reports*

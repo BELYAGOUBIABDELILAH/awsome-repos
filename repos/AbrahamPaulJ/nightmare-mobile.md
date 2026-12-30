@@ -1,6 +1,6 @@
 # AbrahamPaulJ&#x2F;nightmare-mobile
 
-> On-device, ComfyUI-style node graph for image&#x2F;video diffusion on Android. Run MiniMax H3 and WAN 2.2 14B on the Qualcomm Hexagon NPU. SD1.5, SDXL, Flux, Z-Image, Anima, Qwen Image 2.1, Krea 2 &amp; MOSS Image. Inpainting, outpainting, ControlNet, LoRA, IP-Adapter &amp; LivePortrait. Fully offline, no server, no account.
+> Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image, Anima, Z-image and Qwen Image on-device and offline on the Snapdragon NPU. Text to image, image editing, inpainting, LoRA, ControlNet, ComfyUI-style nodes, plus Wan 2.2 and MiniMax H3 video and AI music. Free, no account. Public source.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;AbrahamPaulJ&#x2F;nightmare-mobile) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Kotlin |
 | **License** | Other |
-| **Stars** | ⭐ 401 |
-| **Forks** | 🍴 40 |
-| **Trending Days** | 2 |
+| **Stars** | ⭐ 590 |
+| **Forks** | 🍴 61 |
+| **Trending Days** | 3 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 7, 2026 |
-| **Last Seen** | Dec 8, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Kotlin or android*
+*Similar: Check repositories in Kotlin or ai-image-generator*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 2
+- **Trending Days**: 3
 - **Longest Streak**: 2 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`android`](../../topics/android.md) [`comfyui`](../../topics/comfyui.md) [`edge-ai`](../../topics/edge-ai.md) [`image-generation`](../../topics/image-generation.md) [`inpainting`](../../topics/inpainting.md) [`jetpack-compose`](../../topics/jetpack-compose.md) [`kotlin`](../../topics/kotlin.md) [`local-ai`](../../topics/local-ai.md) [`minimax-h3`](../../topics/minimax-h3.md) [`mobile-ai`](../../topics/mobile-ai.md) [`moss-image`](../../topics/moss-image.md) [`npu`](../../topics/npu.md) [`offline-first`](../../topics/offline-first.md) [`on-device-ai`](../../topics/on-device-ai.md) [`qnn`](../../topics/qnn.md) [`qualcomm`](../../topics/qualcomm.md) [`sdxl`](../../topics/sdxl.md) [`snapdragon`](../../topics/snapdragon.md) [`stable-diffusion`](../../topics/stable-diffusion.md) [`text-to-image`](../../topics/text-to-image.md) 
+[`ai-image-generator`](../../topics/ai-image-generator.md) [`android`](../../topics/android.md) [`android-app`](../../topics/android-app.md) [`comfyui`](../../topics/comfyui.md) [`flux`](../../topics/flux.md) [`image-generation`](../../topics/image-generation.md) [`inpainting`](../../topics/inpainting.md) [`local-ai`](../../topics/local-ai.md) [`mobile-ai`](../../topics/mobile-ai.md) [`music-generation`](../../topics/music-generation.md) [`npu`](../../topics/npu.md) [`offline-ai`](../../topics/offline-ai.md) [`on-device-ai`](../../topics/on-device-ai.md) [`qualcomm`](../../topics/qualcomm.md) [`sdxl`](../../topics/sdxl.md) [`snapdragon`](../../topics/snapdragon.md) [`stable-diffusion`](../../topics/stable-diffusion.md) [`stable-diffusion-android`](../../topics/stable-diffusion-android.md) [`text-to-image`](../../topics/text-to-image.md) [`text-to-video`](../../topics/text-to-video.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Generative AI` `Frontend Development` `Mobile Development` `Systems Programming` 
+`Artificial Intelligence` `Generative AI` `Frontend Development` `Mobile Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 40&#x2F;100
+- **Trending Score**: 50&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-29T21:01:18.757Z*  
-*Data from 2 trending reports*
+*Last updated: 2026-12-30T23:44:56.242Z*  
+*Data from 3 trending reports*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 81
+- **Total Repositories**: 83
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-21
 
@@ -16,19 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,676 | 2026-08-01 | 97 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,678 | 2026-08-01 | 98 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,947 | 2026-08-01 | 56 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,954 | 2026-08-01 | 57 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/python-versions](../repos/actions/python-versions.md) | ⭐ 244 | 2026-08-03 | 19 |
+| [secretGeek/AwesomeCSV](../repos/secretGeek/AwesomeCSV.md) | ⭐ 964 | 2026-09-24 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,956 | 2026-11-05 | 18 |
+| [irzyxa/Volume2](../repos/irzyxa/Volume2.md) | ⭐ 1,489 | 2026-11-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [auto-yui-patch/fiddler-everywhere-patch-automated](../repos/auto-yui-patch/fiddler-everywhere-patch-automated.md) | ⭐ 826 | 2026-11-06 | 4 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,972 | 2026-11-05 | 19 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [ansible-collections/ansible.windows](../repos/ansible-collections/ansible.windows.md) | ⭐ 302 | 2026-12-30 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [CrowdStrike/psfalcon](../repos/CrowdStrike/psfalcon.md) | ⭐ 497 | 2026-12-30 | 1 |
 
 
 ---
@@ -74,18 +80,18 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [zhaoxuya520/reverse-skill](../repos/zhaoxuya520/reverse-skill.md) | ⭐ 36,799 | 2026-08-01 | 20 |
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,956 | 2026-11-05 | 18 |
+| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,972 | 2026-11-05 | 19 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,789 | 2026-08-09 | 4 |
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,712 | 2026-12-13 | 6 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,676 | 2026-08-01 | 97 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,678 | 2026-08-01 | 98 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,647 | 2026-08-06 | 2 |
 | [samratashok/nishang](../repos/samratashok/nishang.md) | ⭐ 10,136 | 2026-08-03 | 11 |
 | [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,468 | 2026-08-06 | 30 |
 | [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,947 | 2026-08-01 | 56 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,954 | 2026-08-01 | 57 |
 | [EmpireProject/Empire](../repos/EmpireProject/Empire.md) | ⭐ 7,853 | 2026-12-20 | 1 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
 | [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,726 | 2026-08-07 | 24 |
@@ -100,9 +106,9 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 97 | ⭐ 13,676 | 2026-08-01 | 2026-12-29 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 98 | ⭐ 13,678 | 2026-08-01 | 2026-12-30 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 71 | ⭐ 962 | 2026-08-01 | 2026-12-18 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 56 | ⭐ 8,947 | 2026-08-01 | 2026-12-29 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 57 | ⭐ 8,954 | 2026-08-01 | 2026-12-30 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 43 | ⭐ 2,869 | 2026-08-11 | 2026-12-20 |
 | [microsoft/hve-core](../repos/microsoft/hve-core.md) | 41 | ⭐ 1,714 | 2026-08-01 | 2026-12-27 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 40 | ⭐ 1,789 | 2026-08-03 | 2026-12-28 |
@@ -196,7 +202,9 @@
 - [openhab/openhab-distro](../repos/openhab/openhab-distro.md) - The binary distribution of openHAB
 - [Azure/ResourceModules](../repos/Azure/ResourceModules.md) - This repository includes a CI platform for and collection of mature and curated Bicep modules. Th...
 - [SpecterShell/Dumplings](../repos/SpecterShell/Dumplings.md) - Dump remote resources and lint outdated packages
+- [ansible-collections/ansible.windows](../repos/ansible-collections/ansible.windows.md) - Windows core collection for Ansible
+- [CrowdStrike/psfalcon](../repos/CrowdStrike/psfalcon.md) - PowerShell for CrowdStrike&#39;s OAuth2 APIs
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.333Z*
+*Last updated: 2026-12-30T23:44:47.957Z*

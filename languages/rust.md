@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 283
+- **Total Repositories**: 284
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,28 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,011 | 2026-08-01 | 35 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,286 | 2026-08-01 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 132,884 | 2026-08-05 | 35 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 133,883 | 2026-08-05 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [akitaonrails/ai-memory](../repos/akitaonrails/ai-memory.md) | ⭐ 17,430 | 2026-08-17 | 18 |
+| [ai-dynamo/dynamo](../repos/ai-dynamo/dynamo.md) | ⭐ 8,799 | 2026-08-27 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [harry0703/MangoDisk](../repos/harry0703/MangoDisk.md) | ⭐ 8,040 | 2026-10-07 | 7 |
+| [zerx-lab/FluxDown](../repos/zerx-lab/FluxDown.md) | ⭐ 7,193 | 2026-10-02 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zalify/offdesk](../repos/zalify/offdesk.md) | ⭐ 604 | 2026-12-25 | 2 |
+| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 30,767 | 2026-10-29 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thisnick/agent-wechat](../repos/thisnick/agent-wechat.md) | ⭐ 5,060 | 2026-12-25 | 4 |
+| [longbridge/nsh](../repos/longbridge/nsh.md) | ⭐ 6,054 | 2026-12-18 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [physicsdolphin/nv-uefi-unlocker](../repos/physicsdolphin/nv-uefi-unlocker.md) | ⭐ 4,320 | 2026-12-29 | 1 |
+| [physicsdolphin/nv-uefi-unlocker](../repos/physicsdolphin/nv-uefi-unlocker.md) | ⭐ 5,695 | 2026-12-29 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [herdrdev/herdr-app](../repos/herdrdev/herdr-app.md) | ⭐ 4,448 | 2026-12-29 | 1 |
+| [thtbee/nectarlink](../repos/thtbee/nectarlink.md) | ⭐ 11,435 | 2026-12-30 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [huanfeng/WindInput](../repos/huanfeng/WindInput.md) | ⭐ 2,252 | 2026-12-30 | 1 |
 
 
 ---
@@ -83,7 +86,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [openai/codex](../repos/openai/codex.md) | ⭐ 138,651 | 2026-08-01 | 22 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 132,884 | 2026-08-05 | 35 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 133,883 | 2026-08-05 | 36 |
 | [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 110,337 | 2026-08-09 | 29 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
@@ -109,8 +112,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | 35 | ⭐ 35,011 | 2026-08-01 | 2026-12-29 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 35 | ⭐ 132,884 | 2026-08-05 | 2026-12-29 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | 36 | ⭐ 35,286 | 2026-08-01 | 2026-12-30 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 36 | ⭐ 133,883 | 2026-08-05 | 2026-12-30 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 29 | ⭐ 110,337 | 2026-08-09 | 2026-12-24 |
 | [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
@@ -227,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.347Z*
+*Last updated: 2026-12-30T23:44:47.972Z*

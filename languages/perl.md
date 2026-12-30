@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 43
+- **Total Repositories**: 44
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-29
+- **Last Updated**: 2026-12-30
 
 ---
 
@@ -16,34 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,896 | 2026-08-01 | 102 |
+| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,896 | 2026-08-01 | 103 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 540 | 2026-08-01 | 89 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | ⭐ 540 | 2026-08-01 | 90 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [znuny/Znuny](../repos/znuny/Znuny.md) | ⭐ 627 | 2026-08-01 | 37 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,505 | 2026-08-01 | 106 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | ⭐ 1,762 | 2026-08-01 | 68 |
+| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | ⭐ 281 | 2026-08-02 | 62 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,498 | 2026-08-01 | 105 |
+| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,118 | 2026-08-02 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,119 | 2026-08-02 | 52 |
+| [os-autoinst/os-autoinst-distri-opensuse](../repos/os-autoinst/os-autoinst-distri-opensuse.md) | ⭐ 93 | 2026-08-05 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Perl/perl5](../repos/Perl/perl5.md) | ⭐ 2,380 | 2026-08-03 | 65 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [os-autoinst/os-autoinst-distri-opensuse](../repos/os-autoinst/os-autoinst-distri-opensuse.md) | ⭐ 93 | 2026-08-05 | 24 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [LMS-Community/slimserver](../repos/LMS-Community/slimserver.md) | ⭐ 1,851 | 2026-08-09 | 29 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [RotherOSS/otobo](../repos/RotherOSS/otobo.md) | ⭐ 352 | 2026-09-24 | 19 |
+| [darold/ora2pg](../repos/darold/ora2pg.md) | ⭐ 1,248 | 2026-12-30 | 1 |
 
 
 ---
@@ -53,6 +44,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [RexOps/Rex](../repos/RexOps/Rex.md) | ⭐ 764 | 2026-12-09 | Rex, the friendly automation framework |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [darold/ora2pg](../repos/darold/ora2pg.md) | ⭐ 1,248 | 2026-12-30 | Ora2Pg is a free tool used to migrate an Oracle database to a PostgreSQL compatible schema. It co... |
 
 
 ---
@@ -61,11 +55,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,896 | 2026-08-01 | 102 |
+| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | ⭐ 19,896 | 2026-08-01 | 103 |
 | [so-fancy/diff-so-fancy](../repos/so-fancy/diff-so-fancy.md) | ⭐ 18,090 | 2026-09-07 | 1 |
 | [major/MySQLTuner-perl](../repos/major/MySQLTuner-perl.md) | ⭐ 9,477 | 2026-09-04 | 5 |
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,498 | 2026-08-01 | 105 |
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,119 | 2026-08-02 | 52 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | ⭐ 5,505 | 2026-08-01 | 106 |
+| [holzschu/a-shell](../repos/holzschu/a-shell.md) | ⭐ 4,118 | 2026-08-02 | 53 |
 | [rsnapshot/rsnapshot](../repos/rsnapshot/rsnapshot.md) | ⭐ 3,683 | 2026-09-21 | 1 |
 | [ddclient/ddclient](../repos/ddclient/ddclient.md) | ⭐ 3,517 | 2026-08-10 | 5 |
 | [mojolicious/mojo](../repos/mojolicious/mojo.md) | ⭐ 2,766 | 2026-10-09 | 9 |
@@ -77,10 +71,10 @@
 | [mrash/fwknop](../repos/mrash/fwknop.md) | ⭐ 1,441 | 2026-08-22 | 3 |
 | [brucemiller/LaTeXML](../repos/brucemiller/LaTeXML.md) | ⭐ 1,325 | 2026-11-06 | 2 |
 | [asbru-cm/asbru-cm](../repos/asbru-cm/asbru-cm.md) | ⭐ 1,294 | 2026-08-03 | 3 |
+| [darold/ora2pg](../repos/darold/ora2pg.md) | ⭐ 1,248 | 2026-12-30 | 1 |
 | [lm-sensors/lm-sensors](../repos/lm-sensors/lm-sensors.md) | ⭐ 1,152 | 2026-08-01 | 14 |
 | [aspiers/stow](../repos/aspiers/stow.md) | ⭐ 1,124 | 2026-08-26 | 3 |
 | [linux-test-project/lcov](../repos/linux-test-project/lcov.md) | ⭐ 1,106 | 2026-08-08 | 2 |
-| [sipwise/rtpengine](../repos/sipwise/rtpengine.md) | ⭐ 1,017 | 2026-10-07 | 4 |
 
 ---
 
@@ -88,14 +82,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 105 | ⭐ 5,498 | 2026-08-01 | 2026-12-29 |
-| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | 102 | ⭐ 19,896 | 2026-08-01 | 2026-12-29 |
-| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 89 | ⭐ 540 | 2026-08-01 | 2026-12-29 |
+| [exiftool/exiftool](../repos/exiftool/exiftool.md) | 106 | ⭐ 5,505 | 2026-08-01 | 2026-12-30 |
+| [brendangregg/FlameGraph](../repos/brendangregg/FlameGraph.md) | 103 | ⭐ 19,896 | 2026-08-01 | 2026-12-30 |
+| [glpi-project/glpi-agent](../repos/glpi-project/glpi-agent.md) | 90 | ⭐ 540 | 2026-08-01 | 2026-12-30 |
 | [OpenKore/openkore](../repos/OpenKore/openkore.md) | 73 | ⭐ 1,572 | 2026-08-01 | 2026-12-28 |
 | [inverse-inc/packetfence](../repos/inverse-inc/packetfence.md) | 68 | ⭐ 1,762 | 2026-08-01 | 2026-12-29 |
 | [Perl/perl5](../repos/Perl/perl5.md) | 65 | ⭐ 2,380 | 2026-08-03 | 2026-12-29 |
-| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | 61 | ⭐ 281 | 2026-08-02 | 2026-12-28 |
-| [holzschu/a-shell](../repos/holzschu/a-shell.md) | 52 | ⭐ 4,119 | 2026-08-02 | 2026-12-29 |
+| [yaml/yaml-test-suite](../repos/yaml/yaml-test-suite.md) | 62 | ⭐ 281 | 2026-08-02 | 2026-12-30 |
+| [holzschu/a-shell](../repos/holzschu/a-shell.md) | 53 | ⭐ 4,118 | 2026-08-02 | 2026-12-30 |
 | [znuny/Znuny](../repos/znuny/Znuny.md) | 37 | ⭐ 627 | 2026-08-01 | 2026-12-29 |
 | [szTheory/exifcleaner](../repos/szTheory/exifcleaner.md) | 32 | ⭐ 2,680 | 2026-08-01 | 2026-09-14 |
 
@@ -146,7 +140,8 @@
 - [brucemiller/LaTeXML](../repos/brucemiller/LaTeXML.md) - LaTeXML: a TeX and LaTeX to XML&#x2F;HTML&#x2F;ePub&#x2F;MathML translator.
 - [PDLPorters/pdl](../repos/PDLPorters/pdl.md) - Scientific computing with Perl
 - [RexOps/Rex](../repos/RexOps/Rex.md) - Rex, the friendly automation framework
+- [darold/ora2pg](../repos/darold/ora2pg.md) - Ora2Pg is a free tool used to migrate an Oracle database to a PostgreSQL compatible schema. It co...
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.331Z*
+*Last updated: 2026-12-30T23:44:47.955Z*

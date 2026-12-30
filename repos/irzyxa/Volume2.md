@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | PowerShell |
 | **License** | Other |
-| **Stars** | ⭐ 1,470 |
-| **Forks** | 🍴 61 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 1,489 |
+| **Forks** | 🍴 64 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 2, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in PowerShell or volume*
+*Similar: Check repositories in PowerShell or audio-mixer*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 3 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`volume`](../../topics/volume.md) [`volume-control`](../../topics/volume-control.md) [`volume-osd`](../../topics/volume-osd.md) [`volume-skins`](../../topics/volume-skins.md) [`volume-slider`](../../topics/volume-slider.md) [`volume2`](../../topics/volume2.md) 
+[`audio-mixer`](../../topics/audio-mixer.md) [`osd`](../../topics/osd.md) [`volume`](../../topics/volume.md) [`volume-control`](../../topics/volume-control.md) [`volume-osd`](../../topics/volume-osd.md) [`volume-skins`](../../topics/volume-skins.md) [`volume-slider`](../../topics/volume-slider.md) [`windows-11`](../../topics/windows-11.md) 
 
 ### Curated Categories
 `Systems Programming` `Developer Tools` 
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:17.922Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-30T23:44:55.735Z*  
+*Data from 8 trending reports*

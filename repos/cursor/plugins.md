@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Not specified |
-| **Stars** | ⭐ 25,278 |
-| **Forks** | 🍴 2,934 |
-| **Trending Days** | 44 |
-| **Peak Rank** | #2 |
+| **Stars** | ⭐ 32,473 |
+| **Forks** | 🍴 3,429 |
+| **Trending Days** | 45 |
+| **Peak Rank** | #1 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 30, 2026 |
 
 
 ---
@@ -43,7 +43,6 @@
 
 ## Trending Timeline
 
-**Nov 25, 2026** — Rank #5 (+408 ⭐)  
 **Nov 26, 2026** — Rank #5 (+268 ⭐)  
 **Nov 27, 2026** — Rank #5 (+242 ⭐)  
 **Nov 28, 2026** — Rank #5 (+214 ⭐)  
@@ -53,11 +52,12 @@
 **Dec 3, 2026** — Rank #5 (+287 ⭐)  
 **Dec 4, 2026** — Rank #8 (+279 ⭐)  
 **Dec 5, 2026** — Rank #8 (+276 ⭐)  
+**Dec 30, 2026** — Rank #1 (+2631 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #2
-- **Trending Days**: 44
+- **Peak Rank**: #1
+- **Trending Days**: 45
 - **Longest Streak**: 14 days
 
 ---
@@ -82,7 +82,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -96,10 +96,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: Top 5 (Peak: #2)
+- **Historical Rank**: Reached #1
 
 
 ---
 
-*Last updated: 2026-12-29T21:01:13.393Z*  
-*Data from 44 trending reports*
+*Last updated: 2026-12-30T23:44:50.922Z*  
+*Data from 45 trending reports*

@@ -16,13 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 748 | 2026-08-01 | 94 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 597 | 2026-09-09 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [JuliaTopOpt/TopOpt.jl](../repos/JuliaTopOpt/TopOpt.jl.md) | ⭐ 232 | 2026-12-29 | 1 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 748 | 2026-08-01 | 95 |
 
 
 ---
@@ -71,7 +65,7 @@
 | [JuliaGPU/CUDA.jl](../repos/JuliaGPU/CUDA.jl.md) | ⭐ 1,443 | 2026-08-12 | 2 |
 | [JuliaStats/Distributions.jl](../repos/JuliaStats/Distributions.jl.md) | ⭐ 1,207 | 2026-08-12 | 2 |
 | [LuxDL/Lux.jl](../repos/LuxDL/Lux.jl.md) | ⭐ 749 | 2026-08-12 | 6 |
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 748 | 2026-08-01 | 94 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | ⭐ 748 | 2026-08-01 | 95 |
 | [trixi-framework/Trixi.jl](../repos/trixi-framework/Trixi.jl.md) | ⭐ 745 | 2026-08-07 | 4 |
 | [EnzymeAD/Enzyme.jl](../repos/EnzymeAD/Enzyme.jl.md) | ⭐ 597 | 2026-09-09 | 4 |
 | [JuliaGPU/KernelAbstractions.jl](../repos/JuliaGPU/KernelAbstractions.jl.md) | ⭐ 537 | 2026-10-11 | 5 |
@@ -88,7 +82,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 94 | ⭐ 748 | 2026-08-01 | 2026-12-29 |
+| [JuliaRegistries/General](../repos/JuliaRegistries/General.md) | 95 | ⭐ 748 | 2026-08-01 | 2026-12-30 |
 | [CliMA/Oceananigans.jl](../repos/CliMA/Oceananigans.jl.md) | 52 | ⭐ 1,482 | 2026-08-02 | 2026-12-28 |
 | [StructuralEquationModels/StructuralEquationModels.jl](../repos/StructuralEquationModels/StructuralEquationModels.jl.md) | 18 | ⭐ 56 | 2026-11-09 | 2026-12-03 |
 | [CliMA/ClimaAtmos.jl](../repos/CliMA/ClimaAtmos.jl.md) | 17 | ⭐ 135 | 2026-08-01 | 2026-12-28 |
@@ -140,4 +134,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.302Z*
+*Last updated: 2026-12-30T23:44:47.925Z*

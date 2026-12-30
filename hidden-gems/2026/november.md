@@ -7,7 +7,7 @@
 ## November 2026
 
 **Period**: 2026-11-01 to 2026-11-28  
-**Gems Found**: 209
+**Gems Found**: 207
 
 ---
 
@@ -31,27 +31,7 @@
 
 ---
 
-### 2. [dsx-ai-factory&#x2F;nvke](../../repos/dsx-ai-factory/nvke.md)
-
-**NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 1,110 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 91/100 |
-| 📈 **Trending Days** | 5 |
-| 📅 **First Seen** | Nov 5, 2026 |
-
-**Why it's a gem**: High growth velocity (+268 stars&#x2F;day) • Trending 5 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/dsx-ai-factory/nvke.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;dsx-ai-factory&#x2F;nvke)
-
----
-
-### 3. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
+### 2. [ModernRelay&#x2F;omnigraph](../../repos/ModernRelay/omnigraph.md)
 
 **Object-storage native graph database with branching and typed ontology**
 
@@ -68,6 +48,26 @@
 **Best for**: 
 
 [View Passport](../../repos/ModernRelay/omnigraph.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;ModernRelay&#x2F;omnigraph)
+
+---
+
+### 3. [dsx-ai-factory&#x2F;nvke](../../repos/dsx-ai-factory/nvke.md)
+
+**NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 1,110 |
+| 💻 **Language** | Go |
+| 🏆 **Gem Score** | 90/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Nov 5, 2026 |
+
+**Why it's a gem**: High growth velocity (+268 stars&#x2F;day) • Trending 5 times • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/dsx-ai-factory/nvke.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;dsx-ai-factory&#x2F;nvke)
 
 ---
 
@@ -99,7 +99,7 @@
 |---|---|
 | ⭐ **Stars** | 3,345 |
 | 💻 **Language** | Python |
-| 🏆 **Gem Score** | 88/100 |
+| 🏆 **Gem Score** | 87/100 |
 | 📈 **Trending Days** | 5 |
 | 📅 **First Seen** | Sep 25, 2026 |
 
@@ -151,27 +151,7 @@
 
 ---
 
-### 8. [rorkai&#x2F;App-Store-Connect-CLI](../../repos/rorkai/App-Store-Connect-CLI.md)
-
-**Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 8,318 |
-| 💻 **Language** | Go |
-| 🏆 **Gem Score** | 84/100 |
-| 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Aug 9, 2026 |
-
-**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 6 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/rorkai/App-Store-Connect-CLI.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rorkai&#x2F;App-Store-Connect-CLI)
-
----
-
-### 9. [darkzOGx&#x2F;youtube-automation-agent](../../repos/darkzOGx/youtube-automation-agent.md)
+### 8. [darkzOGx&#x2F;youtube-automation-agent](../../repos/darkzOGx/youtube-automation-agent.md)
 
 **🎬 Open-source, self-hosted AI agent that runs a YouTube channel end to end: researches topics, writes scripts, generates narration, visuals and video, optimizes SEO, and publishes after your approval, then learns from analytics. Works with Gemini, OpenAI, OpenRouter, DeepSeek and more.**
 
@@ -191,27 +171,27 @@
 
 ---
 
-### 10. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
+### 9. [rorkai&#x2F;App-Store-Connect-CLI](../../repos/rorkai/App-Store-Connect-CLI.md)
 
-**⚚ The ultrawork agent with AI coworkers wired into you**
+**Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 5,556 |
-| 💻 **Language** | Python |
+| ⭐ **Stars** | 8,318 |
+| 💻 **Language** | Go |
 | 🏆 **Gem Score** | 83/100 |
-| 📈 **Trending Days** | 4 |
-| 📅 **First Seen** | Sep 14, 2026 |
+| 📈 **Trending Days** | 6 |
+| 📅 **First Seen** | Aug 9, 2026 |
 
-**Why it's a gem**: High growth velocity (+148 stars&#x2F;day) • Trending 4 times • Strong community engagement
+**Why it's a gem**: High growth velocity (+51 stars&#x2F;day) • Trending 6 times • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/rlaope/oh-my-hermes.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rlaope&#x2F;oh-my-hermes)
+[View Passport](../../repos/rorkai/App-Store-Connect-CLI.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rorkai&#x2F;App-Store-Connect-CLI)
 
 ---
 
-### 11. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
+### 10. [ch6vip&#x2F;fqapp](../../repos/ch6vip/fqapp.md)
 
 **内容聚合 Android 客户端：小说&#x2F;短剧&#x2F;漫剧&#x2F;听书&#x2F;漫画，Flutter UI + 进程内 Rust 核心，无自建服务器、无需 root**
 
@@ -231,27 +211,27 @@
 
 ---
 
-### 12. [YuKongA&#x2F;ghostlock-app](../../repos/YuKongA/ghostlock-app.md)
+### 11. [rlaope&#x2F;oh-my-hermes](../../repos/rlaope/oh-my-hermes.md)
 
-**GhostLock One-Tap Execution App (CVE-2026-43499)**
+**⚚ The ultrawork agent with AI coworkers wired into you**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 2,815 |
-| 💻 **Language** | Kotlin |
+| ⭐ **Stars** | 5,556 |
+| 💻 **Language** | Python |
 | 🏆 **Gem Score** | 82/100 |
-| 📈 **Trending Days** | 10 |
-| 📅 **First Seen** | Oct 1, 2026 |
+| 📈 **Trending Days** | 4 |
+| 📅 **First Seen** | Sep 14, 2026 |
 
-**Why it's a gem**: High growth velocity (+56 stars&#x2F;day) • Trending 10 times • Underrated project
+**Why it's a gem**: High growth velocity (+148 stars&#x2F;day) • Trending 4 times • Strong community engagement
 
 **Best for**: 
 
-[View Passport](../../repos/YuKongA/ghostlock-app.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;YuKongA&#x2F;ghostlock-app)
+[View Passport](../../repos/rlaope/oh-my-hermes.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;rlaope&#x2F;oh-my-hermes)
 
 ---
 
-### 13. [antithesishq&#x2F;bombadil](../../repos/antithesishq/bombadil.md)
+### 12. [antithesishq&#x2F;bombadil](../../repos/antithesishq/bombadil.md)
 
 **Property-based testing for web and terminal UIs**
 
@@ -271,7 +251,7 @@
 
 ---
 
-### 14. [aws&#x2F;agent-toolkit-for-aws](../../repos/aws/agent-toolkit-for-aws.md)
+### 13. [aws&#x2F;agent-toolkit-for-aws](../../repos/aws/agent-toolkit-for-aws.md)
 
 **Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS**
 
@@ -291,27 +271,7 @@
 
 ---
 
-### 15. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
-
-**An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 10,618 |
-| 💻 **Language** | JavaScript |
-| 🏆 **Gem Score** | 81/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Aug 20, 2026 |
-
-**Why it's a gem**: High growth velocity (+113 stars&#x2F;day) • Trending 7 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/chuspeeism/dashi-ppt-skill.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;chuspeeism&#x2F;dashi-ppt-skill)
-
----
-
-### 16. [yynxxxxx&#x2F;Codex-X](../../repos/yynxxxxx/Codex-X.md)
+### 14. [yynxxxxx&#x2F;Codex-X](../../repos/yynxxxxx/Codex-X.md)
 
 **OpenAI Codex 桌面端&#x2F;CLI 的可视化管理工具，具有Provider&#x2F;API 切换、会话同步、提示词注入、Skills&#x2F;MCP 管理、TOML 配置可视化的跨平台工具。**
 
@@ -331,7 +291,27 @@
 
 ---
 
-### 17. [liguobao&#x2F;ds-harness-remote](../../repos/liguobao/ds-harness-remote.md)
+### 15. [YuKongA&#x2F;ghostlock-app](../../repos/YuKongA/ghostlock-app.md)
+
+**GhostLock One-Tap Execution App (CVE-2026-43499)**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,815 |
+| 💻 **Language** | Kotlin |
+| 🏆 **Gem Score** | 81/100 |
+| 📈 **Trending Days** | 10 |
+| 📅 **First Seen** | Oct 1, 2026 |
+
+**Why it's a gem**: High growth velocity (+56 stars&#x2F;day) • Trending 10 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/YuKongA/ghostlock-app.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;YuKongA&#x2F;ghostlock-app)
+
+---
+
+### 16. [liguobao&#x2F;ds-harness-remote](../../repos/liguobao/ds-harness-remote.md)
 
 **基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [MakazhanAlpamys&#x2F;Soup](../../repos/MakazhanAlpamys/Soup.md)
+### 17. [MakazhanAlpamys&#x2F;Soup](../../repos/MakazhanAlpamys/Soup.md)
 
 **Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.**
 
@@ -368,6 +348,26 @@
 **Best for**: 
 
 [View Passport](../../repos/MakazhanAlpamys/Soup.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;MakazhanAlpamys&#x2F;Soup)
+
+---
+
+### 18. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
+
+**An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 10,618 |
+| 💻 **Language** | JavaScript |
+| 🏆 **Gem Score** | 80/100 |
+| 📈 **Trending Days** | 7 |
+| 📅 **First Seen** | Aug 20, 2026 |
+
+**Why it's a gem**: High growth velocity (+113 stars&#x2F;day) • Trending 7 times • Strong community engagement
+
+**Best for**: 
+
+[View Passport](../../repos/chuspeeism/dashi-ppt-skill.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;chuspeeism&#x2F;dashi-ppt-skill)
 
 ---
 
@@ -391,23 +391,23 @@
 
 ---
 
-### 20. [wasi-master&#x2F;wmkeyboard](../../repos/wasi-master/wmkeyboard.md)
+### 20. [iFurySt&#x2F;open-computer-use](../../repos/iFurySt/open-computer-use.md)
 
-**A modern, privacy-first Android keyboard: offline intelligence, 600+ languages, themes, tools and an addon ecosystem.**
+**👾 Open Computer Use – Open-Source Alternative to Codex Computer Use**
 
 | | |
 |---|---|
-| ⭐ **Stars** | 930 |
-| 💻 **Language** | Kotlin |
+| ⭐ **Stars** | 2,963 |
+| 💻 **Language** | Swift |
 | 🏆 **Gem Score** | 80/100 |
 | 📈 **Trending Days** | 6 |
-| 📅 **First Seen** | Oct 11, 2026 |
+| 📅 **First Seen** | Oct 18, 2026 |
 
 **Why it's a gem**: Trending 6 times • Strong community engagement • Underrated project
 
 **Best for**: 
 
-[View Passport](../../repos/wasi-master/wmkeyboard.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;wasi-master&#x2F;wmkeyboard)
+[View Passport](../../repos/iFurySt/open-computer-use.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;iFurySt&#x2F;open-computer-use)
 
 ---
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-29T21:01:19.674Z*  
+*Generated: 2026-12-30T23:44:57.152Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

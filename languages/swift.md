@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 16,184 | 2026-08-01 | 40 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 16,238 | 2026-08-01 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | ⭐ 4,781 | 2026-08-01 | 31 |
+| [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | ⭐ 4,811 | 2026-08-01 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rooootdev/lara](../repos/rooootdev/lara.md) | ⭐ 1,751 | 2026-08-03 | 9 |
+| [rooootdev/lara](../repos/rooootdev/lara.md) | ⭐ 1,759 | 2026-08-03 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/tart](../repos/openai/tart.md) | ⭐ 8,514 | 2026-08-14 | 13 |
+| [airbnb/lottie-ios](../repos/airbnb/lottie-ios.md) | ⭐ 26,999 | 2026-08-04 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,416 | 2026-08-17 | 19 |
+| [jellyfin/Swiftfin](../repos/jellyfin/Swiftfin.md) | ⭐ 4,363 | 2026-08-14 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | ⭐ 3,353 | 2026-09-13 | 32 |
+| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,446 | 2026-08-17 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ProjectClash/Clash-Client](../repos/ProjectClash/Clash-Client.md) | ⭐ 791 | 2026-12-08 | 4 |
+| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,838 | 2026-08-24 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lingyired/status-trio](../repos/lingyired/status-trio.md) | ⭐ 2,650 | 2026-12-15 | 3 |
+| [omacom/try-omarchy](../repos/omacom/try-omarchy.md) | ⭐ 3,136 | 2026-11-08 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fxgl/steamac](../repos/fxgl/steamac.md) | ⭐ 3,903 | 2026-12-27 | 3 |
+| [lingyired/status-trio](../repos/lingyired/status-trio.md) | ⭐ 2,669 | 2026-12-15 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [fxgl/steamac](../repos/fxgl/steamac.md) | ⭐ 3,939 | 2026-12-27 | 4 |
 
 
 ---
@@ -92,7 +95,7 @@
 | [MonitorControl/MonitorControl](../repos/MonitorControl/MonitorControl.md) | ⭐ 34,763 | 2026-09-01 | 6 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | ⭐ 29,239 | 2026-08-01 | 32 |
 | [ChartsOrg/Charts](../repos/ChartsOrg/Charts.md) | ⭐ 27,957 | 2026-08-04 | 7 |
-| [airbnb/lottie-ios](../repos/airbnb/lottie-ios.md) | ⭐ 26,980 | 2026-08-04 | 19 |
+| [airbnb/lottie-ios](../repos/airbnb/lottie-ios.md) | ⭐ 26,999 | 2026-08-04 | 20 |
 | [ReactiveX/RxSwift](../repos/ReactiveX/RxSwift.md) | ⭐ 24,646 | 2026-08-15 | 1 |
 | [p0deje/Maccy](../repos/p0deje/Maccy.md) | ⭐ 22,281 | 2026-08-12 | 11 |
 | [JohnCoates/Aerial](../repos/JohnCoates/Aerial.md) | ⭐ 21,122 | 2026-10-23 | 4 |
@@ -101,10 +104,10 @@
 | [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,372 | 2026-12-18 | 2 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 16,184 | 2026-08-01 | 40 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 16,238 | 2026-08-01 | 41 |
 | [consolelabs/hidden](../repos/consolelabs/hidden.md) | ⭐ 15,876 | 2026-11-17 | 18 |
-| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,731 | 2026-08-24 | 16 |
-| [dwarvesf/hidden](../repos/dwarvesf/hidden.md) | ⭐ 15,429 | 2026-08-03 | 5 |
+| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,838 | 2026-08-24 | 17 |
+| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,446 | 2026-08-17 | 20 |
 
 ---
 
@@ -112,10 +115,10 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 40 | ⭐ 16,184 | 2026-08-01 | 2026-12-29 |
+| [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | 41 | ⭐ 16,238 | 2026-08-01 | 2026-12-30 |
 | [manaflow-ai/cmux](../repos/manaflow-ai/cmux.md) | 32 | ⭐ 29,239 | 2026-08-01 | 2026-12-18 |
+| [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 32 | ⭐ 4,811 | 2026-08-01 | 2026-12-30 |
 | [FrizzleM/SideInstaller](../repos/FrizzleM/SideInstaller.md) | 32 | ⭐ 3,353 | 2026-09-13 | 2026-12-29 |
-| [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | 31 | ⭐ 4,781 | 2026-08-01 | 2026-12-29 |
 | [apple/container](../repos/apple/container.md) | 29 | ⭐ 52,750 | 2026-08-01 | 2026-12-22 |
 | [TelegramMessenger/Telegram-iOS](../repos/TelegramMessenger/Telegram-iOS.md) | 26 | ⭐ 9,760 | 2026-08-02 | 2026-12-26 |
 | [pointfreeco/swift-composable-architecture](../repos/pointfreeco/swift-composable-architecture.md) | 25 | ⭐ 15,047 | 2026-08-04 | 2026-12-17 |
@@ -230,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.357Z*
+*Last updated: 2026-12-30T23:44:47.984Z*

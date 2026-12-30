@@ -16,22 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,180 | 2026-08-01 | 126 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,186 | 2026-08-01 | 127 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,261 | 2026-08-01 | 95 |
+| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,955 | 2026-08-01 | 117 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,916 | 2026-08-01 | 116 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,106 | 2026-08-01 | 124 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,105 | 2026-08-01 | 123 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [logseq/docs](../repos/logseq/docs.md) | ⭐ 209 | 2026-09-25 | 29 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [miniforge-ai/miniforge](../repos/miniforge-ai/miniforge.md) | ⭐ 61 | 2026-10-01 | 6 |
+| [logseq/docs](../repos/logseq/docs.md) | ⭐ 209 | 2026-09-25 | 30 |
 
 
 ---
@@ -50,9 +44,9 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | ⭐ 82,261 | 2026-08-01 | 95 |
-| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,916 | 2026-08-01 | 116 |
-| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,180 | 2026-08-01 | 126 |
-| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,105 | 2026-08-01 | 123 |
+| [penpot/penpot](../repos/penpot/penpot.md) | ⭐ 63,955 | 2026-08-01 | 117 |
+| [metabase/metabase](../repos/metabase/metabase.md) | ⭐ 51,186 | 2026-08-01 | 127 |
+| [logseq/logseq](../repos/logseq/logseq.md) | ⭐ 46,106 | 2026-08-01 | 124 |
 | [clojure/clojurescript](../repos/clojure/clojurescript.md) | ⭐ 9,393 | 2026-09-07 | 1 |
 | [jepsen-io/jepsen](../repos/jepsen-io/jepsen.md) | ⭐ 7,611 | 2026-11-04 | 18 |
 | [babashka/babashka](../repos/babashka/babashka.md) | ⭐ 4,670 | 2026-10-27 | 5 |
@@ -65,7 +59,7 @@
 | [mtgred/netrunner](../repos/mtgred/netrunner.md) | ⭐ 993 | 2026-12-25 | 4 |
 | [logseq/og](../repos/logseq/og.md) | ⭐ 328 | 2026-08-02 | 26 |
 | [cognitect-labs/test-runner](../repos/cognitect-labs/test-runner.md) | ⭐ 308 | 2026-08-01 | 12 |
-| [logseq/docs](../repos/logseq/docs.md) | ⭐ 209 | 2026-09-25 | 29 |
+| [logseq/docs](../repos/logseq/docs.md) | ⭐ 209 | 2026-09-25 | 30 |
 | [ObneyAI/grain](../repos/ObneyAI/grain.md) | ⭐ 172 | 2026-11-16 | 2 |
 | [miniforge-ai/miniforge](../repos/miniforge-ai/miniforge.md) | ⭐ 61 | 2026-10-01 | 6 |
 
@@ -75,13 +69,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [metabase/metabase](../repos/metabase/metabase.md) | 126 | ⭐ 51,180 | 2026-08-01 | 2026-12-29 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 123 | ⭐ 46,105 | 2026-08-01 | 2026-12-29 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 116 | ⭐ 63,916 | 2026-08-01 | 2026-12-29 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 127 | ⭐ 51,186 | 2026-08-01 | 2026-12-30 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 124 | ⭐ 46,106 | 2026-08-01 | 2026-12-30 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 117 | ⭐ 63,955 | 2026-08-01 | 2026-12-30 |
 | [tonsky/FiraCode](../repos/tonsky/FiraCode.md) | 95 | ⭐ 82,261 | 2026-08-01 | 2026-12-29 |
 | [unclebob/swarm-forge](../repos/unclebob/swarm-forge.md) | 61 | ⭐ 4,106 | 2026-08-02 | 2026-11-15 |
 | [status-im/status-legacy](../repos/status-im/status-legacy.md) | 35 | ⭐ 4,019 | 2026-08-02 | 2026-12-28 |
-| [logseq/docs](../repos/logseq/docs.md) | 29 | ⭐ 209 | 2026-09-25 | 2026-12-29 |
+| [logseq/docs](../repos/logseq/docs.md) | 30 | ⭐ 209 | 2026-09-25 | 2026-12-30 |
 | [logseq/og](../repos/logseq/og.md) | 26 | ⭐ 328 | 2026-08-02 | 2026-10-12 |
 | [jepsen-io/jepsen](../repos/jepsen-io/jepsen.md) | 18 | ⭐ 7,611 | 2026-11-04 | 2026-12-03 |
 | [cognitect-labs/test-runner](../repos/cognitect-labs/test-runner.md) | 12 | ⭐ 308 | 2026-08-01 | 2026-08-29 |
@@ -112,4 +106,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.260Z*
+*Last updated: 2026-12-30T23:44:47.882Z*

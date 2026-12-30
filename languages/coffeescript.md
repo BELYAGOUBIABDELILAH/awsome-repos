@@ -16,10 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,107 | 2026-08-01 | 64 |
+| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,107 | 2026-08-01 | 65 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,025 | 2026-08-01 | 35 |
+| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,027 | 2026-08-01 | 36 |
 
 
 ---
@@ -36,9 +36,9 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | ⭐ 22,596 | 2026-08-01 | 54 |
-| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,025 | 2026-08-01 | 35 |
+| [mojs/mojs](../repos/mojs/mojs.md) | ⭐ 19,027 | 2026-08-01 | 36 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | ⭐ 16,597 | 2026-08-09 | 25 |
-| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,107 | 2026-08-01 | 64 |
+| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | ⭐ 16,107 | 2026-08-01 | 65 |
 | [atmos/camo](../repos/atmos/camo.md) | ⭐ 1,880 | 2026-11-12 | 1 |
 | [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | ⭐ 1,170 | 2026-08-06 | 17 |
 | [taigaio/taiga-front](../repos/taigaio/taiga-front.md) | ⭐ 385 | 2026-10-13 | 2 |
@@ -49,9 +49,9 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | 64 | ⭐ 16,107 | 2026-08-01 | 2026-12-29 |
+| [dropbox/zxcvbn](../repos/dropbox/zxcvbn.md) | 65 | ⭐ 16,107 | 2026-08-01 | 2026-12-30 |
 | [FelisCatus/SwitchyOmega](../repos/FelisCatus/SwitchyOmega.md) | 54 | ⭐ 22,596 | 2026-08-01 | 2026-12-27 |
-| [mojs/mojs](../repos/mojs/mojs.md) | 35 | ⭐ 19,025 | 2026-08-01 | 2026-12-29 |
+| [mojs/mojs](../repos/mojs/mojs.md) | 36 | ⭐ 19,027 | 2026-08-01 | 2026-12-30 |
 | [jashkenas/coffeescript](../repos/jashkenas/coffeescript.md) | 25 | ⭐ 16,597 | 2026-08-09 | 2026-12-28 |
 | [ccd0/4chan-x](../repos/ccd0/4chan-x.md) | 17 | ⭐ 1,170 | 2026-08-06 | 2026-12-09 |
 | [taigaio/taiga-front](../repos/taigaio/taiga-front.md) | 2 | ⭐ 385 | 2026-10-13 | 2026-10-19 |
@@ -71,4 +71,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.262Z*
+*Last updated: 2026-12-30T23:44:47.884Z*

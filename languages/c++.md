@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 349
+- **Total Repositories**: 350
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-27
 
@@ -16,43 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,874 | 2026-08-01 | 13 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,955 | 2026-08-01 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [orailnoor/cross-platform-llm-client](../repos/orailnoor/cross-platform-llm-client.md) | ⭐ 3,026 | 2026-08-04 | 12 |
+| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,949 | 2026-08-01 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/or-tools](../repos/google/or-tools.md) | ⭐ 16,878 | 2026-08-05 | 11 |
+| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 35,440 | 2026-08-03 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/BitNet](../repos/microsoft/BitNet.md) | ⭐ 43,158 | 2026-08-09 | 33 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,127 | 2026-10-06 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [simdjson/simdjson](../repos/simdjson/simdjson.md) | ⭐ 24,947 | 2026-08-20 | 8 |
+| [MAZHARMIK/Interview_DS_Algo](../repos/MAZHARMIK/Interview_DS_Algo.md) | ⭐ 5,486 | 2026-10-07 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gcc-mirror/gcc](../repos/gcc-mirror/gcc.md) | ⭐ 11,456 | 2026-08-20 | 3 |
+| [keepvaibin/nebula](../repos/keepvaibin/nebula.md) | ⭐ 903 | 2026-12-27 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/filament](../repos/google/filament.md) | ⭐ 21,458 | 2026-08-27 | 4 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,120 | 2026-10-06 | 37 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [dolphin-emu/dolphin](../repos/dolphin-emu/dolphin.md) | ⭐ 16,047 | 2026-11-05 | 3 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [recastnavigation/recastnavigation](../repos/recastnavigation/recastnavigation.md) | ⭐ 9,059 | 2026-12-08 | 2 |
+| [OpenBoard-org/OpenBoard](../repos/OpenBoard-org/OpenBoard.md) | ⭐ 3,186 | 2026-12-30 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
-| Repository | Stars | First Seen | Description |
-|------------|-------|------------|-------------|
-| [Jetsku/KytyPS5](../repos/Jetsku/KytyPS5.md) | ⭐ 657 | 2026-11-30 | Experimental KytyPS5 U59 with merged shader and renderer fixes; complete sanitized main history a... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [yuan278501381/Tools3000](../repos/yuan278501381/Tools3000.md) | ⭐ 2,515 | 2026-12-05 | Pure-native C++20&#x2F;Rust all-in-one Windows suite (GPUI&#x2F;Slint, 0 Electron&#x2F;WebView2): instant NTFS &amp;... |
@@ -80,6 +68,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ndeadly/MissionControl](../repos/ndeadly/MissionControl.md) | ⭐ 3,678 | 2026-12-13 | Use controllers from other consoles natively on your Nintendo Switch via Bluetooth. No dongles or... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [freriadoc/Avalon](../repos/freriadoc/Avalon.md) | ⭐ 612 | 2026-12-13 | Fast llama.cpp fork for MoE models on one consumer GPU, experts in RAM: Qwen3.8-Flash-Next (98 t&#x2F;... |
 
 
 ---
@@ -98,7 +89,7 @@
 | [tesseract-ocr/tesseract](../repos/tesseract-ocr/tesseract.md) | ⭐ 78,044 | 2026-08-12 | 9 |
 | [ocornut/imgui](../repos/ocornut/imgui.md) | ⭐ 77,544 | 2026-08-08 | 21 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,120 | 2026-10-06 | 37 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,127 | 2026-10-06 | 38 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
 | [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
@@ -120,9 +111,9 @@
 | [apple/swift-nio-ssl](../repos/apple/swift-nio-ssl.md) | 46 | ⭐ 439 | 2026-08-01 | 2026-10-09 |
 | [ggml-org/llama.cpp](../repos/ggml-org/llama.cpp.md) | 45 | ⭐ 140,259 | 2026-08-01 | 2026-12-22 |
 | [tensorflow/tensorflow](../repos/tensorflow/tensorflow.md) | 38 | ⭐ 200,378 | 2026-07-30 | 2026-12-27 |
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 37 | ⭐ 64,120 | 2026-10-06 | 2026-12-29 |
+| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | 38 | ⭐ 64,127 | 2026-10-06 | 2026-12-30 |
 | [google/googletest](../repos/google/googletest.md) | 36 | ⭐ 39,916 | 2026-08-04 | 2026-12-22 |
-| [gabime/spdlog](../repos/gabime/spdlog.md) | 33 | ⭐ 29,934 | 2026-08-01 | 2026-12-18 |
+| [gabime/spdlog](../repos/gabime/spdlog.md) | 34 | ⭐ 29,955 | 2026-08-01 | 2026-12-30 |
 | [microsoft/BitNet](../repos/microsoft/BitNet.md) | 33 | ⭐ 43,158 | 2026-08-09 | 2026-12-29 |
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | 29 | ⭐ 72,259 | 2026-08-01 | 2026-12-22 |
 
@@ -233,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.249Z*
+*Last updated: 2026-12-30T23:44:47.872Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 273
+- **Total Repositories**: 274
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-24
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [adityatandon15/Low-Level-Design-Course](../repos/adityatandon15/Low-Level-Design-Course.md) | ⭐ 1,549 | 2026-08-03 | 13 |
+| [google/guava](../repos/google/guava.md) | ⭐ 51,941 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/druid](../repos/apache/druid.md) | ⭐ 14,111 | 2026-08-03 | 6 |
+| [iflytek/skillhub](../repos/iflytek/skillhub.md) | ⭐ 5,638 | 2026-08-04 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,670 | 2026-08-04 | 20 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,860 | 2026-08-04 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/paimon](../repos/apache/paimon.md) | ⭐ 3,479 | 2026-08-04 | 5 |
+| [apache/flink](../repos/apache/flink.md) | ⭐ 26,550 | 2026-08-04 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | ⭐ 6,760 | 2026-08-05 | 38 |
+| [openjdk/jdk](../repos/openjdk/jdk.md) | ⭐ 23,653 | 2026-08-04 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,579 | 2026-08-05 | 30 |
+| [apache/doris](../repos/apache/doris.md) | ⭐ 16,381 | 2026-08-05 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/tomcat](../repos/apache/tomcat.md) | ⭐ 8,299 | 2026-08-07 | 5 |
+| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 44,293 | 2026-08-05 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,927 | 2026-08-07 | 18 |
+| [langchain4j/langchain4j](../repos/langchain4j/langchain4j.md) | ⭐ 13,581 | 2026-08-05 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [checkstyle/checkstyle](../repos/checkstyle/checkstyle.md) | ⭐ 9,705 | 2026-08-09 | 9 |
+| [apache/iceberg](../repos/apache/iceberg.md) | ⭐ 9,535 | 2026-08-12 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zhukunpenglinyutong/jetbrains-cc-gui](../repos/zhukunpenglinyutong/jetbrains-cc-gui.md) | ⭐ 8,136 | 2026-08-14 | 25 |
+| [moonlight-stream/moonlight-android](../repos/moonlight-stream/moonlight-android.md) | ⭐ 7,973 | 2026-08-23 | 9 |
 
 
 ---
@@ -58,7 +58,7 @@
 | [SysAdminDoc/HushGram](../repos/SysAdminDoc/HushGram.md) | ⭐ 591 | 2026-12-05 | HushGram v0.0.24: Morphe patches for Instagram that hide ads, suggested posts and much more. 216 ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Leviidev/Husk](../repos/Leviidev/Husk.md) | ⭐ 3,926 | 2026-12-08 | Run Android on iOS. Natively or Emulated. |
+| [Leviidev/Husk](../repos/Leviidev/Husk.md) | ⭐ 3,938 | 2026-12-08 | Run Android on iOS. Natively or Emulated. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [ghorbelhamdi/buddy-android](../repos/ghorbelhamdi/buddy-android.md) | ⭐ 772 | 2026-12-09 | Android AI assistant in a floating bubble: Claude Code, Codex, OpenCode, Hermes, Gemini (Antigrav... |
@@ -95,12 +95,12 @@
 | [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,670 | 2026-08-04 | 20 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
 | [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,396 | 2026-08-08 | 16 |
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,775 | 2026-08-04 | 32 |
-| [google/guava](../repos/google/guava.md) | ⭐ 51,912 | 2026-08-02 | 12 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,860 | 2026-08-04 | 33 |
+| [google/guava](../repos/google/guava.md) | ⭐ 51,941 | 2026-08-02 | 13 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
 | [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,927 | 2026-08-07 | 18 |
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
-| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 44,049 | 2026-08-05 | 25 |
+| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 44,293 | 2026-08-05 | 26 |
 | [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,689 | 2026-08-02 | 19 |
 | [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,963 | 2026-08-06 | 20 |
 | [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,749 | 2026-08-22 | 9 |
@@ -123,8 +123,8 @@
 | [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 36 | ⭐ 79,658 | 2026-08-02 | 2026-12-22 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 33 | ⭐ 4,640 | 2026-08-01 | 2026-12-19 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
+| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 33 | ⭐ 52,860 | 2026-08-04 | 2026-12-30 |
 | [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | 33 | ⭐ 82,155 | 2026-08-04 | 2026-12-27 |
-| [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 32 | ⭐ 52,775 | 2026-08-04 | 2026-12-21 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-29T21:01:11.296Z*
+*Last updated: 2026-12-30T23:44:47.919Z*
