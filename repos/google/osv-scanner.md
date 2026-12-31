@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 11,434 |
-| **Forks** | 🍴 845 |
-| **Trending Days** | 7 |
+| **Stars** | ⭐ 12,323 |
+| **Forks** | 🍴 965 |
+| **Trending Days** | 8 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Nov 6, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Go or scanner*
+*Similar: Check repositories in Go or osv*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 7
+- **Trending Days**: 8
 - **Longest Streak**: 3 days
 
 ---
@@ -55,7 +55,7 @@
 ## Categories
 
 ### Topics
-[`scanner`](../../topics/scanner.md) [`security-audit`](../../topics/security-audit.md) [`security-tools`](../../topics/security-tools.md) [`vulnerability-scanner`](../../topics/vulnerability-scanner.md) 
+[`osv`](../../topics/osv.md) [`osv-scanner`](../../topics/osv-scanner.md) [`osv-schema`](../../topics/osv-schema.md) [`scanner`](../../topics/scanner.md) [`security-audit`](../../topics/security-audit.md) [`security-tools`](../../topics/security-tools.md) [`vulnerability-scanner`](../../topics/vulnerability-scanner.md) 
 
 ### Curated Categories
 `Cybersecurity` `Systems Programming` `Developer Tools` 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:52.435Z*  
-*Data from 7 trending reports*
+*Last updated: 2026-12-31T21:01:13.500Z*  
+*Data from 8 trending reports*

@@ -1,6 +1,6 @@
 # nocobase&#x2F;nocobase
 
-> NocoBase is an open-source AI + no-code platform for building business systems fast. Instead of generating everything from scratch, AI works on top of production-proven infrastructure and a WYSIWYG no-code interface, so you get both speed and reliability.
+> NocoBase is the open-source foundation for building business software with AI.  With 30+ built-in enterprise capabilities including authentication, permissions, organization management, and approvals, coding agents ship faster and more reliably.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;nocobase&#x2F;nocobase) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | Other |
-| **Stars** | ⭐ 23,765 |
-| **Forks** | 🍴 2,833 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 25,500 |
+| **Forks** | 🍴 3,021 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 22, 2026 |
-| **Last Seen** | Aug 22, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`admin-dashboard`](../../topics/admin-dashboard.md) [`ai-agent`](../../topics/ai-agent.md) [`ai-agents`](../../topics/ai-agents.md) [`ai-assistant`](../../topics/ai-assistant.md) [`ai-tools`](../../topics/ai-tools.md) [`crm`](../../topics/crm.md) [`crud`](../../topics/crud.md) [`dsh-plugin`](../../topics/dsh-plugin.md) [`erp`](../../topics/erp.md) [`internal-tool`](../../topics/internal-tool.md) [`internal-tools`](../../topics/internal-tools.md) [`low-code`](../../topics/low-code.md) [`lowcode`](../../topics/lowcode.md) [`no-code`](../../topics/no-code.md) [`nocode`](../../topics/nocode.md) [`project-management`](../../topics/project-management.md) [`salesforce`](../../topics/salesforce.md) [`self-hosted`](../../topics/self-hosted.md) [`workflows`](../../topics/workflows.md) 
+[`admin-dashboard`](../../topics/admin-dashboard.md) [`agent-harness`](../../topics/agent-harness.md) [`agent-orchestration`](../../topics/agent-orchestration.md) [`ai-governance`](../../topics/ai-governance.md) [`ai-tools`](../../topics/ai-tools.md) [`coding-agent`](../../topics/coding-agent.md) [`crm`](../../topics/crm.md) [`deepseek-harness`](../../topics/deepseek-harness.md) [`dsh`](../../topics/dsh.md) [`dsh-plugin`](../../topics/dsh-plugin.md) [`internal-tools`](../../topics/internal-tools.md) [`low-code`](../../topics/low-code.md) [`multi-agent`](../../topics/multi-agent.md) [`no-code`](../../topics/no-code.md) [`opencode`](../../topics/opencode.md) [`project-management`](../../topics/project-management.md) [`vibe-coding`](../../topics/vibe-coding.md) [`workflow-automation`](../../topics/workflow-automation.md) [`workflow-engine`](../../topics/workflow-engine.md) [`workflows`](../../topics/workflows.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Systems Programming` `Developer Tools` `Automation` 
+`Artificial Intelligence` `DevOps &amp; CI&#x2F;CD` `Containers &amp; Orchestration` `Systems Programming` `Developer Tools` `Automation` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -84,12 +84,12 @@
 - Check similar projects in TypeScript
 
 #### Metrics
-- **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Hidden Gem**: ✗ No
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-30T23:44:53.682Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-31T21:01:14.367Z*  
+*Data from 2 trending reports*

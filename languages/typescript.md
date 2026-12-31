@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 401
+- **Total Repositories**: 403
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-30
+- **Last Updated**: 2026-12-31
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 32,473 | 2026-08-01 | 45 |
+| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 33,880 | 2026-08-01 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 118,295 | 2026-08-01 | 27 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 227,257 | 2026-08-07 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EveryInc/compound-engineering-plugin](../repos/EveryInc/compound-engineering-plugin.md) | ⭐ 26,590 | 2026-08-04 | 10 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 85,844 | 2026-08-10 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 226,247 | 2026-08-07 | 23 |
+| [nocobase/nocobase](../repos/nocobase/nocobase.md) | ⭐ 25,500 | 2026-08-22 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,985 | 2026-08-08 | 32 |
+| [mastra-ai/mastra](../repos/mastra-ai/mastra.md) | ⭐ 30,448 | 2026-08-25 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vercel-labs/skills](../repos/vercel-labs/skills.md) | ⭐ 45,804 | 2026-08-10 | 11 |
+| [KeygraphHQ/shannon](../repos/KeygraphHQ/shannon.md) | ⭐ 55,939 | 2026-09-02 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 96,563 | 2026-08-28 | 17 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 518,273 | 2026-10-06 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 517,050 | 2026-10-06 | 15 |
+| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 3,241 | 2026-10-12 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 3,068 | 2026-10-12 | 14 |
+| [motiondivision/motion](../repos/motiondivision/motion.md) | ⭐ 37,998 | 2026-11-15 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CopilotKit/OpenBot](../repos/CopilotKit/OpenBot.md) | ⭐ 17,162 | 2026-10-22 | 9 |
+| [EthanYoQ/Pagekin](../repos/EthanYoQ/Pagekin.md) | ⭐ 4,131 | 2026-12-12 | 3 |
 
 
 ---
@@ -88,8 +88,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 517,050 | 2026-10-06 | 15 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 226,247 | 2026-08-07 | 23 |
+| [morluto/rea](../repos/morluto/rea.md) | ⭐ 518,273 | 2026-10-06 | 16 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 227,257 | 2026-08-07 | 24 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | 2026-08-11 | 10 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 215,134 | 2026-08-11 | 36 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
@@ -115,7 +115,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [cursor/plugins](../repos/cursor/plugins.md) | 45 | ⭐ 32,473 | 2026-08-01 | 2026-12-30 |
+| [cursor/plugins](../repos/cursor/plugins.md) | 46 | ⭐ 33,880 | 2026-08-01 | 2026-12-31 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 42 | ⭐ 80,853 | 2026-08-01 | 2026-12-22 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 36 | ⭐ 215,134 | 2026-08-11 | 2026-12-26 |
 | [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 32 | ⭐ 116,985 | 2026-08-08 | 2026-12-30 |
@@ -123,8 +123,8 @@
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 28 | ⭐ 70,436 | 2026-08-07 | 2026-12-29 |
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 27 | ⭐ 118,295 | 2026-08-01 | 2026-12-30 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 27 | ⭐ 160,316 | 2026-08-07 | 2026-12-24 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 27 | ⭐ 85,844 | 2026-08-10 | 2026-12-31 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 26 | ⭐ 85,618 | 2026-08-10 | 2026-12-29 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.989Z*
+*Last updated: 2026-12-31T21:01:08.527Z*

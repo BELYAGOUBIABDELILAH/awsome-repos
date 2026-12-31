@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 54,414 |
-| **Forks** | 🍴 6,661 |
-| **Trending Days** | 6 |
-| **Peak Rank** | #6 |
+| **Stars** | ⭐ 55,939 |
+| **Forks** | 🍴 6,605 |
+| **Trending Days** | 7 |
+| **Peak Rank** | #3 |
 
 | **First Seen** | Sep 2, 2026 |
-| **Last Seen** | Dec 15, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -45,11 +45,12 @@
 
 **Dec 13, 2026** — Rank #6 (+78 ⭐)  
 **Dec 14, 2026** — Rank #9 (+672 ⭐)  
+**Dec 31, 2026** — Rank #3 (+178 ⭐)  
 
 ### Highlights
 
-- **Peak Rank**: #6
-- **Trending Days**: 6
+- **Peak Rank**: #3
+- **Trending Days**: 7
 - **Longest Streak**: 3 days
 
 ---
@@ -74,7 +75,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -88,10 +89,10 @@
 #### Metrics
 - **Hidden Gem**: ✗ No
 - **Trending Score**: 100&#x2F;100
-- **Historical Rank**: Top 10 (Peak: #6)
+- **Historical Rank**: Top 5 (Peak: #3)
 
 
 ---
 
-*Last updated: 2026-12-30T23:44:54.120Z*  
-*Data from 6 trending reports*
+*Last updated: 2026-12-31T21:01:14.671Z*  
+*Data from 7 trending reports*

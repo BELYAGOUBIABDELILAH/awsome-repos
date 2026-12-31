@@ -7,7 +7,7 @@
 ## November 2026
 
 **Period**: 2026-11-01 to 2026-11-28  
-**Gems Found**: 207
+**Gems Found**: 204
 
 ---
 
@@ -331,27 +331,7 @@
 
 ---
 
-### 17. [MakazhanAlpamys&#x2F;Soup](../../repos/MakazhanAlpamys/Soup.md)
-
-**Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 10,059 |
-| 💻 **Language** | Python |
-| 🏆 **Gem Score** | 80/100 |
-| 📈 **Trending Days** | 10 |
-| 📅 **First Seen** | Aug 15, 2026 |
-
-**Why it's a gem**: High growth velocity (+256 stars&#x2F;day) • Trending 10 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/MakazhanAlpamys/Soup.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;MakazhanAlpamys&#x2F;Soup)
-
----
-
-### 18. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
+### 17. [chuspeeism&#x2F;dashi-ppt-skill](../../repos/chuspeeism/dashi-ppt-skill.md)
 
 **An AI-agent skill that generates browser-editable presentations from multiple visual themes, exportable to HTML, PDF, and PPTX.**
 
@@ -371,27 +351,7 @@
 
 ---
 
-### 19. [backnotprop&#x2F;plannotator](../../repos/backnotprop/plannotator.md)
-
-**The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. **
-
-| | |
-|---|---|
-| ⭐ **Stars** | 13,399 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 80/100 |
-| 📈 **Trending Days** | 14 |
-| 📅 **First Seen** | Aug 26, 2026 |
-
-**Why it's a gem**: High growth velocity (+444 stars&#x2F;day) • Trending 14 times • Strong community engagement
-
-**Best for**: 
-
-[View Passport](../../repos/backnotprop/plannotator.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;backnotprop&#x2F;plannotator)
-
----
-
-### 20. [iFurySt&#x2F;open-computer-use](../../repos/iFurySt/open-computer-use.md)
+### 18. [iFurySt&#x2F;open-computer-use](../../repos/iFurySt/open-computer-use.md)
 
 **👾 Open Computer Use – Open-Source Alternative to Codex Computer Use**
 
@@ -411,6 +371,46 @@
 
 ---
 
+### 19. [sonicnext-dev&#x2F;MarathonRecomp](../../repos/sonicnext-dev/MarathonRecomp.md)
+
+**An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 942 |
+| 💻 **Language** | C++ |
+| 🏆 **Gem Score** | 80/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Nov 15, 2026 |
+
+**Why it's a gem**: High growth velocity (+59 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/sonicnext-dev/MarathonRecomp.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;sonicnext-dev&#x2F;MarathonRecomp)
+
+---
+
+### 20. [vstorm-co&#x2F;agenticos](../../repos/vstorm-co/agenticos.md)
+
+**Open-source, self-hosted AI agent platform for your company&#39;s AI teammates. Build, run and govern agents on your own servers and models: shared chat, RAG, skills, a real browser, 4,700+ MCP servers, budgets, approvals and an audit trail. An alternative to ChatGPT Enterprise and Grok Bot. Apache-2.0, built on Pydantic AI.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 404 |
+| 💻 **Language** | Python |
+| 🏆 **Gem Score** | 80/100 |
+| 📈 **Trending Days** | 2 |
+| 📅 **First Seen** | Nov 16, 2026 |
+
+**Why it's a gem**: High growth velocity (+49 stars&#x2F;day) • Strong community engagement • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/vstorm-co/agenticos.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;vstorm-co&#x2F;agenticos)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-30T23:44:57.152Z*  
+*Generated: 2026-12-31T21:01:17.170Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

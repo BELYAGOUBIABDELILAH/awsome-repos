@@ -16,25 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,678 | 2026-08-01 | 98 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,959 | 2026-08-01 | 58 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,954 | 2026-08-01 | 57 |
+| [Euro-Office/DesktopEditors](../repos/Euro-Office/DesktopEditors.md) | ⭐ 1,163 | 2026-08-01 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [secretGeek/AwesomeCSV](../repos/secretGeek/AwesomeCSV.md) | ⭐ 964 | 2026-09-24 | 10 |
+| [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,565 | 2026-09-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [irzyxa/Volume2](../repos/irzyxa/Volume2.md) | ⭐ 1,489 | 2026-11-02 | 8 |
+| [irzyxa/Volume2](../repos/irzyxa/Volume2.md) | ⭐ 1,492 | 2026-11-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,972 | 2026-11-05 | 19 |
+| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 679 | 2026-11-06 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ansible-collections/ansible.windows](../repos/ansible-collections/ansible.windows.md) | ⭐ 302 | 2026-12-30 | 1 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,723 | 2026-12-13 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CrowdStrike/psfalcon](../repos/CrowdStrike/psfalcon.md) | ⭐ 497 | 2026-12-30 | 1 |
+| [ansible-collections/ansible.windows](../repos/ansible-collections/ansible.windows.md) | ⭐ 303 | 2026-12-30 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [CrowdStrike/psfalcon](../repos/CrowdStrike/psfalcon.md) | ⭐ 497 | 2026-12-30 | 2 |
 
 
 ---
@@ -55,7 +58,7 @@
 | [Cloud-Architekt/EntraOps](../repos/Cloud-Architekt/EntraOps.md) | ⭐ 366 | 2026-12-12 | Community project to classify, identify and protect your privileges based on Enterprise Access Mo... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,712 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,723 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 23 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
@@ -83,7 +86,7 @@
 | [Atlas-OS/Atlas](../repos/Atlas-OS/Atlas.md) | ⭐ 22,972 | 2026-11-05 | 19 |
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,789 | 2026-08-09 | 4 |
-| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,712 | 2026-12-13 | 6 |
+| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,723 | 2026-12-13 | 7 |
 | [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,678 | 2026-08-01 | 98 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
@@ -91,12 +94,12 @@
 | [samratashok/nishang](../repos/samratashok/nishang.md) | ⭐ 10,136 | 2026-08-03 | 11 |
 | [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,468 | 2026-08-06 | 30 |
 | [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,954 | 2026-08-01 | 57 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,959 | 2026-08-01 | 58 |
 | [EmpireProject/Empire](../repos/EmpireProject/Empire.md) | ⭐ 7,853 | 2026-12-20 | 1 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
 | [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,726 | 2026-08-07 | 24 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,269 | 2026-08-01 | 30 |
-| [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,590 | 2026-09-06 | 3 |
+| [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,565 | 2026-09-06 | 4 |
 | [omerbsezer/Fast-Kubernetes](../repos/omerbsezer/Fast-Kubernetes.md) | ⭐ 3,884 | 2026-12-12 | 1 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | ⭐ 3,576 | 2026-08-01 | 29 |
 
@@ -108,7 +111,7 @@
 |------------|---------------|-------|------------|-----------|
 | [actions/runner-images](../repos/actions/runner-images.md) | 98 | ⭐ 13,678 | 2026-08-01 | 2026-12-30 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 71 | ⭐ 962 | 2026-08-01 | 2026-12-18 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 57 | ⭐ 8,954 | 2026-08-01 | 2026-12-30 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 58 | ⭐ 8,959 | 2026-08-01 | 2026-12-31 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 43 | ⭐ 2,869 | 2026-08-11 | 2026-12-20 |
 | [microsoft/hve-core](../repos/microsoft/hve-core.md) | 41 | ⭐ 1,714 | 2026-08-01 | 2026-12-27 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 40 | ⭐ 1,789 | 2026-08-03 | 2026-12-28 |
@@ -207,4 +210,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.957Z*
+*Last updated: 2026-12-31T21:01:08.506Z*

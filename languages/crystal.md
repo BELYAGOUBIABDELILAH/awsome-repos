@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [iyilang/iyi](../repos/iyilang/iyi.md) | ⭐ 199 | 2026-11-13 | 6 |
 
+*No Crystal repositories trending today*
 
 ---
 
@@ -67,4 +65,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.888Z*
+*Last updated: 2026-12-31T21:01:08.460Z*

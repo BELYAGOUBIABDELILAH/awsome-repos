@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C# |
 | **License** | MIT |
-| **Stars** | ⭐ 2,353 |
-| **Forks** | 🍴 164 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 2,662 |
+| **Forks** | 🍴 191 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #7 |
 
 | **First Seen** | Dec 16, 2026 |
-| **Last Seen** | Dec 19, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #7
-- **Trending Days**: 4
+- **Trending Days**: 5
 - **Longest Streak**: 4 days
 
 ---
@@ -73,7 +73,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Small | Niche but dedicated community |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:56.444Z*  
-*Data from 4 trending reports*
+*Last updated: 2026-12-31T21:01:16.707Z*  
+*Data from 5 trending reports*

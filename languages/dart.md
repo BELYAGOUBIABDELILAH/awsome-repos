@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 132
+- **Total Repositories**: 133
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-28
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [flutter/packages](../repos/flutter/packages.md) | ⭐ 5,365 | 2026-08-01 | 39 |
+| [flutter/packages](../repos/flutter/packages.md) | ⭐ 5,364 | 2026-08-01 | 40 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KaringX/karing](../repos/KaringX/karing.md) | ⭐ 16,892 | 2026-08-02 | 55 |
+| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 35,613 | 2026-08-02 | 64 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [localsend/localsend](../repos/localsend/localsend.md) | ⭐ 107,420 | 2026-08-02 | 76 |
+| [lichess-org/mobile](../repos/lichess-org/mobile.md) | ⭐ 2,762 | 2026-08-02 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 35,595 | 2026-08-02 | 63 |
+| [pounat/absorb](../repos/pounat/absorb.md) | ⭐ 958 | 2026-08-02 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KaringX/clashmi](../repos/KaringX/clashmi.md) | ⭐ 11,543 | 2026-08-02 | 38 |
+| [jameskokoska/Cashew](../repos/jameskokoska/Cashew.md) | ⭐ 4,956 | 2026-08-09 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wanghongenpin/proxypin](../repos/wanghongenpin/proxypin.md) | ⭐ 14,790 | 2026-08-06 | 29 |
+| [InlitX/GymMane](../repos/InlitX/GymMane.md) | ⭐ 2,858 | 2026-10-13 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jameskokoska/Cashew](../repos/jameskokoska/Cashew.md) | ⭐ 4,946 | 2026-08-09 | 20 |
+| [Xanerix/guoapp](../repos/Xanerix/guoapp.md) | ⭐ 5,226 | 2026-12-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [InlitX/GymMane](../repos/InlitX/GymMane.md) | ⭐ 2,824 | 2026-10-13 | 36 |
+| [Moonfin-Client/Moonfin-Core](../repos/Moonfin-Client/Moonfin-Core.md) | ⭐ 1,516 | 2026-12-07 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [z7786/wenxi](../repos/z7786/wenxi.md) | ⭐ 3,152 | 2026-11-19 | 18 |
+| [is-hp-is-mad/Flutify](../repos/is-hp-is-mad/Flutify.md) | ⭐ 311 | 2026-12-30 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Xanerix/guoapp](../repos/Xanerix/guoapp.md) | ⭐ 5,202 | 2026-12-02 | 7 |
+| [DarkFlippers/qUnleashed](../repos/DarkFlippers/qUnleashed.md) | ⭐ 317 | 2026-12-31 | 1 |
 
 
 ---
@@ -52,13 +52,13 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Xanerix/guoapp](../repos/Xanerix/guoapp.md) | ⭐ 5,202 | 2026-12-02 | Flutter 多端独立影视应用 |
+| [Xanerix/guoapp](../repos/Xanerix/guoapp.md) | ⭐ 5,226 | 2026-12-02 | Flutter 多端独立影视应用 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Leadaxe/LxBox](../repos/Leadaxe/LxBox.md) | ⭐ 838 | 2026-12-04 | L×Box — Android VPN client for VLESS, REALITY, XHTTP, Cloudflare WARP, Tailscale and AmneziaWG, p... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Moonfin-Client/Moonfin-Core](../repos/Moonfin-Client/Moonfin-Core.md) | ⭐ 1,505 | 2026-12-07 | A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows |
+| [Moonfin-Client/Moonfin-Core](../repos/Moonfin-Client/Moonfin-Core.md) | ⭐ 1,516 | 2026-12-07 | A premium Jellyfin Client for Android Mobile, Android TV, iOS, Linux, MacOS, tvOS, Web, and Windows |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [KometTeam/Komet](../repos/KometTeam/Komet.md) | ⭐ 265 | 2026-12-13 | Multifunctional Max client written in Dart &#x2F; Мультифункциональный клиент Max написанный на Dart |
@@ -95,7 +95,7 @@
 | [chen08209/FlClash](../repos/chen08209/FlClash.md) | ⭐ 65,672 | 2026-08-02 | 55 |
 | [KRTirtho/spotube](../repos/KRTirtho/spotube.md) | ⭐ 49,303 | 2026-08-04 | 20 |
 | [Predidit/Kazumi](../repos/Predidit/Kazumi.md) | ⭐ 47,195 | 2026-08-01 | 52 |
-| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 35,595 | 2026-08-02 | 63 |
+| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | ⭐ 35,613 | 2026-08-02 | 64 |
 | [qier222/YesPlayMusic](../repos/qier222/YesPlayMusic.md) | ⭐ 33,897 | 2026-08-01 | 41 |
 | [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | ⭐ 22,853 | 2026-08-02 | 60 |
 | [mitesh77/Best-Flutter-UI-Templates](../repos/mitesh77/Best-Flutter-UI-Templates.md) | ⭐ 22,819 | 2026-08-01 | 2 |
@@ -117,7 +117,7 @@
 |------------|---------------|-------|------------|-----------|
 | [localsend/localsend](../repos/localsend/localsend.md) | 76 | ⭐ 107,420 | 2026-08-02 | 2026-12-30 |
 | [flutter/flutter](../repos/flutter/flutter.md) | 66 | ⭐ 181,906 | 2026-08-01 | 2026-12-28 |
-| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | 63 | ⭐ 35,595 | 2026-08-02 | 2026-12-30 |
+| [hiddify/hiddify-app](../repos/hiddify/hiddify-app.md) | 64 | ⭐ 35,613 | 2026-08-02 | 2026-12-31 |
 | [AppFlowy-IO/AppFlowy](../repos/AppFlowy-IO/AppFlowy.md) | 60 | ⭐ 81,069 | 2026-08-01 | 2026-12-29 |
 | [bggRGjQaUbCoE/PiliPlus](../repos/bggRGjQaUbCoE/PiliPlus.md) | 60 | ⭐ 22,853 | 2026-08-02 | 2026-12-28 |
 | [KaringX/karing](../repos/KaringX/karing.md) | 55 | ⭐ 16,892 | 2026-08-02 | 2026-12-30 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.894Z*
+*Last updated: 2026-12-31T21:01:08.465Z*

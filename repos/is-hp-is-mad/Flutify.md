@@ -1,6 +1,6 @@
 # is-hp-is-mad&#x2F;Flutify
 
-> Spotify 风格的第三方音乐客户端（Flutter，Windows &#x2F; Android）
+> Flutter + Rust 驱动的跨平台 Spotify 第三方客户端 · Windows &#x2F; Android &#x2F; macOS &#x2F; iOS &#x2F; Linux &#x2F; HarmonyOS
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;is-hp-is-mad&#x2F;Flutify) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Dart |
 | **License** | MIT |
-| **Stars** | ⭐ 306 |
-| **Forks** | 🍴 16 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 311 |
+| **Forks** | 🍴 17 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 30, 2026 |
-| **Last Seen** | Dec 30, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
-- **Longest Streak**: 1 days
+- **Trending Days**: 2
+- **Longest Streak**: 2 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 40&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-30T23:44:56.842Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-31T21:01:16.968Z*  
+*Data from 2 trending reports*

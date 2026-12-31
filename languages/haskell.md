@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 48
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-30
+- **Last Updated**: 2026-12-31
 
 ---
 
@@ -16,16 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,808 | 2026-08-01 | 97 |
+| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,813 | 2026-08-01 | 98 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,659 | 2026-08-01 | 113 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,685 | 2026-08-01 | 114 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [channable/icepeak](../repos/channable/icepeak.md) | ⭐ 136 | 2026-09-25 | 3 |
+| [mtolly/onyx](../repos/mtolly/onyx.md) | ⭐ 321 | 2026-08-08 | 51 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cardano-scaling/hydra](../repos/cardano-scaling/hydra.md) | ⭐ 339 | 2026-12-30 | 1 |
+| [cardano-scaling/hydra](../repos/cardano-scaling/hydra.md) | ⭐ 339 | 2026-12-30 | 2 |
 
 
 ---
@@ -70,8 +70,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,659 | 2026-08-01 | 113 |
-| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,808 | 2026-08-01 | 97 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | ⭐ 40,685 | 2026-08-01 | 114 |
+| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | ⭐ 27,813 | 2026-08-01 | 98 |
 | [purescript/purescript](../repos/purescript/purescript.md) | ⭐ 8,943 | 2026-08-08 | 11 |
 | [elm/compiler](../repos/elm/compiler.md) | ⭐ 7,931 | 2026-08-09 | 6 |
 | [unisonweb/unison](../repos/unisonweb/unison.md) | ⭐ 6,856 | 2026-08-06 | 21 |
@@ -97,11 +97,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 113 | ⭐ 40,659 | 2026-08-01 | 2026-12-30 |
-| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | 97 | ⭐ 27,808 | 2026-08-01 | 2026-12-30 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 114 | ⭐ 40,685 | 2026-08-01 | 2026-12-31 |
+| [PostgREST/postgrest](../repos/PostgREST/postgrest.md) | 98 | ⭐ 27,813 | 2026-08-01 | 2026-12-31 |
 | [monoscope-tech/monoscope](../repos/monoscope-tech/monoscope.md) | 80 | ⭐ 2,314 | 2026-08-01 | 2026-12-29 |
 | [IntersectMBO/cardano-node](../repos/IntersectMBO/cardano-node.md) | 66 | ⭐ 3,172 | 2026-08-01 | 2026-12-28 |
-| [mtolly/onyx](../repos/mtolly/onyx.md) | 50 | ⭐ 321 | 2026-08-08 | 2026-12-28 |
+| [mtolly/onyx](../repos/mtolly/onyx.md) | 51 | ⭐ 321 | 2026-08-08 | 2026-12-31 |
 | [haskell/cabal](../repos/haskell/cabal.md) | 48 | ⭐ 1,759 | 2026-08-01 | 2026-12-28 |
 | [agda/agda](../repos/agda/agda.md) | 45 | ⭐ 3,015 | 2026-08-03 | 2026-12-28 |
 | [hledgerorg/hledger](../repos/hledgerorg/hledger.md) | 36 | ⭐ 4,882 | 2026-09-29 | 2026-12-29 |
@@ -163,4 +163,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.916Z*
+*Last updated: 2026-12-31T21:01:08.479Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 223
+- **Total Repositories**: 225
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-26
 
@@ -16,31 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cwuom/NeriPlayer](../repos/cwuom/NeriPlayer.md) | ⭐ 5,366 | 2026-08-05 | 23 |
+| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,732 | 2026-08-04 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Davidona/StreamVault-IPTV](../repos/Davidona/StreamVault-IPTV.md) | ⭐ 1,208 | 2026-08-12 | 10 |
+| [throneproj/ThroneForAndroid](../repos/throneproj/ThroneForAndroid.md) | ⭐ 1,572 | 2026-10-11 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [shiaho777/web-to-app](../repos/shiaho777/web-to-app.md) | ⭐ 7,756 | 2026-08-16 | 15 |
+| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,476 | 2026-11-19 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PimpinPumpkin/Vela](../repos/PimpinPumpkin/Vela.md) | ⭐ 3,223 | 2026-10-06 | 16 |
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,622 | 2026-12-08 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,434 | 2026-11-19 | 17 |
+| [udhaykumarbala/cleanyourtv-app](../repos/udhaykumarbala/cleanyourtv-app.md) | ⭐ 3,009 | 2026-12-21 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 590 | 2026-12-07 | 3 |
+| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,446 | 2026-12-24 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ModinMobileSTS/SlayTheAmethystModded](../repos/ModinMobileSTS/SlayTheAmethystModded.md) | ⭐ 725 | 2026-12-22 | 2 |
+| [pengchujin/aerial-tv](../repos/pengchujin/aerial-tv.md) | ⭐ 15,907 | 2026-12-24 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,314 | 2026-12-24 | 4 |
+| [wingedpanther/cleanmytv](../repos/wingedpanther/cleanmytv.md) | ⭐ 1,196 | 2026-12-28 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [benbishop028-arch/Horizon-Maps](../repos/benbishop028-arch/Horizon-Maps.md) | ⭐ 430 | 2026-12-29 | 2 |
+| [hypery11/muse-gadget-everywhere](../repos/hypery11/muse-gadget-everywhere.md) | ⭐ 166 | 2026-12-31 | 1 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [The412Banner/DroidDeck](../repos/The412Banner/DroidDeck.md) | ⭐ 149 | 2026-12-31 | 1 |
 
 
 ---
@@ -73,7 +76,7 @@
 | [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 590 | 2026-12-07 | Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,165 | 2026-12-08 | A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods. |
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,622 | 2026-12-08 | A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Mangi-11/Eta](../repos/Mangi-11/Eta.md) | ⭐ 3,720 | 2026-12-08 | System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终... |
@@ -88,7 +91,7 @@
 | [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,570 | 2026-08-02 | 29 |
 | [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
-| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,708 | 2026-08-04 | 17 |
+| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,732 | 2026-08-04 | 18 |
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,929 | 2026-08-03 | 21 |
 | [android/architecture-samples](../repos/android/architecture-samples.md) | ⭐ 45,876 | 2026-10-14 | 2 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | ⭐ 38,148 | 2026-08-08 | 32 |
@@ -104,7 +107,7 @@
 | [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 20,047 | 2026-08-17 | 11 |
 | [JetBrains/compose-multiplatform](../repos/JetBrains/compose-multiplatform.md) | ⭐ 19,354 | 2026-08-12 | 4 |
 | [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,769 | 2026-08-02 | 15 |
-| [pengchujin/aerial-tv](../repos/pengchujin/aerial-tv.md) | ⭐ 15,370 | 2026-12-24 | 1 |
+| [pengchujin/aerial-tv](../repos/pengchujin/aerial-tv.md) | ⭐ 15,907 | 2026-12-24 | 2 |
 
 ---
 
@@ -230,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.931Z*
+*Last updated: 2026-12-31T21:01:08.489Z*

@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 279
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-16
+- **Last Updated**: 2026-12-31
 
 ---
 
@@ -16,25 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,320 | 2026-08-03 | 11 |
+| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 82,071 | 2026-08-02 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FRRouting/frr](../repos/FRRouting/frr.md) | ⭐ 4,444 | 2026-08-05 | 14 |
+| [FreeRTOS/FreeRTOS-Kernel](../repos/FreeRTOS/FreeRTOS-Kernel.md) | ⭐ 4,768 | 2026-08-04 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | ⭐ 17,461 | 2026-08-06 | 53 |
+| [redis/redis](../repos/redis/redis.md) | ⭐ 78,229 | 2026-08-04 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreeRDP/FreeRDP](../repos/FreeRDP/FreeRDP.md) | ⭐ 14,227 | 2026-08-20 | 13 |
+| [FRRouting/frr](../repos/FRRouting/frr.md) | ⭐ 4,445 | 2026-08-05 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/nuttx](../repos/apache/nuttx.md) | ⭐ 4,191 | 2026-09-13 | 8 |
+| [madler/zlib](../repos/madler/zlib.md) | ⭐ 7,483 | 2026-08-07 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [vladelaina/BongoCat](../repos/vladelaina/BongoCat.md) | ⭐ 4,474 | 2026-12-29 | 2 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 159,821 | 2026-08-07 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pjsip/pjproject](../repos/pjsip/pjproject.md) | ⭐ 2,728 | 2026-12-30 | 1 |
+| [opa334/Dopamine](../repos/opa334/Dopamine.md) | ⭐ 7,841 | 2026-08-08 | 18 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [valkey-io/valkey](../repos/valkey-io/valkey.md) | ⭐ 28,211 | 2026-08-08 | 10 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [armory3d/armory](../repos/armory3d/armory.md) | ⭐ 5,668 | 2026-12-09 | 2 |
 
 
 ---
@@ -79,11 +85,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 158,302 | 2026-08-07 | 24 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 159,821 | 2026-08-07 | 25 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | ⭐ 142,890 | 2026-08-01 | 27 |
+| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 82,071 | 2026-08-02 | 25 |
 | [ventoy/Ventoy](../repos/ventoy/Ventoy.md) | ⭐ 82,002 | 2026-08-24 | 8 |
-| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 81,389 | 2026-08-02 | 24 |
-| [redis/redis](../repos/redis/redis.md) | ⭐ 78,057 | 2026-08-04 | 15 |
+| [redis/redis](../repos/redis/redis.md) | ⭐ 78,229 | 2026-08-04 | 16 |
 | [git/git](../repos/git/git.md) | ⭐ 64,907 | 2026-08-05 | 12 |
 | [JustVugg/colibri](../repos/JustVugg/colibri.md) | ⭐ 57,959 | 2026-09-01 | 35 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | ⭐ 50,378 | 2026-08-07 | 32 |
@@ -110,7 +116,7 @@
 | [zephyrproject-rtos/zephyr](../repos/zephyrproject-rtos/zephyr.md) | 53 | ⭐ 17,461 | 2026-08-06 | 2026-12-30 |
 | [php/php-src](../repos/php/php-src.md) | 35 | ⭐ 42,020 | 2026-08-01 | 2026-12-20 |
 | [JustVugg/colibri](../repos/JustVugg/colibri.md) | 35 | ⭐ 57,959 | 2026-09-01 | 2026-12-29 |
-| [madler/zlib](../repos/madler/zlib.md) | 32 | ⭐ 7,431 | 2026-08-07 | 2026-12-18 |
+| [madler/zlib](../repos/madler/zlib.md) | 33 | ⭐ 7,483 | 2026-08-07 | 2026-12-31 |
 | [DeusData/codebase-memory-mcp](../repos/DeusData/codebase-memory-mcp.md) | 32 | ⭐ 50,378 | 2026-08-07 | 2026-12-25 |
 | [pgvector/pgvector](../repos/pgvector/pgvector.md) | 30 | ⭐ 24,109 | 2026-08-12 | 2026-12-24 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | 27 | ⭐ 142,890 | 2026-08-01 | 2026-12-24 |
@@ -224,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.861Z*
+*Last updated: 2026-12-31T21:01:08.442Z*

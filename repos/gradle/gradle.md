@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Groovy |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 18,997 |
-| **Forks** | 🍴 5,217 |
-| **Trending Days** | 120 |
+| **Stars** | ⭐ 19,003 |
+| **Forks** | 🍴 5,219 |
+| **Trending Days** | 121 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 30, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 120
+- **Trending Days**: 121
 - **Longest Streak**: 16 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:51.380Z*  
-*Data from 120 trending reports*
+*Last updated: 2026-12-31T21:01:10.581Z*  
+*Data from 121 trending reports*

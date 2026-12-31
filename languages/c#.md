@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 243
+- **Total Repositories**: 244
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-30
+- **Last Updated**: 2026-12-31
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 124,157 | 2026-08-02 | 57 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 124,235 | 2026-08-02 | 58 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 61,142 | 2026-08-02 | 37 |
+| [tModLoader/tModLoader](../repos/tModLoader/tModLoader.md) | ⭐ 5,925 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Sonarr/Sonarr](../repos/Sonarr/Sonarr.md) | ⭐ 18,275 | 2026-08-03 | 26 |
+| [Sonarr/Sonarr](../repos/Sonarr/Sonarr.md) | ⭐ 18,330 | 2026-08-03 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dotnet/runtime](../repos/dotnet/runtime.md) | ⭐ 18,566 | 2026-08-04 | 37 |
+| [git-ecosystem/git-credential-manager](../repos/git-ecosystem/git-credential-manager.md) | ⭐ 9,566 | 2026-08-04 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/semantic-kernel](../repos/microsoft/semantic-kernel.md) | ⭐ 28,925 | 2026-08-05 | 21 |
+| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,762 | 2026-08-06 | 34 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,733 | 2026-08-06 | 33 |
+| [btcpayserver/btcpayserver](../repos/btcpayserver/btcpayserver.md) | ⭐ 7,997 | 2026-08-08 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Azure/azure-powershell](../repos/Azure/azure-powershell.md) | ⭐ 4,821 | 2026-08-06 | 6 |
+| [luolangaga/tubatools](../repos/luolangaga/tubatools.md) | ⭐ 7,314 | 2026-08-12 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [luolangaga/tubatools](../repos/luolangaga/tubatools.md) | ⭐ 7,286 | 2026-08-12 | 14 |
+| [microsoft/garnet](../repos/microsoft/garnet.md) | ⭐ 12,150 | 2026-08-19 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [snownico0722/PaperTodo](../repos/snownico0722/PaperTodo.md) | ⭐ 3,023 | 2026-08-19 | 8 |
+| [4sval/FModel](../repos/4sval/FModel.md) | ⭐ 3,558 | 2026-08-22 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [STranslate/STranslate](../repos/STranslate/STranslate.md) | ⭐ 9,056 | 2026-09-08 | 21 |
+| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,596 | 2026-08-27 | 15 |
 
 
 ---
@@ -88,9 +88,9 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 124,157 | 2026-08-02 | 57 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | ⭐ 124,235 | 2026-08-02 | 58 |
 | [jellyfin/jellyfin](../repos/jellyfin/jellyfin.md) | ⭐ 61,142 | 2026-08-02 | 37 |
-| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,733 | 2026-08-06 | 33 |
+| [PowerShell/PowerShell](../repos/PowerShell/PowerShell.md) | ⭐ 56,762 | 2026-08-06 | 34 |
 | [files-community/Files](../repos/files-community/Files.md) | ⭐ 47,443 | 2026-08-01 | 22 |
 | [ShareX/ShareX](../repos/ShareX/ShareX.md) | ⭐ 42,469 | 2026-08-14 | 12 |
 | [huiyadanli/RevokeMsgPatcher](../repos/huiyadanli/RevokeMsgPatcher.md) | ⭐ 39,794 | 2026-08-03 | 21 |
@@ -104,7 +104,7 @@
 | [BeyondDimension/SteamTools](../repos/BeyondDimension/SteamTools.md) | ⭐ 28,513 | 2026-08-10 | 16 |
 | [Devolutions/UniGetUI](../repos/Devolutions/UniGetUI.md) | ⭐ 28,215 | 2026-08-02 | 18 |
 | [icsharpcode/ILSpy](../repos/icsharpcode/ILSpy.md) | ⭐ 27,419 | 2026-08-01 | 16 |
-| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,546 | 2026-08-27 | 14 |
+| [QL-Win/QuickLook](../repos/QL-Win/QuickLook.md) | ⭐ 26,596 | 2026-08-27 | 15 |
 | [dotnet-architecture/eShopOnContainers](../repos/dotnet-architecture/eShopOnContainers.md) | ⭐ 24,252 | 2026-12-11 | 1 |
 | [dotnet/maui](../repos/dotnet/maui.md) | ⭐ 23,316 | 2026-08-04 | 5 |
 | [bitwarden/server](../repos/bitwarden/server.md) | ⭐ 20,812 | 2026-08-01 | 30 |
@@ -115,7 +115,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 57 | ⭐ 124,157 | 2026-08-02 | 2026-12-30 |
+| [2dust/v2rayN](../repos/2dust/v2rayN.md) | 58 | ⭐ 124,235 | 2026-08-02 | 2026-12-31 |
 | [dotnet/skills](../repos/dotnet/skills.md) | 57 | ⭐ 6,613 | 2026-08-03 | 2026-12-22 |
 | [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | 45 | ⭐ 34,306 | 2026-08-01 | 2026-12-24 |
 | [k1tbyte/Wand-Enhancer](../repos/k1tbyte/Wand-Enhancer.md) | 45 | ⭐ 33,633 | 2026-08-02 | 2026-11-19 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.867Z*
+*Last updated: 2026-12-31T21:01:08.446Z*

@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,478 | 2026-12-08 | 8 |
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,478 | 2026-12-08 | 9 |
 
 
 ---
@@ -38,7 +38,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | ⭐ 6,532 | 2026-12-18 | 1 |
-| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,478 | 2026-12-08 | 8 |
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | ⭐ 1,478 | 2026-12-08 | 9 |
 
 ---
 
@@ -46,7 +46,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | 8 | ⭐ 1,478 | 2026-12-08 | 2026-12-30 |
+| [facebookincubator/Glean](../repos/facebookincubator/Glean.md) | 9 | ⭐ 1,478 | 2026-12-08 | 2026-12-31 |
 | [facebookarchive/fbctf](../repos/facebookarchive/fbctf.md) | 1 | ⭐ 6,532 | 2026-12-18 | 2026-12-18 |
 
 ---
@@ -58,4 +58,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.914Z*
+*Last updated: 2026-12-31T21:01:08.478Z*

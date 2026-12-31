@@ -16,25 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gabime/spdlog](../repos/gabime/spdlog.md) | ⭐ 29,955 | 2026-08-01 | 34 |
+| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 35,513 | 2026-08-03 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jrouwe/JoltPhysics](../repos/jrouwe/JoltPhysics.md) | ⭐ 13,949 | 2026-08-01 | 14 |
+| [orailnoor/cross-platform-llm-client](../repos/orailnoor/cross-platform-llm-client.md) | ⭐ 3,048 | 2026-08-04 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 35,440 | 2026-08-03 | 23 |
+| [lemonade-sdk/lemonade](../repos/lemonade-sdk/lemonade.md) | ⭐ 6,568 | 2026-08-07 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,127 | 2026-10-06 | 38 |
+| [alibaba/MNN](../repos/alibaba/MNN.md) | ⭐ 16,889 | 2026-08-08 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MAZHARMIK/Interview_DS_Algo](../repos/MAZHARMIK/Interview_DS_Algo.md) | ⭐ 5,486 | 2026-10-07 | 5 |
+| [apache/arrow](../repos/apache/arrow.md) | ⭐ 17,483 | 2026-08-12 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [keepvaibin/nebula](../repos/keepvaibin/nebula.md) | ⭐ 903 | 2026-12-27 | 2 |
+| [7h30th3r0n3/Evil-M5Project](../repos/7h30th3r0n3/Evil-M5Project.md) | ⭐ 3,172 | 2026-09-09 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenBoard-org/OpenBoard](../repos/OpenBoard-org/OpenBoard.md) | ⭐ 3,186 | 2026-12-30 | 1 |
+| [jomjol/AI-on-the-edge-device](../repos/jomjol/AI-on-the-edge-device.md) | ⭐ 9,141 | 2026-09-13 | 4 |
 
 
 ---
@@ -224,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.872Z*
+*Last updated: 2026-12-31T21:01:08.449Z*

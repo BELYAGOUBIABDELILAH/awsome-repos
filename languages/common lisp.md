@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 7
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-30
+- **Last Updated**: 2026-12-31
 
 ---
 
@@ -16,7 +16,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,128 | 2026-08-04 | 12 |
+| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,137 | 2026-08-04 | 13 |
 
 
 ---
@@ -32,7 +32,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,128 | 2026-08-04 | 12 |
+| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,137 | 2026-08-04 | 13 |
 | [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,713 | 2026-08-03 | 71 |
 | [lem-project/lem](../repos/lem-project/lem.md) | ⭐ 3,098 | 2026-08-01 | 6 |
 | [sbcl/sbcl](../repos/sbcl/sbcl.md) | ⭐ 2,143 | 2026-08-24 | 4 |
@@ -47,7 +47,7 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [open-goal/jak-project](../repos/open-goal/jak-project.md) | 71 | ⭐ 3,713 | 2026-08-03 | 2026-12-27 |
-| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | 12 | ⭐ 11,128 | 2026-08-04 | 2026-12-30 |
+| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | 13 | ⭐ 11,137 | 2026-08-04 | 2026-12-31 |
 | [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md) | 10 | ⭐ 332 | 2026-10-26 | 2026-12-18 |
 | [lem-project/lem](../repos/lem-project/lem.md) | 6 | ⭐ 3,098 | 2026-08-01 | 2026-12-15 |
 | [sbcl/sbcl](../repos/sbcl/sbcl.md) | 4 | ⭐ 2,143 | 2026-08-24 | 2026-09-09 |
@@ -68,4 +68,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.886Z*
+*Last updated: 2026-12-31T21:01:08.459Z*

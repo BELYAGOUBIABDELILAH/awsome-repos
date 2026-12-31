@@ -13,12 +13,12 @@
 | **Language** | Solidity |
 | **License** | Apache-2.0 |
 | **Stars** | ⭐ 1,067 |
-| **Forks** | 🍴 564 |
-| **Trending Days** | 126 |
+| **Forks** | 🍴 565 |
+| **Trending Days** | 127 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 30, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 126
+- **Trending Days**: 127
 - **Longest Streak**: 29 days
 
 ---
@@ -72,7 +72,7 @@
 | **Documentation** | Limited | May require reading source code |
 | **Community** | Very Active | 1,067+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:51.438Z*  
-*Data from 126 trending reports*
+*Last updated: 2026-12-31T21:01:10.619Z*  
+*Data from 127 trending reports*

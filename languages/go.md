@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 407
+- **Total Repositories**: 409
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-24
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 62,471 | 2026-08-01 | 51 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 62,612 | 2026-08-01 | 52 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [superplanehq/superplane](../repos/superplanehq/superplane.md) | ⭐ 11,193 | 2026-08-02 | 18 |
+| [AlexxIT/go2rtc](../repos/AlexxIT/go2rtc.md) | ⭐ 15,082 | 2026-08-02 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gastownhall/beads](../repos/gastownhall/beads.md) | ⭐ 29,970 | 2026-08-04 | 35 |
+| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,825 | 2026-08-03 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 97,156 | 2026-08-06 | 19 |
+| [google/osv-scanner](../repos/google/osv-scanner.md) | ⭐ 12,323 | 2026-08-06 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [trufflesecurity/trufflehog](../repos/trufflesecurity/trufflehog.md) | ⭐ 30,440 | 2026-08-12 | 16 |
+| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 97,462 | 2026-08-06 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-telemetry/opentelemetry-collector-contrib](../repos/open-telemetry/opentelemetry-collector-contrib.md) | ⭐ 5,126 | 2026-08-26 | 11 |
+| [henrygd/beszel](../repos/henrygd/beszel.md) | ⭐ 28,610 | 2026-08-10 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [skyhook-io/radar](../repos/skyhook-io/radar.md) | ⭐ 4,600 | 2026-09-22 | 5 |
+| [hatchet-dev/hatchet](../repos/hatchet-dev/hatchet.md) | ⭐ 8,711 | 2026-08-19 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tencent/LoopForge](../repos/Tencent/LoopForge.md) | ⭐ 7,356 | 2026-11-11 | 25 |
+| [gogs/gogs](../repos/gogs/gogs.md) | ⭐ 48,102 | 2026-09-03 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 7,038 | 2026-12-03 | 4 |
+| [pingcap/tidb](../repos/pingcap/tidb.md) | ⭐ 40,908 | 2026-09-28 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RuoJi6/ARTEX](../repos/RuoJi6/ARTEX.md) | ⭐ 4,627 | 2026-12-11 | 6 |
+| [google-gemini/gemini-api-cli](../repos/google-gemini/gemini-api-cli.md) | ⭐ 6,293 | 2026-11-07 | 4 |
 
 
 ---
@@ -52,7 +52,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 7,038 | 2026-12-03 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English de... |
+| [jiwoochris/artex-global](../repos/jiwoochris/artex-global.md) | ⭐ 7,065 | 2026-12-03 | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English de... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [grafana/agento11y](../repos/grafana/agento11y.md) | ⭐ 252 | 2026-12-05 | Actually Useful Agent Observability |
@@ -92,7 +92,7 @@
 | [golang/go](../repos/golang/go.md) | ⭐ 138,374 | 2026-07-31 | 23 |
 | [kubernetes/kubernetes](../repos/kubernetes/kubernetes.md) | ⭐ 128,944 | 2026-08-04 | 18 |
 | [microsoft/TypeScript](../repos/microsoft/TypeScript.md) | ⭐ 111,859 | 2026-08-15 | 14 |
-| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 97,156 | 2026-08-06 | 19 |
+| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 97,462 | 2026-08-06 | 20 |
 | [gohugoio/hugo](../repos/gohugoio/hugo.md) | ⭐ 91,052 | 2026-08-03 | 8 |
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,863 | 2026-08-05 | 7 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
@@ -101,11 +101,11 @@
 | [moby/moby](../repos/moby/moby.md) | ⭐ 72,390 | 2026-08-04 | 10 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | 2026-08-07 | 2 |
 | [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,480 | 2026-08-11 | 14 |
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 62,471 | 2026-08-01 | 51 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 62,612 | 2026-08-01 | 52 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 62,129 | 2026-08-20 | 32 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 59,608 | 2026-12-11 | 11 |
+| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 60,898 | 2026-12-11 | 12 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | 2026-08-01 | 28 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,795 | 2026-08-22 | 9 |
 
@@ -115,7 +115,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | 51 | ⭐ 62,471 | 2026-08-01 | 2026-12-30 |
+| [multica-ai/multica](../repos/multica-ai/multica.md) | 52 | ⭐ 62,612 | 2026-08-01 | 2026-12-31 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 44 | ⭐ 9,306 | 2026-08-02 | 2026-12-24 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 38 | ⭐ 37,214 | 2026-08-06 | 2026-12-29 |
 | [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 35 | ⭐ 40,246 | 2026-08-01 | 2026-12-29 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.906Z*
+*Last updated: 2026-12-31T21:01:08.472Z*

@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 284
+- **Total Repositories**: 285
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-15
 
@@ -16,31 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,286 | 2026-08-01 | 36 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 134,640 | 2026-08-05 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 133,883 | 2026-08-05 | 36 |
+| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 73,318 | 2026-08-05 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ai-dynamo/dynamo](../repos/ai-dynamo/dynamo.md) | ⭐ 8,799 | 2026-08-27 | 12 |
+| [harry0703/MangoDisk](../repos/harry0703/MangoDisk.md) | ⭐ 8,309 | 2026-10-07 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zerx-lab/FluxDown](../repos/zerx-lab/FluxDown.md) | ⭐ 7,193 | 2026-10-02 | 2 |
+| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 31,113 | 2026-10-29 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 30,767 | 2026-10-29 | 8 |
+| [longbridge/nsh](../repos/longbridge/nsh.md) | ⭐ 6,155 | 2026-12-18 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [longbridge/nsh](../repos/longbridge/nsh.md) | ⭐ 6,054 | 2026-12-18 | 3 |
+| [physicsdolphin/nv-uefi-unlocker](../repos/physicsdolphin/nv-uefi-unlocker.md) | ⭐ 7,623 | 2026-12-29 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [physicsdolphin/nv-uefi-unlocker](../repos/physicsdolphin/nv-uefi-unlocker.md) | ⭐ 5,695 | 2026-12-29 | 2 |
+| [thtbee/nectarlink](../repos/thtbee/nectarlink.md) | ⭐ 11,569 | 2026-12-30 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thtbee/nectarlink](../repos/thtbee/nectarlink.md) | ⭐ 11,435 | 2026-12-30 | 1 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [huanfeng/WindInput](../repos/huanfeng/WindInput.md) | ⭐ 2,252 | 2026-12-30 | 1 |
+| [storytold/gridcraft](../repos/storytold/gridcraft.md) | ⭐ 8,528 | 2026-12-31 | 1 |
 
 
 ---
@@ -86,7 +83,7 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [openai/codex](../repos/openai/codex.md) | ⭐ 138,651 | 2026-08-01 | 22 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 133,883 | 2026-08-05 | 36 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 134,640 | 2026-08-05 | 37 |
 | [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 110,337 | 2026-08-09 | 29 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
@@ -95,7 +92,7 @@
 | [storytold/photocraft](../repos/storytold/photocraft.md) | ⭐ 83,532 | 2026-12-07 | 1 |
 | [tauri-apps/tauri](../repos/tauri-apps/tauri.md) | ⭐ 76,500 | 2026-07-30 | 3 |
 | [unionlabs/union](../repos/unionlabs/union.md) | ⭐ 73,859 | 2026-08-15 | 1 |
-| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 70,748 | 2026-08-05 | 14 |
+| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 73,318 | 2026-08-05 | 15 |
 | [warpdotdev/warp](../repos/warpdotdev/warp.md) | ⭐ 66,260 | 2026-08-20 | 6 |
 | [alacritty/alacritty](../repos/alacritty/alacritty.md) | ⭐ 65,327 | 2026-08-11 | 1 |
 | [rust-lang/rustlings](../repos/rust-lang/rustlings.md) | ⭐ 64,099 | 2026-08-03 | 2 |
@@ -112,8 +109,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 37 | ⭐ 134,640 | 2026-08-05 | 2026-12-31 |
 | [t8y2/dbx](../repos/t8y2/dbx.md) | 36 | ⭐ 35,286 | 2026-08-01 | 2026-12-30 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 36 | ⭐ 133,883 | 2026-08-05 | 2026-12-30 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 29 | ⭐ 110,337 | 2026-08-09 | 2026-12-24 |
 | [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
@@ -230,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.972Z*
+*Last updated: 2026-12-31T21:01:08.516Z*

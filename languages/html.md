@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 145
+- **Total Repositories**: 146
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-14
 
@@ -16,22 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [datawhalechina/Agent-Learning-Hub](../repos/datawhalechina/Agent-Learning-Hub.md) | ⭐ 10,468 | 2026-09-03 | 18 |
+| [uiverse-io/galaxy](../repos/uiverse-io/galaxy.md) | ⭐ 15,840 | 2026-08-01 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Guyungy/damaihelper](../repos/Guyungy/damaihelper.md) | ⭐ 6,411 | 2026-09-09 | 8 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | ⭐ 10,502 | 2026-08-01 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ProletRevDicta/Prolet](../repos/ProletRevDicta/Prolet.md) | ⭐ 2,052 | 2026-11-03 | 4 |
+| [fanhao375/microduck-replica](../repos/fanhao375/microduck-replica.md) | ⭐ 2,062 | 2026-11-11 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Azure/Azure-Sentinel](../repos/Azure/Azure-Sentinel.md) | ⭐ 6,311 | 2026-11-03 | 6 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [thisnick/agent-wechat](../repos/thisnick/agent-wechat.md) | ⭐ 5,764 | 2026-12-25 | 5 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [Barty-Bart/motion-graphics](../repos/Barty-Bart/motion-graphics.md) | ⭐ 2,023 | 2026-12-30 | 1 |
+| [PKUanonym/REKCARC-TSC-UHT](../repos/PKUanonym/REKCARC-TSC-UHT.md) | ⭐ 38,242 | 2026-12-31 | 1 |
 
 
 ---
@@ -85,6 +79,7 @@
 | [cathrynlavery/diagram-design](../repos/cathrynlavery/diagram-design.md) | ⭐ 43,224 | 2026-08-12 | 13 |
 | [QSCTech/zju-icicles](../repos/QSCTech/zju-icicles.md) | ⭐ 41,365 | 2026-09-03 | 5 |
 | [google/styleguide](../repos/google/styleguide.md) | ⭐ 39,722 | 2026-08-07 | 7 |
+| [PKUanonym/REKCARC-TSC-UHT](../repos/PKUanonym/REKCARC-TSC-UHT.md) | ⭐ 38,242 | 2026-12-31 | 1 |
 | [fengdu78/Coursera-ML-AndrewNg-Notes](../repos/fengdu78/Coursera-ML-AndrewNg-Notes.md) | ⭐ 37,699 | 2026-09-06 | 1 |
 | [geekan/HowToLiveLonger](../repos/geekan/HowToLiveLonger.md) | ⭐ 36,035 | 2026-11-07 | 1 |
 | [alpinejs/alpine](../repos/alpinejs/alpine.md) | ⭐ 32,114 | 2026-08-12 | 5 |
@@ -95,7 +90,6 @@
 | [liguodongiot/llm-action](../repos/liguodongiot/llm-action.md) | ⭐ 24,907 | 2026-08-19 | 1 |
 | [hasaneyldrm/exercises-dataset](../repos/hasaneyldrm/exercises-dataset.md) | ⭐ 24,660 | 2026-08-01 | 15 |
 | [rough-stuff/rough](../repos/rough-stuff/rough.md) | ⭐ 21,653 | 2026-12-20 | 1 |
-| [google/fonts](../repos/google/fonts.md) | ⭐ 20,960 | 2026-08-03 | 10 |
 
 ---
 
@@ -110,7 +104,7 @@
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
 | [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 24 | ⭐ 6,376 | 2026-08-05 | 2026-12-28 |
-| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 22 | ⭐ 10,466 | 2026-08-01 | 2026-12-25 |
+| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 23 | ⭐ 10,502 | 2026-08-01 | 2026-12-31 |
 | [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | 22 | ⭐ 8,548 | 2026-08-11 | 2026-12-28 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
 
@@ -221,4 +215,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.912Z*
+*Last updated: 2026-12-31T21:01:08.477Z*

@@ -14,10 +14,8 @@
 
 ## 🔥 Trending Today
 
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 260 | 2026-09-08 | 13 |
 
+*No R repositories trending today*
 
 ---
 
@@ -138,4 +136,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.965Z*
+*Last updated: 2026-12-31T21:01:08.511Z*

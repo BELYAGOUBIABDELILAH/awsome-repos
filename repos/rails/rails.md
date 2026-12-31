@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | MIT |
-| **Stars** | ⭐ 59,299 |
-| **Forks** | 🍴 22,380 |
-| **Trending Days** | 81 |
+| **Stars** | ⭐ 59,304 |
+| **Forks** | 🍴 22,379 |
+| **Trending Days** | 82 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 30, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 81
+- **Trending Days**: 82
 - **Longest Streak**: 16 days
 
 ---
@@ -71,7 +71,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Good | Well-maintained documentation |
-| **Community** | Very Active | 59,299+ stars, strong contributor base |
+| **Community** | Very Active | 59,304+ stars, strong contributor base |
 | **Maturity** | Production Ready | Battle-tested and stable |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:51.618Z*  
-*Data from 81 trending reports*
+*Last updated: 2026-12-31T21:01:10.734Z*  
+*Data from 82 trending reports*

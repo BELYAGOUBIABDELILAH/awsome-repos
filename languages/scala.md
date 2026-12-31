@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 95
+- **Total Repositories**: 96
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-29
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,117 | 2026-08-01 | 104 |
+| [joernio/joern](../repos/joernio/joern.md) | ⭐ 3,743 | 2026-08-01 | 94 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/gluten](../repos/apache/gluten.md) | ⭐ 1,649 | 2026-08-01 | 100 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,117 | 2026-08-01 | 105 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,297 | 2026-08-01 | 43 |
+| [apache/gluten](../repos/apache/gluten.md) | ⭐ 1,649 | 2026-08-01 | 101 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,503 | 2026-08-01 | 107 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,505 | 2026-08-01 | 108 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,267 | 2026-08-01 | 20 |
+| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,352 | 2026-08-01 | 78 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [chipsalliance/rocket-chip](../repos/chipsalliance/rocket-chip.md) | ⭐ 3,935 | 2026-08-01 | 19 |
+| [chipsalliance/rocket-chip](../repos/chipsalliance/rocket-chip.md) | ⭐ 3,935 | 2026-08-01 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,876 | 2026-08-01 | 130 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,879 | 2026-08-01 | 131 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,237 | 2026-08-02 | 112 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,247 | 2026-08-02 | 113 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | ⭐ 1,335 | 2026-08-02 | 88 |
+| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | ⭐ 1,335 | 2026-08-02 | 89 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zio/zio](../repos/zio/zio.md) | ⭐ 4,451 | 2026-08-02 | 48 |
+| [zio/zio](../repos/zio/zio.md) | ⭐ 4,455 | 2026-08-02 | 49 |
 
 
 ---
@@ -61,7 +61,7 @@
 | [wvlet/wvlet](../repos/wvlet/wvlet.md) | ⭐ 166 | 2026-12-06 | Wvlet: a flow-style query language that compiles to SQL for DuckDB, Trino, Snowflake, and Hive. E... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [twosigma/flint](../repos/twosigma/flint.md) | ⭐ 1,282 | 2026-12-08 | A Time Series Library for Apache Spark |
+| [twosigma/flint](../repos/twosigma/flint.md) | ⭐ 1,295 | 2026-12-08 | A Time Series Library for Apache Spark |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [dbpedia/extraction-framework](../repos/dbpedia/extraction-framework.md) | ⭐ 954 | 2026-12-11 | The software used to extract structured data from Wikipedia |
@@ -73,7 +73,7 @@
 | [ACINQ/eclair](../repos/ACINQ/eclair.md) | ⭐ 1,351 | 2026-12-20 | A scala implementation of the Lightning Network. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [raymondchins/Bridgeplay](../repos/raymondchins/Bridgeplay.md) | ⭐ 1,247 | 2026-12-21 | Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers&#39; Wine and Apple&#39;s Game P... |
+| [raymondchins/Bridgeplay](../repos/raymondchins/Bridgeplay.md) | ⭐ 1,253 | 2026-12-21 | Free fork of NotProton: Windows Steam games in Mac Steam, on CodeWeavers&#39; Wine and Apple&#39;s Game P... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [raster-foundry/raster-foundry](../repos/raster-foundry/raster-foundry.md) | ⭐ 140 | 2026-12-21 | The Raster Foundry web application. |
@@ -89,24 +89,24 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | ⭐ 74,164 | 2026-08-01 | 84 |
-| [apache/spark](../repos/apache/spark.md) | ⭐ 44,876 | 2026-08-01 | 130 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,237 | 2026-08-02 | 112 |
+| [apache/spark](../repos/apache/spark.md) | ⭐ 44,879 | 2026-08-01 | 131 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | ⭐ 19,247 | 2026-08-02 | 113 |
 | [scala/scala](../repos/scala/scala.md) | ⭐ 14,510 | 2026-08-01 | 68 |
 | [akka/akka-core](../repos/akka/akka-core.md) | ⭐ 13,297 | 2026-08-01 | 43 |
 | [apache/predictionio](../repos/apache/predictionio.md) | ⭐ 12,518 | 2026-09-02 | 13 |
 | [yahoo/CMAK](../repos/yahoo/CMAK.md) | ⭐ 11,918 | 2026-09-07 | 2 |
 | [gitbucket/gitbucket](../repos/gitbucket/gitbucket.md) | ⭐ 9,433 | 2026-08-01 | 50 |
-| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,117 | 2026-08-01 | 104 |
+| [delta-io/delta](../repos/delta-io/delta.md) | ⭐ 9,117 | 2026-08-01 | 105 |
 | [twitter/finagle](../repos/twitter/finagle.md) | ⭐ 8,869 | 2026-08-20 | 9 |
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,503 | 2026-08-01 | 107 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | ⭐ 7,505 | 2026-08-01 | 108 |
 | [snowplow/snowplow](../repos/snowplow/snowplow.md) | ⭐ 7,053 | 2026-08-11 | 13 |
 | [gatling/gatling](../repos/gatling/gatling.md) | ⭐ 6,979 | 2026-08-01 | 56 |
-| [apache/openwhisk](../repos/apache/openwhisk.md) | ⭐ 6,810 | 2026-08-05 | 13 |
-| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,347 | 2026-08-01 | 77 |
+| [apache/openwhisk](../repos/apache/openwhisk.md) | ⭐ 6,810 | 2026-08-05 | 14 |
+| [scala/scala3](../repos/scala/scala3.md) | ⭐ 6,352 | 2026-08-01 | 78 |
 | [guardian/frontend](../repos/guardian/frontend.md) | ⭐ 5,899 | 2026-08-03 | 31 |
 | [fpinscala/fpinscala](../repos/fpinscala/fpinscala.md) | ⭐ 5,860 | 2026-09-03 | 3 |
 | [microsoft/SynapseML](../repos/microsoft/SynapseML.md) | ⭐ 5,267 | 2026-08-01 | 20 |
-| [sbt/sbt](../repos/sbt/sbt.md) | ⭐ 4,961 | 2026-08-04 | 42 |
+| [sbt/sbt](../repos/sbt/sbt.md) | ⭐ 4,960 | 2026-08-04 | 43 |
 | [chipsalliance/chisel](../repos/chipsalliance/chisel.md) | ⭐ 4,859 | 2026-08-05 | 18 |
 
 ---
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [apache/spark](../repos/apache/spark.md) | 130 | ⭐ 44,876 | 2026-08-01 | 2026-12-30 |
-| [lichess-org/lila](../repos/lichess-org/lila.md) | 112 | ⭐ 19,237 | 2026-08-02 | 2026-12-30 |
-| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | 107 | ⭐ 7,503 | 2026-08-01 | 2026-12-30 |
-| [delta-io/delta](../repos/delta-io/delta.md) | 104 | ⭐ 9,117 | 2026-08-01 | 2026-12-30 |
-| [apache/gluten](../repos/apache/gluten.md) | 100 | ⭐ 1,649 | 2026-08-01 | 2026-12-30 |
-| [joernio/joern](../repos/joernio/joern.md) | 93 | ⭐ 3,727 | 2026-08-01 | 2026-12-22 |
-| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | 88 | ⭐ 1,335 | 2026-08-02 | 2026-12-30 |
+| [apache/spark](../repos/apache/spark.md) | 131 | ⭐ 44,879 | 2026-08-01 | 2026-12-31 |
+| [lichess-org/lila](../repos/lichess-org/lila.md) | 113 | ⭐ 19,247 | 2026-08-02 | 2026-12-31 |
+| [OpenXiangShan/XiangShan](../repos/OpenXiangShan/XiangShan.md) | 108 | ⭐ 7,505 | 2026-08-01 | 2026-12-31 |
+| [delta-io/delta](../repos/delta-io/delta.md) | 105 | ⭐ 9,117 | 2026-08-01 | 2026-12-31 |
+| [apache/gluten](../repos/apache/gluten.md) | 101 | ⭐ 1,649 | 2026-08-01 | 2026-12-31 |
+| [joernio/joern](../repos/joernio/joern.md) | 94 | ⭐ 3,743 | 2026-08-01 | 2026-12-31 |
+| [apache/datafusion-comet](../repos/apache/datafusion-comet.md) | 89 | ⭐ 1,335 | 2026-08-02 | 2026-12-31 |
 | [twitter/the-algorithm](../repos/twitter/the-algorithm.md) | 84 | ⭐ 74,164 | 2026-08-01 | 2026-12-29 |
-| [scala/scala3](../repos/scala/scala3.md) | 77 | ⭐ 6,347 | 2026-08-01 | 2026-12-28 |
+| [scala/scala3](../repos/scala/scala3.md) | 78 | ⭐ 6,352 | 2026-08-01 | 2026-12-31 |
 | [NVIDIA/cudf-spark](../repos/NVIDIA/cudf-spark.md) | 76 | ⭐ 1,026 | 2026-08-01 | 2026-12-28 |
 
 ---
@@ -225,7 +225,8 @@
 - [lagom/lagom](../repos/lagom/lagom.md) - Reactive Microservices for the JVM
 - [CircleCI-Archived/vamp](../repos/CircleCI-Archived/vamp.md) - Vamp - canary releasing and autoscaling for microservice systems
 - [apalache-mc/apalache](../repos/apalache-mc/apalache.md) - APALACHE: symbolic model checker for TLA+ and Quint
+- [com-lihaoyi/Ammonite](../repos/com-lihaoyi/Ammonite.md) - Scala Scripting
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.974Z*
+*Last updated: 2026-12-31T21:01:08.517Z*

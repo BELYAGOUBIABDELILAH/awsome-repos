@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | MIT |
-| **Stars** | ⭐ 47,800 |
-| **Forks** | 🍴 5,074 |
-| **Trending Days** | 1 |
+| **Stars** | ⭐ 48,102 |
+| **Forks** | 🍴 5,083 |
+| **Trending Days** | 2 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 3, 2026 |
-| **Last Seen** | Sep 3, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Go or docker*
+*Similar: Check repositories in Go or agent-orchestration*
 
 ---
 
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 1
+- **Trending Days**: 2
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`docker`](../../topics/docker.md) [`git`](../../topics/git.md) [`go`](../../topics/go.md) [`gogs`](../../topics/gogs.md) [`mysql`](../../topics/mysql.md) [`postgresql`](../../topics/postgresql.md) [`raspberry-pi`](../../topics/raspberry-pi.md) [`self-hosted`](../../topics/self-hosted.md) [`source-code-management`](../../topics/source-code-management.md) [`sqlite3`](../../topics/sqlite3.md) [`version-control`](../../topics/version-control.md) 
+[`agent-orchestration`](../../topics/agent-orchestration.md) [`agentic-ai`](../../topics/agentic-ai.md) [`agentic-workflow`](../../topics/agentic-workflow.md) [`docker`](../../topics/docker.md) [`git`](../../topics/git.md) [`go`](../../topics/go.md) [`gogs`](../../topics/gogs.md) [`kubernetes`](../../topics/kubernetes.md) [`mysql`](../../topics/mysql.md) [`postgresql`](../../topics/postgresql.md) [`self-hosted`](../../topics/self-hosted.md) [`source-code-management`](../../topics/source-code-management.md) [`sqlite3`](../../topics/sqlite3.md) [`version-control`](../../topics/version-control.md) 
 
 ### Curated Categories
-`Containers &amp; Orchestration` `Databases` `Systems Programming` `Internet of Things` 
+`Artificial Intelligence` `Containers &amp; Orchestration` `Databases` `Systems Programming` `Automation` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Average | Basic documentation available |
 | **Community** | Growing | Emerging community |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Slow | Occasional updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 20&#x2F;100
+- **Trending Score**: 35&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-30T23:44:54.178Z*  
-*Data from 1 trending reports*
+*Last updated: 2026-12-31T21:01:14.708Z*  
+*Data from 2 trending reports*

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:44:57.409Z",
+  "generated_at": "2026-12-31T21:01:17.343Z",
   "total_count": 100,
   "repositories": [
     {
@@ -17,10 +17,10 @@
       "full_name": "morluto/rea",
       "owner": "morluto",
       "name": "rea",
-      "stars": 517050,
+      "stars": 518273,
       "language": "TypeScript",
       "first_seen": "2026-10-06",
-      "trending_days": 15
+      "trending_days": 16
     },
     {
       "rank": 3,
@@ -67,10 +67,10 @@
       "full_name": "NousResearch/hermes-agent",
       "owner": "NousResearch",
       "name": "hermes-agent",
-      "stars": 278131,
+      "stars": 278554,
       "language": "Python",
       "first_seen": "2026-08-01",
-      "trending_days": 25
+      "trending_days": 26
     },
     {
       "rank": 8,
@@ -87,10 +87,10 @@
       "full_name": "firecrawl/firecrawl",
       "owner": "firecrawl",
       "name": "firecrawl",
-      "stars": 226247,
+      "stars": 227257,
       "language": "TypeScript",
       "first_seen": "2026-08-07",
-      "trending_days": 23
+      "trending_days": 24
     },
     {
       "rank": 10,
@@ -284,6 +284,16 @@
     },
     {
       "rank": 29,
+      "full_name": "Genymobile/scrcpy",
+      "owner": "Genymobile",
+      "name": "scrcpy",
+      "stars": 159821,
+      "language": "C",
+      "first_seen": "2026-08-07",
+      "trending_days": 25
+    },
+    {
+      "rank": 30,
       "full_name": "Graphify-Labs/graphify",
       "owner": "Graphify-Labs",
       "name": "graphify",
@@ -293,7 +303,7 @@
       "trending_days": 13
     },
     {
-      "rank": 30,
+      "rank": 31,
       "full_name": "Snailclimb/JavaGuide",
       "owner": "Snailclimb",
       "name": "JavaGuide",
@@ -301,16 +311,6 @@
       "language": "JavaScript",
       "first_seen": "2026-08-06",
       "trending_days": 4
-    },
-    {
-      "rank": 31,
-      "full_name": "Genymobile/scrcpy",
-      "owner": "Genymobile",
-      "name": "scrcpy",
-      "stars": 158302,
-      "language": "C",
-      "first_seen": "2026-08-07",
-      "trending_days": 24
     },
     {
       "rank": 32,
@@ -447,10 +447,10 @@
       "full_name": "pbakaus/impeccable",
       "owner": "pbakaus",
       "name": "impeccable",
-      "stars": 133883,
+      "stars": 134640,
       "language": "Rust",
       "first_seen": "2026-08-05",
-      "trending_days": 36
+      "trending_days": 37
     },
     {
       "rank": 46,
@@ -557,10 +557,10 @@
       "full_name": "2dust/v2rayN",
       "owner": "2dust",
       "name": "v2rayN",
-      "stars": 124157,
+      "stars": 124235,
       "language": "C#",
       "first_seen": "2026-08-02",
-      "trending_days": 57
+      "trending_days": 58
     },
     {
       "rank": 57,
@@ -767,10 +767,10 @@
       "full_name": "NationalSecurityAgency/ghidra",
       "owner": "NationalSecurityAgency",
       "name": "ghidra",
-      "stars": 103900,
+      "stars": 104529,
       "language": "Java",
       "first_seen": "2026-08-03",
-      "trending_days": 39
+      "trending_days": 40
     },
     {
       "rank": 78,
@@ -784,6 +784,16 @@
     },
     {
       "rank": 79,
+      "full_name": "Ebony-Vinyl/dsh-our-free-model",
+      "owner": "Ebony-Vinyl",
+      "name": "dsh-our-free-model",
+      "stars": 103791,
+      "language": "JavaScript",
+      "first_seen": "2026-12-31",
+      "trending_days": 1
+    },
+    {
+      "rank": 80,
       "full_name": "microsoft/playwright",
       "owner": "microsoft",
       "name": "playwright",
@@ -793,7 +803,7 @@
       "trending_days": 4
     },
     {
-      "rank": 80,
+      "rank": 81,
       "full_name": "react/create-react-app",
       "owner": "react",
       "name": "create-react-app",
@@ -803,7 +813,7 @@
       "trending_days": 1
     },
     {
-      "rank": 81,
+      "rank": 82,
       "full_name": "karpathy/autoresearch",
       "owner": "karpathy",
       "name": "autoresearch",
@@ -813,7 +823,7 @@
       "trending_days": 3
     },
     {
-      "rank": 82,
+      "rank": 83,
       "full_name": "angular/angular",
       "owner": "angular",
       "name": "angular",
@@ -823,7 +833,7 @@
       "trending_days": 10
     },
     {
-      "rank": 83,
+      "rank": 84,
       "full_name": "tailwindlabs/tailwindcss",
       "owner": "tailwindlabs",
       "name": "tailwindcss",
@@ -833,7 +843,7 @@
       "trending_days": 6
     },
     {
-      "rank": 84,
+      "rank": 85,
       "full_name": "cheaper-inference/OmniRoute",
       "owner": "cheaper-inference",
       "name": "OmniRoute",
@@ -843,7 +853,7 @@
       "trending_days": 8
     },
     {
-      "rank": 85,
+      "rank": 86,
       "full_name": "punkpeye/awesome-mcp-servers",
       "owner": "punkpeye",
       "name": "awesome-mcp-servers",
@@ -853,7 +863,7 @@
       "trending_days": 1
     },
     {
-      "rank": 86,
+      "rank": 87,
       "full_name": "oven-sh/bun",
       "owner": "oven-sh",
       "name": "bun",
@@ -863,7 +873,17 @@
       "trending_days": 12
     },
     {
-      "rank": 87,
+      "rank": 88,
+      "full_name": "infiniflow/ragflow",
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "stars": 97462,
+      "language": "Go",
+      "first_seen": "2026-08-06",
+      "trending_days": 20
+    },
+    {
+      "rank": 89,
       "full_name": "3b1b/manim",
       "owner": "3b1b",
       "name": "manim",
@@ -873,7 +893,7 @@
       "trending_days": 7
     },
     {
-      "rank": 88,
+      "rank": 90,
       "full_name": "microsoft/Web-Dev-For-Beginners",
       "owner": "microsoft",
       "name": "Web-Dev-For-Beginners",
@@ -883,27 +903,17 @@
       "trending_days": 4
     },
     {
-      "rank": 89,
-      "full_name": "infiniflow/ragflow",
-      "owner": "infiniflow",
-      "name": "ragflow",
-      "stars": 97156,
-      "language": "Go",
-      "first_seen": "2026-08-06",
-      "trending_days": 19
-    },
-    {
-      "rank": 90,
+      "rank": 91,
       "full_name": "nvm-sh/nvm",
       "owner": "nvm-sh",
       "name": "nvm",
-      "stars": 96841,
+      "stars": 96859,
       "language": "Shell",
       "first_seen": "2026-08-01",
-      "trending_days": 92
+      "trending_days": 93
     },
     {
-      "rank": 91,
+      "rank": 92,
       "full_name": "koala73/worldmonitor",
       "owner": "koala73",
       "name": "worldmonitor",
@@ -913,7 +923,7 @@
       "trending_days": 17
     },
     {
-      "rank": 92,
+      "rank": 93,
       "full_name": "puppeteer/puppeteer",
       "owner": "puppeteer",
       "name": "puppeteer",
@@ -923,7 +933,7 @@
       "trending_days": 1
     },
     {
-      "rank": 93,
+      "rank": 94,
       "full_name": "ryanmcdermott/clean-code-javascript",
       "owner": "ryanmcdermott",
       "name": "clean-code-javascript",
@@ -933,7 +943,7 @@
       "trending_days": 1
     },
     {
-      "rank": 94,
+      "rank": 95,
       "full_name": "PaddlePaddle/PaddleOCR",
       "owner": "PaddlePaddle",
       "name": "PaddleOCR",
@@ -943,7 +953,7 @@
       "trending_days": 1
     },
     {
-      "rank": 95,
+      "rank": 96,
       "full_name": "home-assistant/core",
       "owner": "home-assistant",
       "name": "core",
@@ -953,7 +963,7 @@
       "trending_days": 6
     },
     {
-      "rank": 96,
+      "rank": 97,
       "full_name": "bitcoin/bitcoin",
       "owner": "bitcoin",
       "name": "bitcoin",
@@ -963,7 +973,7 @@
       "trending_days": 17
     },
     {
-      "rank": 97,
+      "rank": 98,
       "full_name": "astral-sh/uv",
       "owner": "astral-sh",
       "name": "uv",
@@ -973,7 +983,7 @@
       "trending_days": 11
     },
     {
-      "rank": 98,
+      "rank": 99,
       "full_name": "OpenHands/OpenHands",
       "owner": "OpenHands",
       "name": "OpenHands",
@@ -983,7 +993,7 @@
       "trending_days": 4
     },
     {
-      "rank": 99,
+      "rank": 100,
       "full_name": "storybookjs/storybook",
       "owner": "storybookjs",
       "name": "storybook",
@@ -991,16 +1001,6 @@
       "language": "TypeScript",
       "first_seen": "2026-08-02",
       "trending_days": 2
-    },
-    {
-      "rank": 100,
-      "full_name": "cloudflare/security-audit-skill",
-      "owner": "cloudflare",
-      "name": "security-audit-skill",
-      "stars": 91101,
-      "language": "JavaScript",
-      "first_seen": "2026-08-28",
-      "trending_days": 24
     }
   ]
 }

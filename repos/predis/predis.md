@@ -13,12 +13,12 @@
 | **Language** | PHP |
 | **License** | MIT |
 | **Stars** | ⭐ 7,786 |
-| **Forks** | 🍴 1,018 |
-| **Trending Days** | 5 |
+| **Forks** | 🍴 1,019 |
+| **Trending Days** | 6 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 12, 2026 |
-| **Last Seen** | Dec 30, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 5
-- **Longest Streak**: 2 days
+- **Trending Days**: 6
+- **Longest Streak**: 3 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 85&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-30T23:44:56.365Z*  
-*Data from 5 trending reports*
+*Last updated: 2026-12-31T21:01:16.362Z*  
+*Data from 6 trending reports*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | C |
 | **License** | MIT |
-| **Stars** | ⭐ 7,754 |
-| **Forks** | 🍴 6,632 |
-| **Trending Days** | 17 |
+| **Stars** | ⭐ 7,841 |
+| **Forks** | 🍴 6,663 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #16 |
 
 | **First Seen** | Aug 8, 2026 |
-| **Last Seen** | Dec 28, 2026 |
+| **Last Seen** | Dec 31, 2026 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #16
-- **Trending Days**: 17
+- **Trending Days**: 18
 - **Longest Streak**: 5 days
 
 ---
@@ -71,7 +71,7 @@
 |--------|--------|---------|
 | **Difficulty** | Advanced | Requires systems programming knowledge |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 7,754+ stars, strong contributor base |
+| **Community** | Very Active | 7,841+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:52.722Z*  
-*Data from 17 trending reports*
+*Last updated: 2026-12-31T21:01:13.705Z*  
+*Data from 18 trending reports*

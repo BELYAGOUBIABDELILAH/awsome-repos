@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [BranchMetrics/ios-branch-sdk-spm](../repos/BranchMetrics/ios-branch-sdk-spm.md) | ⭐ 28 | 2026-08-01 | 45 |
+| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | 2026-08-01 | 91 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/promises](../repos/google/promises.md) | ⭐ 3,828 | 2026-08-01 | 90 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 91 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | ⭐ 136 | 2026-08-01 | 90 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 92 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | ⭐ 62 | 2026-08-01 | 91 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 90 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | ⭐ 293 | 2026-08-01 | 89 |
+| [AliSoftware/OHHTTPStubs](../repos/AliSoftware/OHHTTPStubs.md) | ⭐ 5,059 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,608 | 2026-08-01 | 77 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,608 | 2026-08-01 | 78 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,134 | 2026-08-03 | 46 |
+| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 23,126 | 2026-08-02 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CocoaLumberjack/CocoaLumberjack](../repos/CocoaLumberjack/CocoaLumberjack.md) | ⭐ 13,331 | 2026-08-04 | 41 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,140 | 2026-08-03 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | ⭐ 4,520 | 2026-08-05 | 52 |
+| [BranchMetrics/ios-branch-deep-linking-attribution](../repos/BranchMetrics/ios-branch-deep-linking-attribution.md) | ⭐ 756 | 2026-08-12 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [SDWebImage/SDWebImageWebPCoder](../repos/SDWebImage/SDWebImageWebPCoder.md) | ⭐ 278 | 2026-08-20 | 26 |
+| [SDWebImage/SDWebImageWebPCoder](../repos/SDWebImage/SDWebImageWebPCoder.md) | ⭐ 278 | 2026-08-20 | 27 |
 
 
 ---
@@ -70,7 +70,7 @@
 | [jonathanlu98/bluebloom](../repos/jonathanlu98/bluebloom.md) | ⭐ 241 | 2026-12-22 | macOS menu bar app that streams your Mac&#39;s audio to Bluetooth headphones with LDAC, aptX HD, aptX... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [dompling/LC-SS-widget-export](../repos/dompling/LC-SS-widget-export.md) | ⭐ 416 | 2026-12-26 | LC + LCFloatingMenu  |
+| [dompling/LC-SS-widget-export](../repos/dompling/LC-SS-widget-export.md) | ⭐ 421 | 2026-12-26 | LC + LCFloatingMenu  |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Torrekie/Battman](../repos/Torrekie/Battman.md) | ⭐ 240 | 2026-12-27 | Battman the Battery Manager |
@@ -79,7 +79,7 @@
 | [34306/FilzaJailed27](../repos/34306/FilzaJailed27.md) | ⭐ 876 | 2026-12-28 | FilzaJailed27, support iOS 17.0-26.0.1 &amp; 27.0-27.2.1. This repo open source the tweak inject into... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [kolbicz/Cyanide](../repos/kolbicz/Cyanide.md) | ⭐ 273 | 2026-12-28 | iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkS... |
+| [kolbicz/Cyanide](../repos/kolbicz/Cyanide.md) | ⭐ 280 | 2026-12-28 | iOS tweak runner for kernel research, focused on Kolbicz-maintained tweaks and built on the DarkS... |
 
 
 ---
@@ -90,8 +90,8 @@
 |------------|-------|------------|---------------|
 | [dcloudio/uni-app](../repos/dcloudio/uni-app.md) | ⭐ 41,600 | 2026-08-12 | 1 |
 | [AFNetworking/AFNetworking](../repos/AFNetworking/AFNetworking.md) | ⭐ 33,302 | 2026-08-02 | 8 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,608 | 2026-08-01 | 77 |
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 22,995 | 2026-08-02 | 52 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | ⭐ 25,608 | 2026-08-01 | 78 |
+| [opa334/TrollStore](../repos/opa334/TrollStore.md) | ⭐ 23,126 | 2026-08-02 | 53 |
 | [seedds/nxnative](../repos/seedds/nxnative.md) | ⭐ 18,271 | 2026-12-13 | 10 |
 | [SnapKit/Masonry](../repos/SnapKit/Masonry.md) | ⭐ 18,130 | 2026-09-02 | 1 |
 | [Hammerspoon/hammerspoon](../repos/Hammerspoon/hammerspoon.md) | ⭐ 16,609 | 2026-08-04 | 28 |
@@ -100,7 +100,7 @@
 | [keycastr/keycastr](../repos/keycastr/keycastr.md) | ⭐ 15,201 | 2026-08-01 | 14 |
 | [FLEXTool/FLEX](../repos/FLEXTool/FLEX.md) | ⭐ 14,662 | 2026-08-04 | 8 |
 | [marcuswestin/WebViewJavascriptBridge](../repos/marcuswestin/WebViewJavascriptBridge.md) | ⭐ 14,308 | 2026-09-13 | 1 |
-| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,134 | 2026-08-03 | 46 |
+| [darlinghq/darling](../repos/darlinghq/darling.md) | ⭐ 14,140 | 2026-08-03 | 47 |
 | [ccgus/fmdb](../repos/ccgus/fmdb.md) | ⭐ 13,812 | 2026-08-28 | 4 |
 | [CoderMJLee/MJRefresh](../repos/CoderMJLee/MJRefresh.md) | ⭐ 13,810 | 2026-09-01 | 1 |
 | [eczarny/spectacle](../repos/eczarny/spectacle.md) | ⭐ 13,632 | 2026-09-19 | 1 |
@@ -115,14 +115,14 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 91 | ⭐ 62 | 2026-08-01 | 2026-12-30 |
-| [google/promises](../repos/google/promises.md) | 90 | ⭐ 3,828 | 2026-08-01 | 2026-12-30 |
-| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 90 | ⭐ 136 | 2026-08-01 | 2026-12-30 |
-| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 89 | ⭐ 293 | 2026-08-01 | 2026-12-30 |
-| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 77 | ⭐ 25,608 | 2026-08-01 | 2026-12-30 |
+| [google/GoogleDataTransport](../repos/google/GoogleDataTransport.md) | 92 | ⭐ 62 | 2026-08-01 | 2026-12-31 |
+| [google/promises](../repos/google/promises.md) | 91 | ⭐ 3,828 | 2026-08-01 | 2026-12-31 |
+| [google/GoogleUtilities](../repos/google/GoogleUtilities.md) | 91 | ⭐ 136 | 2026-08-01 | 2026-12-31 |
+| [google/gtm-session-fetcher](../repos/google/gtm-session-fetcher.md) | 90 | ⭐ 293 | 2026-08-01 | 2026-12-31 |
+| [SDWebImage/SDWebImage](../repos/SDWebImage/SDWebImage.md) | 78 | ⭐ 25,608 | 2026-08-01 | 2026-12-31 |
 | [realm/realm-swift](../repos/realm/realm-swift.md) | 62 | ⭐ 16,609 | 2026-08-04 | 2026-12-27 |
 | [openid/AppAuth-iOS](../repos/openid/AppAuth-iOS.md) | 55 | ⭐ 2,051 | 2026-08-08 | 2026-12-29 |
-| [opa334/TrollStore](../repos/opa334/TrollStore.md) | 52 | ⭐ 22,995 | 2026-08-02 | 2026-12-21 |
+| [opa334/TrollStore](../repos/opa334/TrollStore.md) | 53 | ⭐ 23,126 | 2026-08-02 | 2026-12-31 |
 | [kstenerud/KSCrash](../repos/kstenerud/KSCrash.md) | 52 | ⭐ 4,520 | 2026-08-05 | 2026-12-30 |
 | [adjust/ios_sdk](../repos/adjust/ios_sdk.md) | 51 | ⭐ 680 | 2026-08-04 | 2026-12-29 |
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-30T23:44:47.948Z*
+*Last updated: 2026-12-31T21:01:08.500Z*
