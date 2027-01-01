@@ -1,6 +1,6 @@
 # tt-a1i&#x2F;archify
 
-> Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+> Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill &amp; MCP server for Claude Code, Codex, Cursor and more.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;tt-a1i&#x2F;archify) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | JavaScript |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 110,265 |
-| **Forks** | 🍴 7,611 |
-| **Trending Days** | 28 |
+| **Stars** | ⭐ 116,741 |
+| **Forks** | 🍴 8,011 |
+| **Trending Days** | 29 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Aug 4, 2026 |
-| **Last Seen** | Dec 14, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -52,7 +52,7 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 28
+- **Trending Days**: 29
 - **Longest Streak**: 6 days
 
 ---
@@ -60,10 +60,10 @@
 ## Categories
 
 ### Topics
-[`agent-skills`](../../topics/agent-skills.md) [`ai-agents`](../../topics/ai-agents.md) [`architecture-diagram`](../../topics/architecture-diagram.md) [`claude-code`](../../topics/claude-code.md) [`claude-skills`](../../topics/claude-skills.md) [`code-analysis`](../../topics/code-analysis.md) [`codex`](../../topics/codex.md) [`coding-agents`](../../topics/coding-agents.md) [`deepseek-harness`](../../topics/deepseek-harness.md) [`developer-tools`](../../topics/developer-tools.md) [`diagrams`](../../topics/diagrams.md) [`diagrams-as-code`](../../topics/diagrams-as-code.md) [`dsh-plugin`](../../topics/dsh-plugin.md) [`flowchart`](../../topics/flowchart.md) [`llm`](../../topics/llm.md) [`mermaid`](../../topics/mermaid.md) [`opencode`](../../topics/opencode.md) [`software-architecture`](../../topics/software-architecture.md) [`system-design`](../../topics/system-design.md) [`visualization`](../../topics/visualization.md) 
+[`agent-skills`](../../topics/agent-skills.md) [`ai-agents`](../../topics/ai-agents.md) [`architecture-diagram`](../../topics/architecture-diagram.md) [`claude-code`](../../topics/claude-code.md) [`claude-skills`](../../topics/claude-skills.md) [`code-analysis`](../../topics/code-analysis.md) [`codex`](../../topics/codex.md) [`coding-agents`](../../topics/coding-agents.md) [`cursor`](../../topics/cursor.md) [`deepseek-harness`](../../topics/deepseek-harness.md) [`developer-tools`](../../topics/developer-tools.md) [`diagrams`](../../topics/diagrams.md) [`diagrams-as-code`](../../topics/diagrams-as-code.md) [`excalidraw`](../../topics/excalidraw.md) [`flowchart`](../../topics/flowchart.md) [`mcp-server`](../../topics/mcp-server.md) [`mermaid`](../../topics/mermaid.md) [`opencode`](../../topics/opencode.md) [`software-architecture`](../../topics/software-architecture.md) [`system-design`](../../topics/system-design.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Systems Programming` `Developer Tools` 
+`Artificial Intelligence` `Large Language Models` `Backend Development` `Systems Programming` `Developer Tools` 
 
 ---
 
@@ -75,9 +75,9 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Excellent | Comprehensive guides and examples |
-| **Community** | Very Active | 110,265+ stars, strong contributor base |
+| **Community** | Very Active | 116,741+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -96,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:13.339Z*  
-*Data from 28 trending reports*
+*Last updated: 2027-01-01T21:01:13.946Z*  
+*Data from 29 trending reports*

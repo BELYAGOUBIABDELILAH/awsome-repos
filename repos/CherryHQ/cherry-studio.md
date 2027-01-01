@@ -1,6 +1,6 @@
 # CherryHQ&#x2F;cherry-studio
 
-> Your AI workspace for models, agents, and productivity.
+> Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;CherryHQ&#x2F;cherry-studio) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 54,571 |
-| **Forks** | 🍴 5,418 |
-| **Trending Days** | 3 |
+| **Stars** | ⭐ 55,056 |
+| **Forks** | 🍴 5,528 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 6, 2026 |
-| **Last Seen** | Dec 19, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
+- **Trending Days**: 4
 - **Longest Streak**: 1 days
 
 ---
@@ -55,10 +55,10 @@
 ## Categories
 
 ### Topics
-[`agent-skills`](../../topics/agent-skills.md) [`agent-workspace`](../../topics/agent-workspace.md) [`agentic-workspace`](../../topics/agentic-workspace.md) [`ai-agents`](../../topics/ai-agents.md) [`ai-models`](../../topics/ai-models.md) [`ai-productivity`](../../topics/ai-productivity.md) [`ai-workspace`](../../topics/ai-workspace.md) [`computer-use`](../../topics/computer-use.md) [`llm`](../../topics/llm.md) [`mcp`](../../topics/mcp.md) [`mcp-client`](../../topics/mcp-client.md) [`ollama`](../../topics/ollama.md) [`rag`](../../topics/rag.md) 
+[`agent-skills`](../../topics/agent-skills.md) [`agent-workspace`](../../topics/agent-workspace.md) [`ai-assistant`](../../topics/ai-assistant.md) [`ai-automation`](../../topics/ai-automation.md) [`ai-chat`](../../topics/ai-chat.md) [`ai-workspace`](../../topics/ai-workspace.md) [`browser-use`](../../topics/browser-use.md) [`computer-use`](../../topics/computer-use.md) [`llm-client`](../../topics/llm-client.md) [`local-ai`](../../topics/local-ai.md) [`mcp`](../../topics/mcp.md) [`mcp-client`](../../topics/mcp-client.md) [`workflow-automation`](../../topics/workflow-automation.md) 
 
 ### Curated Categories
-`Artificial Intelligence` `Large Language Models` `Systems Programming` `Developer Tools` 
+`Artificial Intelligence` `Large Language Models` `DevOps &amp; CI&#x2F;CD` `Systems Programming` `Developer Tools` `Automation` 
 
 ---
 
@@ -72,7 +72,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Mature with proven track record |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
 
 #### Use Cases
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✗ No
-- **Trending Score**: 50&#x2F;100
+- **Trending Score**: 65&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-31T21:01:13.492Z*  
-*Data from 3 trending reports*
+*Last updated: 2027-01-01T21:01:14.179Z*  
+*Data from 4 trending reports*

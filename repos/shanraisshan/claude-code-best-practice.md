@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | HTML |
 | **License** | MIT |
-| **Stars** | ⭐ 74,392 |
-| **Forks** | 🍴 7,205 |
-| **Trending Days** | 46 |
+| **Stars** | ⭐ 77,543 |
+| **Forks** | 🍴 7,436 |
+| **Trending Days** | 47 |
 | **Peak Rank** | #3 |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 20, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -50,7 +50,7 @@
 ### Highlights
 
 - **Peak Rank**: #3
-- **Trending Days**: 46
+- **Trending Days**: 47
 - **Longest Streak**: 13 days
 
 ---
@@ -75,7 +75,7 @@
 | **Documentation** | Good | Well-maintained documentation |
 | **Community** | Active | Regular contributions and discussions |
 | **Maturity** | Stable | Established project |
-| **Maintenance** | Active | Regular updates |
+| **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
 
 #### Use Cases
@@ -94,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:10.517Z*  
-*Data from 46 trending reports*
+*Last updated: 2027-01-01T21:01:13.067Z*  
+*Data from 47 trending reports*

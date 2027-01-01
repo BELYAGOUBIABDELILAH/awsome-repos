@@ -1,6 +1,6 @@
 # 0x0funky&#x2F;agent-sprite-forge
 
-> Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+> Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;0x0funky&#x2F;agent-sprite-forge) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Python |
 | **License** | MIT |
-| **Stars** | ⭐ 15,855 |
-| **Forks** | 🍴 1,286 |
-| **Trending Days** | 8 |
+| **Stars** | ⭐ 16,636 |
+| **Forks** | 🍴 1,347 |
+| **Trending Days** | 9 |
 | **Peak Rank** | #1 |
 
 | **First Seen** | Nov 14, 2026 |
-| **Last Seen** | Dec 31, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -37,7 +37,7 @@
 
 ## Alternatives
 
-*Similar: Check repositories in Python or agent-skills*
+*Similar: Check repositories in Python or 2d-game*
 
 ---
 
@@ -54,18 +54,18 @@
 ### Highlights
 
 - **Peak Rank**: #1
-- **Trending Days**: 8
-- **Longest Streak**: 7 days
+- **Trending Days**: 9
+- **Longest Streak**: 8 days
 
 ---
 
 ## Categories
 
 ### Topics
-[`agent-skills`](../../topics/agent-skills.md) [`antigravity`](../../topics/antigravity.md) [`claude-code`](../../topics/claude-code.md) [`codex`](../../topics/codex.md) [`gemini`](../../topics/gemini.md) [`grok`](../../topics/grok.md) [`grok-build`](../../topics/grok-build.md) [`pixel-art`](../../topics/pixel-art.md) [`sprite-generator`](../../topics/sprite-generator.md) 
+[`2d-game`](../../topics/2d-game.md) [`agent-skills`](../../topics/agent-skills.md) [`antigravity`](../../topics/antigravity.md) [`claude-code`](../../topics/claude-code.md) [`claude-skills`](../../topics/claude-skills.md) [`codex`](../../topics/codex.md) [`game-assets`](../../topics/game-assets.md) [`game-development`](../../topics/game-development.md) [`gamedev`](../../topics/gamedev.md) [`gemini`](../../topics/gemini.md) [`godot`](../../topics/godot.md) [`grok`](../../topics/grok.md) [`grok-build`](../../topics/grok-build.md) [`pixel-art`](../../topics/pixel-art.md) [`sprite-animation`](../../topics/sprite-animation.md) [`sprite-generator`](../../topics/sprite-generator.md) [`spritesheet`](../../topics/spritesheet.md) [`tilemap`](../../topics/tilemap.md) [`unity`](../../topics/unity.md) 
 
 ### Curated Categories
-`Large Language Models` `Frontend Development` `Systems Programming` 
+`Large Language Models` `Frontend Development` `Game Development` `Systems Programming` 
 
 ---
 
@@ -98,5 +98,5 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:16.108Z*  
-*Data from 8 trending reports*
+*Last updated: 2027-01-01T21:01:17.898Z*  
+*Data from 9 trending reports*

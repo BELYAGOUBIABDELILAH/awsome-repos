@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Verilog |
 | **License** | BSD-3-Clause |
-| **Stars** | ⭐ 3,454 |
-| **Forks** | 🍴 1,152 |
-| **Trending Days** | 128 |
+| **Stars** | ⭐ 3,459 |
+| **Forks** | 🍴 1,154 |
+| **Trending Days** | 129 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Aug 1, 2026 |
-| **Last Seen** | Dec 31, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 128
+- **Trending Days**: 129
 - **Longest Streak**: 29 days
 
 ---
@@ -70,7 +70,7 @@
 |--------|--------|---------|
 | **Difficulty** | Beginner | Approachable with good examples |
 | **Documentation** | Limited | May require reading source code |
-| **Community** | Very Active | 3,454+ stars, strong contributor base |
+| **Community** | Very Active | 3,459+ stars, strong contributor base |
 | **Maturity** | Stable | Established project |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Medium | Moderate learning investment |
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:10.631Z*  
-*Data from 128 trending reports*
+*Last updated: 2027-01-01T21:01:13.221Z*  
+*Data from 129 trending reports*

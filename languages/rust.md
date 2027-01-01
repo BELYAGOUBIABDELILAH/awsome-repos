@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 285
+- **Total Repositories**: 286
 - **First Seen**: 2026-07-30
-- **Last Updated**: 2026-12-15
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,28 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 134,640 | 2026-08-05 | 37 |
+| [openai/codex](../repos/openai/codex.md) | ⭐ 140,980 | 2026-08-01 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 73,318 | 2026-08-05 | 15 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,666 | 2026-08-01 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [harry0703/MangoDisk](../repos/harry0703/MangoDisk.md) | ⭐ 8,309 | 2026-10-07 | 8 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 135,062 | 2026-08-05 | 38 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 31,113 | 2026-10-29 | 9 |
+| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 73,564 | 2026-08-05 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [longbridge/nsh](../repos/longbridge/nsh.md) | ⭐ 6,155 | 2026-12-18 | 4 |
+| [alphaXiv/OpenResearch](../repos/alphaXiv/OpenResearch.md) | ⭐ 9,929 | 2026-09-10 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [physicsdolphin/nv-uefi-unlocker](../repos/physicsdolphin/nv-uefi-unlocker.md) | ⭐ 7,623 | 2026-12-29 | 3 |
+| [jub0t/Concat](../repos/jub0t/Concat.md) | ⭐ 31,373 | 2026-10-29 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [thtbee/nectarlink](../repos/thtbee/nectarlink.md) | ⭐ 11,569 | 2026-12-30 | 2 |
+| [antithesishq/bombadil](../repos/antithesishq/bombadil.md) | ⭐ 4,895 | 2026-11-15 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [storytold/gridcraft](../repos/storytold/gridcraft.md) | ⭐ 8,528 | 2026-12-31 | 1 |
+| [FortoGraphy/prism-download-manager](../repos/FortoGraphy/prism-download-manager.md) | ⭐ 8,800 | 2026-12-17 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [jazzenchen/agent-hud-open](../repos/jazzenchen/agent-hud-open.md) | ⭐ 2,664 | 2026-12-24 | 4 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [physicsdolphin/nv-uefi-unlocker](../repos/physicsdolphin/nv-uefi-unlocker.md) | ⭐ 9,295 | 2026-12-29 | 4 |
 
 
 ---
@@ -82,8 +88,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [openai/codex](../repos/openai/codex.md) | ⭐ 138,651 | 2026-08-01 | 22 |
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 134,640 | 2026-08-05 | 37 |
+| [openai/codex](../repos/openai/codex.md) | ⭐ 140,980 | 2026-08-01 | 23 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | ⭐ 135,062 | 2026-08-05 | 38 |
 | [rust-lang/rust](../repos/rust-lang/rust.md) | ⭐ 121,517 | 2026-07-30 | 18 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | ⭐ 110,337 | 2026-08-09 | 29 |
 | [denoland/deno](../repos/denoland/deno.md) | ⭐ 108,907 | 2026-07-30 | 5 |
@@ -92,7 +98,7 @@
 | [storytold/photocraft](../repos/storytold/photocraft.md) | ⭐ 83,532 | 2026-12-07 | 1 |
 | [tauri-apps/tauri](../repos/tauri-apps/tauri.md) | ⭐ 76,500 | 2026-07-30 | 3 |
 | [unionlabs/union](../repos/unionlabs/union.md) | ⭐ 73,859 | 2026-08-15 | 1 |
-| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 73,318 | 2026-08-05 | 15 |
+| [LadybirdBrowser/ladybird](../repos/LadybirdBrowser/ladybird.md) | ⭐ 73,564 | 2026-08-05 | 16 |
 | [warpdotdev/warp](../repos/warpdotdev/warp.md) | ⭐ 66,260 | 2026-08-20 | 6 |
 | [alacritty/alacritty](../repos/alacritty/alacritty.md) | ⭐ 65,327 | 2026-08-11 | 1 |
 | [rust-lang/rustlings](../repos/rust-lang/rustlings.md) | ⭐ 64,099 | 2026-08-03 | 2 |
@@ -109,12 +115,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 37 | ⭐ 134,640 | 2026-08-05 | 2026-12-31 |
-| [t8y2/dbx](../repos/t8y2/dbx.md) | 36 | ⭐ 35,286 | 2026-08-01 | 2026-12-30 |
+| [pbakaus/impeccable](../repos/pbakaus/impeccable.md) | 38 | ⭐ 135,062 | 2026-08-05 | 2027-01-01 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | 37 | ⭐ 35,666 | 2026-08-01 | 2027-01-01 |
 | [ruvnet/RuView](../repos/ruvnet/RuView.md) | 29 | ⭐ 110,337 | 2026-08-09 | 2026-12-24 |
 | [juspay/hyperswitch](../repos/juspay/hyperswitch.md) | 28 | ⭐ 46,568 | 2026-08-05 | 2026-12-11 |
 | [vercel-labs/agent-browser](../repos/vercel-labs/agent-browser.md) | 24 | ⭐ 55,508 | 2026-08-02 | 2026-12-04 |
-| [openai/codex](../repos/openai/codex.md) | 22 | ⭐ 138,651 | 2026-08-01 | 2026-12-15 |
+| [openai/codex](../repos/openai/codex.md) | 23 | ⭐ 140,980 | 2026-08-01 | 2027-01-01 |
 | [pola-rs/polars](../repos/pola-rs/polars.md) | 22 | ⭐ 40,885 | 2026-08-05 | 2026-12-24 |
 | [ayangweb/BongoCat](../repos/ayangweb/BongoCat.md) | 22 | ⭐ 24,202 | 2026-08-08 | 2026-10-25 |
 | [max-sixty/worktrunk](../repos/max-sixty/worktrunk.md) | 22 | ⭐ 13,154 | 2026-08-26 | 2026-12-26 |
@@ -227,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.516Z*
+*Last updated: 2027-01-01T21:01:10.100Z*

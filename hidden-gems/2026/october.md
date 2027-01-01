@@ -7,7 +7,7 @@
 ## October 2026
 
 **Period**: 2026-10-01 to 2026-10-28  
-**Gems Found**: 218
+**Gems Found**: 211
 
 ---
 
@@ -119,7 +119,7 @@
 |---|---|
 | ⭐ **Stars** | 5,934 |
 | 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 84/100 |
+| 🏆 **Gem Score** | 83/100 |
 | 📈 **Trending Days** | 5 |
 | 📅 **First Seen** | Oct 25, 2026 |
 
@@ -151,27 +151,7 @@
 
 ---
 
-### 8. [mvschwarz&#x2F;openrig](../../repos/mvschwarz/openrig.md)
-
-**Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 4,646 |
-| 💻 **Language** | TypeScript |
-| 🏆 **Gem Score** | 81/100 |
-| 📈 **Trending Days** | 7 |
-| 📅 **First Seen** | Sep 25, 2026 |
-
-**Why it's a gem**: High growth velocity (+943 stars&#x2F;day) • Trending 7 times • Strong community engagement • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/mvschwarz/openrig.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;mvschwarz&#x2F;openrig)
-
----
-
-### 9. [uber&#x2F;ADR](../../repos/uber/ADR.md)
+### 8. [uber&#x2F;ADR](../../repos/uber/ADR.md)
 
 **ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber.**
 
@@ -191,7 +171,7 @@
 
 ---
 
-### 10. [chenyme&#x2F;grok2api](../../repos/chenyme/grok2api.md)
+### 9. [chenyme&#x2F;grok2api](../../repos/chenyme/grok2api.md)
 
 **Multi-account API gateway for Grok Build, Grok Web, and Grok Console**
 
@@ -211,7 +191,7 @@
 
 ---
 
-### 11. [tbphp&#x2F;gpt-load](../../repos/tbphp/gpt-load.md)
+### 10. [tbphp&#x2F;gpt-load](../../repos/tbphp/gpt-load.md)
 
 **Self-hosted AI gateway for multi-channel, multi-credential setups — API keys and subscription accounts, scheduling, failover, request logs and usage. 自托管 AI 网关：多渠道多凭据统一接入，含密钥与订阅账号、调度容错、日志与用量。**
 
@@ -231,7 +211,7 @@
 
 ---
 
-### 12. [BuilderIO&#x2F;agent-native](../../repos/BuilderIO/agent-native.md)
+### 11. [BuilderIO&#x2F;agent-native](../../repos/BuilderIO/agent-native.md)
 
 **A framework for building agentic apps**
 
@@ -251,7 +231,7 @@
 
 ---
 
-### 13. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
+### 12. [wuwangzhang1216&#x2F;ChinaTextbookStudyFree](../../repos/wuwangzhang1216/ChinaTextbookStudyFree.md)
 
 **给所有中国小学生打造的免费学习平台，从一年级到六年级所有的课本知识点全汇总。**
 
@@ -271,7 +251,7 @@
 
 ---
 
-### 14. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
+### 13. [willfaust&#x2F;Madeira](../../repos/willfaust/Madeira.md)
 
 **Run x86-64 Windows PC games on jailed iOS via FEX-Emu + Wine + DXMT**
 
@@ -291,7 +271,7 @@
 
 ---
 
-### 15. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
+### 14. [ashhart&#x2F;TensorFold](../../repos/ashhart/TensorFold.md)
 
 **LLM Inference Engine for Metal, CUDA and Vulkan.**
 
@@ -311,7 +291,7 @@
 
 ---
 
-### 16. [1lck&#x2F;Lithe-IDEA](../../repos/1lck/Lithe-IDEA.md)
+### 15. [1lck&#x2F;Lithe-IDEA](../../repos/1lck/Lithe-IDEA.md)
 
 **A lightweight, cross-platform IDE for the AI era, with on-demand tools and services.**
 
@@ -331,7 +311,7 @@
 
 ---
 
-### 17. [mohammadrezwankhan&#x2F;matlab-simulink-energy-lab](../../repos/mohammadrezwankhan/matlab-simulink-energy-lab.md)
+### 16. [mohammadrezwankhan&#x2F;matlab-simulink-energy-lab](../../repos/mohammadrezwankhan/matlab-simulink-energy-lab.md)
 
 **Run reduced-order battery, thermal, converter and BESS control models with transparent equations and repeatable testing.**
 
@@ -351,7 +331,7 @@
 
 ---
 
-### 18. [p1neappleXpress&#x2F;OpenFlux](../../repos/p1neappleXpress/OpenFlux.md)
+### 17. [p1neappleXpress&#x2F;OpenFlux](../../repos/p1neappleXpress/OpenFlux.md)
 
 **Network stack research tool. TCP tunnel with pluggable transports.**
 
@@ -371,27 +351,7 @@
 
 ---
 
-### 19. [tgeorgiadis&#x2F;quiver-launcher](../../repos/tgeorgiadis/quiver-launcher.md)
-
-**A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.**
-
-| | |
-|---|---|
-| ⭐ **Stars** | 3,517 |
-| 💻 **Language** | C# |
-| 🏆 **Gem Score** | 78/100 |
-| 📈 **Trending Days** | 13 |
-| 📅 **First Seen** | Sep 24, 2026 |
-
-**Why it's a gem**: High growth velocity (+131 stars&#x2F;day) • Trending 13 times • Underrated project
-
-**Best for**: 
-
-[View Passport](../../repos/tgeorgiadis/quiver-launcher.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;tgeorgiadis&#x2F;quiver-launcher)
-
----
-
-### 20. [Asymptote-Labs&#x2F;agent-beacon](../../repos/Asymptote-Labs/agent-beacon.md)
+### 18. [Asymptote-Labs&#x2F;agent-beacon](../../repos/Asymptote-Labs/agent-beacon.md)
 
 **The cross-harness, self-improving memory layer for AI agents. Join our community: https:&#x2F;&#x2F;discord.com&#x2F;invite&#x2F;zdNChS2fBu**
 
@@ -411,6 +371,46 @@
 
 ---
 
+### 19. [microsoft&#x2F;mxc](../../repos/microsoft/mxc.md)
+
+**Policy-driven, layered isolation and containment **
+
+| | |
+|---|---|
+| ⭐ **Stars** | 2,367 |
+| 💻 **Language** | Rust |
+| 🏆 **Gem Score** | 77/100 |
+| 📈 **Trending Days** | 5 |
+| 📅 **First Seen** | Aug 1, 2026 |
+
+**Why it's a gem**: High growth velocity (+159 stars&#x2F;day) • Trending 5 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/microsoft/mxc.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;microsoft&#x2F;mxc)
+
+---
+
+### 20. [tgeorgiadis&#x2F;quiver-launcher](../../repos/tgeorgiadis/quiver-launcher.md)
+
+**A modern launcher for downloading, installing, and running apps from GitHub and GitLab releases. With a personal library, community catalog subscriptions, and flexible filtering.**
+
+| | |
+|---|---|
+| ⭐ **Stars** | 3,517 |
+| 💻 **Language** | C# |
+| 🏆 **Gem Score** | 77/100 |
+| 📈 **Trending Days** | 13 |
+| 📅 **First Seen** | Sep 24, 2026 |
+
+**Why it's a gem**: High growth velocity (+131 stars&#x2F;day) • Trending 13 times • Underrated project
+
+**Best for**: 
+
+[View Passport](../../repos/tgeorgiadis/quiver-launcher.md) • [GitHub](https:&#x2F;&#x2F;github.com&#x2F;tgeorgiadis&#x2F;quiver-launcher)
+
+---
+
 
 ## Scoring Methodology
 
@@ -427,5 +427,5 @@ Hidden Gems are identified using a weighted scoring algorithm:
 
 ---
 
-*Generated: 2026-12-31T21:01:17.172Z*  
+*Generated: 2027-01-01T21:01:19.180Z*  
 *Configuration: [hidden-gems.json](../../config/hidden-gems.json)*

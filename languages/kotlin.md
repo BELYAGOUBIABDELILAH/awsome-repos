@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 225
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-26
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,732 | 2026-08-04 | 18 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,999 | 2026-08-02 | 30 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [throneproj/ThroneForAndroid](../repos/throneproj/ThroneForAndroid.md) | ⭐ 1,572 | 2026-10-11 | 8 |
+| [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 65,303 | 2026-08-03 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,476 | 2026-11-19 | 18 |
+| [ZalithLauncher/ZalithLauncher2](../repos/ZalithLauncher/ZalithLauncher2.md) | ⭐ 2,567 | 2026-08-04 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,622 | 2026-12-08 | 6 |
+| [tidain/YunX-Desktop](../repos/tidain/YunX-Desktop.md) | ⭐ 10,943 | 2026-11-09 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [udhaykumarbala/cleanyourtv-app](../repos/udhaykumarbala/cleanyourtv-app.md) | ⭐ 3,009 | 2026-12-21 | 2 |
+| [SukiSU-Nova/SukiSU-Nova](../repos/SukiSU-Nova/SukiSU-Nova.md) | ⭐ 8,165 | 2026-11-16 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,446 | 2026-12-24 | 5 |
+| [Akshayykadam/PixelBoard](../repos/Akshayykadam/PixelBoard.md) | ⭐ 2,538 | 2026-11-19 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pengchujin/aerial-tv](../repos/pengchujin/aerial-tv.md) | ⭐ 15,907 | 2026-12-24 | 2 |
+| [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 639 | 2026-12-07 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wingedpanther/cleanmytv](../repos/wingedpanther/cleanmytv.md) | ⭐ 1,196 | 2026-12-28 | 2 |
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,692 | 2026-12-08 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hypery11/muse-gadget-everywhere](../repos/hypery11/muse-gadget-everywhere.md) | ⭐ 166 | 2026-12-31 | 1 |
+| [fahadalijaved/OneOS](../repos/fahadalijaved/OneOS.md) | ⭐ 1,514 | 2026-12-24 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [The412Banner/DroidDeck](../repos/The412Banner/DroidDeck.md) | ⭐ 149 | 2026-12-31 | 1 |
+| [pengchujin/aerial-tv](../repos/pengchujin/aerial-tv.md) | ⭐ 16,046 | 2026-12-24 | 3 |
 
 
 ---
@@ -73,10 +73,10 @@
 | [romanvht/ByeByeDPI](../repos/romanvht/ByeByeDPI.md) | ⭐ 7,709 | 2026-12-06 | Приложение локально запускает ByeDPI и перенаправляет весь трафик через него |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 590 | 2026-12-07 | Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image... |
+| [AbrahamPaulJ/nightmare-mobile](../repos/AbrahamPaulJ/nightmare-mobile.md) | ⭐ 639 | 2026-12-07 | Local AI image generation app for Android: run Stable Diffusion, SDXL, FLUX.2, Krea 2, MOSS Image... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,622 | 2026-12-08 | A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods. |
+| [rushiranpise/Shizuku-Next](../repos/rushiranpise/Shizuku-Next.md) | ⭐ 4,692 | 2026-12-08 | A feature-rich Shizuku fork with improved setup, reliability, UI, and additional start methods. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Mangi-11/Eta](../repos/Mangi-11/Eta.md) | ⭐ 3,720 | 2026-12-08 | System-level Android AI Agent with direct OS access. | Android 系统级 AI Agent——越过沙盒，让模型访问底层API、屏幕、终... |
@@ -88,8 +88,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,570 | 2026-08-02 | 29 |
-| [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 64,767 | 2026-08-03 | 20 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | ⭐ 68,999 | 2026-08-02 | 30 |
+| [topjohnwu/Magisk](../repos/topjohnwu/Magisk.md) | ⭐ 65,303 | 2026-08-03 | 21 |
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | ⭐ 58,959 | 2026-08-06 | 37 |
 | [JetBrains/kotlin](../repos/JetBrains/kotlin.md) | ⭐ 53,732 | 2026-08-04 | 18 |
 | [gkd-kit/gkd](../repos/gkd-kit/gkd.md) | ⭐ 46,929 | 2026-08-03 | 21 |
@@ -107,7 +107,7 @@
 | [amir1376/ab-download-manager](../repos/amir1376/ab-download-manager.md) | ⭐ 20,047 | 2026-08-17 | 11 |
 | [JetBrains/compose-multiplatform](../repos/JetBrains/compose-multiplatform.md) | ⭐ 19,354 | 2026-08-12 | 4 |
 | [mobile-dev-inc/Maestro](../repos/mobile-dev-inc/Maestro.md) | ⭐ 16,769 | 2026-08-02 | 15 |
-| [pengchujin/aerial-tv](../repos/pengchujin/aerial-tv.md) | ⭐ 15,907 | 2026-12-24 | 2 |
+| [pengchujin/aerial-tv](../repos/pengchujin/aerial-tv.md) | ⭐ 16,046 | 2026-12-24 | 3 |
 
 ---
 
@@ -118,7 +118,7 @@
 | [bannedbook/fanqiang](../repos/bannedbook/fanqiang.md) | 37 | ⭐ 58,959 | 2026-08-06 | 2026-12-11 |
 | [RikkaApps/Shizuku](../repos/RikkaApps/Shizuku.md) | 32 | ⭐ 38,148 | 2026-08-08 | 2026-12-28 |
 | [rikkahub/rikkahub](../repos/rikkahub/rikkahub.md) | 31 | ⭐ 9,373 | 2026-08-02 | 2026-12-03 |
-| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 29 | ⭐ 68,570 | 2026-08-02 | 2026-12-26 |
+| [2dust/v2rayNG](../repos/2dust/v2rayNG.md) | 30 | ⭐ 68,999 | 2026-08-02 | 2027-01-01 |
 | [andreknieriem/open-headunit](../repos/andreknieriem/open-headunit.md) | 26 | ⭐ 3,898 | 2026-08-02 | 2026-12-22 |
 | [EchoMusicApp/Echo-Music](../repos/EchoMusicApp/Echo-Music.md) | 25 | ⭐ 3,453 | 2026-08-09 | 2026-12-26 |
 | [google-ai-edge/gallery](../repos/google-ai-edge/gallery.md) | 25 | ⭐ 25,583 | 2026-08-12 | 2026-12-04 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.489Z*
+*Last updated: 2027-01-01T21:01:10.049Z*

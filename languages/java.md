@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 275
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-31
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [debezium/debezium](../repos/debezium/debezium.md) | ⭐ 13,466 | 2026-08-01 | 10 |
+| [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,757 | 2026-08-02 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [MojoLauncher/MojoLauncher](../repos/MojoLauncher/MojoLauncher.md) | ⭐ 1,172 | 2026-08-02 | 16 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,744 | 2026-08-02 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 104,529 | 2026-08-03 | 40 |
+| [RikkaApps/Shizuku-API](../repos/RikkaApps/Shizuku-API.md) | ⭐ 3,050 | 2026-08-02 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TGX-Android/Telegram-X](../repos/TGX-Android/Telegram-X.md) | ⭐ 6,412 | 2026-08-03 | 10 |
+| [google/guava](../repos/google/guava.md) | ⭐ 51,944 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,721 | 2026-08-04 | 21 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 104,644 | 2026-08-03 | 41 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 44,307 | 2026-08-05 | 27 |
+| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,727 | 2026-08-04 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | ⭐ 6,779 | 2026-08-05 | 39 |
+| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,782 | 2026-08-04 | 32 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | ⭐ 12,387 | 2026-08-05 | 39 |
+| [apache/doris](../repos/apache/doris.md) | ⭐ 16,396 | 2026-08-05 | 21 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/cloudstack](../repos/apache/cloudstack.md) | ⭐ 3,175 | 2026-08-08 | 3 |
+| [freeok/so-novel](../repos/freeok/so-novel.md) | ⭐ 9,531 | 2026-08-11 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alibaba/spring-ai-alibaba](../repos/alibaba/spring-ai-alibaba.md) | ⭐ 11,301 | 2026-08-11 | 18 |
+| [FCL-Team/FoldCraftLauncher](../repos/FCL-Team/FoldCraftLauncher.md) | ⭐ 5,509 | 2026-08-17 | 18 |
 
 
 ---
@@ -88,25 +88,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 104,529 | 2026-08-03 | 40 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | ⭐ 104,644 | 2026-08-03 | 41 |
 | [spring-projects/spring-boot](../repos/spring-projects/spring-boot.md) | ⭐ 82,155 | 2026-08-04 | 33 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,658 | 2026-08-02 | 36 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | ⭐ 79,744 | 2026-08-02 | 37 |
 | [MisterBooo/LeetCodeAnimation](../repos/MisterBooo/LeetCodeAnimation.md) | ⭐ 76,674 | 2026-08-06 | 1 |
-| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,721 | 2026-08-04 | 21 |
+| [TheAlgorithms/Java](../repos/TheAlgorithms/Java.md) | ⭐ 67,727 | 2026-08-04 | 22 |
 | [kdn251/interviews](../repos/kdn251/interviews.md) | ⭐ 65,508 | 2026-08-08 | 3 |
 | [spring-projects/spring-framework](../repos/spring-projects/spring-framework.md) | ⭐ 60,396 | 2026-08-08 | 16 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | ⭐ 52,860 | 2026-08-04 | 33 |
-| [google/guava](../repos/google/guava.md) | ⭐ 51,941 | 2026-08-02 | 13 |
+| [google/guava](../repos/google/guava.md) | ⭐ 51,944 | 2026-08-02 | 14 |
 | [skylot/jadx](../repos/skylot/jadx.md) | ⭐ 51,593 | 2026-08-12 | 12 |
 | [jeecgboot/JeecgBoot](../repos/jeecgboot/JeecgBoot.md) | ⭐ 48,927 | 2026-08-07 | 18 |
 | [ReactiveX/RxJava](../repos/ReactiveX/RxJava.md) | ⭐ 48,208 | 2026-08-28 | 1 |
 | [ashishps1/awesome-system-design-resources](../repos/ashishps1/awesome-system-design-resources.md) | ⭐ 44,307 | 2026-08-05 | 27 |
-| [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,689 | 2026-08-02 | 19 |
+| [TeamNewPipe/NewPipe](../repos/TeamNewPipe/NewPipe.md) | ⭐ 41,757 | 2026-08-02 | 20 |
 | [YunaiV/ruoyi-vue-pro](../repos/YunaiV/ruoyi-vue-pro.md) | ⭐ 40,963 | 2026-08-06 | 20 |
 | [halo-dev/halo](../repos/halo-dev/halo.md) | ⭐ 40,749 | 2026-08-22 | 9 |
 | [PhilJay/MPAndroidChart](../repos/PhilJay/MPAndroidChart.md) | ⭐ 38,169 | 2026-09-21 | 1 |
+| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,782 | 2026-08-04 | 32 |
 | [alibaba/arthas](../repos/alibaba/arthas.md) | ⭐ 37,526 | 2026-08-28 | 2 |
-| [yuliskov/SmartTube](../repos/yuliskov/SmartTube.md) | ⭐ 37,432 | 2026-08-04 | 31 |
 | [doocs/leetcode](../repos/doocs/leetcode.md) | ⭐ 36,511 | 2026-08-08 | 5 |
 
 ---
@@ -117,10 +117,10 @@
 |------------|---------------|-------|------------|-----------|
 | [spring-projects/spring-petclinic](../repos/spring-projects/spring-petclinic.md) | 46 | ⭐ 9,694 | 2026-08-05 | 2026-12-03 |
 | [kestra-io/kestra](../repos/kestra-io/kestra.md) | 42 | ⭐ 30,536 | 2026-08-04 | 2026-12-16 |
-| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 40 | ⭐ 104,529 | 2026-08-03 | 2026-12-31 |
+| [NationalSecurityAgency/ghidra](../repos/NationalSecurityAgency/ghidra.md) | 41 | ⭐ 104,644 | 2026-08-03 | 2027-01-01 |
 | [agentscope-ai/agentscope-java](../repos/agentscope-ai/agentscope-java.md) | 39 | ⭐ 6,779 | 2026-08-05 | 2026-12-31 |
 | [StarRocks/starrocks](../repos/StarRocks/starrocks.md) | 39 | ⭐ 12,387 | 2026-08-05 | 2026-12-31 |
-| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 36 | ⭐ 79,658 | 2026-08-02 | 2026-12-22 |
+| [elastic/elasticsearch](../repos/elastic/elasticsearch.md) | 37 | ⭐ 79,744 | 2026-08-02 | 2027-01-01 |
 | [DependencyTrack/dependency-track](../repos/DependencyTrack/dependency-track.md) | 33 | ⭐ 4,640 | 2026-08-01 | 2026-12-19 |
 | [opensearch-project/OpenSearch](../repos/opensearch-project/OpenSearch.md) | 33 | ⭐ 14,138 | 2026-08-01 | 2026-12-10 |
 | [dbeaver/dbeaver](../repos/dbeaver/dbeaver.md) | 33 | ⭐ 52,860 | 2026-08-04 | 2026-12-30 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.481Z*
+*Last updated: 2027-01-01T21:01:10.034Z*

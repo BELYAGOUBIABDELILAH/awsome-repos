@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 228
+- **Total Repositories**: 229
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-07
 
@@ -16,25 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [decolua/9router](../repos/decolua/9router.md) | ⭐ 33,822 | 2026-08-02 | 10 |
+| [decolua/9router](../repos/decolua/9router.md) | ⭐ 33,856 | 2026-08-02 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [citrolabs/ego-lite](../repos/citrolabs/ego-lite.md) | ⭐ 30,776 | 2026-08-14 | 15 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 116,741 | 2026-08-04 | 29 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [poteto/hiring-without-whiteboards](../repos/poteto/hiring-without-whiteboards.md) | ⭐ 55,030 | 2026-08-26 | 9 |
+| [github/awesome-copilot](../repos/github/awesome-copilot.md) | ⭐ 42,613 | 2026-08-14 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [bilawalsidhu/gods-eye-view](../repos/bilawalsidhu/gods-eye-view.md) | ⭐ 70,904 | 2026-08-27 | 19 |
+| [truelockmc/streambert](../repos/truelockmc/streambert.md) | ⭐ 7,767 | 2026-10-13 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 91,532 | 2026-08-28 | 25 |
+| [DavidHDev/react-bits](../repos/DavidHDev/react-bits.md) | ⭐ 56,550 | 2026-10-28 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HeyPuter/everything](../repos/HeyPuter/everything.md) | ⭐ 19,238 | 2026-12-27 | 5 |
+| [PavelDoGreat/WebGL-Fluid-Simulation](../repos/PavelDoGreat/WebGL-Fluid-Simulation.md) | ⭐ 17,177 | 2026-11-12 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Ebony-Vinyl/dsh-our-free-model](../repos/Ebony-Vinyl/dsh-our-free-model.md) | ⭐ 103,791 | 2026-12-31 | 1 |
+| [kingcharleslzy-ai/dsh-purge](../repos/kingcharleslzy-ai/dsh-purge.md) | ⭐ 23,918 | 2026-12-29 | 2 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [gorhill/uBlock](../repos/gorhill/uBlock.md) | ⭐ 70,731 | 2027-01-01 | 1 |
 
 
 ---
@@ -85,7 +88,7 @@
 | [airbnb/javascript](../repos/airbnb/javascript.md) | ⭐ 148,139 | 2026-08-12 | 2 |
 | [vercel/next.js](../repos/vercel/next.js.md) | ⭐ 144,071 | 2026-07-30 | 16 |
 | [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | ⭐ 127,574 | 2026-08-05 | 49 |
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 110,265 | 2026-08-04 | 28 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | ⭐ 116,741 | 2026-08-04 | 29 |
 | [Ebony-Vinyl/dsh-our-free-model](../repos/Ebony-Vinyl/dsh-our-free-model.md) | ⭐ 103,791 | 2026-12-31 | 1 |
 | [react/create-react-app](../repos/react/create-react-app.md) | ⭐ 103,296 | 2026-08-06 | 1 |
 | [microsoft/Web-Dev-For-Beginners](../repos/microsoft/Web-Dev-For-Beginners.md) | ⭐ 97,290 | 2026-08-06 | 4 |
@@ -93,12 +96,12 @@
 | [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | ⭐ 91,532 | 2026-08-28 | 25 |
 | [FortAwesome/Font-Awesome](../repos/FortAwesome/Font-Awesome.md) | ⭐ 77,000 | 2026-08-09 | 2 |
 | [bilawalsidhu/gods-eye-view](../repos/bilawalsidhu/gods-eye-view.md) | ⭐ 70,904 | 2026-08-27 | 19 |
+| [gorhill/uBlock](../repos/gorhill/uBlock.md) | ⭐ 70,731 | 2027-01-01 | 1 |
 | [byoungd/up](../repos/byoungd/up.md) | ⭐ 70,623 | 2026-08-01 | 22 |
 | [expressjs/express](../repos/expressjs/express.md) | ⭐ 69,933 | 2026-08-04 | 7 |
 | [chartjs/Chart.js](../repos/chartjs/Chart.js.md) | ⭐ 67,911 | 2026-12-08 | 2 |
 | [webpack/webpack](../repos/webpack/webpack.md) | ⭐ 65,980 | 2026-08-04 | 4 |
 | [jgraph/drawio-desktop](../repos/jgraph/drawio-desktop.md) | ⭐ 63,817 | 2026-11-04 | 1 |
-| [lodash/lodash](../repos/lodash/lodash.md) | ⭐ 61,544 | 2026-08-11 | 7 |
 
 ---
 
@@ -110,7 +113,7 @@
 | [addyosmani/agent-skills](../repos/addyosmani/agent-skills.md) | 49 | ⭐ 127,574 | 2026-08-05 | 2026-12-30 |
 | [microsoft/azure-skills](../repos/microsoft/azure-skills.md) | 33 | ⭐ 1,692 | 2026-08-20 | 2026-12-03 |
 | [ConardLi/garden-skills](../repos/ConardLi/garden-skills.md) | 32 | ⭐ 14,607 | 2026-08-02 | 2026-11-07 |
-| [tt-a1i/archify](../repos/tt-a1i/archify.md) | 28 | ⭐ 110,265 | 2026-08-04 | 2026-12-14 |
+| [tt-a1i/archify](../repos/tt-a1i/archify.md) | 29 | ⭐ 116,741 | 2026-08-04 | 2027-01-01 |
 | [openai/codex-plugin-cc](../repos/openai/codex-plugin-cc.md) | 26 | ⭐ 36,116 | 2026-08-02 | 2026-12-22 |
 | [cloudflare/security-audit-skill](../repos/cloudflare/security-audit-skill.md) | 25 | ⭐ 91,532 | 2026-08-28 | 2026-12-31 |
 | [vercel-labs/agent-skills](../repos/vercel-labs/agent-skills.md) | 24 | ⭐ 35,413 | 2026-08-19 | 2026-12-03 |
@@ -224,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.483Z*
+*Last updated: 2027-01-01T21:01:10.038Z*

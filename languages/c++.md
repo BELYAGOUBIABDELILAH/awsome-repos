@@ -16,25 +16,25 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 35,513 | 2026-08-03 | 24 |
+| [78/xiaozhi-esp32](../repos/78/xiaozhi-esp32.md) | ⭐ 35,572 | 2026-08-03 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [orailnoor/cross-platform-llm-client](../repos/orailnoor/cross-platform-llm-client.md) | ⭐ 3,048 | 2026-08-04 | 13 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,870 | 2026-08-03 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [lemonade-sdk/lemonade](../repos/lemonade-sdk/lemonade.md) | ⭐ 6,568 | 2026-08-07 | 7 |
+| [colmap/colmap](../repos/colmap/colmap.md) | ⭐ 13,602 | 2026-08-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [alibaba/MNN](../repos/alibaba/MNN.md) | ⭐ 16,889 | 2026-08-08 | 5 |
+| [k2-fsa/sherpa-onnx](../repos/k2-fsa/sherpa-onnx.md) | ⭐ 17,091 | 2026-08-07 | 20 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/arrow](../repos/apache/arrow.md) | ⭐ 17,483 | 2026-08-12 | 9 |
+| [OHF-Voice/piper1-gpl](../repos/OHF-Voice/piper1-gpl.md) | ⭐ 6,872 | 2026-08-19 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [7h30th3r0n3/Evil-M5Project](../repos/7h30th3r0n3/Evil-M5Project.md) | ⭐ 3,172 | 2026-09-09 | 2 |
+| [zeux/meshoptimizer](../repos/zeux/meshoptimizer.md) | ⭐ 9,834 | 2026-10-23 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jomjol/AI-on-the-edge-device](../repos/jomjol/AI-on-the-edge-device.md) | ⭐ 9,141 | 2026-09-13 | 4 |
+| [islandmed/SculptForge](../repos/islandmed/SculptForge.md) | ⭐ 998 | 2026-12-24 | 3 |
 
 
 ---
@@ -91,7 +91,7 @@
 | [protocolbuffers/protobuf](../repos/protocolbuffers/protobuf.md) | ⭐ 72,259 | 2026-08-01 | 29 |
 | [boykopovar/AnyPS5](../repos/boykopovar/AnyPS5.md) | ⭐ 64,127 | 2026-10-06 | 38 |
 | [ggml-org/whisper.cpp](../repos/ggml-org/whisper.cpp.md) | ⭐ 55,165 | 2026-08-02 | 2 |
-| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,704 | 2026-08-03 | 21 |
+| [ClickHouse/ClickHouse](../repos/ClickHouse/ClickHouse.md) | ⭐ 51,870 | 2026-08-03 | 22 |
 | [x64dbg/x64dbg](../repos/x64dbg/x64dbg.md) | ⭐ 50,593 | 2026-12-14 | 1 |
 | [zhongyang219/TrafficMonitor](../repos/zhongyang219/TrafficMonitor.md) | ⭐ 46,454 | 2026-09-01 | 3 |
 | [grpc/grpc](../repos/grpc/grpc.md) | ⭐ 45,507 | 2026-08-02 | 12 |
@@ -224,4 +224,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.449Z*
+*Last updated: 2027-01-01T21:01:09.977Z*

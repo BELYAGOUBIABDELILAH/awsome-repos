@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [glpi-project/glpi](../repos/glpi-project/glpi.md) | ⭐ 6,795 | 2026-08-01 | 58 |
+| [glpi-project/glpi](../repos/glpi-project/glpi.md) | ⭐ 6,797 | 2026-08-01 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,144 | 2026-08-01 | 58 |
+| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,358 | 2026-08-01 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,360 | 2026-08-01 | 21 |
+| [MISP/MISP](../repos/MISP/MISP.md) | ⭐ 6,839 | 2026-08-01 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PrestaShop/PrestaShop](../repos/PrestaShop/PrestaShop.md) | ⭐ 9,315 | 2026-08-01 | 39 |
+| [opensourcepos/opensourcepos](../repos/opensourcepos/opensourcepos.md) | ⭐ 4,584 | 2026-08-02 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,817 | 2026-08-02 | 45 |
+| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,820 | 2026-08-02 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,589 | 2026-08-04 | 12 |
+| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,934 | 2026-08-02 | 39 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | ⭐ 10,656 | 2026-08-06 | 56 |
+| [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,589 | 2026-08-04 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | ⭐ 24,473 | 2026-08-07 | 45 |
+| [larastan/larastan](../repos/larastan/larastan.md) | ⭐ 6,572 | 2026-08-06 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [aws/aws-sdk-php](../repos/aws/aws-sdk-php.md) | ⭐ 6,210 | 2026-08-19 | 6 |
+| [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | ⭐ 24,478 | 2026-08-07 | 46 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [metadist/synaplan](../repos/metadist/synaplan.md) | ⭐ 1,796 | 2026-09-09 | 29 |
+| [craftcms/cms](../repos/craftcms/cms.md) | ⭐ 3,637 | 2026-11-11 | 6 |
 
 
 ---
@@ -90,22 +90,22 @@
 |------------|-------|------------|---------------|
 | [nextcloud/server](../repos/nextcloud/server.md) | ⭐ 38,115 | 2026-08-02 | 59 |
 | [laravel/framework](../repos/laravel/framework.md) | ⭐ 35,435 | 2026-08-01 | 64 |
-| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,817 | 2026-08-02 | 45 |
+| [filamentphp/filament](../repos/filamentphp/filament.md) | ⭐ 32,820 | 2026-08-02 | 46 |
 | [symfony/symfony](../repos/symfony/symfony.md) | ⭐ 31,519 | 2026-08-02 | 54 |
 | [bagisto/bagisto](../repos/bagisto/bagisto.md) | ⭐ 28,719 | 2026-08-01 | 43 |
 | [monicahq/monica](../repos/monicahq/monica.md) | ⭐ 25,791 | 2026-08-04 | 25 |
-| [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | ⭐ 24,473 | 2026-08-07 | 45 |
+| [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | ⭐ 24,478 | 2026-08-07 | 46 |
 | [guzzle/guzzle](../repos/guzzle/guzzle.md) | ⭐ 23,440 | 2026-10-20 | 3 |
-| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,360 | 2026-08-01 | 21 |
+| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,358 | 2026-08-01 | 22 |
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,144 | 2026-08-01 | 58 |
 | [koel/koel](../repos/koel/koel.md) | ⭐ 17,400 | 2026-09-28 | 8 |
 | [easychen/opc-methodology](../repos/easychen/opc-methodology.md) | ⭐ 17,221 | 2026-08-04 | 10 |
-| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,906 | 2026-08-02 | 38 |
+| [FreshRSS/FreshRSS](../repos/FreshRSS/FreshRSS.md) | ⭐ 16,934 | 2026-08-02 | 39 |
 | [briannesbitt/Carbon](../repos/briannesbitt/Carbon.md) | ⭐ 16,575 | 2026-12-26 | 2 |
 | [getgrav/grav](../repos/getgrav/grav.md) | ⭐ 15,672 | 2026-08-12 | 7 |
 | [grokability/snipe-it](../repos/grokability/snipe-it.md) | ⭐ 15,439 | 2026-08-01 | 62 |
 | [PHPOffice/PhpSpreadsheet](../repos/PHPOffice/PhpSpreadsheet.md) | ⭐ 14,016 | 2026-08-19 | 13 |
-| [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,589 | 2026-08-04 | 12 |
+| [PHP-CS-Fixer/PHP-CS-Fixer](../repos/PHP-CS-Fixer/PHP-CS-Fixer.md) | ⭐ 13,589 | 2026-08-04 | 13 |
 | [wallabag/wallabag](../repos/wallabag/wallabag.md) | ⭐ 13,122 | 2026-08-05 | 18 |
 | [SpartnerNL/Laravel-Excel](../repos/SpartnerNL/Laravel-Excel.md) | ⭐ 12,699 | 2026-08-09 | 1 |
 
@@ -118,13 +118,13 @@
 | [laravel/framework](../repos/laravel/framework.md) | 64 | ⭐ 35,435 | 2026-08-01 | 2026-12-29 |
 | [grokability/snipe-it](../repos/grokability/snipe-it.md) | 62 | ⭐ 15,439 | 2026-08-01 | 2026-12-29 |
 | [WordPress/wordpress-develop](../repos/WordPress/wordpress-develop.md) | 60 | ⭐ 3,541 | 2026-08-01 | 2026-12-30 |
+| [glpi-project/glpi](../repos/glpi-project/glpi.md) | 59 | ⭐ 6,797 | 2026-08-01 | 2027-01-01 |
 | [nextcloud/server](../repos/nextcloud/server.md) | 59 | ⭐ 38,115 | 2026-08-02 | 2026-12-30 |
-| [glpi-project/glpi](../repos/glpi-project/glpi.md) | 58 | ⭐ 6,795 | 2026-08-01 | 2026-12-31 |
 | [matomo-org/matomo](../repos/matomo-org/matomo.md) | 58 | ⭐ 22,144 | 2026-08-01 | 2026-12-31 |
 | [woocommerce/woocommerce](../repos/woocommerce/woocommerce.md) | 56 | ⭐ 10,656 | 2026-08-06 | 2026-12-31 |
 | [symfony/symfony](../repos/symfony/symfony.md) | 54 | ⭐ 31,519 | 2026-08-02 | 2026-12-27 |
-| [cedar2025/Xboard](../repos/cedar2025/Xboard.md) | 45 | ⭐ 5,009 | 2026-08-02 | 2026-12-24 |
-| [filamentphp/filament](../repos/filamentphp/filament.md) | 45 | ⭐ 32,817 | 2026-08-02 | 2026-12-31 |
+| [filamentphp/filament](../repos/filamentphp/filament.md) | 46 | ⭐ 32,820 | 2026-08-02 | 2027-01-01 |
+| [krayin/laravel-crm](../repos/krayin/laravel-crm.md) | 46 | ⭐ 24,478 | 2026-08-07 | 2027-01-01 |
 
 ---
 
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.502Z*
+*Last updated: 2027-01-01T21:01:10.078Z*

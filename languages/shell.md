@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 176
+- **Total Repositories**: 177
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-08
 
@@ -16,25 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | ⭐ 96,859 | 2026-08-01 | 93 |
+| [jqssun/android-titanium-browser](../repos/jqssun/android-titanium-browser.md) | ⭐ 3,597 | 2026-08-02 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | ⭐ 10,516 | 2026-08-03 | 22 |
+| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 27,149 | 2026-08-04 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 27,142 | 2026-08-04 | 22 |
+| [assafdori/bypass-mdm](../repos/assafdori/bypass-mdm.md) | ⭐ 2,852 | 2026-08-08 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [assafdori/bypass-mdm](../repos/assafdori/bypass-mdm.md) | ⭐ 2,828 | 2026-08-08 | 12 |
+| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | ⭐ 9,889 | 2026-08-12 | 35 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | ⭐ 9,873 | 2026-08-12 | 34 |
+| [hq450/fancyss](../repos/hq450/fancyss.md) | ⭐ 13,934 | 2026-09-06 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [omacom/omarchy](../repos/omacom/omarchy.md) | ⭐ 49,272 | 2026-08-29 | 26 |
+| [EpicGames/unreal-engine-skills-for-claude-code-plugin](../repos/EpicGames/unreal-engine-skills-for-claude-code-plugin.md) | ⭐ 2,312 | 2026-10-11 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [open-saas-directory/awesome-native-macosx-apps](../repos/open-saas-directory/awesome-native-macosx-apps.md) | ⭐ 3,087 | 2026-10-23 | 5 |
+| [open-saas-directory/awesome-native-macosx-apps](../repos/open-saas-directory/awesome-native-macosx-apps.md) | ⭐ 3,118 | 2026-10-23 | 6 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [chefranov/mhi2-au37x-carplay](../repos/chefranov/mhi2-au37x-carplay.md) | ⭐ 225 | 2026-11-12 | 3 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [thingino/firmware](../repos/thingino/firmware.md) | ⭐ 2,492 | 2027-01-01 | 1 |
 
 
 ---
@@ -92,7 +98,7 @@
 | [VSCodium/vscodium](../repos/VSCodium/vscodium.md) | ⭐ 34,463 | 2026-08-20 | 17 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | ⭐ 33,123 | 2026-08-02 | 22 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | ⭐ 30,022 | 2026-09-02 | 24 |
-| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 27,142 | 2026-08-04 | 22 |
+| [a2aproject/A2A](../repos/a2aproject/A2A.md) | ⭐ 27,149 | 2026-08-04 | 23 |
 | [mbadolato/iTerm2-Color-Schemes](../repos/mbadolato/iTerm2-Color-Schemes.md) | ⭐ 27,102 | 2026-08-02 | 1 |
 | [lxgw/LxgwWenKai](../repos/lxgw/LxgwWenKai.md) | ⭐ 26,857 | 2026-11-07 | 1 |
 | [mack-a/v2ray-agent](../repos/mack-a/v2ray-agent.md) | ⭐ 22,734 | 2026-08-07 | 17 |
@@ -108,14 +114,14 @@
 |------------|---------------|-------|------------|-----------|
 | [nvm-sh/nvm](../repos/nvm-sh/nvm.md) | 93 | ⭐ 96,859 | 2026-08-01 | 2026-12-31 |
 | [StressOzz/Zapret-Manager](../repos/StressOzz/Zapret-Manager.md) | 36 | ⭐ 2,560 | 2026-08-01 | 2026-12-28 |
-| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 34 | ⭐ 9,873 | 2026-08-12 | 2026-12-31 |
+| [kunchenguid/firstmate](../repos/kunchenguid/firstmate.md) | 35 | ⭐ 9,889 | 2026-08-12 | 2027-01-01 |
 | [cloudflare/skills](../repos/cloudflare/skills.md) | 31 | ⭐ 3,737 | 2026-08-05 | 2026-12-18 |
 | [google/oss-fuzz](../repos/google/oss-fuzz.md) | 30 | ⭐ 13,065 | 2026-08-04 | 2026-12-28 |
 | [omacom/omarchy](../repos/omacom/omarchy.md) | 26 | ⭐ 49,272 | 2026-08-29 | 2026-12-31 |
 | [rawfilejson/awesome-osint-arsenal](../repos/rawfilejson/awesome-osint-arsenal.md) | 24 | ⭐ 4,945 | 2026-08-19 | 2026-12-30 |
 | [233boy/v2ray](../repos/233boy/v2ray.md) | 24 | ⭐ 30,022 | 2026-09-02 | 2026-12-26 |
+| [a2aproject/A2A](../repos/a2aproject/A2A.md) | 23 | ⭐ 27,149 | 2026-08-04 | 2027-01-01 |
 | [basecamp/omarchy](../repos/basecamp/omarchy.md) | 22 | ⭐ 33,123 | 2026-08-02 | 2026-08-28 |
-| [ophub/amlogic-s9xxx-armbian](../repos/ophub/amlogic-s9xxx-armbian.md) | 22 | ⭐ 10,516 | 2026-08-03 | 2026-12-31 |
 
 ---
 
@@ -224,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.520Z*
+*Last updated: 2027-01-01T21:01:10.107Z*

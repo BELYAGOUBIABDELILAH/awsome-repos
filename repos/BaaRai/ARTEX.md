@@ -1,6 +1,6 @@
 # BaaRai&#x2F;ARTEX
 
-> ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27&#x2F;ARTEX, AGPL-3.0.
+> Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;BaaRai&#x2F;ARTEX) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Go |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 60,898 |
-| **Forks** | 🍴 21,975 |
-| **Trending Days** | 12 |
+| **Stars** | ⭐ 61,749 |
+| **Forks** | 🍴 22,315 |
+| **Trending Days** | 13 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Dec 11, 2026 |
-| **Last Seen** | Dec 31, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -48,7 +48,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 12
+- **Trending Days**: 13
 - **Longest Streak**: 6 days
 
 ---
@@ -56,7 +56,7 @@
 ## Categories
 
 ### Topics
-[`ai`](../../topics/ai.md) [`ai-agents`](../../topics/ai-agents.md) [`artex`](../../topics/artex.md) [`autonomous-agents`](../../topics/autonomous-agents.md) [`bug-bounty`](../../topics/bug-bounty.md) [`docker`](../../topics/docker.md) [`golang`](../../topics/golang.md) [`linux`](../../topics/linux.md) [`llm`](../../topics/llm.md) [`mcp`](../../topics/mcp.md) [`nextjs`](../../topics/nextjs.md) [`penetration-testing`](../../topics/penetration-testing.md) [`pentest`](../../topics/pentest.md) [`postgresql`](../../topics/postgresql.md) [`rea`](../../topics/rea.md) [`red-team`](../../topics/red-team.md) [`security`](../../topics/security.md) [`security-automation`](../../topics/security-automation.md) [`sqlite`](../../topics/sqlite.md) [`typescript`](../../topics/typescript.md) 
+[`ai`](../../topics/ai.md) [`ai-agents`](../../topics/ai-agents.md) [`artex`](../../topics/artex.md) [`autonomous-agents`](../../topics/autonomous-agents.md) [`bug-bounty`](../../topics/bug-bounty.md) [`docker`](../../topics/docker.md) [`golang`](../../topics/golang.md) [`linux`](../../topics/linux.md) [`llm`](../../topics/llm.md) [`mcp`](../../topics/mcp.md) [`nextjs`](../../topics/nextjs.md) [`offensive-security`](../../topics/offensive-security.md) [`penetration-testing`](../../topics/penetration-testing.md) [`pentest`](../../topics/pentest.md) [`postgresql`](../../topics/postgresql.md) [`rea`](../../topics/rea.md) [`red-team`](../../topics/red-team.md) [`security`](../../topics/security.md) [`security-automation`](../../topics/security-automation.md) [`typescript`](../../topics/typescript.md) 
 
 ### Curated Categories
 `Artificial Intelligence` `Large Language Models` `Web Development` `DevOps &amp; CI&#x2F;CD` `Containers &amp; Orchestration` `Databases` `Cybersecurity` `Systems Programming` `Testing &amp; QA` `Automation` `Robotics` 
@@ -71,7 +71,7 @@
 |--------|--------|---------|
 | **Difficulty** | Intermediate | Well-documented but extensive API |
 | **Documentation** | Good | Well-maintained documentation |
-| **Community** | Very Active | 60,898+ stars, strong contributor base |
+| **Community** | Very Active | 61,749+ stars, strong contributor base |
 | **Maturity** | Experimental | New project, evolving rapidly |
 | **Maintenance** | Very Active | Updated within last week |
 | **Learning Curve** | Easy | Beginner-friendly with tutorials |
@@ -92,5 +92,5 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:16.335Z*  
-*Data from 12 trending reports*
+*Last updated: 2027-01-01T21:01:18.245Z*  
+*Data from 13 trending reports*

@@ -6,10 +6,10 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 3456
+- **Total Repositories**: 3469
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-08-02
-- **Average Stars**: 15282
+- **Average Stars**: 15281
 
 ---
 
@@ -17,34 +17,34 @@
 
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 89,172 | Python |  |
+| [huggingface/speech-to-speech](../repos/huggingface/speech-to-speech.md) | ⭐ 14,681 | Python |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [huggingface/speech-to-speech](../repos/huggingface/speech-to-speech.md) | ⭐ 14,357 | Python |  |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,666 | Rust |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 278,554 | Python |  |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,702 | Go |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [debezium/debezium](../repos/debezium/debezium.md) | ⭐ 13,466 | Java |  |
+| [iOfficeAI/OfficeCLI](../repos/iOfficeAI/OfficeCLI.md) | ⭐ 34,436 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [glpi-project/glpi](../repos/glpi-project/glpi.md) | ⭐ 6,795 | PHP |  |
+| [dotnet/roslyn](../repos/dotnet/roslyn.md) | ⭐ 20,827 | C# |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [matomo-org/matomo](../repos/matomo-org/matomo.md) | ⭐ 22,144 | PHP |  |
+| [glpi-project/glpi](../repos/glpi-project/glpi.md) | ⭐ 6,797 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,360 | PHP |  |
+| [PHPMailer/PHPMailer](../repos/PHPMailer/PHPMailer.md) | ⭐ 22,358 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [PrestaShop/PrestaShop](../repos/PrestaShop/PrestaShop.md) | ⭐ 9,315 | PHP |  |
+| [MISP/MISP](../repos/MISP/MISP.md) | ⭐ 6,839 | PHP |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,250 | Ruby |  |
+| [discourse/discourse](../repos/discourse/discourse.md) | ⭐ 48,255 | Ruby |  |
 | Repository | Stars | Language | Last Trending |
 |------------|-------|----------|---------------|
-| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,962 | Ruby |  |
+| [huginn/huginn](../repos/huginn/huginn.md) | ⭐ 50,972 | Ruby |  |
 
 
 ---
@@ -60,7 +60,7 @@
 | [practical-tutorials/project-based-learning](../repos/practical-tutorials/project-based-learning.md) | ⭐ 285,114 | Python | 2026-08-08 | 4 |
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 278,554 | Python | 2026-08-01 | 26 |
 | [react/react](../repos/react/react.md) | ⭐ 252,502 | JavaScript | 2026-08-04 | 9 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 227,257 | TypeScript | 2026-08-07 | 24 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 228,209 | TypeScript | 2026-08-07 | 25 |
 | [TheAlgorithms/Python](../repos/TheAlgorithms/Python.md) | ⭐ 226,056 | Python | 2026-11-12 | 1 |
 | [facebook/react](../repos/facebook/react.md) | ⭐ 219,500 | JavaScript | 2026-07-30 | 3 |
 
@@ -76,7 +76,7 @@
 | [mvanhorn/last30days-skill](../repos/mvanhorn/last30days-skill.md) | ⭐ 89,172 | Python | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [huggingface/speech-to-speech](../repos/huggingface/speech-to-speech.md) | ⭐ 14,357 | Python | 1 |
+| [huggingface/speech-to-speech](../repos/huggingface/speech-to-speech.md) | ⭐ 14,681 | Python | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
 | [NousResearch/hermes-agent](../repos/NousResearch/hermes-agent.md) | ⭐ 278,554 | Python | 3 |
@@ -94,10 +94,10 @@
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 118,295 | TypeScript | 2 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,286 | Rust | 2 |
+| [t8y2/dbx](../repos/t8y2/dbx.md) | ⭐ 35,666 | Rust | 1 |
 | Repository | Stars | Language | Days Trending |
 |------------|-------|----------|---------------|
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,246 | Go | 1 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,702 | Go | 1 |
 
 ---
 
@@ -132,11 +132,15 @@
 | [e2e-inc/e2e](../repos/e2e-inc/e2e.md) | ⭐ 15,363 | TypeScript | 2026-12-04 |
 | Repository | Stars | Language | First Seen |
 |------------|-------|----------|------------|
-| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 1,641 | TypeScript | 2026-12-04 |
+| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 1,715 | TypeScript | 2026-12-04 |
 
 ---
 
 ## 📅 Recent History
+
+### [2027-01-01](../archive/2027/01/2027-01-01.md)
+- 221 repositories trending
+- Top: firecrawl&#x2F;firecrawl
 
 ### [2026-12-31](../archive/2026/12/2026-12-31.md)
 - 210 repositories trending
@@ -162,10 +166,6 @@
 - 266 repositories trending
 - Top: stablyai&#x2F;orca
 
-### [2026-12-25](../archive/2026/12/2026-12-25.md)
-- 281 repositories trending
-- Top: NousResearch&#x2F;hermes-agent
-
 
 ---
 
@@ -175,25 +175,25 @@
 
 | Repository | Trending Count | First Seen | Latest |
 |------------|----------------|------------|--------|
-| [apache/spark](../repos/apache/spark.md) | 131 days | 2026-08-01 | 2026-12-31 |
-| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 131 days | 2026-08-01 | 2026-12-31 |
-| [metabase/metabase](../repos/metabase/metabase.md) | 128 days | 2026-08-01 | 2026-12-31 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 128 days | 2026-08-01 | 2026-12-31 |
-| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 127 days | 2026-08-01 | 2026-12-31 |
-| [logseq/logseq](../repos/logseq/logseq.md) | 125 days | 2026-08-01 | 2026-12-31 |
-| [vlang/v](../repos/vlang/v.md) | 124 days | 2026-08-01 | 2026-12-31 |
-| [penpot/penpot](../repos/penpot/penpot.md) | 118 days | 2026-08-01 | 2026-12-31 |
-| [emqx/emqx](../repos/emqx/emqx.md) | 116 days | 2026-08-01 | 2026-12-30 |
-| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 114 days | 2026-08-01 | 2026-12-31 |
+| [apache/spark](../repos/apache/spark.md) | 132 days | 2026-08-01 | 2027-01-01 |
+| [OpenZeppelin/openzeppelin-contracts](../repos/OpenZeppelin/openzeppelin-contracts.md) | 132 days | 2026-08-01 | 2027-01-01 |
+| [metabase/metabase](../repos/metabase/metabase.md) | 129 days | 2026-08-01 | 2027-01-01 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 129 days | 2026-08-01 | 2027-01-01 |
+| [foundry-rs/forge-std](../repos/foundry-rs/forge-std.md) | 128 days | 2026-08-01 | 2027-01-01 |
+| [logseq/logseq](../repos/logseq/logseq.md) | 126 days | 2026-08-01 | 2027-01-01 |
+| [vlang/v](../repos/vlang/v.md) | 125 days | 2026-08-01 | 2027-01-01 |
+| [penpot/penpot](../repos/penpot/penpot.md) | 119 days | 2026-08-01 | 2027-01-01 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 117 days | 2026-08-01 | 2027-01-01 |
+| [koalaman/shellcheck](../repos/koalaman/shellcheck.md) | 115 days | 2026-08-01 | 2027-01-01 |
 
 ---
 
 ## 📊 Statistics
 
 ### Language Breakdown
-- **Go**: 328 repositories (9%)
-- **Python**: 287 repositories (8%)
-- **TypeScript**: 286 repositories (8%)
+- **Go**: 329 repositories (9%)
+- **Python**: 288 repositories (8%)
+- **TypeScript**: 287 repositories (8%)
 - **C++**: 228 repositories (7%)
 - **Rust**: 221 repositories (6%)
 
@@ -314,4 +314,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.307Z*
+*Last updated: 2027-01-01T21:01:09.766Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Ruby |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 19,845 |
-| **Forks** | 🍴 1,801 |
-| **Trending Days** | 60 |
+| **Stars** | ⭐ 19,863 |
+| **Forks** | 🍴 1,807 |
+| **Trending Days** | 61 |
 | **Peak Rank** | #5 |
 
 | **First Seen** | Aug 2, 2026 |
-| **Last Seen** | Dec 31, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -52,7 +52,7 @@
 ### Highlights
 
 - **Peak Rank**: #5
-- **Trending Days**: 60
+- **Trending Days**: 61
 - **Longest Streak**: 9 days
 
 ---
@@ -96,5 +96,5 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:10.733Z*  
-*Data from 60 trending reports*
+*Last updated: 2027-01-01T21:01:13.375Z*  
+*Data from 61 trending reports*

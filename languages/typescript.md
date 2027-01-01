@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 403
+- **Total Repositories**: 404
 - **First Seen**: 2026-07-30
 - **Last Updated**: 2026-12-31
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 33,880 | 2026-08-01 | 46 |
+| [cursor/plugins](../repos/cursor/plugins.md) | ⭐ 34,360 | 2026-08-01 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 227,257 | 2026-08-07 | 24 |
+| [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 148,489 | 2026-08-02 | 10 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 85,844 | 2026-08-10 | 27 |
+| [CherryHQ/cherry-studio](../repos/CherryHQ/cherry-studio.md) | ⭐ 55,056 | 2026-08-06 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nocobase/nocobase](../repos/nocobase/nocobase.md) | ⭐ 25,500 | 2026-08-22 | 2 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 228,209 | 2026-08-07 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [mastra-ai/mastra](../repos/mastra-ai/mastra.md) | ⭐ 30,448 | 2026-08-25 | 18 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 118,140 | 2026-08-08 | 33 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [KeygraphHQ/shannon](../repos/KeygraphHQ/shannon.md) | ⭐ 55,939 | 2026-09-02 | 7 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | ⭐ 85,941 | 2026-08-10 | 28 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [morluto/rea](../repos/morluto/rea.md) | ⭐ 518,273 | 2026-10-06 | 16 |
+| [koala73/worldmonitor](../repos/koala73/worldmonitor.md) | ⭐ 96,742 | 2026-08-28 | 18 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 3,241 | 2026-10-12 | 15 |
+| [KeygraphHQ/shannon](../repos/KeygraphHQ/shannon.md) | ⭐ 56,387 | 2026-09-02 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [motiondivision/motion](../repos/motiondivision/motion.md) | ⭐ 37,998 | 2026-11-15 | 5 |
+| [Bennettxai/FounderOS](../repos/Bennettxai/FounderOS.md) | ⭐ 3,477 | 2026-10-12 | 16 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [EthanYoQ/Pagekin](../repos/EthanYoQ/Pagekin.md) | ⭐ 4,131 | 2026-12-12 | 3 |
+| [genspark-ai/genoffice](../repos/genspark-ai/genoffice.md) | ⭐ 16,442 | 2026-10-22 | 7 |
 
 
 ---
@@ -61,7 +61,7 @@
 | [e2e-inc/e2e](../repos/e2e-inc/e2e.md) | ⭐ 15,363 | 2026-12-04 | e2e (e2e.com) is an open source testing framework for web, mobile and desktop. Use precise locato... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 1,641 | 2026-12-04 | 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor ... |
+| [flyhero/antumi](../repos/flyhero/antumi.md) | ⭐ 1,715 | 2026-12-04 | 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor ... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Hao0321/Editkin](../repos/Hao0321/Editkin.md) | ⭐ 1,224 | 2026-12-04 | Community source for Editkin, a local-first video editor with an editable timeline and structured... |
@@ -89,13 +89,13 @@
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
 | [morluto/rea](../repos/morluto/rea.md) | ⭐ 518,273 | 2026-10-06 | 16 |
-| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 227,257 | 2026-08-07 | 24 |
+| [firecrawl/firecrawl](../repos/firecrawl/firecrawl.md) | ⭐ 228,209 | 2026-08-07 | 25 |
 | [n8n-io/n8n](../repos/n8n-io/n8n.md) | ⭐ 215,373 | 2026-08-11 | 10 |
 | [stablyai/orca](../repos/stablyai/orca.md) | ⭐ 215,134 | 2026-08-11 | 36 |
 | [vuejs/vue](../repos/vuejs/vue.md) | ⭐ 212,590 | 2026-08-04 | 2 |
 | [microsoft/vscode](../repos/microsoft/vscode.md) | ⭐ 195,138 | 2026-07-30 | 9 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | ⭐ 160,316 | 2026-08-07 | 27 |
-| [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 147,878 | 2026-08-02 | 9 |
+| [iptv-org/iptv](../repos/iptv-org/iptv.md) | ⭐ 148,489 | 2026-08-02 | 10 |
 | [garrytan/gstack](../repos/garrytan/gstack.md) | ⭐ 144,843 | 2026-08-02 | 21 |
 | [shadcn-ui/ui](../repos/shadcn-ui/ui.md) | ⭐ 130,966 | 2026-07-31 | 4 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | ⭐ 129,666 | 2026-08-07 | 29 |
@@ -103,7 +103,7 @@
 | [paperclipai/paperclip](../repos/paperclipai/paperclip.md) | ⭐ 124,775 | 2026-08-02 | 14 |
 | [immich-app/immich](../repos/immich-app/immich.md) | ⭐ 123,592 | 2026-08-17 | 10 |
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | ⭐ 118,295 | 2026-08-01 | 27 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 116,985 | 2026-08-08 | 32 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | ⭐ 118,140 | 2026-08-08 | 33 |
 | [google-gemini/gemini-cli](../repos/google-gemini/gemini-cli.md) | ⭐ 108,379 | 2026-08-23 | 2 |
 | [microsoft/playwright](../repos/microsoft/playwright.md) | ⭐ 103,621 | 2026-10-15 | 4 |
 | [angular/angular](../repos/angular/angular.md) | ⭐ 101,613 | 2026-08-04 | 10 |
@@ -115,15 +115,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [cursor/plugins](../repos/cursor/plugins.md) | 46 | ⭐ 33,880 | 2026-08-01 | 2026-12-31 |
+| [cursor/plugins](../repos/cursor/plugins.md) | 47 | ⭐ 34,360 | 2026-08-01 | 2027-01-01 |
 | [colbymchenry/codegraph](../repos/colbymchenry/codegraph.md) | 42 | ⭐ 80,853 | 2026-08-01 | 2026-12-22 |
 | [stablyai/orca](../repos/stablyai/orca.md) | 36 | ⭐ 215,134 | 2026-08-11 | 2026-12-26 |
-| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 32 | ⭐ 116,985 | 2026-08-08 | 2026-12-30 |
+| [heygen-com/hyperframes](../repos/heygen-com/hyperframes.md) | 33 | ⭐ 118,140 | 2026-08-08 | 2027-01-01 |
 | [earendil-works/pi](../repos/earendil-works/pi.md) | 29 | ⭐ 129,666 | 2026-08-07 | 2026-12-25 |
 | [tashfeenahmed/freellmapi](../repos/tashfeenahmed/freellmapi.md) | 28 | ⭐ 70,436 | 2026-08-07 | 2026-12-29 |
+| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 28 | ⭐ 85,941 | 2026-08-10 | 2027-01-01 |
 | [pingdotgg/t3code](../repos/pingdotgg/t3code.md) | 27 | ⭐ 118,295 | 2026-08-01 | 2026-12-30 |
 | [anthropics/claude-code](../repos/anthropics/claude-code.md) | 27 | ⭐ 160,316 | 2026-08-07 | 2026-12-24 |
-| [ruvnet/ruflo](../repos/ruvnet/ruflo.md) | 27 | ⭐ 85,844 | 2026-08-10 | 2026-12-31 |
 | [google-labs-code/stitch-skills](../repos/google-labs-code/stitch-skills.md) | 27 | ⭐ 16,695 | 2026-08-22 | 2026-12-05 |
 
 ---
@@ -181,7 +181,7 @@
 - [iOfficeAI/AionUi](../repos/iOfficeAI/AionUi.md) - Open-source 24&#x2F;7 Cowork app for OpenClaw, Hermes, Claude Code, Codex, OpenCode and 20+ more CLI A...
 - [expo/expo](../repos/expo/expo.md) - An open-source framework for making universal native apps with React. Expo runs on Android, iOS, ...
 - [makeplane/plane](../repos/makeplane/plane.md) - 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project manag...
-- [CherryHQ/cherry-studio](../repos/CherryHQ/cherry-studio.md) - Your AI workspace for models, agents, and productivity.
+- [CherryHQ/cherry-studio](../repos/CherryHQ/cherry-studio.md) - Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skill...
 - [QwenLM/qwen-code](../repos/QwenLM/qwen-code.md) - An open-source AI coding agent that lives in your terminal.
 - [playcanvas/supersplat](../repos/playcanvas/supersplat.md) - 3D Gaussian Splat Editor
 - [KnockOutEZ/wigolo](../repos/KnockOutEZ/wigolo.md) - The go-to web for your AI coding agent — local-first search, fetch, crawl &amp; research over MCP. No...
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.527Z*
+*Last updated: 2027-01-01T21:01:10.118Z*

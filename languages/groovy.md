@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 16
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-31
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,7 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 19,003 | 2026-08-01 | 121 |
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 19,006 | 2026-08-01 | 122 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,506 | 2026-09-13 | 51 |
 
 
 ---
@@ -34,9 +37,9 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 19,003 | 2026-08-01 | 121 |
+| [gradle/gradle](../repos/gradle/gradle.md) | ⭐ 19,006 | 2026-08-01 | 122 |
 | [rundeck/rundeck](../repos/rundeck/rundeck.md) | ⭐ 6,403 | 2026-08-02 | 83 |
-| [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,507 | 2026-09-13 | 50 |
+| [apache/groovy](../repos/apache/groovy.md) | ⭐ 5,506 | 2026-09-13 | 51 |
 | [ben-manes/gradle-versions-plugin](../repos/ben-manes/gradle-versions-plugin.md) | ⭐ 4,078 | 2026-08-10 | 1 |
 | [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | ⭐ 3,558 | 2026-08-02 | 67 |
 | [apache/grails-core](../repos/apache/grails-core.md) | ⭐ 2,939 | 2026-08-03 | 70 |
@@ -57,11 +60,11 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [gradle/gradle](../repos/gradle/gradle.md) | 121 | ⭐ 19,003 | 2026-08-01 | 2026-12-31 |
+| [gradle/gradle](../repos/gradle/gradle.md) | 122 | ⭐ 19,006 | 2026-08-01 | 2027-01-01 |
 | [rundeck/rundeck](../repos/rundeck/rundeck.md) | 83 | ⭐ 6,403 | 2026-08-02 | 2026-12-27 |
 | [apache/grails-core](../repos/apache/grails-core.md) | 70 | ⭐ 2,939 | 2026-08-03 | 2026-12-29 |
 | [nextflow-io/nextflow](../repos/nextflow-io/nextflow.md) | 67 | ⭐ 3,558 | 2026-08-02 | 2026-12-25 |
-| [apache/groovy](../repos/apache/groovy.md) | 50 | ⭐ 5,507 | 2026-09-13 | 2026-12-28 |
+| [apache/groovy](../repos/apache/groovy.md) | 51 | ⭐ 5,506 | 2026-09-13 | 2027-01-01 |
 | [apache/bigtop](../repos/apache/bigtop.md) | 34 | ⭐ 685 | 2026-10-03 | 2026-12-26 |
 | [gravitee-io/issues](../repos/gravitee-io/issues.md) | 32 | ⭐ 69 | 2026-08-01 | 2026-12-28 |
 | [openboxes/openboxes](../repos/openboxes/openboxes.md) | 13 | ⭐ 948 | 2026-08-01 | 2026-12-21 |
@@ -91,4 +94,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.474Z*
+*Last updated: 2027-01-01T21:01:10.022Z*

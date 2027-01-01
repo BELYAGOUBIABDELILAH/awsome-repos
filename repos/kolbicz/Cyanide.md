@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Objective-C |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 280 |
-| **Forks** | 🍴 45 |
-| **Trending Days** | 4 |
+| **Stars** | ⭐ 286 |
+| **Forks** | 🍴 46 |
+| **Trending Days** | 5 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Dec 28, 2026 |
-| **Last Seen** | Dec 31, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 4
-- **Longest Streak**: 4 days
+- **Trending Days**: 5
+- **Longest Streak**: 5 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 80&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-31T21:01:16.943Z*  
-*Data from 4 trending reports*
+*Last updated: 2027-01-01T21:01:18.734Z*  
+*Data from 5 trending reports*

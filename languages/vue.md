@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [frappe/helpdesk](../repos/frappe/helpdesk.md) | ⭐ 3,572 | 2026-08-01 | 64 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,850 | 2026-08-01 | 67 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [wux1an/wxapkg](../repos/wux1an/wxapkg.md) | ⭐ 4,539 | 2026-08-01 | 45 |
+| [aniyomiorg/aniyomi-website](../repos/aniyomiorg/aniyomi-website.md) | ⭐ 243 | 2026-08-01 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,843 | 2026-08-01 | 66 |
+| [inovector/mixpost](../repos/inovector/mixpost.md) | ⭐ 4,108 | 2026-08-01 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 504 | 2026-08-02 | 74 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | ⭐ 509 | 2026-08-02 | 75 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,325 | 2026-08-02 | 59 |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | ⭐ 2,327 | 2026-08-02 | 60 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | ⭐ 12,867 | 2026-08-04 | 59 |
+| [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | ⭐ 12,872 | 2026-08-04 | 60 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [HuLaSpark/HuLa](../repos/HuLaSpark/HuLa.md) | ⭐ 7,924 | 2026-08-08 | 39 |
+| [primefaces/primevue](../repos/primefaces/primevue.md) | ⭐ 14,443 | 2026-08-05 | 22 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hefengxian/my-ielts](../repos/hefengxian/my-ielts.md) | ⭐ 4,724 | 2026-08-19 | 42 |
+| [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,827 | 2026-08-12 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Tencent/tdesign-miniprogram](../repos/Tencent/tdesign-miniprogram.md) | ⭐ 1,825 | 2026-10-02 | 8 |
+| [ruxailab/RUXAILAB](../repos/ruxailab/RUXAILAB.md) | ⭐ 211 | 2026-09-07 | 24 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [varletjs/varlet](../repos/varletjs/varlet.md) | ⭐ 5,341 | 2026-12-31 | 1 |
+| [MoeKoeMusic/MoeKoeMusic](../repos/MoeKoeMusic/MoeKoeMusic.md) | ⭐ 7,522 | 2026-09-19 | 42 |
 
 
 ---
@@ -86,17 +86,17 @@
 | [ElemeFE/element](../repos/ElemeFE/element.md) | ⭐ 53,933 | 2026-08-01 | 25 |
 | [vbenjs/vue-vben-admin](../repos/vbenjs/vue-vben-admin.md) | ⭐ 33,587 | 2026-08-01 | 35 |
 | [requarks/wiki](../repos/requarks/wiki.md) | ⭐ 29,058 | 2026-08-01 | 36 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,689 | 2026-10-06 | 56 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | ⭐ 25,722 | 2026-10-06 | 57 |
 | [iview/iview](../repos/iview/iview.md) | ⭐ 23,729 | 2026-08-22 | 10 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,843 | 2026-08-01 | 66 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | ⭐ 22,850 | 2026-08-01 | 67 |
 | [vueComponent/ant-design-vue](../repos/vueComponent/ant-design-vue.md) | ⭐ 21,759 | 2026-08-02 | 31 |
 | [zxwk1998/vue-admin-better](../repos/zxwk1998/vue-admin-better.md) | ⭐ 18,922 | 2026-08-07 | 3 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | ⭐ 17,561 | 2026-08-02 | 48 |
 | [Hunlongyu/ZY-Player](../repos/Hunlongyu/ZY-Player.md) | ⭐ 14,518 | 2026-10-12 | 6 |
-| [primefaces/primevue](../repos/primefaces/primevue.md) | ⭐ 14,447 | 2026-08-05 | 21 |
+| [primefaces/primevue](../repos/primefaces/primevue.md) | ⭐ 14,443 | 2026-08-05 | 22 |
 | [tiny-craft/tiny-rdm](../repos/tiny-craft/tiny-rdm.md) | ⭐ 13,197 | 2026-08-20 | 9 |
-| [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | ⭐ 12,867 | 2026-08-04 | 59 |
-| [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,823 | 2026-08-12 | 25 |
+| [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | ⭐ 12,872 | 2026-08-04 | 60 |
+| [chaitin/xray](../repos/chaitin/xray.md) | ⭐ 11,827 | 2026-08-12 | 26 |
 | [zyronon/douyin](../repos/zyronon/douyin.md) | ⭐ 11,550 | 2026-08-17 | 5 |
 | [dicebear/dicebear](../repos/dicebear/dicebear.md) | ⭐ 10,038 | 2026-10-16 | 5 |
 | [pipipi-pikachu/PPTist](../repos/pipipi-pikachu/PPTist.md) | ⭐ 9,548 | 2026-08-23 | 37 |
@@ -109,12 +109,12 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 74 | ⭐ 504 | 2026-08-02 | 2026-12-31 |
-| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 66 | ⭐ 22,843 | 2026-08-01 | 2026-12-31 |
+| [RikkaApps/websites](../repos/RikkaApps/websites.md) | 75 | ⭐ 509 | 2026-08-02 | 2027-01-01 |
+| [FreeTubeApp/FreeTube](../repos/FreeTubeApp/FreeTube.md) | 67 | ⭐ 22,850 | 2026-08-01 | 2027-01-01 |
 | [frappe/helpdesk](../repos/frappe/helpdesk.md) | 64 | ⭐ 3,572 | 2026-08-01 | 2026-12-31 |
-| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 59 | ⭐ 2,325 | 2026-08-02 | 2026-12-31 |
-| [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | 59 | ⭐ 12,867 | 2026-08-04 | 2026-12-31 |
-| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 56 | ⭐ 25,689 | 2026-10-06 | 2026-12-30 |
+| [yuhonas/free-exercise-db](../repos/yuhonas/free-exercise-db.md) | 60 | ⭐ 2,327 | 2026-08-02 | 2027-01-01 |
+| [zyronon/TypeWords](../repos/zyronon/TypeWords.md) | 60 | ⭐ 12,872 | 2026-08-04 | 2027-01-01 |
+| [docmirror/dev-sidecar](../repos/docmirror/dev-sidecar.md) | 57 | ⭐ 25,722 | 2026-10-06 | 2027-01-01 |
 | [algerkong/AlgerMusicPlayer](../repos/algerkong/AlgerMusicPlayer.md) | 48 | ⭐ 17,561 | 2026-08-02 | 2026-11-12 |
 | [wux1an/wxapkg](../repos/wux1an/wxapkg.md) | 45 | ⭐ 4,539 | 2026-08-01 | 2026-12-31 |
 | [Daymychen/art-design-pro](../repos/Daymychen/art-design-pro.md) | 45 | ⭐ 6,089 | 2026-08-07 | 2026-12-24 |
@@ -227,4 +227,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.537Z*
+*Last updated: 2027-01-01T21:01:10.135Z*

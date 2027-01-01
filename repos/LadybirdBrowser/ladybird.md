@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Rust |
 | **License** | BSD-2-Clause |
-| **Stars** | ⭐ 73,318 |
-| **Forks** | 🍴 3,545 |
-| **Trending Days** | 15 |
+| **Stars** | ⭐ 73,564 |
+| **Forks** | 🍴 3,563 |
+| **Trending Days** | 16 |
 | **Peak Rank** | #7 |
 
 | **First Seen** | Aug 5, 2026 |
-| **Last Seen** | Dec 31, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -45,11 +45,12 @@
 
 **Aug 8, 2026** — Rank #9 (+79 ⭐)  
 **Aug 10, 2026** — Rank #7 (+106 ⭐)  
+**Jan 1, 2027** — Rank #10 (+168 ⭐)  
 
 ### Highlights
 
 - **Peak Rank**: #7
-- **Trending Days**: 15
+- **Trending Days**: 16
 - **Longest Streak**: 6 days
 
 ---
@@ -93,5 +94,5 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:13.409Z*  
-*Data from 15 trending reports*
+*Last updated: 2027-01-01T21:01:14.058Z*  
+*Data from 16 trending reports*

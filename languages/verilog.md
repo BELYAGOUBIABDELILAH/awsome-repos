@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 26
+- **Total Repositories**: 27
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-10
 
@@ -16,10 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,454 | 2026-08-01 | 128 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,459 | 2026-08-01 | 129 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,834 | 2026-12-04 | 23 |
+| [bojieli/OpenTallas](../repos/bojieli/OpenTallas.md) | ⭐ 20 | 2027-01-01 | 1 |
 
 
 ---
@@ -38,6 +38,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [Jondalar/TRX64U-MultiCore](../repos/Jondalar/TRX64U-MultiCore.md) | ⭐ 57 | 2026-12-24 | TRX64 Ultimate multi-core firmware: one host, swappable cores for the C64 Ultimate &#x2F; U64 Elite II |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [bojieli/OpenTallas](../repos/bojieli/OpenTallas.md) | ⭐ 20 | 2027-01-01 | Open research toward model-specific mask-ROM LLM inference silicon: analytical studies, an ABI 3.... |
 
 
 ---
@@ -48,7 +51,7 @@
 |------------|-------|------------|---------------|
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | ⭐ 4,399 | 2026-08-01 | 81 |
 | [steveicarus/iverilog](../repos/steveicarus/iverilog.md) | ⭐ 3,834 | 2026-12-04 | 23 |
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,454 | 2026-08-01 | 128 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | ⭐ 3,459 | 2026-08-01 | 129 |
 | [alexforencich/verilog-ethernet](../repos/alexforencich/verilog-ethernet.md) | ⭐ 3,133 | 2026-08-02 | 10 |
 | [corundum/corundum](../repos/corundum/corundum.md) | ⭐ 2,508 | 2026-08-07 | 8 |
 | [nvdla/hw](../repos/nvdla/hw.md) | ⭐ 2,383 | 2026-09-25 | 3 |
@@ -73,7 +76,7 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 128 | ⭐ 3,454 | 2026-08-01 | 2026-12-31 |
+| [The-OpenROAD-Project/OpenROAD](../repos/The-OpenROAD-Project/OpenROAD.md) | 129 | ⭐ 3,459 | 2026-08-01 | 2027-01-01 |
 | [The-OpenROAD-Project/OpenROAD-flow-scripts](../repos/The-OpenROAD-Project/OpenROAD-flow-scripts.md) | 89 | ⭐ 870 | 2026-08-01 | 2026-12-30 |
 | [EttusResearch/uhd](../repos/EttusResearch/uhd.md) | 85 | ⭐ 1,324 | 2026-08-01 | 2026-12-18 |
 | [YosysHQ/picorv32](../repos/YosysHQ/picorv32.md) | 81 | ⭐ 4,399 | 2026-08-01 | 2026-12-10 |
@@ -114,7 +117,8 @@
 - [lsils/benchmarks](../repos/lsils/benchmarks.md) - EPFL logic synthesis benchmarks
 - [FeSens/openTPU](../repos/FeSens/openTPU.md) - An open-source AI accelerator, developed by AI: RTL, ISA, simulator, compiler and profiler in one...
 - [Jondalar/TRX64U-MultiCore](../repos/Jondalar/TRX64U-MultiCore.md) - TRX64 Ultimate multi-core firmware: one host, swappable cores for the C64 Ultimate &#x2F; U64 Elite II
+- [bojieli/OpenTallas](../repos/bojieli/OpenTallas.md) - Open research toward model-specific mask-ROM LLM inference silicon: analytical studies, an ABI 3....
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.531Z*
+*Last updated: 2027-01-01T21:01:10.124Z*

@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Fortran |
 | **License** | MIT |
-| **Stars** | ⭐ 1,381 |
+| **Stars** | ⭐ 1,382 |
 | **Forks** | 🍴 261 |
-| **Trending Days** | 3 |
+| **Trending Days** | 4 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Sep 8, 2026 |
-| **Last Seen** | Dec 31, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -47,8 +47,8 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 3
-- **Longest Streak**: 2 days
+- **Trending Days**: 4
+- **Longest Streak**: 3 days
 
 ---
 
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 55&#x2F;100
+- **Trending Score**: 75&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-31T21:01:14.879Z*  
-*Data from 3 trending reports*
+*Last updated: 2027-01-01T21:01:16.353Z*  
+*Data from 4 trending reports*

@@ -16,28 +16,28 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,959 | 2026-08-01 | 58 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,684 | 2026-08-01 | 99 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Euro-Office/DesktopEditors](../repos/Euro-Office/DesktopEditors.md) | ⭐ 1,163 | 2026-08-01 | 26 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,962 | 2026-08-01 | 59 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,565 | 2026-09-06 | 4 |
+| [microsoftgraph/microsoft-graph-docs-contrib](../repos/microsoftgraph/microsoft-graph-docs-contrib.md) | ⭐ 156 | 2026-08-05 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [irzyxa/Volume2](../repos/irzyxa/Volume2.md) | ⭐ 1,492 | 2026-11-02 | 9 |
+| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,478 | 2026-08-06 | 31 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 679 | 2026-11-06 | 11 |
+| [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,565 | 2026-09-06 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,723 | 2026-12-13 | 7 |
+| [dhicoc/dsh-reverse-skill](../repos/dhicoc/dsh-reverse-skill.md) | ⭐ 684 | 2026-11-06 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ansible-collections/ansible.windows](../repos/ansible-collections/ansible.windows.md) | ⭐ 303 | 2026-12-30 | 2 |
+| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 24 | 2026-12-16 | 7 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [CrowdStrike/psfalcon](../repos/CrowdStrike/psfalcon.md) | ⭐ 497 | 2026-12-30 | 2 |
+| [CrowdStrike/psfalcon](../repos/CrowdStrike/psfalcon.md) | ⭐ 497 | 2026-12-30 | 3 |
 
 
 ---
@@ -61,7 +61,7 @@
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,723 | 2026-12-13 | Force Remove Copilot, Recall and More in Windows 11 |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 23 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
+| [KopterBuzz/NOMNOM](../repos/KopterBuzz/NOMNOM.md) | ⭐ 24 | 2026-12-16 | Package Registry for Nuclear Option Mod Manager Applications |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [microsoft/CSS-Exchange](../repos/microsoft/CSS-Exchange.md) | ⭐ 1,288 | 2026-12-20 | Exchange Server support tools and scripts |
@@ -87,19 +87,19 @@
 | [dotnet/core](../repos/dotnet/core.md) | ⭐ 22,074 | 2026-08-02 | 26 |
 | [Sycnex/Windows10Debloater](../repos/Sycnex/Windows10Debloater.md) | ⭐ 18,789 | 2026-08-09 | 4 |
 | [zoicware/RemoveWindowsAI](../repos/zoicware/RemoveWindowsAI.md) | ⭐ 13,723 | 2026-12-13 | 7 |
-| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,678 | 2026-08-01 | 98 |
+| [actions/runner-images](../repos/actions/runner-images.md) | ⭐ 13,684 | 2026-08-01 | 99 |
 | [PowerShellMafia/PowerSploit](../repos/PowerShellMafia/PowerSploit.md) | ⭐ 13,063 | 2026-08-04 | 6 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | ⭐ 11,331 | 2026-09-02 | 35 |
 | [SpecterOps/BloodHound-Legacy](../repos/SpecterOps/BloodHound-Legacy.md) | ⭐ 10,647 | 2026-08-06 | 2 |
 | [samratashok/nishang](../repos/samratashok/nishang.md) | ⭐ 10,136 | 2026-08-03 | 11 |
-| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,468 | 2026-08-06 | 30 |
+| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | ⭐ 9,478 | 2026-08-06 | 31 |
 | [javaht/claude-desktop-zh-cn](../repos/javaht/claude-desktop-zh-cn.md) | ⭐ 9,193 | 2026-10-23 | 15 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,959 | 2026-08-01 | 58 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | ⭐ 8,962 | 2026-08-01 | 59 |
 | [EmpireProject/Empire](../repos/EmpireProject/Empire.md) | ⭐ 7,853 | 2026-12-20 | 1 |
 | [mandiant/commando-vm](../repos/mandiant/commando-vm.md) | ⭐ 7,779 | 2026-08-12 | 1 |
 | [jenkinsci/docker](../repos/jenkinsci/docker.md) | ⭐ 7,726 | 2026-08-07 | 24 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | ⭐ 6,269 | 2026-08-01 | 30 |
-| [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,565 | 2026-09-06 | 4 |
+| [jamesstringer90/Easy-GPU-PV](../repos/jamesstringer90/Easy-GPU-PV.md) | ⭐ 5,565 | 2026-09-06 | 5 |
 | [omerbsezer/Fast-Kubernetes](../repos/omerbsezer/Fast-Kubernetes.md) | ⭐ 3,884 | 2026-12-12 | 1 |
 | [microsoft/WindowsDeveloperConfig](../repos/microsoft/WindowsDeveloperConfig.md) | ⭐ 3,576 | 2026-08-01 | 29 |
 
@@ -109,16 +109,16 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [actions/runner-images](../repos/actions/runner-images.md) | 98 | ⭐ 13,678 | 2026-08-01 | 2026-12-30 |
+| [actions/runner-images](../repos/actions/runner-images.md) | 99 | ⭐ 13,684 | 2026-08-01 | 2027-01-01 |
 | [microsoft/fabric-toolbox](../repos/microsoft/fabric-toolbox.md) | 71 | ⭐ 962 | 2026-08-01 | 2026-12-18 |
-| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 58 | ⭐ 8,959 | 2026-08-01 | 2026-12-31 |
+| [Orange-Cyberdefense/GOAD](../repos/Orange-Cyberdefense/GOAD.md) | 59 | ⭐ 8,962 | 2026-08-01 | 2027-01-01 |
 | [cisagov/ScubaGear](../repos/cisagov/ScubaGear.md) | 43 | ⭐ 2,869 | 2026-08-11 | 2026-12-20 |
 | [microsoft/hve-core](../repos/microsoft/hve-core.md) | 41 | ⭐ 1,714 | 2026-08-01 | 2026-12-27 |
 | [dartraiden/NVIDIA-patcher](../repos/dartraiden/NVIDIA-patcher.md) | 40 | ⭐ 1,789 | 2026-08-03 | 2026-12-28 |
 | [microsoft/sql-server-samples](../repos/microsoft/sql-server-samples.md) | 35 | ⭐ 11,331 | 2026-09-02 | 2026-12-09 |
+| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | 31 | ⭐ 9,478 | 2026-08-06 | 2027-01-01 |
 | [hak5/usbrubberducky-payloads](../repos/hak5/usbrubberducky-payloads.md) | 30 | ⭐ 6,269 | 2026-08-01 | 2026-12-26 |
 | [SkipToTheEndpoint/OpenIntuneBaseline](../repos/SkipToTheEndpoint/OpenIntuneBaseline.md) | 30 | ⭐ 1,601 | 2026-08-01 | 2026-12-16 |
-| [mandiant/flare-vm](../repos/mandiant/flare-vm.md) | 30 | ⭐ 9,468 | 2026-08-06 | 2026-12-28 |
 
 ---
 
@@ -210,4 +210,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.506Z*
+*Last updated: 2027-01-01T21:01:10.085Z*

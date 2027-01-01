@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Crystal |
 | **License** | Apache-2.0 |
-| **Stars** | ⭐ 199 |
-| **Forks** | 🍴 16 |
-| **Trending Days** | 6 |
+| **Stars** | ⭐ 204 |
+| **Forks** | 🍴 18 |
+| **Trending Days** | 7 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 13, 2026 |
-| **Last Seen** | Dec 30, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 6
+- **Trending Days**: 7
 - **Longest Streak**: 2 days
 
 ---
@@ -85,11 +85,11 @@
 
 #### Metrics
 - **Hidden Gem**: ✓ Yes
-- **Trending Score**: 95&#x2F;100
+- **Trending Score**: 100&#x2F;100
 - **Historical Rank**: No ranking data
 
 
 ---
 
-*Last updated: 2026-12-31T21:01:16.105Z*  
-*Data from 6 trending reports*
+*Last updated: 2027-01-01T21:01:17.895Z*  
+*Data from 7 trending reports*

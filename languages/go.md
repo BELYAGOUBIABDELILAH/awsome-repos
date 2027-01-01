@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 409
+- **Total Repositories**: 410
 - **First Seen**: 2026-07-31
 - **Last Updated**: 2026-12-24
 
@@ -16,34 +16,34 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 62,612 | 2026-08-01 | 52 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | ⭐ 40,702 | 2026-08-01 | 36 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [AlexxIT/go2rtc](../repos/AlexxIT/go2rtc.md) | ⭐ 15,082 | 2026-08-02 | 5 |
+| [superplanehq/superplane](../repos/superplanehq/superplane.md) | ⭐ 11,373 | 2026-08-02 | 19 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [meshery/meshery](../repos/meshery/meshery.md) | ⭐ 12,825 | 2026-08-03 | 9 |
+| [XTLS/Xray-core](../repos/XTLS/Xray-core.md) | ⭐ 43,840 | 2026-08-02 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google/osv-scanner](../repos/google/osv-scanner.md) | ⭐ 12,323 | 2026-08-06 | 8 |
+| [SagerNet/sing-box](../repos/SagerNet/sing-box.md) | ⭐ 41,554 | 2026-08-03 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [infiniflow/ragflow](../repos/infiniflow/ragflow.md) | ⭐ 97,462 | 2026-08-06 | 20 |
+| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,718 | 2026-08-04 | 8 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [henrygd/beszel](../repos/henrygd/beszel.md) | ⭐ 28,610 | 2026-08-10 | 9 |
+| [google/osv-scanner](../repos/google/osv-scanner.md) | ⭐ 12,567 | 2026-08-06 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [hatchet-dev/hatchet](../repos/hatchet-dev/hatchet.md) | ⭐ 8,711 | 2026-08-19 | 5 |
+| [TecharoHQ/anubis](../repos/TecharoHQ/anubis.md) | ⭐ 25,441 | 2026-08-10 | 6 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [gogs/gogs](../repos/gogs/gogs.md) | ⭐ 48,102 | 2026-09-03 | 2 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,630 | 2026-08-11 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [pingcap/tidb](../repos/pingcap/tidb.md) | ⭐ 40,908 | 2026-09-28 | 3 |
+| [shadow1ng/fscan](../repos/shadow1ng/fscan.md) | ⭐ 14,995 | 2026-08-19 | 4 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [google-gemini/gemini-api-cli](../repos/google-gemini/gemini-api-cli.md) | ⭐ 6,293 | 2026-11-07 | 4 |
+| [googleapis/mcp-toolbox](../repos/googleapis/mcp-toolbox.md) | ⭐ 17,410 | 2026-08-19 | 3 |
 
 
 ---
@@ -97,15 +97,15 @@
 | [gin-gonic/gin](../repos/gin-gonic/gin.md) | ⭐ 89,863 | 2026-08-05 | 7 |
 | [netdata/netdata](../repos/netdata/netdata.md) | ⭐ 81,063 | 2026-08-12 | 8 |
 | [caddyserver/caddy](../repos/caddyserver/caddy.md) | ⭐ 78,808 | 2026-08-03 | 9 |
-| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,572 | 2026-08-04 | 7 |
+| [grafana/grafana](../repos/grafana/grafana.md) | ⭐ 78,718 | 2026-08-04 | 8 |
 | [moby/moby](../repos/moby/moby.md) | ⭐ 72,390 | 2026-08-04 | 10 |
 | [nektos/act](../repos/nektos/act.md) | ⭐ 71,966 | 2026-08-07 | 2 |
-| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,480 | 2026-08-11 | 14 |
+| [prometheus/prometheus](../repos/prometheus/prometheus.md) | ⭐ 68,630 | 2026-08-11 | 15 |
 | [multica-ai/multica](../repos/multica-ai/multica.md) | ⭐ 62,612 | 2026-08-01 | 52 |
 | [alibaba/open-code-review](../repos/alibaba/open-code-review.md) | ⭐ 62,129 | 2026-08-20 | 32 |
+| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 61,749 | 2026-12-11 | 13 |
 | [minio/minio](../repos/minio/minio.md) | ⭐ 61,365 | 2026-08-12 | 2 |
 | [pocketbase/pocketbase](../repos/pocketbase/pocketbase.md) | ⭐ 60,980 | 2026-08-24 | 2 |
-| [BaaRai/ARTEX](../repos/BaaRai/ARTEX.md) | ⭐ 60,898 | 2026-12-11 | 12 |
 | [QuantumNous/new-api](../repos/QuantumNous/new-api.md) | ⭐ 54,153 | 2026-08-01 | 28 |
 | [etcd-io/etcd](../repos/etcd-io/etcd.md) | ⭐ 52,795 | 2026-08-22 | 9 |
 
@@ -118,7 +118,7 @@
 | [multica-ai/multica](../repos/multica-ai/multica.md) | 52 | ⭐ 62,612 | 2026-08-01 | 2026-12-31 |
 | [agent-substrate/substrate](../repos/agent-substrate/substrate.md) | 44 | ⭐ 9,306 | 2026-08-02 | 2026-12-24 |
 | [vxcontrol/pentagi](../repos/vxcontrol/pentagi.md) | 38 | ⭐ 37,214 | 2026-08-06 | 2026-12-29 |
-| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 35 | ⭐ 40,246 | 2026-08-01 | 2026-12-29 |
+| [Tencent/WeKnora](../repos/Tencent/WeKnora.md) | 36 | ⭐ 40,702 | 2026-08-01 | 2027-01-01 |
 | [gastownhall/beads](../repos/gastownhall/beads.md) | 35 | ⭐ 29,970 | 2026-08-04 | 2026-12-30 |
 | [ollama/ollama](../repos/ollama/ollama.md) | 34 | ⭐ 191,282 | 2026-08-01 | 2026-12-24 |
 | [aquasecurity/trivy](../repos/aquasecurity/trivy.md) | 33 | ⭐ 41,212 | 2026-08-01 | 2026-12-19 |
@@ -233,4 +233,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.472Z*
+*Last updated: 2027-01-01T21:01:10.019Z*

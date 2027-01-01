@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 60
+- **Total Repositories**: 61
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-09-09
 
@@ -16,22 +16,19 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,834 | 2026-08-01 | 114 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,522 | 2026-08-01 | 74 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,478 | 2026-08-02 | 114 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,483 | 2026-08-02 | 115 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,240 | 2026-08-02 | 85 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,245 | 2026-08-03 | 93 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,244 | 2026-08-03 | 92 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,152 | 2026-08-05 | 37 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,149 | 2026-08-05 | 36 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [rrrene/credo](../repos/rrrene/credo.md) | ⭐ 5,244 | 2026-12-11 | 2 |
+| [hypervm-sh/hyper](../repos/hypervm-sh/hyper.md) | ⭐ 317 | 2027-01-01 | 1 |
 
 
 ---
@@ -62,6 +59,9 @@
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [absinthe-graphql/absinthe](../repos/absinthe-graphql/absinthe.md) | ⭐ 4,403 | 2026-12-25 | The GraphQL toolkit for Elixir |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [hypervm-sh/hyper](../repos/hypervm-sh/hyper.md) | ⭐ 317 | 2027-01-01 | Distributed Firecracker VM Orchestrator written in Elixir |
 
 
 ---
@@ -73,15 +73,15 @@
 | [anoma/anoma](../repos/anoma/anoma.md) | ⭐ 33,620 | 2026-09-04 | 4 |
 | [openai/symphony](../repos/openai/symphony.md) | ⭐ 27,756 | 2026-08-01 | 57 |
 | [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | ⭐ 26,834 | 2026-08-01 | 114 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,244 | 2026-08-03 | 92 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | ⭐ 23,245 | 2026-08-03 | 93 |
 | [h4cc/awesome-elixir](../repos/h4cc/awesome-elixir.md) | ⭐ 13,166 | 2026-09-08 | 1 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,478 | 2026-08-02 | 114 |
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | ⭐ 9,483 | 2026-08-02 | 115 |
 | [firezone/firezone](../repos/firezone/firezone.md) | ⭐ 9,240 | 2026-08-02 | 85 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | ⭐ 6,844 | 2026-08-01 | 31 |
 | [elixir-ecto/ecto](../repos/elixir-ecto/ecto.md) | ⭐ 6,516 | 2026-08-06 | 14 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,149 | 2026-08-05 | 36 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | ⭐ 6,152 | 2026-08-05 | 37 |
 | [papercups-io/papercups](../repos/papercups-io/papercups.md) | ⭐ 6,113 | 2026-09-21 | 2 |
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,521 | 2026-08-01 | 73 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | ⭐ 5,522 | 2026-08-01 | 74 |
 | [rrrene/credo](../repos/rrrene/credo.md) | ⭐ 5,244 | 2026-12-11 | 2 |
 | [absinthe-graphql/absinthe](../repos/absinthe-graphql/absinthe.md) | ⭐ 4,403 | 2026-12-25 | 1 |
 | [ash-project/ash](../repos/ash-project/ash.md) | ⭐ 2,580 | 2026-09-01 | 26 |
@@ -97,13 +97,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
+| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 115 | ⭐ 9,483 | 2026-08-02 | 2027-01-01 |
 | [elixir-lang/elixir](../repos/elixir-lang/elixir.md) | 114 | ⭐ 26,834 | 2026-08-01 | 2026-12-31 |
-| [teslamate-org/teslamate](../repos/teslamate-org/teslamate.md) | 114 | ⭐ 9,478 | 2026-08-02 | 2026-12-31 |
-| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 92 | ⭐ 23,244 | 2026-08-03 | 2026-12-31 |
+| [phoenixframework/phoenix](../repos/phoenixframework/phoenix.md) | 93 | ⭐ 23,245 | 2026-08-03 | 2027-01-01 |
 | [firezone/firezone](../repos/firezone/firezone.md) | 85 | ⭐ 9,240 | 2026-08-02 | 2026-12-31 |
-| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 73 | ⭐ 5,521 | 2026-08-01 | 2026-12-27 |
+| [kieraneglin/pinchflat](../repos/kieraneglin/pinchflat.md) | 74 | ⭐ 5,522 | 2026-08-01 | 2027-01-01 |
 | [openai/symphony](../repos/openai/symphony.md) | 57 | ⭐ 27,756 | 2026-08-01 | 2026-10-20 |
-| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 36 | ⭐ 6,149 | 2026-08-05 | 2026-12-31 |
+| [livebook-dev/livebook](../repos/livebook-dev/livebook.md) | 37 | ⭐ 6,152 | 2026-08-05 | 2027-01-01 |
 | [phoenixframework/phoenix_live_view](../repos/phoenixframework/phoenix_live_view.md) | 31 | ⭐ 6,844 | 2026-08-01 | 2026-12-30 |
 | [open-telemetry/opentelemetry-erlang-contrib](../repos/open-telemetry/opentelemetry-erlang-contrib.md) | 26 | ⭐ 220 | 2026-08-01 | 2026-11-14 |
 | [ash-project/ash](../repos/ash-project/ash.md) | 26 | ⭐ 2,580 | 2026-09-01 | 2026-12-17 |
@@ -172,7 +172,8 @@
 - [swoosh/swoosh](../repos/swoosh/swoosh.md) - Compose, deliver and test your emails easily in Elixir
 - [phoenixframework/phoenix_live_dashboard](../repos/phoenixframework/phoenix_live_dashboard.md) - Realtime dashboard with metrics, request logging, plus storage, OS and VM insights
 - [absinthe-graphql/absinthe](../repos/absinthe-graphql/absinthe.md) - The GraphQL toolkit for Elixir
+- [hypervm-sh/hyper](../repos/hypervm-sh/hyper.md) - Distributed Firecracker VM Orchestrator written in Elixir
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.466Z*
+*Last updated: 2027-01-01T21:01:10.009Z*

@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 16
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-30
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,10 +16,10 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,349 | 2026-08-01 | 90 |
+| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,349 | 2026-08-01 | 91 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [apache/couchdb](../repos/apache/couchdb.md) | ⭐ 7,035 | 2026-08-03 | 54 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,038 | 2026-08-01 | 117 |
 
 
 ---
@@ -35,8 +35,8 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,036 | 2026-08-01 | 116 |
-| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,349 | 2026-08-01 | 90 |
+| [emqx/emqx](../repos/emqx/emqx.md) | ⭐ 17,038 | 2026-08-01 | 117 |
+| [erlang/otp](../repos/erlang/otp.md) | ⭐ 12,349 | 2026-08-01 | 91 |
 | [ninenines/cowboy](../repos/ninenines/cowboy.md) | ⭐ 7,526 | 2026-08-03 | 26 |
 | [apache/couchdb](../repos/apache/couchdb.md) | ⭐ 7,035 | 2026-08-03 | 54 |
 | [processone/ejabberd](../repos/processone/ejabberd.md) | ⭐ 6,768 | 2026-08-08 | 63 |
@@ -58,8 +58,8 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [emqx/emqx](../repos/emqx/emqx.md) | 116 | ⭐ 17,036 | 2026-08-01 | 2026-12-30 |
-| [erlang/otp](../repos/erlang/otp.md) | 90 | ⭐ 12,349 | 2026-08-01 | 2026-12-31 |
+| [emqx/emqx](../repos/emqx/emqx.md) | 117 | ⭐ 17,038 | 2026-08-01 | 2027-01-01 |
+| [erlang/otp](../repos/erlang/otp.md) | 91 | ⭐ 12,349 | 2026-08-01 | 2027-01-01 |
 | [processone/ejabberd](../repos/processone/ejabberd.md) | 63 | ⭐ 6,768 | 2026-08-08 | 2026-12-28 |
 | [apache/couchdb](../repos/apache/couchdb.md) | 54 | ⭐ 7,035 | 2026-08-03 | 2026-12-31 |
 | [blt/port_compiler](../repos/blt/port_compiler.md) | 28 | ⭐ 70 | 2026-08-01 | 2026-12-05 |
@@ -92,4 +92,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.468Z*
+*Last updated: 2027-01-01T21:01:10.011Z*

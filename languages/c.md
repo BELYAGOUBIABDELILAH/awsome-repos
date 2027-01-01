@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 279
+- **Total Repositories**: 282
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-31
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,31 +16,31 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 82,071 | 2026-08-02 | 25 |
+| [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,330 | 2026-08-03 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FreeRTOS/FreeRTOS-Kernel](../repos/FreeRTOS/FreeRTOS-Kernel.md) | ⭐ 4,768 | 2026-08-04 | 19 |
+| [microsoft/mimalloc](../repos/microsoft/mimalloc.md) | ⭐ 13,684 | 2026-08-04 | 14 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [redis/redis](../repos/redis/redis.md) | ⭐ 78,229 | 2026-08-04 | 16 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 159,927 | 2026-08-07 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [FRRouting/frr](../repos/FRRouting/frr.md) | ⭐ 4,445 | 2026-08-05 | 15 |
+| [KernelSU-Next/KernelSU-Next](../repos/KernelSU-Next/KernelSU-Next.md) | ⭐ 5,449 | 2026-08-09 | 15 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [madler/zlib](../repos/madler/zlib.md) | ⭐ 7,483 | 2026-08-07 | 33 |
+| [espressif/esp-idf](../repos/espressif/esp-idf.md) | ⭐ 19,905 | 2026-08-12 | 27 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 159,821 | 2026-08-07 | 25 |
+| [meta/zstd](../repos/meta/zstd.md) | ⭐ 28,613 | 2026-11-07 | 23 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [opa334/Dopamine](../repos/opa334/Dopamine.md) | ⭐ 7,841 | 2026-08-08 | 18 |
+| [06066060606060/t2can-universal-unlock](../repos/06066060606060/t2can-universal-unlock.md) | ⭐ 862 | 2027-01-01 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [valkey-io/valkey](../repos/valkey-io/valkey.md) | ⭐ 28,211 | 2026-08-08 | 10 |
+| [valentderah/totk-pc-recomp](../repos/valentderah/totk-pc-recomp.md) | ⭐ 9,628 | 2027-01-01 | 1 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [armory3d/armory](../repos/armory3d/armory.md) | ⭐ 5,668 | 2026-12-09 | 2 |
+| [morerokk/MHGURecomp](../repos/morerokk/MHGURecomp.md) | ⭐ 1,045 | 2027-01-01 | 1 |
 
 
 ---
@@ -85,7 +85,7 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 159,821 | 2026-08-07 | 25 |
+| [Genymobile/scrcpy](../repos/Genymobile/scrcpy.md) | ⭐ 159,927 | 2026-08-07 | 26 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | ⭐ 142,890 | 2026-08-01 | 27 |
 | [obsproject/obs-studio](../repos/obsproject/obs-studio.md) | ⭐ 82,071 | 2026-08-02 | 25 |
 | [ventoy/Ventoy](../repos/ventoy/Ventoy.md) | ⭐ 82,002 | 2026-08-24 | 8 |
@@ -97,7 +97,7 @@
 | [pbatard/rufus](../repos/pbatard/rufus.md) | ⭐ 38,613 | 2026-08-08 | 6 |
 | [mpv-player/mpv](../repos/mpv-player/mpv.md) | ⭐ 38,488 | 2026-08-02 | 13 |
 | [jqlang/jq](../repos/jqlang/jq.md) | ⭐ 36,561 | 2026-08-04 | 12 |
-| [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,320 | 2026-08-03 | 11 |
+| [nothings/stb](../repos/nothings/stb.md) | ⭐ 35,330 | 2026-08-03 | 12 |
 | [valinet/ExplorerPatcher](../repos/valinet/ExplorerPatcher.md) | ⭐ 34,527 | 2026-09-06 | 6 |
 | [nginx/nginx](../repos/nginx/nginx.md) | ⭐ 34,343 | 2026-08-02 | 23 |
 | [kingToolbox/WindTerm](../repos/kingToolbox/WindTerm.md) | ⭐ 32,509 | 2026-08-01 | 6 |
@@ -121,7 +121,7 @@
 | [pgvector/pgvector](../repos/pgvector/pgvector.md) | 30 | ⭐ 24,109 | 2026-08-12 | 2026-12-24 |
 | [microsoft/PowerToys](../repos/microsoft/PowerToys.md) | 27 | ⭐ 142,890 | 2026-08-01 | 2026-12-24 |
 | [libsdl-org/SDL](../repos/libsdl-org/SDL.md) | 27 | ⭐ 17,201 | 2026-08-01 | 2026-12-13 |
-| [espressif/esp-idf](../repos/espressif/esp-idf.md) | 26 | ⭐ 19,873 | 2026-08-12 | 2026-12-29 |
+| [espressif/esp-idf](../repos/espressif/esp-idf.md) | 27 | ⭐ 19,905 | 2026-08-12 | 2027-01-01 |
 
 ---
 
@@ -230,4 +230,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.442Z*
+*Last updated: 2027-01-01T21:01:09.967Z*

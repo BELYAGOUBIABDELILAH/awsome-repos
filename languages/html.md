@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 146
+- **Total Repositories**: 147
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-14
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,16 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [uiverse-io/galaxy](../repos/uiverse-io/galaxy.md) | ⭐ 15,840 | 2026-08-01 | 12 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 77,543 | 2026-08-01 | 47 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | ⭐ 10,502 | 2026-08-01 | 23 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 214,217 | 2026-08-03 | 44 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [fanhao375/microduck-replica](../repos/fanhao375/microduck-replica.md) | ⭐ 2,062 | 2026-11-11 | 4 |
+| [google/fonts](../repos/google/fonts.md) | ⭐ 21,015 | 2026-08-03 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PKUanonym/REKCARC-TSC-UHT](../repos/PKUanonym/REKCARC-TSC-UHT.md) | ⭐ 38,242 | 2026-12-31 | 1 |
+| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | ⭐ 6,385 | 2026-08-05 | 25 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [Azure/Azure-Sentinel](../repos/Azure/Azure-Sentinel.md) | ⭐ 6,344 | 2026-11-03 | 7 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [artemnovitckii/claude-animation-skills](../repos/artemnovitckii/claude-animation-skills.md) | ⭐ 4,999 | 2027-01-01 | 1 |
 
 
 ---
@@ -70,11 +76,11 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 213,373 | 2026-08-03 | 43 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | ⭐ 214,217 | 2026-08-03 | 44 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | ⭐ 146,156 | 2026-08-08 | 27 |
 | [eternity4719/HowToLiveBetter](../repos/eternity4719/HowToLiveBetter.md) | ⭐ 80,408 | 2026-11-13 | 12 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 77,543 | 2026-08-01 | 47 |
 | [PKUFlyingPig/cs-self-learning](../repos/PKUFlyingPig/cs-self-learning.md) | ⭐ 77,069 | 2026-08-19 | 11 |
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | ⭐ 74,392 | 2026-08-01 | 46 |
 | [docker/awesome-compose](../repos/docker/awesome-compose.md) | ⭐ 46,844 | 2026-08-01 | 12 |
 | [cathrynlavery/diagram-design](../repos/cathrynlavery/diagram-design.md) | ⭐ 43,224 | 2026-08-12 | 13 |
 | [QSCTech/zju-icicles](../repos/QSCTech/zju-icicles.md) | ⭐ 41,365 | 2026-09-03 | 5 |
@@ -97,13 +103,13 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 46 | ⭐ 74,392 | 2026-08-01 | 2026-12-20 |
-| [ossu/computer-science](../repos/ossu/computer-science.md) | 43 | ⭐ 213,373 | 2026-08-03 | 2026-12-14 |
+| [shanraisshan/claude-code-best-practice](../repos/shanraisshan/claude-code-best-practice.md) | 47 | ⭐ 77,543 | 2026-08-01 | 2027-01-01 |
+| [ossu/computer-science](../repos/ossu/computer-science.md) | 44 | ⭐ 214,217 | 2026-08-03 | 2027-01-01 |
 | [ripienaar/free-for-dev](../repos/ripienaar/free-for-dev.md) | 27 | ⭐ 146,156 | 2026-08-08 | 2026-12-20 |
 | [MengTo/Skills](../repos/MengTo/Skills.md) | 26 | ⭐ 13,862 | 2026-08-19 | 2026-12-24 |
+| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 25 | ⭐ 6,385 | 2026-08-05 | 2027-01-01 |
 | [xbtlin/ai-berkshire](../repos/xbtlin/ai-berkshire.md) | 25 | ⭐ 17,341 | 2026-09-14 | 2026-12-03 |
 | [lewislulu/html-ppt-skill](../repos/lewislulu/html-ppt-skill.md) | 24 | ⭐ 9,314 | 2026-08-01 | 2026-12-03 |
-| [web-platform-tests/wpt](../repos/web-platform-tests/wpt.md) | 24 | ⭐ 6,376 | 2026-08-05 | 2026-12-28 |
 | [home-assistant/home-assistant.io](../repos/home-assistant/home-assistant.io.md) | 23 | ⭐ 10,502 | 2026-08-01 | 2026-12-31 |
 | [Jakubantalik/transitions.dev](../repos/Jakubantalik/transitions.dev.md) | 22 | ⭐ 8,548 | 2026-08-11 | 2026-12-28 |
 | [aoaostar/legado](../repos/aoaostar/legado.md) | 22 | ⭐ 8,279 | 2026-09-07 | 2026-12-04 |
@@ -215,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.477Z*
+*Last updated: 2027-01-01T21:01:10.026Z*

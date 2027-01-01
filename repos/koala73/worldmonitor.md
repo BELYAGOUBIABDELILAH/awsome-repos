@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | TypeScript |
 | **License** | AGPL-3.0 |
-| **Stars** | ⭐ 96,563 |
-| **Forks** | 🍴 14,787 |
-| **Trending Days** | 17 |
+| **Stars** | ⭐ 96,742 |
+| **Forks** | 🍴 14,827 |
+| **Trending Days** | 18 |
 | **Peak Rank** | #4 |
 
 | **First Seen** | Aug 28, 2026 |
-| **Last Seen** | Dec 30, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -51,7 +51,7 @@
 ### Highlights
 
 - **Peak Rank**: #4
-- **Trending Days**: 17
+- **Trending Days**: 18
 - **Longest Streak**: 8 days
 
 ---
@@ -95,5 +95,5 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:14.562Z*  
-*Data from 17 trending reports*
+*Last updated: 2027-01-01T21:01:15.857Z*  
+*Data from 18 trending reports*

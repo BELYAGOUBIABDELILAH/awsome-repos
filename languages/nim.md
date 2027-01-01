@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 12
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-31
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,13 +16,16 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,385 | 2026-08-01 | 110 |
+| [nim-lang/packages](../repos/nim-lang/packages.md) | ⭐ 503 | 2026-08-01 | 25 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/nimony](../repos/nim-lang/nimony.md) | ⭐ 516 | 2026-10-28 | 6 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,384 | 2026-08-01 | 111 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | ⭐ 3,371 | 2026-12-26 | 3 |
+| [nim-lang/nimony](../repos/nim-lang/nimony.md) | ⭐ 518 | 2026-10-28 | 7 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | ⭐ 3,373 | 2026-12-26 | 4 |
 
 
 ---
@@ -31,7 +34,7 @@
 
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | ⭐ 3,371 | 2026-12-26 | ﻿﻿Pythonic bindings for FFmpeg&#39;s libraries. |
+| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | ⭐ 3,373 | 2026-12-26 | ﻿﻿Pythonic bindings for FFmpeg&#39;s libraries. |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [iftech/nim-libp2p](../repos/iftech/nim-libp2p.md) | ⭐ 330 | 2026-12-28 | libp2p implementation in Nim |
@@ -43,13 +46,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,385 | 2026-08-01 | 110 |
-| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | ⭐ 3,371 | 2026-12-26 | 3 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | ⭐ 18,384 | 2026-08-01 | 111 |
+| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | ⭐ 3,373 | 2026-12-26 | 4 |
 | [metacraft-labs/codetracer](../repos/metacraft-labs/codetracer.md) | ⭐ 1,301 | 2026-08-14 | 2 |
 | [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | ⭐ 669 | 2026-08-02 | 44 |
 | [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | ⭐ 636 | 2026-08-05 | 8 |
-| [nim-lang/nimony](../repos/nim-lang/nimony.md) | ⭐ 516 | 2026-10-28 | 6 |
-| [nim-lang/packages](../repos/nim-lang/packages.md) | ⭐ 503 | 2026-08-01 | 24 |
+| [nim-lang/nimony](../repos/nim-lang/nimony.md) | ⭐ 518 | 2026-10-28 | 7 |
+| [nim-lang/packages](../repos/nim-lang/packages.md) | ⭐ 503 | 2026-08-01 | 25 |
 | [crashappsec/chalk](../repos/crashappsec/chalk.md) | ⭐ 438 | 2026-08-05 | 1 |
 | [iftech/nim-libp2p](../repos/iftech/nim-libp2p.md) | ⭐ 330 | 2026-12-28 | 1 |
 | [vacp2p/nim-libp2p](../repos/vacp2p/nim-libp2p.md) | ⭐ 322 | 2026-08-06 | 5 |
@@ -62,15 +65,15 @@
 
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
-| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 110 | ⭐ 18,385 | 2026-08-01 | 2026-12-31 |
+| [nim-lang/Nim](../repos/nim-lang/Nim.md) | 111 | ⭐ 18,384 | 2026-08-01 | 2027-01-01 |
 | [status-im/nimbus-eth2](../repos/status-im/nimbus-eth2.md) | 44 | ⭐ 669 | 2026-08-02 | 2026-12-29 |
-| [nim-lang/packages](../repos/nim-lang/packages.md) | 24 | ⭐ 503 | 2026-08-01 | 2026-12-29 |
+| [nim-lang/packages](../repos/nim-lang/packages.md) | 25 | ⭐ 503 | 2026-08-01 | 2027-01-01 |
 | [logos-messaging/logos-delivery](../repos/logos-messaging/logos-delivery.md) | 21 | ⭐ 249 | 2026-08-05 | 2026-12-25 |
 | [status-im/nimbus-eth1](../repos/status-im/nimbus-eth1.md) | 8 | ⭐ 636 | 2026-08-05 | 2026-12-29 |
-| [nim-lang/nimony](../repos/nim-lang/nimony.md) | 6 | ⭐ 516 | 2026-10-28 | 2026-12-31 |
+| [nim-lang/nimony](../repos/nim-lang/nimony.md) | 7 | ⭐ 518 | 2026-10-28 | 2027-01-01 |
 | [vacp2p/nim-libp2p](../repos/vacp2p/nim-libp2p.md) | 5 | ⭐ 322 | 2026-08-06 | 2026-09-12 |
+| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | 4 | ⭐ 3,373 | 2026-12-26 | 2027-01-01 |
 | [status-im/nim-stew](../repos/status-im/nim-stew.md) | 3 | ⭐ 154 | 2026-08-06 | 2026-08-08 |
-| [PyAV-Org/PyAV](../repos/PyAV-Org/PyAV.md) | 3 | ⭐ 3,371 | 2026-12-26 | 2026-12-31 |
 | [metacraft-labs/codetracer](../repos/metacraft-labs/codetracer.md) | 2 | ⭐ 1,301 | 2026-08-14 | 2026-08-17 |
 
 ---
@@ -92,4 +95,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.497Z*
+*Last updated: 2027-01-01T21:01:10.067Z*

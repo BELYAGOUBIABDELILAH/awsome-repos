@@ -6,7 +6,7 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 44
+- **Total Repositories**: 45
 - **First Seen**: 2026-08-01
 - **Last Updated**: 2026-12-28
 
@@ -14,8 +14,16 @@
 
 ## 🔥 Trending Today
 
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [PecanProject/pecan](../repos/PecanProject/pecan.md) | ⭐ 260 | 2026-09-08 | 14 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,299 | 2026-12-21 | 9 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [GreenleafLab/ArchR](../repos/GreenleafLab/ArchR.md) | ⭐ 469 | 2027-01-01 | 1 |
 
-*No R repositories trending today*
 
 ---
 
@@ -32,13 +40,16 @@
 | [r-hub/cransays](../repos/r-hub/cransays.md) | ⭐ 84 | 2026-12-21 | Creates an Overview of CRAN Incoming Submissions :mailbox_with_mail: |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,300 | 2026-12-21 | Static Code Analysis for R |
+| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,299 | 2026-12-21 | Static Code Analysis for R |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [pharmaverse/admiral](../repos/pharmaverse/admiral.md) | ⭐ 331 | 2026-12-24 | ADaM in R Asset Library |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
 | [nmfs-ost/stockplotr](../repos/nmfs-ost/stockplotr.md) | ⭐ 24 | 2026-12-25 | R package that contains general tables and figures such as standard objects in an assessment repo... |
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [GreenleafLab/ArchR](../repos/GreenleafLab/ArchR.md) | ⭐ 469 | 2027-01-01 | ArchR : Analysis of Regulatory Chromatin in R (www.ArchRProject.com) |
 
 
 ---
@@ -62,7 +73,7 @@
 | [jokergoo/ComplexHeatmap](../repos/jokergoo/ComplexHeatmap.md) | ⭐ 1,554 | 2026-09-01 | 1 |
 | [r-spatial/sf](../repos/r-spatial/sf.md) | ⭐ 1,461 | 2026-08-04 | 37 |
 | [tidyverse/tidyr](../repos/tidyverse/tidyr.md) | ⭐ 1,446 | 2026-11-06 | 2 |
-| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,300 | 2026-12-21 | 8 |
+| [r-lib/lintr](../repos/r-lib/lintr.md) | ⭐ 1,299 | 2026-12-21 | 9 |
 | [rstudio/renv](../repos/rstudio/renv.md) | ⭐ 1,166 | 2026-08-06 | 2 |
 | [tidyverse/readr](../repos/tidyverse/readr.md) | ⭐ 1,041 | 2026-11-06 | 1 |
 | [allisonhorst/palmerpenguins](../repos/allisonhorst/palmerpenguins.md) | ⭐ 1,020 | 2026-10-06 | 3 |
@@ -133,7 +144,8 @@
 - [r-lib/lintr](../repos/r-lib/lintr.md) - Static Code Analysis for R
 - [pharmaverse/admiral](../repos/pharmaverse/admiral.md) - ADaM in R Asset Library
 - [nmfs-ost/stockplotr](../repos/nmfs-ost/stockplotr.md) - R package that contains general tables and figures such as standard objects in an assessment repo...
+- [GreenleafLab/ArchR](../repos/GreenleafLab/ArchR.md) - ArchR : Analysis of Regulatory Chromatin in R (www.ArchRProject.com)
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.511Z*
+*Last updated: 2027-01-01T21:01:10.093Z*

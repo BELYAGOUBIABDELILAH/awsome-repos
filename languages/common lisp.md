@@ -6,9 +6,9 @@
 
 ## 📊 Overview
 
-- **Total Repositories**: 7
+- **Total Repositories**: 8
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-31
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,15 +16,23 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,137 | 2026-08-04 | 13 |
+| [lem-project/lem](../repos/lem-project/lem.md) | ⭐ 3,112 | 2026-08-01 | 7 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,151 | 2026-08-04 | 14 |
+| Repository | Stars | First Seen | Trending Days |
+|------------|-------|------------|---------------|
+| [atgreen/evergreen](../repos/atgreen/evergreen.md) | ⭐ 94 | 2027-01-01 | 1 |
 
 
 ---
 
 ## 🆕 New Repositories (Last 30 Days)
 
+| Repository | Stars | First Seen | Description |
+|------------|-------|------------|-------------|
+| [atgreen/evergreen](../repos/atgreen/evergreen.md) | ⭐ 94 | 2027-01-01 | Evergreen Common Lisp |
 
-*No new Common Lisp repositories in the last 30 days*
 
 ---
 
@@ -32,12 +40,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,137 | 2026-08-04 | 13 |
+| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | ⭐ 11,151 | 2026-08-04 | 14 |
 | [open-goal/jak-project](../repos/open-goal/jak-project.md) | ⭐ 3,713 | 2026-08-03 | 71 |
-| [lem-project/lem](../repos/lem-project/lem.md) | ⭐ 3,098 | 2026-08-01 | 6 |
+| [lem-project/lem](../repos/lem-project/lem.md) | ⭐ 3,112 | 2026-08-01 | 7 |
 | [sbcl/sbcl](../repos/sbcl/sbcl.md) | ⭐ 2,143 | 2026-08-24 | 4 |
 | [coalton-lang/coalton](../repos/coalton-lang/coalton.md) | ⭐ 1,734 | 2026-08-04 | 1 |
 | [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md) | ⭐ 332 | 2026-10-26 | 10 |
+| [atgreen/evergreen](../repos/atgreen/evergreen.md) | ⭐ 94 | 2027-01-01 | 1 |
 | [jsk-enshu/robot-programming](../repos/jsk-enshu/robot-programming.md) | ⭐ 42 | 2026-10-28 | 2 |
 
 ---
@@ -47,12 +56,13 @@
 | Repository | Trending Days | Stars | First Seen | Last Seen |
 |------------|---------------|-------|------------|-----------|
 | [open-goal/jak-project](../repos/open-goal/jak-project.md) | 71 | ⭐ 3,713 | 2026-08-03 | 2026-12-27 |
-| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | 13 | ⭐ 11,137 | 2026-08-04 | 2026-12-31 |
+| [atlas-engineer/nyxt](../repos/atlas-engineer/nyxt.md) | 14 | ⭐ 11,151 | 2026-08-04 | 2027-01-01 |
 | [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md) | 10 | ⭐ 332 | 2026-10-26 | 2026-12-18 |
-| [lem-project/lem](../repos/lem-project/lem.md) | 6 | ⭐ 3,098 | 2026-08-01 | 2026-12-15 |
+| [lem-project/lem](../repos/lem-project/lem.md) | 7 | ⭐ 3,112 | 2026-08-01 | 2027-01-01 |
 | [sbcl/sbcl](../repos/sbcl/sbcl.md) | 4 | ⭐ 2,143 | 2026-08-24 | 2026-09-09 |
 | [jsk-enshu/robot-programming](../repos/jsk-enshu/robot-programming.md) | 2 | ⭐ 42 | 2026-10-28 | 2026-11-02 |
 | [coalton-lang/coalton](../repos/coalton-lang/coalton.md) | 1 | ⭐ 1,734 | 2026-08-04 | 2026-08-04 |
+| [atgreen/evergreen](../repos/atgreen/evergreen.md) | 1 | ⭐ 94 | 2027-01-01 | 2027-01-01 |
 
 ---
 
@@ -65,7 +75,8 @@
 - [sbcl/sbcl](../repos/sbcl/sbcl.md) - Mirror of Steel Bank Common Lisp (SBCL)&#39;s official repository
 - [nodecode-ai/nodecode](../repos/nodecode-ai/nodecode.md) - A living agent organism in Lisp.
 - [jsk-enshu/robot-programming](../repos/jsk-enshu/robot-programming.md) - This is exercise for robot-programming.
+- [atgreen/evergreen](../repos/atgreen/evergreen.md) - Evergreen Common Lisp
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.459Z*
+*Last updated: 2027-01-01T21:01:09.996Z*

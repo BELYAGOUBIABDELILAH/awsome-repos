@@ -16,25 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [sw33tLie/macshot](../repos/sw33tLie/macshot.md) | ⭐ 4,826 | 2026-08-01 | 33 |
+| [home-assistant/iOS](../repos/home-assistant/iOS.md) | ⭐ 2,465 | 2026-08-04 | 5 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [swiftlang/swift](../repos/swiftlang/swift.md) | ⭐ 70,763 | 2026-08-05 | 24 |
+| [whoeevee/EeveeSpotifyReborn](../repos/whoeevee/EeveeSpotifyReborn.md) | ⭐ 2,478 | 2026-08-07 | 12 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [p0deje/Maccy](../repos/p0deje/Maccy.md) | ⭐ 22,844 | 2026-08-12 | 12 |
+| [ZingerLittleBee/Heeler](../repos/ZingerLittleBee/Heeler.md) | ⭐ 1,114 | 2026-09-21 | 11 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [altstoreio/AltStore](../repos/altstoreio/AltStore.md) | ⭐ 15,461 | 2026-08-17 | 21 |
+| [ChrisMack32/Locus](../repos/ChrisMack32/Locus.md) | ⭐ 875 | 2026-09-27 | 9 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [tisfeng/Easydict](../repos/tisfeng/Easydict.md) | ⭐ 15,862 | 2026-08-24 | 18 |
+| [DataDog/dd-sdk-ios](../repos/DataDog/dd-sdk-ios.md) | ⭐ 291 | 2026-12-05 | 2 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ChrisMack32/Locus](../repos/ChrisMack32/Locus.md) | ⭐ 872 | 2026-09-27 | 8 |
-| Repository | Stars | First Seen | Trending Days |
-|------------|-------|------------|---------------|
-| [laogou717/dogsc](../repos/laogou717/dogsc.md) | ⭐ 1,353 | 2026-12-31 | 1 |
+| [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,581 | 2026-12-18 | 3 |
 
 
 ---
@@ -92,7 +89,7 @@
 | [JohnCoates/Aerial](../repos/JohnCoates/Aerial.md) | ⭐ 21,122 | 2026-10-23 | 4 |
 | [SnapKit/SnapKit](../repos/SnapKit/SnapKit.md) | ⭐ 20,344 | 2026-08-14 | 1 |
 | [realm/SwiftLint](../repos/realm/SwiftLint.md) | ⭐ 19,828 | 2026-08-01 | 7 |
-| [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,372 | 2026-12-18 | 2 |
+| [robbietilton/Compositor](../repos/robbietilton/Compositor.md) | ⭐ 19,581 | 2026-12-18 | 3 |
 | [xtool-org/xtool](../repos/xtool-org/xtool.md) | ⭐ 18,214 | 2026-09-21 | 23 |
 | [OpenEmu/OpenEmu](../repos/OpenEmu/OpenEmu.md) | ⭐ 17,766 | 2026-09-13 | 1 |
 | [LiveContainer/LiveContainer](../repos/LiveContainer/LiveContainer.md) | ⭐ 16,238 | 2026-08-01 | 41 |
@@ -224,4 +221,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.523Z*
+*Last updated: 2027-01-01T21:01:10.112Z*

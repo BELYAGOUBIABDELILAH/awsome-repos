@@ -8,7 +8,7 @@
 
 - **Total Repositories**: 87
 - **First Seen**: 2026-08-01
-- **Last Updated**: 2026-12-29
+- **Last Updated**: 2027-01-01
 
 ---
 
@@ -16,22 +16,22 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | ⭐ 1,445 | 2026-08-01 | 36 |
+| [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,464 | 2026-08-01 | 17 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 74,013 | 2026-08-02 | 72 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,191 | 2026-08-06 | 53 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [ZoranPandovski/awesome-testing-tools](../repos/ZoranPandovski/awesome-testing-tools.md) | ⭐ 393 | 2026-08-02 | 9 |
+| [picocss/pico](../repos/picocss/pico.md) | ⭐ 16,783 | 2026-08-08 | 3 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [IBM/plex](../repos/IBM/plex.md) | ⭐ 11,886 | 2026-08-06 | 34 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,636 | 2026-09-02 | 26 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,627 | 2026-09-02 | 25 |
+| [jerrykuku/luci-theme-argon](../repos/jerrykuku/luci-theme-argon.md) | ⭐ 5,775 | 2026-10-17 | 13 |
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [Orange-OpenSource/Orange-Boosted-Bootstrap](../repos/Orange-OpenSource/Orange-Boosted-Bootstrap.md) | ⭐ 230 | 2026-12-31 | 1 |
+| [Orange-OpenSource/Orange-Boosted-Bootstrap](../repos/Orange-OpenSource/Orange-Boosted-Bootstrap.md) | ⭐ 231 | 2026-12-31 | 2 |
 
 
 ---
@@ -58,7 +58,7 @@
 | [ATSDopi/TheStudentRepo](../repos/ATSDopi/TheStudentRepo.md) | ⭐ 22 | 2026-12-26 | 🎓 The ultimate student resource list — every student discount, credit, freebie and free tool, so... |
 | Repository | Stars | First Seen | Description |
 |------------|-------|------------|-------------|
-| [Orange-OpenSource/Orange-Boosted-Bootstrap](../repos/Orange-OpenSource/Orange-Boosted-Bootstrap.md) | ⭐ 230 | 2026-12-31 | OUDS Web is an accessible, ergonomic and Orange branded framework based on Orange Unified Design ... |
+| [Orange-OpenSource/Orange-Boosted-Bootstrap](../repos/Orange-OpenSource/Orange-Boosted-Bootstrap.md) | ⭐ 231 | 2026-12-31 | OUDS Web is an accessible, ergonomic and Orange branded framework based on Orange Unified Design ... |
 
 
 ---
@@ -67,13 +67,13 @@
 
 | Repository | Stars | First Seen | Trending Days |
 |------------|-------|------------|---------------|
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,176 | 2026-08-06 | 52 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | ⭐ 83,191 | 2026-08-06 | 53 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | ⭐ 74,013 | 2026-08-02 | 72 |
-| [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,462 | 2026-08-01 | 16 |
+| [necolas/normalize.css](../repos/necolas/normalize.css.md) | ⭐ 53,464 | 2026-08-01 | 17 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | ⭐ 45,532 | 2026-08-04 | 37 |
 | [adobe-fonts/source-code-pro](../repos/adobe-fonts/source-code-pro.md) | ⭐ 20,445 | 2026-09-07 | 1 |
 | [uvdesk/community-skeleton](../repos/uvdesk/community-skeleton.md) | ⭐ 19,816 | 2026-08-04 | 9 |
-| [picocss/pico](../repos/picocss/pico.md) | ⭐ 16,847 | 2026-08-08 | 2 |
+| [picocss/pico](../repos/picocss/pico.md) | ⭐ 16,783 | 2026-08-08 | 3 |
 | [CodeByZach/pace](../repos/CodeByZach/pace.md) | ⭐ 15,601 | 2026-08-12 | 1 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | ⭐ 14,196 | 2026-08-10 | 52 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | ⭐ 12,511 | 2026-08-01 | 23 |
@@ -82,7 +82,7 @@
 | [tachyons-css/tachyons](../repos/tachyons-css/tachyons.md) | ⭐ 11,724 | 2026-10-16 | 6 |
 | [jdan/98.css](../repos/jdan/98.css.md) | ⭐ 11,557 | 2026-08-09 | 3 |
 | [StylishThemes/GitHub-Dark](../repos/StylishThemes/GitHub-Dark.md) | ⭐ 9,966 | 2026-08-19 | 3 |
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,627 | 2026-09-02 | 25 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | ⭐ 9,636 | 2026-09-02 | 26 |
 | [vinceliuice/WhiteSur-gtk-theme](../repos/vinceliuice/WhiteSur-gtk-theme.md) | ⭐ 9,521 | 2026-08-01 | 23 |
 | [troxler/awesome-css-frameworks](../repos/troxler/awesome-css-frameworks.md) | ⭐ 9,495 | 2026-08-23 | 2 |
 | [barryclark/jekyll-now](../repos/barryclark/jekyll-now.md) | ⭐ 8,407 | 2026-08-03 | 8 |
@@ -96,13 +96,13 @@
 |------------|---------------|-------|------------|-----------|
 | [hkhcoder/vprofile-project](../repos/hkhcoder/vprofile-project.md) | 78 | ⭐ 1,522 | 2026-08-01 | 2026-12-30 |
 | [Nutlope/hallmark](../repos/Nutlope/hallmark.md) | 72 | ⭐ 74,013 | 2026-08-02 | 2026-12-31 |
-| [animate-css/animate.css](../repos/animate-css/animate.css.md) | 52 | ⭐ 83,176 | 2026-08-06 | 2026-12-29 |
+| [animate-css/animate.css](../repos/animate-css/animate.css.md) | 53 | ⭐ 83,191 | 2026-08-06 | 2027-01-01 |
 | [XiaomingX/ai-money-maker-handbook](../repos/XiaomingX/ai-money-maker-handbook.md) | 52 | ⭐ 14,196 | 2026-08-10 | 2026-12-30 |
 | [opera-gaming/gxmods](../repos/opera-gaming/gxmods.md) | 42 | ⭐ 927 | 2026-08-01 | 2026-12-12 |
 | [isocpp/CppCoreGuidelines](../repos/isocpp/CppCoreGuidelines.md) | 37 | ⭐ 45,532 | 2026-08-04 | 2026-12-10 |
 | [jothepro/doxygen-awesome-css](../repos/jothepro/doxygen-awesome-css.md) | 36 | ⭐ 1,445 | 2026-08-01 | 2026-12-31 |
 | [IBM/plex](../repos/IBM/plex.md) | 34 | ⭐ 11,886 | 2026-08-06 | 2026-12-31 |
-| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | 25 | ⭐ 9,627 | 2026-09-02 | 2026-12-31 |
+| [kmaasrud/awesome-obsidian](../repos/kmaasrud/awesome-obsidian.md) | 26 | ⭐ 9,636 | 2026-09-02 | 2027-01-01 |
 | [HackTricks-wiki/hacktricks](../repos/HackTricks-wiki/hacktricks.md) | 23 | ⭐ 12,511 | 2026-08-01 | 2026-10-09 |
 
 ---
@@ -199,4 +199,4 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:08.451Z*
+*Last updated: 2027-01-01T21:01:09.981Z*

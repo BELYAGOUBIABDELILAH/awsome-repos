@@ -1,6 +1,6 @@
 # beamivalice&#x2F;sushi
 
-> Sushi engine runs very high quality quant model in Apple Silicon, using both STQ and EXL3 format with special tuning technology to achieve frontier sub 4 bits compression. 
+> Sushi engine runs very high quality STQ quant Local AI model in Apple Silicon with special tuning technology to achieve frontier sub 4 bits compression. 
 
 [View on GitHub](https:&#x2F;&#x2F;github.com&#x2F;beamivalice&#x2F;sushi) 
 
@@ -12,13 +12,13 @@
 |---|---|
 | **Language** | Zig |
 | **License** | Other |
-| **Stars** | ⭐ 825 |
-| **Forks** | 🍴 99 |
-| **Trending Days** | 36 |
+| **Stars** | ⭐ 838 |
+| **Forks** | 🍴 101 |
+| **Trending Days** | 37 |
 | **Peak Rank** | #N&#x2F;A |
 
 | **First Seen** | Nov 20, 2026 |
-| **Last Seen** | Dec 31, 2026 |
+| **Last Seen** | Jan 1, 2027 |
 
 
 ---
@@ -47,7 +47,7 @@
 ### Highlights
 
 - **Peak Rank**: #N&#x2F;A
-- **Trending Days**: 36
+- **Trending Days**: 37
 - **Longest Streak**: 11 days
 
 ---
@@ -91,5 +91,5 @@
 
 ---
 
-*Last updated: 2026-12-31T21:01:16.194Z*  
-*Data from 36 trending reports*
+*Last updated: 2027-01-01T21:01:18.033Z*  
+*Data from 37 trending reports*
